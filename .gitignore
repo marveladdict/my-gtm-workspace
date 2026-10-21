@@ -1,0 +1,9 @@
+# Local secrets and private experiment inputs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+private-data/
+__pycache__/

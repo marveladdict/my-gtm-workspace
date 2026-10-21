@@ -1,0 +1,37 @@
+{
+  "id": "<stable-source-qualified-id>",
+  "name": null,
+  "description": null,
+  "resource_type": null,
+  "creator": null,
+  "original_source_url": null,
+  "source_id": null,
+  "upstream_revision": null,
+  "category": null,
+  "gtm_applications": [],
+  "installation_and_setup": null,
+  "subscriptions": null,
+  "apis": null,
+  "permissions": null,
+  "codex_cloud_compatibility": {
+    "assessment": "Unknown",
+    "reason": null
+  },
+  "security_considerations": [],
+  "license": {
+    "identifier": null,
+    "evidence_url": null,
+    "redistribution_permission": "Unknown"
+  },
+  "status": "Discovered",
+  "related_skill_ids": [],
+  "duplicate_of": null,
+  "verification": {
+    "checked_on": null,
+    "evidence_urls": [],
+    "incomplete_fields": []
+  },
+  "local_reference_path": null,
+  "activation_approval": null,
+  "test_outcome": "Not run"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "source-michael-saruggia-skills",
+      "name": "Michael Saruggia skills page (user-provided label)",
+      "url": "https://michaelsaruggia.com/skills",
+      "source_type": "website (contents unverified)",
+      "checked_on": "2026-10-21",
+      "access_status": "Blocked: proxy CONNECT HTTP 403",
+      "review_status": "Pending access",
+      "verified_skill_ids": [],
+      "creator_verified": false,
+      "license": null,
+      "notes_path": "skills-library/sources/michael-saruggia.md"
+    }
+  ]
+}
