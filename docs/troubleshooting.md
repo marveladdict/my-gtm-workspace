@@ -1,7 +1,9 @@
 # Troubleshooting
 
-- **Website returns 403:** the first source failed at the environment proxy's CONNECT step. This does not establish that the website itself denied access. A draft domain allowance was saved; review and save it in environment settings and publish as required. Retry after the runtime configuration changes. Do not disable TLS verification or bypass the proxy.
-- **Catalog is empty:** intentional; no individual source skills could be verified. Source discovery records are separate from skill records.
-- **Skill does not appear in Codex:** collected skills are inactive. Only explicitly approved compatible skills belong under `.agents/skills/<name>/SKILL.md`.
-- **A skill requests credentials or installation:** stop that operation, explain what it needs, and get specific approval. Put credentials only in secure environment settings, never in Git files or chat.
-- **No tests or server command:** this repository is a documentation foundation. Review JSON structure, links, and fictional exercise results. Application tests become relevant when approved software is introduced.
+- **Catalog is stale:** run `python3 scripts/catalog.py generate`, then `python3 scripts/catalog.py validate` from the repository root. Read and fix errors; do not alter hashes to make preservation pass.
+- **Original content changed:** compare against the baseline Git commit. Stop and investigate. An instruction-body edit needs separate explicit approval; do not silently normalize imported text.
+- **A companion is missing:** inspect `dependencies.local_references` in the record. Conditional inputs, generated outputs, and examples are separate from detected missing companions. External/home paths are unresolved, not proof of existence. Do not download or execute helpers without approval and source/license review.
+- **A frontmatter check fails:** keep the original content. Record a proposed compatibility adaptation separately. The tool's limited YAML parser may also report `unsupported_yaml` for syntax requiring a fuller review.
+- **A website is blocked:** record the observed destination and response. External access is pending in Phase 2; do not bypass the proxy or disable TLS verification. A prior draft allowance does not establish current access.
+- **A skill asks to install or connect:** stop that action and explain requirements/costs. Never paste secrets in chat or commit them. Use secure environment settings only after approval.
+- **A skill is not active:** intentional. Browsing, cataloging, and review never activate it. See [the activation process](skill-review-and-activation.md).

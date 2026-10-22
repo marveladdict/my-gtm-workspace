@@ -1,37 +1,41 @@
 {
-  "id": "<stable-source-qualified-id>",
-  "name": null,
-  "description": null,
-  "resource_type": null,
-  "creator": null,
-  "original_source_url": null,
-  "source_id": null,
-  "upstream_revision": null,
-  "category": null,
-  "gtm_applications": [],
-  "installation_and_setup": null,
-  "subscriptions": null,
-  "apis": null,
-  "permissions": null,
-  "codex_cloud_compatibility": {
-    "assessment": "Unknown",
-    "reason": null
-  },
-  "security_considerations": [],
-  "license": {
-    "identifier": null,
-    "evidence_url": null,
-    "redistribution_permission": "Unknown"
-  },
-  "status": "Discovered",
-  "related_skill_ids": [],
-  "duplicate_of": null,
-  "verification": {
-    "checked_on": null,
-    "evidence_urls": [],
-    "incomplete_fields": []
-  },
-  "local_reference_path": null,
-  "activation_approval": null,
-  "test_outcome": "Not run"
+  "schema_version": 2,
+  "note": "Orientation only. Generate records with scripts/catalog.py; put human evidence in catalog/review-notes.json.",
+  "record": {
+    "id": "<stable-id>",
+    "name": null,
+    "description": null,
+    "path": null,
+    "original_path": null,
+    "category": null,
+    "creator": null,
+    "source_name": null,
+    "source_id": null,
+    "original_source_url": null,
+    "upstream_candidate_url": null,
+    "upstream_revision": null,
+    "content_hash": {
+      "algorithm": "sha256",
+      "value": null
+    },
+    "quality_classification": "requires_review",
+    "dependencies": {
+      "service_mentions": [],
+      "local_references": []
+    },
+    "capability_tags": [],
+    "related_skill_ids": [],
+    "codex_cloud_compatibility": {
+      "assessment": "insufficient_information",
+      "runtime_tested": false
+    },
+    "license": {
+      "identifier": null,
+      "evidence_url": null,
+      "redistribution_permission": "needs_review"
+    },
+    "activation_status": "inactive",
+    "review_status": "static_audit_only",
+    "human_review": null
+  }
 }

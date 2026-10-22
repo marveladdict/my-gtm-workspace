@@ -1,0 +1,491 @@
+{
+  "schema_version": 2,
+  "metrics": {
+    "skills": 158,
+    "categories": 38,
+    "category_counts": {
+      "agent-orchestration": 1,
+      "analytics": 3,
+      "campaign-launch": 2,
+      "clay-workflows": 3,
+      "content-ops": 4,
+      "conversion-optimization": 6,
+      "copywriting": 1,
+      "data-enrichment": 3,
+      "deliverability": 7,
+      "development": 10,
+      "devops": 2,
+      "email-enrichment": 1,
+      "email-infrastructure": 2,
+      "growth-engineering": 7,
+      "gtm-strategy": 12,
+      "infrastructure": 1,
+      "linkedin": 5,
+      "list-building": 10,
+      "list-qa": 1,
+      "local-prospecting": 1,
+      "measurement-testing": 3,
+      "offer": 1,
+      "onboarding": 2,
+      "operations": 3,
+      "optimization": 1,
+      "paid-distribution": 3,
+      "personalization": 9,
+      "prospecting": 1,
+      "qualification": 2,
+      "research": 2,
+      "sales-enablement": 1,
+      "sales-prospecting": 6,
+      "sales-triggers": 14,
+      "sdr-tools": 11,
+      "security": 3,
+      "smartlead": 5,
+      "social-prospecting": 3,
+      "strategy-monetization": 6
+    },
+    "quality_counts": {
+      "complete_reference": 21,
+      "external_reference_only": 48,
+      "missing_dependencies": 53,
+      "requires_review": 36
+    },
+    "frontmatter_counts": {
+      "invalid": 4,
+      "missing": 55,
+      "unsupported_yaml": 1,
+      "valid_supported_subset": 98
+    },
+    "compatibility_counts": {
+      "adaptation_required": 52,
+      "compatible_unverified": 8,
+      "external_runtime_required": 50,
+      "insufficient_information": 48
+    },
+    "package_counts": {
+      "missing_companions": 53,
+      "pointer_only": 48,
+      "standalone_document_candidate": 57
+    },
+    "skills_with_service_mentions": 137,
+    "skills_with_missing_companions": 47,
+    "skills_with_unresolved_external_paths": 36,
+    "missing_companion_references": 147,
+    "unknown_creators": 110,
+    "unknown_source_urls": 110,
+    "inactive": 158
+  },
+  "duplicate_groups": [],
+  "near_identical_candidates": [
+    {
+      "skill_ids": [
+        "skill-2db97a126809",
+        "skill-a322836c7b94"
+      ],
+      "five_token_jaccard": 0.5387,
+      "recommendation": "potential_duplicate_pending_review",
+      "note": "Lexical candidate, not proof of common authorship or equivalent behavior"
+    }
+  ],
+  "shared_upstream_collections": [
+    {
+      "url": "https://github.com/anthropics/skills",
+      "skill_ids": [
+        "skill-dae0ae958122",
+        "skill-7d0148d85252",
+        "skill-3267d7acfc82"
+      ],
+      "note": "Shared collection, not evidence of duplicate skills"
+    },
+    {
+      "url": "https://github.com/composiohq/awesome-claude-skills",
+      "skill_ids": [
+        "skill-009f599783b8",
+        "skill-0c10285c77b8",
+        "skill-cae9dbc4e067",
+        "skill-d328fd0b53b2",
+        "skill-f7636edb9d72",
+        "skill-a49e7c1e53c3"
+      ],
+      "note": "Shared collection, not evidence of duplicate skills"
+    },
+    {
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "skill_ids": [
+        "skill-8591e93da899",
+        "skill-a2dfd8a966dd",
+        "skill-0bb41609638f",
+        "skill-8b2a85f23ac8",
+        "skill-d00b971ef3df",
+        "skill-7ee7f7ec9ee6",
+        "skill-b23271b1d66d",
+        "skill-ac3c72ee5a77",
+        "skill-74928993eeb8",
+        "skill-d49bfce1016a",
+        "skill-0e8a1af8b0c8",
+        "skill-02c08bf9e838",
+        "skill-faf67218d8fc",
+        "skill-df2ca454fae5",
+        "skill-3e477d5697a7",
+        "skill-d3483ac50a88"
+      ],
+      "note": "Shared collection, not evidence of duplicate skills"
+    },
+    {
+      "url": "https://github.com/sachacoldiq/coldiq-s-gtm-skills",
+      "skill_ids": [
+        "skill-e613aa4cbd13",
+        "skill-d3ebf33b43d5",
+        "skill-369b217e1af4"
+      ],
+      "note": "Shared collection, not evidence of duplicate skills"
+    },
+    {
+      "url": "https://github.com/trailofbits/skills",
+      "skill_ids": [
+        "skill-4d6d72ec426f",
+        "skill-e58b276a4607",
+        "skill-14ac56520960"
+      ],
+      "note": "Shared collection, not evidence of duplicate skills"
+    }
+  ],
+  "functional_overlaps": [
+    {
+      "name": "ICP and qualification",
+      "skill_slugs": [
+        "icp-definer",
+        "persona-definer",
+        "icp-onboarding",
+        "icp-prompt-builder"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "icp-definer selects company segments; persona-definer selects people; icp-onboarding translates intake into provider filters; icp-prompt-builder iterates a scoring prompt. Onboarding and prompt-builder lack referenced helpers.",
+      "skill_ids": [
+        "skill-5adafea9f665",
+        "skill-12d1c653c545",
+        "skill-49c12448cc30",
+        "skill-63e4d8e872ec"
+      ]
+    },
+    {
+      "name": "Research depth",
+      "skill_slugs": [
+        "competitor-analysis",
+        "competitor-finder",
+        "enterprise-account-research",
+        "lead-dossier"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "competitor-analysis defines an evidence-driven report; competitor-finder maps positioning; enterprise-account-research uses OpenFunnel team data; lead-dossier expects absent research/enrichment scripts. Choose by evidence source and depth.",
+      "skill_ids": [
+        "skill-6ae633e62223",
+        "skill-09f84ab7db63",
+        "skill-d815f012126a",
+        "skill-96d222e94162"
+      ]
+    },
+    {
+      "name": "List building",
+      "skill_slugs": [
+        "the-list-architect",
+        "lead-research-assistant",
+        "niche-data-finder",
+        "lead-sources-guide",
+        "full-prospecting"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "The architect routes to missing sub-skills; the assistant outlines a research process; niche-data-finder ranks data sources; lead-sources-guide lists channels; full-prospecting is only a FullEnrich install pointer.",
+      "skill_ids": [
+        "skill-b8dda3fe8844",
+        "skill-228bff20bba8",
+        "skill-448b79c8813c",
+        "skill-44c6edd6415e",
+        "skill-c9ce53a035de"
+      ]
+    },
+    {
+      "name": "Account enrichment",
+      "skill_slugs": [
+        "enrich-and-research-account",
+        "enrich-accounts-with-contacts-and-emails",
+        "enterprise-account-research"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Interactive single-account exploration, batch contact/email enrichment, and enterprise team mapping differ in scope. All describe OpenFunnel-dependent operations; none is connected.",
+      "skill_ids": [
+        "skill-cbaa62204855",
+        "skill-af59c6c9142d",
+        "skill-d815f012126a"
+      ]
+    },
+    {
+      "name": "Personalization and LinkedIn",
+      "skill_slugs": [
+        "personalization-6-buckets",
+        "personalization-hooks",
+        "linkedin-outbound-angle",
+        "full-outreach",
+        "personalization-subagent-pattern"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Buckets categorize evidence; hooks tie evidence to relevance; outbound-angle analyzes a profile; full-outreach is an install pointer; the subagent pattern scales variants and lacks referenced examples.",
+      "skill_ids": [
+        "skill-43c94893feae",
+        "skill-617dd9832808",
+        "skill-afe2977a350f",
+        "skill-eba3a03625ba",
+        "skill-050a26e40d7e"
+      ]
+    },
+    {
+      "name": "Messaging frameworks",
+      "skill_slugs": [
+        "sdr-outbound-rules",
+        "campaign-copywriting",
+        "linkedin-sequence",
+        "cold-call-scripts"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Writing rules are cross-channel; campaign-copywriting uses staged email review; linkedin-sequence drafts post-connection DMs; cold-call-scripts covers spoken openers. Do not treat drafting as sending authorization.",
+      "skill_ids": [
+        "skill-036098fe26fc",
+        "skill-d966f033c77f",
+        "skill-f21e330a0c98",
+        "skill-12f281253d9f"
+      ]
+    },
+    {
+      "name": "Sales triggers and social prospecting",
+      "skill_slugs": [
+        "trigger-finder",
+        "intent-signal-analyzer",
+        "buying-signals-6",
+        "social-signal-campaign",
+        "competitor-engagers",
+        "linkedin-engager-icp"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Trigger-finder interprets timing; intent-signal-analyzer routes missing sub-skills; buying-signals-6 ranks signal types; the social tools collect/filter engagers with different monitoring inputs and destinations.",
+      "skill_ids": [
+        "skill-ed13cb5dccc2",
+        "skill-5ce6c74e68b7",
+        "skill-ed8ef0aeae87",
+        "skill-58edcfb3832d",
+        "skill-5b7ed5c3d2b0",
+        "skill-2bb14f0095f2"
+      ]
+    },
+    {
+      "name": "GTM strategy and monetization",
+      "skill_slugs": [
+        "gtm-action-thinker",
+        "gtm-philosophy",
+        "marketing-ideas",
+        "pricing-strategy",
+        "offer-definer",
+        "sales-playbook"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Action-thinker challenges ideas; philosophy supplies principles; marketing-ideas lists tactics but lacks references; pricing-strategy is a pointer; offer-definer shapes an offer; sales-playbook expects absent pricing scripts.",
+      "skill_ids": [
+        "skill-11c6fe47d067",
+        "skill-640f363f016a",
+        "skill-8ddb8a837adb",
+        "skill-3e477d5697a7",
+        "skill-08154f647a95",
+        "skill-ce5c0893e681"
+      ]
+    },
+    {
+      "name": "Analytics and experimentation",
+      "skill_slugs": [
+        "outbound-analyst",
+        "positive-reply-scoring",
+        "experiment-design",
+        "ab-test-setup",
+        "closed-loop-analytics-upgrade",
+        "analytics-tracking"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Outbound-analyst interprets supplied metrics; positive-reply-scoring needs reply scripts; experiment-design defines controlled comparisons; ab-test-setup and analytics-tracking are pointers; closed-loop-analytics-upgrade defines evidence/readback governance.",
+      "skill_ids": [
+        "skill-e56a2de19d92",
+        "skill-6405effa0aa4",
+        "skill-764451ec2f90",
+        "skill-d49bfce1016a",
+        "skill-64b57d48a3f9",
+        "skill-0e8a1af8b0c8"
+      ]
+    },
+    {
+      "name": "Campaign orchestration",
+      "skill_slugs": [
+        "auto-research-public",
+        "automated-campaign-full-v1",
+        "full-sequence",
+        "outbound-campaign-architect",
+        "smartlead-campaign-upload-public"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Auto-research-public targets a live campaign; full-v1 specifies paused campaigns; full-sequence is an install pointer; the architect designs channel strategy; upload-public is a draft upload layer. Execution boundaries and missing helpers differ.",
+      "skill_ids": [
+        "skill-ef037bb1b63c",
+        "skill-b3246af31b73",
+        "skill-01735edc36e5",
+        "skill-97bcd9638db9",
+        "skill-0b1372bed580"
+      ]
+    },
+    {
+      "name": "CRM coverage",
+      "skill_slugs": [
+        "revops",
+        "full-crm",
+        "crm-duplicate-detector",
+        "pipeline-analysis",
+        "sales-pipeline"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Revops defines lifecycle/routing; full-crm is an install pointer; duplicate-detector proposes record matches; pipeline-analysis scores deal flow; sales-pipeline expects automation scripts. Duplicate review is not permission to merge records.",
+      "skill_ids": [
+        "skill-aafb5334ea89",
+        "skill-be513055f70c",
+        "skill-69c1dfff9966",
+        "skill-3f781f0b8003",
+        "skill-fe3ca6706680"
+      ]
+    },
+    {
+      "name": "Development and DevOps",
+      "skill_slugs": [
+        "skill-creator",
+        "claude-skills-cli",
+        "openskills-loader",
+        "skillport",
+        "mcp-builder",
+        "agent-browser"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Creation guidance, installation/distribution tools, MCP server guidance, and browser automation are distinct resources. Each is only a pointer here; none can be assessed from the pointer alone.",
+      "skill_ids": [
+        "skill-dae0ae958122",
+        "skill-0e23a5b5ac18",
+        "skill-454c24bc9077",
+        "skill-b7544f7edaf2",
+        "skill-3267d7acfc82",
+        "skill-335e03892ee0"
+      ]
+    },
+    {
+      "name": "Content scoring",
+      "skill_slugs": [
+        "expert-panel",
+        "content-eval",
+        "autoresearch"
+      ],
+      "recommendation": "preferred_and_alternatives",
+      "practical_difference": "Prefer the expert-panel document as the conceptual quality-gate reference after dependency review; content-eval adds idea intake and scheduling; autoresearch describes API-backed iterations. This preference is for study only and grants no activation permission.",
+      "skill_ids": [
+        "skill-e11324c9a084",
+        "skill-c3c19a7afc49",
+        "skill-7fc5a32e9afd"
+      ]
+    },
+    {
+      "name": "Content operations",
+      "skill_slugs": [
+        "social-content",
+        "marketing-team",
+        "the-linkedin-creator"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "social-content is a multi-platform install pointer; marketing-team orchestrates repurposing and publishing; the-linkedin-creator routes LinkedIn-specific sub-skills that are not bundled.",
+      "skill_ids": [
+        "skill-8591e93da899",
+        "skill-c1728a8be5e6",
+        "skill-6fe26c357e14"
+      ]
+    },
+    {
+      "name": "Paid distribution",
+      "skill_slugs": [
+        "paid-ads",
+        "ad-creative",
+        "the-linkedin-ads-strategist"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "paid-ads and ad-creative are separate pointers to campaign management and creative work; the strategist routes LinkedIn audience/creative sub-skills. Shared upstream collections do not imply duplicate content.",
+      "skill_ids": [
+        "skill-faf67218d8fc",
+        "skill-02c08bf9e838",
+        "skill-47fbcd85ce8f"
+      ]
+    },
+    {
+      "name": "Email verification",
+      "skill_slugs": [
+        "ms-verify-email",
+        "ms-email-waterfall",
+        "email-deliverability-audit",
+        "ms-cold-email-domain-health-check"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Verification checks address validity; waterfall finds and verifies addresses; deliverability-audit checks sender infrastructure and performance; domain-health-check audits Smartlead sender health. They need different provider access and missing helpers.",
+      "skill_ids": [
+        "skill-d06cd7adea6a",
+        "skill-f4251cc2ef4b",
+        "skill-7d61bf781dd2",
+        "skill-e546f8a2f5c4"
+      ]
+    },
+    {
+      "name": "Lead magnets",
+      "skill_slugs": [
+        "lead-magnets",
+        "lead-magnet-brainstorm",
+        "free-tool-strategy"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "lead-magnets is a broad install pointer; brainstorm supplies an idea-scoring process; free-tool-strategy is a pointer focused on engineering-as-marketing. No equivalent upstream instructions are available for the pointers.",
+      "skill_ids": [
+        "skill-ac3c72ee5a77",
+        "skill-14067046b43f",
+        "skill-b23271b1d66d"
+      ]
+    },
+    {
+      "name": "Social trigger variants",
+      "skill_slugs": [
+        "spot-companies-hiring-for-specific-problems",
+        "spot-companies-using-specific-tech-stack",
+        "spot-companies-with-active-pain-points",
+        "spot-people-changing-jobs"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "These share OpenFunnel auth and signal polling structure but target different evidence: hiring, technology, pain narratives, and new roles. Similar boilerplate is not sufficient to merge them.",
+      "skill_ids": [
+        "skill-2db97a126809",
+        "skill-a322836c7b94",
+        "skill-3c56c972a5ef",
+        "skill-fa61fef16d23"
+      ]
+    },
+    {
+      "name": "Smartlead operations",
+      "skill_slugs": [
+        "smartlead-api",
+        "smartlead-inbox-manager",
+        "smartlead-reply-agent",
+        "track-smartlead-reply"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "API reference, sender configuration, automated replies, and reply tracking affect different objects. Missing scripts and deployment state prevent operational readiness; API reference alone is not a deployed integration.",
+      "skill_ids": [
+        "skill-a0c99221b499",
+        "skill-4e16f791bc1a",
+        "skill-948de04c2197",
+        "skill-deb9f366585c"
+      ]
+    }
+  ]
+}

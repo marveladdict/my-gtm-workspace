@@ -1,5 +1,7 @@
 # Five beginner learning recommendations
 
+These Phase 1 exercise ideas are retained for learning. Browse the [current imported catalog](../catalog/index.md) and review dependencies before selecting a third-party resource.
+
 These are general exercise ideas, **not verified skills from Michael Saruggia's site**, imported resources, or active Codex skills. They need no packages, subscriptions, account permissions, or paid APIs when done manually with fictional text in chat.
 
 | Idea | Plain-language use | Inputs → process → output | Limits and combinations |

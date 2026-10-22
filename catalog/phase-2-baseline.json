@@ -1,0 +1,1155 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "ffbb214ebb3ec8e53f10ac8a00bc365730e54657",
+  "skills": [
+    {
+      "id": "skill-8591e93da899",
+      "original_path": "skills-library/Social content/SKILL.md",
+      "path": "skills-library/content-ops/social-content/SKILL.md",
+      "sha256": "2476787fcbcfedbc9b7087ef6ea892436657b624be3e0ea05e1c64fb34391f5d",
+      "size_bytes": 424
+    },
+    {
+      "id": "skill-53cc7e6439cf",
+      "original_path": "skills-library/agent-orchestration/agent-team/SKILL.md",
+      "path": "skills-library/agent-orchestration/agent-team/SKILL.md",
+      "sha256": "c8072ce98fd159479377ce92bffa2e26f69f41b8e26bcfb5dc5418b15a6c57e6",
+      "size_bytes": 8350
+    },
+    {
+      "id": "skill-64b57d48a3f9",
+      "original_path": "skills-library/analytics/closed-loop-analytics-upgrade/SKILL.md",
+      "path": "skills-library/analytics/closed-loop-analytics-upgrade/SKILL.md",
+      "sha256": "a3c096bdf46f02fe2f7bff76391c4bff601ec4c24906b4ffe47106058980d3ac",
+      "size_bytes": 4260
+    },
+    {
+      "id": "skill-6405effa0aa4",
+      "original_path": "skills-library/analytics/positive-reply-scoring/SKILL.md",
+      "path": "skills-library/analytics/positive-reply-scoring/SKILL.md",
+      "sha256": "ea7d78d8d621c3794cf047c53735bb0a064c27d467e632bb74e40faa28e3dda9",
+      "size_bytes": 7901
+    },
+    {
+      "id": "skill-3ecb3acd5d40",
+      "original_path": "skills-library/analytics/revenue-intelligence/SKILL.md",
+      "path": "skills-library/analytics/revenue-intelligence/SKILL.md",
+      "sha256": "6d8fed3e2c7112480530c84a8ae5219911bd2664af3af05f9fe051e6991c33a0",
+      "size_bytes": 8320
+    },
+    {
+      "id": "skill-ef037bb1b63c",
+      "original_path": "skills-library/campaign-launch/auto-research-public/SKILL.md",
+      "path": "skills-library/campaign-launch/auto-research-public/SKILL.md",
+      "sha256": "24defc6f388b9b52a4c616011e6e6bab55d93d8c9b7e0fd8acbc5ab8e99ab276",
+      "size_bytes": 11656
+    },
+    {
+      "id": "skill-b3246af31b73",
+      "original_path": "skills-library/campaign-launch/automated-campaign-full-v1/SKILL.md",
+      "path": "skills-library/campaign-launch/automated-campaign-full-v1/SKILL.md",
+      "sha256": "d7f8c665b218776ac441f8dac4b2fb9af121a8a0d2df695bbd25600fd033411f",
+      "size_bytes": 5910
+    },
+    {
+      "id": "skill-e613aa4cbd13",
+      "original_path": "skills-library/clay-workflows/clay-buying-signals-5/SKILL.md",
+      "path": "skills-library/clay-workflows/clay-buying-signals-5/SKILL.md",
+      "sha256": "2c4c6a8bad6d41b6ef5b61568882bc47e1320c238e5dffdba37d7004d1980934",
+      "size_bytes": 477
+    },
+    {
+      "id": "skill-d3ebf33b43d5",
+      "original_path": "skills-library/clay-workflows/clay-enrichment-9step/SKILL.md",
+      "path": "skills-library/clay-workflows/clay-enrichment-9step/SKILL.md",
+      "sha256": "a315032b2a712671402931d212958c8b3d8e83c0ba88748d606cb8b173d43491",
+      "size_bytes": 448
+    },
+    {
+      "id": "skill-369b217e1af4",
+      "original_path": "skills-library/clay-workflows/the-clay-expert/SKILL.md",
+      "path": "skills-library/clay-workflows/the-clay-expert/SKILL.md",
+      "sha256": "a022910acf3ed7e462f5928a6761d0464ad8d72df89115fb08375c08537d5dbb",
+      "size_bytes": 447
+    },
+    {
+      "id": "skill-c3c19a7afc49",
+      "original_path": "skills-library/content-ops/content-eval/SKILL.md",
+      "path": "skills-library/content-ops/content-eval/SKILL.md",
+      "sha256": "5802d4526f85f1716d7a5b97f7377fd63d66d3a2e1d22a81859a566bb6a8bba3",
+      "size_bytes": 8248
+    },
+    {
+      "id": "skill-e11324c9a084",
+      "original_path": "skills-library/content-ops/content-ops/SKILL.md",
+      "path": "skills-library/content-ops/expert-panel/SKILL.md",
+      "sha256": "fe56ba3adc389c2a701f085a71f69a82c004c81fa36e7bec54a0c086e3f1d0c2",
+      "size_bytes": 8431
+    },
+    {
+      "id": "skill-c1728a8be5e6",
+      "original_path": "skills-library/content-ops/marketing-team/SKILL.md",
+      "path": "skills-library/content-ops/marketing-team/SKILL.md",
+      "sha256": "a5e4cfb16227d18a17c3ea3319c6b136ebb1c80c53dc722a2dd508233014d542",
+      "size_bytes": 5163
+    },
+    {
+      "id": "skill-d966f033c77f",
+      "original_path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+      "size_bytes": 30210
+    },
+    {
+      "id": "skill-767d2a168dd0",
+      "original_path": "skills-library/data-enrichment/deepline-agent-light/SKILL.md",
+      "path": "skills-library/data-enrichment/deepline-agent-light/SKILL.md",
+      "sha256": "615e7bac0188a788655895ccec9c6d648674d9183252e438d28b55a97b3b540f",
+      "size_bytes": 5635
+    },
+    {
+      "id": "skill-dda6662e076b",
+      "original_path": "skills-library/data-enrichment/ms-ai-agent-light/SKILL.md",
+      "path": "skills-library/data-enrichment/ms-ai-agent-light/SKILL.md",
+      "sha256": "fa168c8be0970720e87d7cf4eb50dca4a10fb52878150545b0809cd7c6f871f2",
+      "size_bytes": 10269
+    },
+    {
+      "id": "skill-86a621ebd300",
+      "original_path": "skills-library/data-enrichment/ms-ai-google-search-agent/SKILL.md",
+      "path": "skills-library/data-enrichment/ms-ai-google-search-agent/SKILL.md",
+      "sha256": "a8429e2e83926f2c55d58f018617a298bf1adac054f028226910fc9f27874057",
+      "size_bytes": 8724
+    },
+    {
+      "id": "skill-230b96b93d23",
+      "original_path": "skills-library/deliverability/deliverability-incident-response/SKILL.md",
+      "path": "skills-library/deliverability/deliverability-incident-response/SKILL.md",
+      "sha256": "88c28db2b8a8b89003a33e89b24a6968c718a58cc5448d8b3df6a4134db5f78d",
+      "size_bytes": 14156
+    },
+    {
+      "id": "skill-b5463881da69",
+      "original_path": "skills-library/deliverability/deliverability-test-public/SKILL.md",
+      "path": "skills-library/deliverability/deliverability-test-public/SKILL.md",
+      "sha256": "020635adb4846158ef10ae28e7808f2f1564b2d005c5ca8a21b99310b256acca",
+      "size_bytes": 4100
+    },
+    {
+      "id": "skill-7d61bf781dd2",
+      "original_path": "skills-library/deliverability/email-deliverability-audit/SKILL.md",
+      "path": "skills-library/deliverability/email-deliverability-audit/SKILL.md",
+      "sha256": "6bb457697b091560bbbf455fee97fce4b9c36d5a943e8cf1a69fde36e530facc",
+      "size_bytes": 13926
+    },
+    {
+      "id": "skill-e546f8a2f5c4",
+      "original_path": "skills-library/deliverability/ms-cold-email-domain-health-check/SKILL.md",
+      "path": "skills-library/deliverability/ms-cold-email-domain-health-check/SKILL.md",
+      "sha256": "4a0f4a7956d39386da9223442409921fbcc9879c3ece86300373905e3e0b9192",
+      "size_bytes": 5042
+    },
+    {
+      "id": "skill-d06cd7adea6a",
+      "original_path": "skills-library/deliverability/ms-verify-email/SKILL.md",
+      "path": "skills-library/deliverability/ms-verify-email/SKILL.md",
+      "sha256": "8abd52f23261c1530a96251857e401e7302990a7c47140eec071be9079fc6a6f",
+      "size_bytes": 12421
+    },
+    {
+      "id": "skill-8a962f5c4849",
+      "original_path": "skills-library/deliverability/smartlead-spintax/SKILL.md",
+      "path": "skills-library/deliverability/smartlead-spintax/SKILL.md",
+      "sha256": "26a8ebff3cdd7194f35d15f4c1174ae9560bd004eeaa0193384bc164de875df0",
+      "size_bytes": 7197
+    },
+    {
+      "id": "skill-9abdfc917883",
+      "original_path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+      "size_bytes": 9987
+    },
+    {
+      "id": "skill-02c08bf9e838",
+      "original_path": "skills-library/development/ad-creative/SKILL.md",
+      "path": "skills-library/paid-distribution/ad-creative/SKILL.md",
+      "sha256": "4fe2fb8a3e96e9c3de945a212cde682a5f582baf19b1a343c3a78a39a0518c17",
+      "size_bytes": 462
+    },
+    {
+      "id": "skill-335e03892ee0",
+      "original_path": "skills-library/development/agent-browser/SKILL.md",
+      "path": "skills-library/development/agent-browser/SKILL.md",
+      "sha256": "7d358be2ff2e61bf3f25063942b4884efe91b9e973683300e2626a2d7917311a",
+      "size_bytes": 383
+    },
+    {
+      "id": "skill-f4601134da0f",
+      "original_path": "skills-library/development/better-auth-best-practices/SKILL.md",
+      "path": "skills-library/development/better-auth-best-practices/SKILL.md",
+      "sha256": "f58f4b99178f521b8d5039296bab4e4e2fe4ea35e4fab3170bbc10a9b9d1576b",
+      "size_bytes": 404
+    },
+    {
+      "id": "skill-0e23a5b5ac18",
+      "original_path": "skills-library/development/claude-skills-cli/SKILL.md",
+      "path": "skills-library/development/claude-skills-cli/SKILL.md",
+      "sha256": "49c694c2c5b4dfc89658eeaeea432a0491b32973f4ff06adf1fe8bbe1426370f",
+      "size_bytes": 376
+    },
+    {
+      "id": "skill-9a88b673a374",
+      "original_path": "skills-library/development/clone-site/SKILL.md",
+      "path": "skills-library/development/clone-site/SKILL.md",
+      "sha256": "a2740f51c431e751c7cd362a0f2ef3745ca6c421df314ac1b1ab29b6783b9628",
+      "size_bytes": 2519
+    },
+    {
+      "id": "skill-03ac4630f56c",
+      "original_path": "skills-library/development/context-engineering/SKILL.md",
+      "path": "skills-library/development/context-engineering/SKILL.md",
+      "sha256": "9a83b84a591498f61cb223ae076d0f80217cff083a11981aacd9a575dbe6189d",
+      "size_bytes": 452
+    },
+    {
+      "id": "skill-454c24bc9077",
+      "original_path": "skills-library/development/openskills-loader/SKILL.md",
+      "path": "skills-library/development/openskills-loader/SKILL.md",
+      "sha256": "34f7a784042f2ef6e3a5f16aeb146114c8f7ca0ee78998eb42de34753e705ab2",
+      "size_bytes": 380
+    },
+    {
+      "id": "skill-7f17cce8e7c1",
+      "original_path": "skills-library/development/react-best-practices/SKILL.md",
+      "path": "skills-library/development/react-best-practices/SKILL.md",
+      "sha256": "8f85d77f75b413c104926d7dbe337bf58f63bf47b9c1cc225d04000ceceacfb4",
+      "size_bytes": 434
+    },
+    {
+      "id": "skill-aafb5334ea89",
+      "original_path": "skills-library/development/revops/SKILL.md",
+      "path": "skills-library/operations/revops/SKILL.md",
+      "sha256": "d94db74be5354e758f6cd4ba41028280d56a3f8e3ce6d01d08216f8f5ed0f60a",
+      "size_bytes": 16713
+    },
+    {
+      "id": "skill-dae0ae958122",
+      "original_path": "skills-library/development/skill-creator/SKILL.md",
+      "path": "skills-library/development/skill-creator/SKILL.md",
+      "sha256": "75e4b0ed8f565f39d78030a2f25f19f8866f3866e661d916eff8944dc0eded43",
+      "size_bytes": 413
+    },
+    {
+      "id": "skill-76228ee0c401",
+      "original_path": "skills-library/development/supabase-postgres-best-practices/SKILL.md",
+      "path": "skills-library/development/supabase-postgres-best-practices/SKILL.md",
+      "sha256": "645fbf20d11f6476f517b9b27550f2542375c5c79b1527bdca044eb36682e032",
+      "size_bytes": 408
+    },
+    {
+      "id": "skill-7d0148d85252",
+      "original_path": "skills-library/development/web-artifacts-builder/SKILL.md",
+      "path": "skills-library/development/web-artifacts-builder/SKILL.md",
+      "sha256": "5be230303c5d73b43615a9fd504cfffaf631365914fd56855c1ad2688afd28bd",
+      "size_bytes": 439
+    },
+    {
+      "id": "skill-3267d7acfc82",
+      "original_path": "skills-library/devops/mcp-builder/SKILL.md   Copy",
+      "path": "skills-library/devops/mcp-builder/SKILL.md",
+      "sha256": "4be428014d2a41c10a947c3fef1357ea520d84d1616bbe9841fe5ef2b8c21d9f",
+      "size_bytes": 389
+    },
+    {
+      "id": "skill-b7544f7edaf2",
+      "original_path": "skills-library/devops/skillport/SKILL.md",
+      "path": "skills-library/devops/skillport/SKILL.md",
+      "sha256": "43e9011356b8f3b71796abfa33fa5c79cee6150de6282f2a774357e87030ab99",
+      "size_bytes": 321
+    },
+    {
+      "id": "skill-f4251cc2ef4b",
+      "original_path": "skills-library/email-enrichment/ms-email-waterfall/SKILL.md",
+      "path": "skills-library/email-enrichment/ms-email-waterfall/SKILL.md",
+      "sha256": "ee6f2bf3b08fae2821128e4734a3996160eeb771c16a1812a4bc6d695196067e",
+      "size_bytes": 7494
+    },
+    {
+      "id": "skill-685ae612e82c",
+      "original_path": "skills-library/email-infrastructure/ms-hypertide-swap-domains/SKILL.md",
+      "path": "skills-library/email-infrastructure/ms-hypertide-swap-domains/SKILL.md",
+      "sha256": "f50187d61955819946fa2329fba595ca0aca592da2acf48d56124f0e082fd6fa",
+      "size_bytes": 5912
+    },
+    {
+      "id": "skill-067cb0fe065b",
+      "original_path": "skills-library/email-infrastructure/ms-porkbun-domains-checkout/SKILL.md",
+      "path": "skills-library/email-infrastructure/ms-porkbun-domains-checkout/SKILL.md",
+      "sha256": "e38e268f96dabbcb603462e7a891716f5fbddc4096c424a29a5ddc77422ffae1",
+      "size_bytes": 10178
+    },
+    {
+      "id": "skill-7ee7f7ec9ee6",
+      "original_path": "skills-library/growth-engineering/churn-prevention/SKILL.md",
+      "path": "skills-library/growth-engineering/churn-prevention/SKILL.md",
+      "sha256": "3481280422e1858950892a09270e18c36d071308af4474acb32ec170ed5354b4",
+      "size_bytes": 464
+    },
+    {
+      "id": "skill-69c1dfff9966",
+      "original_path": "skills-library/growth-engineering/crm-duplicate-detector/SKILL.md",
+      "path": "skills-library/growth-engineering/crm-duplicate-detector/SKILL.md",
+      "sha256": "0a571c90f63c64469a1d05553fb13d288c44e3eb4b83647c281f068ca89ad39e",
+      "size_bytes": 12924
+    },
+    {
+      "id": "skill-b23271b1d66d",
+      "original_path": "skills-library/growth-engineering/free-tool-strategy/SKILL.md",
+      "path": "skills-library/growth-engineering/free-tool-strategy/SKILL.md",
+      "sha256": "90d46e8dca5472b931105432ea02a6073589c6277cbdd03fe3e11c1d45ff1991",
+      "size_bytes": 425
+    },
+    {
+      "id": "skill-aee39364aeac",
+      "original_path": "skills-library/growth-engineering/growth-engine/SKILL.md",
+      "path": "skills-library/growth-engineering/growth-engine/SKILL.md",
+      "sha256": "c9c115ce18d60644ca21c949691142b04d75f8cd14a15366fa882033eab4ebc2",
+      "size_bytes": 4915
+    },
+    {
+      "id": "skill-ac3c72ee5a77",
+      "original_path": "skills-library/growth-engineering/lead-magnets/SKILL.md",
+      "path": "skills-library/growth-engineering/lead-magnets/SKILL.md",
+      "sha256": "7fb3c1cdab0aea3ddcd18b76f1367cdf1f97f2a2dae91814eb9b2e2aa7424f9c",
+      "size_bytes": 467
+    },
+    {
+      "id": "skill-3f781f0b8003",
+      "original_path": "skills-library/growth-engineering/pipeline-analysis/SKILL.md",
+      "path": "skills-library/growth-engineering/pipeline-analysis/SKILL.md",
+      "sha256": "ca16dffe638ec627f277d9902d0ab49b5c60e82eda68c50a4206eb6ecd6051ec",
+      "size_bytes": 10216
+    },
+    {
+      "id": "skill-74928993eeb8",
+      "original_path": "skills-library/growth-engineering/referral-program/SKILL.md",
+      "path": "skills-library/growth-engineering/referral-program/SKILL.md",
+      "sha256": "b722fa3a7ed320934fc8252199526864d424b9b1d46b55ac2fa8d6f77e729bbb",
+      "size_bytes": 393
+    },
+    {
+      "id": "skill-49c12448cc30",
+      "original_path": "skills-library/imports/michael-saruggia/icp/icp-onboarding/SKILL.md",
+      "path": "skills-library/qualification/icp-onboarding/SKILL.md",
+      "sha256": "3812127b620ecd9965be83bbf871b9ee3f3cf32f181186c6ac8aadec3db2be4e",
+      "size_bytes": 7746
+    },
+    {
+      "id": "skill-301cc527f166",
+      "original_path": "skills-library/infrastructure/zapmail-domain-setup-public/SKILL.md",
+      "path": "skills-library/infrastructure/zapmail-domain-setup-public/SKILL.md",
+      "sha256": "98f5944f9d13c36493b4b2fe8eed80437179f5c9c3be27a85e38c541a0f224bc",
+      "size_bytes": 15286
+    },
+    {
+      "id": "skill-db1f67a26949",
+      "original_path": "skills-library/linkedin/linkedin-campaign-complete/SKILL.md",
+      "path": "skills-library/linkedin/linkedin-campaign-complete/SKILL.md",
+      "sha256": "a265ef842bc1dfaf7fd20da5b620b1c912947fbf3400a1b1a0e69472fb0fe51b",
+      "size_bytes": 3608
+    },
+    {
+      "id": "skill-658e78fdd2b1",
+      "original_path": "skills-library/linkedin/linkedin-limits-warmup/SKILL.md",
+      "path": "skills-library/linkedin/linkedin-limits-warmup/SKILL.md",
+      "sha256": "bd612fa17a823b54cf108e181e3b97fbf071688e1249dcd4b551bb49da64d32e",
+      "size_bytes": 3655
+    },
+    {
+      "id": "skill-afe2977a350f",
+      "original_path": "skills-library/linkedin/linkedin-outbound-angle/SKILL.md",
+      "path": "skills-library/linkedin/linkedin-outbound-angle/SKILL.md",
+      "sha256": "018298c998f78ffdcbe77af6fc0955cef36ee25d50e5bdda2562a03d45b08fe1",
+      "size_bytes": 14231
+    },
+    {
+      "id": "skill-f21e330a0c98",
+      "original_path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+      "path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+      "sha256": "dcdc60bdabedf70166d1d34984e441ab12ccac31fd5dc1f785cb0c2a7819a7d1",
+      "size_bytes": 11612
+    },
+    {
+      "id": "skill-6fe26c357e14",
+      "original_path": "skills-library/linkedin/the-linkedin-creator/SKILL.md   Copy",
+      "path": "skills-library/linkedin/the-linkedin-creator/SKILL.md",
+      "sha256": "fd89facbb98611981486eb5bfc5d9bbad086f402ce2015200df56effc8f71105",
+      "size_bytes": 8516
+    },
+    {
+      "id": "skill-33095798488f",
+      "original_path": "skills-library/list-building/companyenrich/SKILL.md",
+      "path": "skills-library/list-building/companyenrich/SKILL.md",
+      "sha256": "263c867fd90f5fc409062bc1f0d4a2c1111ab8d2bac936384fe98c5702d2b059",
+      "size_bytes": 793
+    },
+    {
+      "id": "skill-af59c6c9142d",
+      "original_path": "skills-library/list-building/enrich-accounts-with-contacts-and-emails/SKILL.md",
+      "path": "skills-library/list-building/enrich-accounts-with-contacts-and-emails/SKILL.md",
+      "sha256": "809b4b751c2e673999cce5d746506f1bda8d19f00477b6913b812406ea4403d1",
+      "size_bytes": 13569
+    },
+    {
+      "id": "skill-d0225c851255",
+      "original_path": "skills-library/list-building/full-csv/SKILL.md",
+      "path": "skills-library/list-building/full-csv/SKILL.md",
+      "sha256": "71aaa7848e38ae7a64b0b38be23106e9ddead74a3c93fbba757ebda13880f03b",
+      "size_bytes": 764
+    },
+    {
+      "id": "skill-22978778e753",
+      "original_path": "skills-library/list-building/full-lookalike/SKILL.md",
+      "path": "skills-library/list-building/full-lookalike/SKILL.md",
+      "sha256": "8e78f7c2a4a65adedf84769c960f3b934f7d1d38a0c28b5b284d12e41b9c451a",
+      "size_bytes": 1102
+    },
+    {
+      "id": "skill-348f0ef7a7e7",
+      "original_path": "skills-library/list-building/full-talent/SKILL.md",
+      "path": "skills-library/list-building/full-talent/SKILL.md",
+      "sha256": "78ad8f050cadd987c7a75444b84d2d1865e416776bb3141fe31cf7ff5718204e",
+      "size_bytes": 927
+    },
+    {
+      "id": "skill-228bff20bba8",
+      "original_path": "skills-library/list-building/lead-research-assistant/SKILL.md",
+      "path": "skills-library/list-building/lead-research-assistant/SKILL.md",
+      "sha256": "5b6a21b21d4a4bfd3ae0a07746261e0675212c12781e4846a8bb1b1f5386c73f",
+      "size_bytes": 6587
+    },
+    {
+      "id": "skill-44c6edd6415e",
+      "original_path": "skills-library/list-building/lead-sources-guide/SKILL.md",
+      "path": "skills-library/list-building/lead-sources-guide/SKILL.md",
+      "sha256": "a79720feebe1c1b3bca27188f0a709f0d0302743ca3b8515f31f24e27bb2a5a6",
+      "size_bytes": 3839
+    },
+    {
+      "id": "skill-448b79c8813c",
+      "original_path": "skills-library/list-building/niche-data-finder/SKILL.md",
+      "path": "skills-library/list-building/niche-data-finder/SKILL.md",
+      "sha256": "31cfc08430d4bee7a909078a02b9e67ac66af561f110f7f5f8f35422062149e2",
+      "size_bytes": 4248
+    },
+    {
+      "id": "skill-b8dda3fe8844",
+      "original_path": "skills-library/list-building/the-list-architect/SKILL.md",
+      "path": "skills-library/list-building/the-list-architect/SKILL.md",
+      "sha256": "f95d27a6f5882f2eee20d01885878b3f8c13c765eef55c51d94e9cacc49b4885",
+      "size_bytes": 9253
+    },
+    {
+      "id": "skill-172ec6121e4d",
+      "original_path": "skills-library/list-building/website-scraper/SKILL.md",
+      "path": "skills-library/list-building/website-scraper/SKILL.md",
+      "sha256": "fe585cd297bd4c7b6edff8b75bd974a6c16886bb520453f661b3eff1b1c857cf",
+      "size_bytes": 11789
+    },
+    {
+      "id": "skill-bb193b06c5f0",
+      "original_path": "skills-library/list-qa/list-quality-scorecard/SKILL.md",
+      "path": "skills-library/list-qa/list-quality-scorecard/SKILL.md",
+      "sha256": "cf5718d38af63e921bbd439c7dbe1660b0893a7bbd3e6095335871ca55e5ae45",
+      "size_bytes": 6640
+    },
+    {
+      "id": "skill-65a64b2b2cc2",
+      "original_path": "skills-library/local-prospecting/google-maps-list-builder/SKILL.md",
+      "path": "skills-library/local-prospecting/google-maps-list-builder/SKILL.md",
+      "sha256": "c42c3a8370758a013fca7dfac294a470b7471e5c1467dba06f88adb8c0efcabe",
+      "size_bytes": 24685
+    },
+    {
+      "id": "skill-d49bfce1016a",
+      "original_path": "skills-library/measurement-testing/ab-test-setup/SKILL.md",
+      "path": "skills-library/measurement-testing/ab-test-setup/SKILL.md",
+      "sha256": "2a38d78c254721c164821353e2234d1c8f00d24bbf881bb8e44158c784d8701a",
+      "size_bytes": 430
+    },
+    {
+      "id": "skill-0e8a1af8b0c8",
+      "original_path": "skills-library/measurement-testing/analytics-tracking/SKILL.md",
+      "path": "skills-library/measurement-testing/analytics-tracking/SKILL.md",
+      "sha256": "2b9c64868f1eabc40de51ae3733df8e2fa5de24e5b1f0c15b2322262c90656d5",
+      "size_bytes": 434
+    },
+    {
+      "id": "skill-e56a2de19d92",
+      "original_path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+      "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+      "sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+      "size_bytes": 7770
+    },
+    {
+      "id": "skill-14067046b43f",
+      "original_path": "skills-library/offer/lead-magnet-brainstorm/SKILL.md",
+      "path": "skills-library/offer/lead-magnet-brainstorm/SKILL.md",
+      "sha256": "a5a4871dfc34465acb92f2638c3bad4935ce3da1ed2924bae99fb5c28bad6c09",
+      "size_bytes": 7327
+    },
+    {
+      "id": "skill-c70050aeb789",
+      "original_path": "skills-library/onboarding/cold-email-kickoff/SKILL.md",
+      "path": "skills-library/onboarding/cold-email-kickoff/SKILL.md",
+      "sha256": "ff97d030fa3f6cf2071d10a0b24cd2dc564c4393937fedb1466d32c8d40243ae",
+      "size_bytes": 7770
+    },
+    {
+      "id": "skill-03f5af70642d",
+      "original_path": "skills-library/onboarding/cold-email-starter-kit/SKILL.md",
+      "path": "skills-library/onboarding/cold-email-starter-kit/SKILL.md",
+      "sha256": "11e7d079c23b95d79be960a9b1cdd321c41574ceb6783dc61500f4557b17cd71",
+      "size_bytes": 12778
+    },
+    {
+      "id": "skill-b83849d20943",
+      "original_path": "skills-library/operations/cold-email-weekly-rhythm/SKILL.md",
+      "path": "skills-library/operations/cold-email-weekly-rhythm/SKILL.md",
+      "sha256": "9165abe970064747e079fdd3b0042d8f21a246ed625c45612acdc7c13c747059",
+      "size_bytes": 9434
+    },
+    {
+      "id": "skill-778b7d236668",
+      "original_path": "skills-library/operations/team-ops/SKILL.md",
+      "path": "skills-library/operations/team-ops/SKILL.md",
+      "sha256": "ec6776382e709374b6b5afb73046cc1ca91c4d643ae9403e9fc3c1ce95091a95",
+      "size_bytes": 4062
+    },
+    {
+      "id": "skill-764451ec2f90",
+      "original_path": "skills-library/optimization/experiment-design/SKILL.md",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "size_bytes": 10032
+    },
+    {
+      "id": "skill-faf67218d8fc",
+      "original_path": "skills-library/paid-ads/SKILL.md",
+      "path": "skills-library/paid-distribution/paid-ads/SKILL.md",
+      "sha256": "c0e91c0b7d1d6f33e97290cd9e3b0930493790842279bf5c51a7d1c071c514f7",
+      "size_bytes": 380
+    },
+    {
+      "id": "skill-47fbcd85ce8f",
+      "original_path": "skills-library/paid-distribution/the-linkedin-ads-strategist/SKILL.md",
+      "path": "skills-library/paid-distribution/the-linkedin-ads-strategist/SKILL.md",
+      "sha256": "45b2ba3c1598204793cc85018b81d6972184dabef9e0740b1079d534279fcf6b",
+      "size_bytes": 7456
+    },
+    {
+      "id": "skill-1b259ae4de47",
+      "original_path": "skills-library/personalization/ai-personalization-prompts/SKILL.md",
+      "path": "skills-library/personalization/ai-personalization-prompts/SKILL.md",
+      "sha256": "42b3091dc5fb841fb749e72e545684a725e8602f60dc471a741b473e65ff023e",
+      "size_bytes": 3719
+    },
+    {
+      "id": "skill-e9ded2106354",
+      "original_path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+      "size_bytes": 6956
+    },
+    {
+      "id": "skill-0b23254fa029",
+      "original_path": "skills-library/personalization/deep-company-analyser/SKILL.md",
+      "path": "skills-library/personalization/deep-company-analyser/SKILL.md",
+      "sha256": "fe20da4baccfeab64767242e01ad4b6b953668c97ab3eda8f42d169b3aae011f",
+      "size_bytes": 5182
+    },
+    {
+      "id": "skill-eba3a03625ba",
+      "original_path": "skills-library/personalization/full-outreach/SKILL.md",
+      "path": "skills-library/personalization/full-outreach/SKILL.md",
+      "sha256": "2bb9269ca8f809b5e1518c7cf944e0fbe9e2fc9a4c851655bf864f2c3e4a2ab1",
+      "size_bytes": 847
+    },
+    {
+      "id": "skill-61ea97e80d42",
+      "original_path": "skills-library/personalization/pain-identifier/SKILL.md",
+      "path": "skills-library/personalization/pain-identifier/SKILL.md",
+      "sha256": "63b5ff093c1d19340bf77b8c9e637d20a408a347132e3a0608f304e2b1452535",
+      "size_bytes": 5059
+    },
+    {
+      "id": "skill-d19bdedf2044",
+      "original_path": "skills-library/personalization/persona-insights-analysis/SKILL.md",
+      "path": "skills-library/personalization/persona-insights-analysis/SKILL.md",
+      "sha256": "668e5a39488751b980eb3021c30f937400686887f28a55b69b89c69a7da86a69",
+      "size_bytes": 14430
+    },
+    {
+      "id": "skill-43c94893feae",
+      "original_path": "skills-library/personalization/personalization-6-buckets/SKILL.md",
+      "path": "skills-library/personalization/personalization-6-buckets/SKILL.md",
+      "sha256": "7f4265157fd682629df59569c08ad585824344b154f5003f8d6384b6a6a61738",
+      "size_bytes": 5445
+    },
+    {
+      "id": "skill-617dd9832808",
+      "original_path": "skills-library/personalization/personalization-hooks/SKILL.md",
+      "path": "skills-library/personalization/personalization-hooks/SKILL.md",
+      "sha256": "e8818d2618f0023ccf926ef880df38b36a839fa966cf98f0687b45325390468c",
+      "size_bytes": 3901
+    },
+    {
+      "id": "skill-050a26e40d7e",
+      "original_path": "skills-library/personalization/personalization-subagent-pattern/SKILL.md",
+      "path": "skills-library/personalization/personalization-subagent-pattern/SKILL.md",
+      "sha256": "0278a8a4a618b9b33a5e34ee42c8f7b986c0ba67470ed2cc9dca395b8e6304b9",
+      "size_bytes": 11118
+    },
+    {
+      "id": "skill-ec4b49f2a8d5",
+      "original_path": "skills-library/prospecting/dream-100-prospecting/SKILL.md",
+      "path": "skills-library/prospecting/dream-100-prospecting/SKILL.md",
+      "sha256": "2826535734cd5614bd1da1334654d8a22ec2a77f8bd6ca5534fa39d6e2380c41",
+      "size_bytes": 16191
+    },
+    {
+      "id": "skill-63e4d8e872ec",
+      "original_path": "skills-library/qualification/icp-prompt-builder/SKILL.md",
+      "path": "skills-library/qualification/icp-prompt-builder/SKILL.md",
+      "sha256": "2eac4c62b47027b506acf6a7336df74b566bec5b77c4725924f3acde56d3d475",
+      "size_bytes": 9012
+    },
+    {
+      "id": "skill-6ae633e62223",
+      "original_path": "skills-library/research/competitor-analysis/SKILL.md",
+      "path": "skills-library/research/competitor-analysis/SKILL.md",
+      "sha256": "cbdd39590152f343353549c2d8a2af688329f2c697fa0eb04f8eb5587b2b310f",
+      "size_bytes": 5131
+    },
+    {
+      "id": "skill-96d222e94162",
+      "original_path": "skills-library/research/lead-dossier/SKILL.md",
+      "path": "skills-library/research/lead-dossier/SKILL.md",
+      "sha256": "207014e96190e89fc21f8a3c242cc40e72293b2bd05b3391dfcc9de97556a419",
+      "size_bytes": 5869
+    },
+    {
+      "id": "skill-2b307f32545b",
+      "original_path": "skills-library/sales-enablement/prospect-roi-calculator/SKILL.md",
+      "path": "skills-library/sales-enablement/prospect-roi-calculator/SKILL.md",
+      "sha256": "5e1cc9aef9b3d66f227b9a13c9fed1ff1b0551c4d2c0d3222ec4af56de6d9dcf",
+      "size_bytes": 5259
+    },
+    {
+      "id": "skill-5b7ed5c3d2b0",
+      "original_path": "skills-library/sales-prospecting/competitor-engagers/SKILL.md",
+      "path": "skills-library/social-prospecting/competitor-engagers/SKILL.md",
+      "sha256": "31c13de6e6d26e823a7c3b9d4c70a40046e79f3afe0bb8ff2930058ca8f3260a",
+      "size_bytes": 4645
+    },
+    {
+      "id": "skill-cbaa62204855",
+      "original_path": "skills-library/sales-prospecting/enrich-and-research-account/SKILL.md",
+      "path": "skills-library/sales-prospecting/enrich-and-research-account/SKILL.md",
+      "sha256": "5546e825e51fad0d06e02083d4f8014f5f92763b097e9438b01c213516f88d04",
+      "size_bytes": 16307
+    },
+    {
+      "id": "skill-d815f012126a",
+      "original_path": "skills-library/sales-prospecting/enterprise-account-research/SKILL.md",
+      "path": "skills-library/sales-prospecting/enterprise-account-research/SKILL.md",
+      "sha256": "454b6108b4b4aadb0b1e3edc5e7284276bdb9448e33568110fefebbbcb280724",
+      "size_bytes": 16228
+    },
+    {
+      "id": "skill-c9ce53a035de",
+      "original_path": "skills-library/sales-prospecting/full-prospecting/SKILL.md",
+      "path": "skills-library/sales-prospecting/full-prospecting/SKILL.md",
+      "sha256": "73f4be4f5a908e232c9057e43ddec269509399843e5fbcbd6e38d6bdbf33870e",
+      "size_bytes": 546
+    },
+    {
+      "id": "skill-97bcd9638db9",
+      "original_path": "skills-library/sales-prospecting/outbound-campaign-architect/SKILL.md",
+      "path": "skills-library/sales-prospecting/outbound-campaign-architect/SKILL.md",
+      "sha256": "e3725f9397a6a96017652b03f1c47b75147530d455e8c614765bfc019c523198",
+      "size_bytes": 7874
+    },
+    {
+      "id": "skill-fe3ca6706680",
+      "original_path": "skills-library/sales-prospecting/sales-pipeline/SKILL.md",
+      "path": "skills-library/sales-prospecting/sales-pipeline/SKILL.md",
+      "sha256": "064d539f9653c4f2b2ddece7979af30bdeff81a3083869f8c709a61add945552",
+      "size_bytes": 3607
+    },
+    {
+      "id": "skill-6dd86c3ee0f3",
+      "original_path": "skills-library/sales-prospecting/the-cold-email-strategist/SKILL.md",
+      "path": "skills-library/sales-prospecting/the-cold-email-strategist/SKILL.md",
+      "sha256": "a71552041ec5932e36d68ec3e18fb302505b18e3802d8827226f928edf254757",
+      "size_bytes": 11368
+    },
+    {
+      "id": "skill-e0ee34891115",
+      "original_path": "skills-library/sales-triggers/bridgebound-firmographic-15/SKILL.md",
+      "path": "skills-library/sales-triggers/bridgebound-firmographic-15/SKILL.md",
+      "sha256": "bdab56f08f77e027463c2207ce93204a544a14f330cfd8080aea681a5e119e5b",
+      "size_bytes": 3580
+    },
+    {
+      "id": "skill-6cf436bc523a",
+      "original_path": "skills-library/sales-triggers/bridgebound-in-market-20/SKILL.md",
+      "path": "skills-library/sales-triggers/bridgebound-in-market-20/SKILL.md",
+      "sha256": "2131e5776c0395d164be3facb4d89efd390e043b0d7cd58993d3049e13736783",
+      "size_bytes": 3880
+    },
+    {
+      "id": "skill-df5021054b56",
+      "original_path": "skills-library/sales-triggers/bridgebound-relationship-39/SKILL.md",
+      "path": "skills-library/sales-triggers/bridgebound-relationship-39/SKILL.md",
+      "sha256": "8f7775e9bfdf88122de1fdc6f3c9050358c591d1dd175b233f1c5c374a5fb3a6",
+      "size_bytes": 5299
+    },
+    {
+      "id": "skill-8236bea77b4a",
+      "original_path": "skills-library/sales-triggers/bridgebound-symptoms-11/SKILL.md",
+      "path": "skills-library/sales-triggers/bridgebound-symptoms-11/SKILL.md",
+      "sha256": "902ce64ff4aebff04a8bfcbb70f7146c8d3f18d3da0889c83ef1272ab1a672f5",
+      "size_bytes": 3621
+    },
+    {
+      "id": "skill-6e6d0a75bd8f",
+      "original_path": "skills-library/sales-triggers/inbound-triggers-30/SKILL.md",
+      "path": "skills-library/sales-triggers/inbound-triggers-30/SKILL.md",
+      "sha256": "7879ea0b1c6a61ef1fc64082602b679fa4b34992470fb68f49ed1f0b0c0b68c0",
+      "size_bytes": 4772
+    },
+    {
+      "id": "skill-5ce6c74e68b7",
+      "original_path": "skills-library/sales-triggers/intent-signal-analyzer/SKILL.md",
+      "path": "skills-library/sales-triggers/intent-signal-analyzer/SKILL.md",
+      "sha256": "2ec3d6f302918267216062031e41bfed9802e4cdd49e630bc3ce0e621c3ac462",
+      "size_bytes": 7591
+    },
+    {
+      "id": "skill-ba15ecfd3133",
+      "original_path": "skills-library/sales-triggers/news-led-outbound/SKILL.md",
+      "path": "skills-library/sales-triggers/news-led-outbound/SKILL.md",
+      "sha256": "6126509f09f7f3d94df0ea74002e53110cf735b8ba10fb393b258d5b8733edba",
+      "size_bytes": 6835
+    },
+    {
+      "id": "skill-5d03f1241541",
+      "original_path": "skills-library/sales-triggers/outbound-triggers-6/SKILL.md",
+      "path": "skills-library/sales-triggers/outbound-triggers-6/SKILL.md",
+      "sha256": "397f5386db9fdfd0c1b3884d54f13a08473f444e39b8c8fb40a0a658acf3f817",
+      "size_bytes": 4071
+    },
+    {
+      "id": "skill-f7ee2d6bedec",
+      "original_path": "skills-library/sales-triggers/score-and-tier-accounts/SKILL.md",
+      "path": "skills-library/sales-triggers/score-and-tier-accounts/SKILL.md",
+      "sha256": "ca74422b6e5736dd644f487795d7b001245cc12d45332fa089a83de7e2fa4a2f",
+      "size_bytes": 11232
+    },
+    {
+      "id": "skill-2db97a126809",
+      "original_path": "skills-library/sales-triggers/spot-companies-hiring-for-specific-problems/SKILL.md",
+      "path": "skills-library/sales-triggers/spot-companies-hiring-for-specific-problems/SKILL.md",
+      "sha256": "38e0a0e149798426bb80df3ff47d7f1f1aadf174c536307d27034f5e759bd564",
+      "size_bytes": 9174
+    },
+    {
+      "id": "skill-a322836c7b94",
+      "original_path": "skills-library/sales-triggers/spot-companies-using-specific-tech-stack/SKILL.md",
+      "path": "skills-library/sales-triggers/spot-companies-using-specific-tech-stack/SKILL.md",
+      "sha256": "b37f85990866b1dc56767e3b094647a706ad529199b0009685b4fad8a475f46d",
+      "size_bytes": 8889
+    },
+    {
+      "id": "skill-3c56c972a5ef",
+      "original_path": "skills-library/sales-triggers/spot-companies-with-active-pain-points/SKILL.md",
+      "path": "skills-library/sales-triggers/spot-companies-with-active-pain-points/SKILL.md",
+      "sha256": "879f5f2e63468f69c8d53d38299c1b92a7e1263769e460c87d73883854eca7f4",
+      "size_bytes": 15030
+    },
+    {
+      "id": "skill-fa61fef16d23",
+      "original_path": "skills-library/sales-triggers/spot-people-changing-jobs/SKILL.md",
+      "path": "skills-library/sales-triggers/spot-people-changing-jobs/SKILL.md",
+      "sha256": "076f7c3c24f56a777fdf5c3cf210cb184c2156cc264ce87896328025a70d26a7",
+      "size_bytes": 6590
+    },
+    {
+      "id": "skill-ed13cb5dccc2",
+      "original_path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+      "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+      "sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+      "size_bytes": 9407
+    },
+    {
+      "id": "skill-009f599783b8",
+      "original_path": "skills-library/sdr-tools/cal-com-automation/SKILL.md",
+      "path": "skills-library/sdr-tools/cal-com-automation/SKILL.md",
+      "sha256": "72adf6441a1c902ff89f0fd359f2b2d6f3a164a6e3db9fca293989b5955d479a",
+      "size_bytes": 357
+    },
+    {
+      "id": "skill-0c10285c77b8",
+      "original_path": "skills-library/sdr-tools/calendly-automation/SKILL.md",
+      "path": "skills-library/sdr-tools/calendly-automation/SKILL.md",
+      "sha256": "6e1f7c89055f139df0cbe2f58e4218d3632f03195a9ef06db074172f749a419a",
+      "size_bytes": 375
+    },
+    {
+      "id": "skill-cae9dbc4e067",
+      "original_path": "skills-library/sdr-tools/close-automation/SKILL.md",
+      "path": "skills-library/sdr-tools/close-automation/SKILL.md",
+      "sha256": "7b455d4261514d7a49ad2bc3d77deeb3f56bf03b6f32157c0b7cfa531faee813",
+      "size_bytes": 359
+    },
+    {
+      "id": "skill-12f281253d9f",
+      "original_path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+      "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+      "sha256": "eda3e3c1810cf3a6d20c65ff50f139e9b0ad43f648275798dc2439b9a980a70f",
+      "size_bytes": 3493
+    },
+    {
+      "id": "skill-57cadf8fc40a",
+      "original_path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+      "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+      "sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+      "size_bytes": 4062
+    },
+    {
+      "id": "skill-f7636edb9d72",
+      "original_path": "skills-library/sdr-tools/pipedrive-automation/SKILL.md",
+      "path": "skills-library/sdr-tools/pipedrive-automation/SKILL.md",
+      "sha256": "377ba201d98f0f7766bfd9ee2719b714350acc35e6d61d6e41cfa00c775950e0",
+      "size_bytes": 378
+    },
+    {
+      "id": "skill-a49e7c1e53c3",
+      "original_path": "skills-library/sdr-tools/salesforce-automation/SKILL.md",
+      "path": "skills-library/sdr-tools/salesforce-automation/SKILL.md",
+      "sha256": "3892d632d8302056ee731bc9a32787bf69847dfe1368e9e2af65798916c9e051",
+      "size_bytes": 446
+    },
+    {
+      "id": "skill-d328fd0b53b2",
+      "original_path": "skills-library/sdr-tools/skills-library/hubspot-automation/SKILL.md",
+      "path": "skills-library/sdr-tools/hubspot-automation/SKILL.md",
+      "sha256": "77e09684e23ac269a43c728f415ba454487b6ae02184c4093380e1e2d0d2f849",
+      "size_bytes": 507
+    },
+    {
+      "id": "skill-036098fe26fc",
+      "original_path": "skills-library/sdr-tools/skills-library/sdr-outbound-rules/SKILL.md",
+      "path": "skills-library/sdr-tools/sdr-outbound-rules/SKILL.md",
+      "sha256": "9bf1e53a2151d28ec6039afbd90b8221a66dae642b03359c6d49cd590c063baf",
+      "size_bytes": 3601
+    },
+    {
+      "id": "skill-be513055f70c",
+      "original_path": "skills-library/sdr-tools/skills-library/sdr-tools/full-crm/SKILL.md",
+      "path": "skills-library/sdr-tools/full-crm/SKILL.md",
+      "sha256": "758b9c845ab8080925ed863f111de93f2ccc16b6c24c22ed8ec3d4644b106643",
+      "size_bytes": 734
+    },
+    {
+      "id": "skill-01735edc36e5",
+      "original_path": "skills-library/sdr-tools/skills-library/sdr-tools/full-sequence/SKILL.md",
+      "path": "skills-library/sdr-tools/full-sequence/SKILL.md",
+      "sha256": "02f45428b700438d008525fe165350a36f71b94266da6a929c515eeaac37069e",
+      "size_bytes": 882
+    },
+    {
+      "id": "skill-4d6d72ec426f",
+      "original_path": "skills-library/security/differential-review/SKILL.md",
+      "path": "skills-library/security/differential-review/SKILL.md",
+      "sha256": "35bab39e3654038a6fabe4aa003dde59ea6e57cee1ede172f68621739a9548e2",
+      "size_bytes": 405
+    },
+    {
+      "id": "skill-e58b276a4607",
+      "original_path": "skills-library/security/static-analysis/SKILL.md   Copy",
+      "path": "skills-library/security/static-analysis/SKILL.md",
+      "sha256": "93b90abba8b6280da1b9422879e8535b2b7e71b7446a553309330b83331b260c",
+      "size_bytes": 393
+    },
+    {
+      "id": "skill-14ac56520960",
+      "original_path": "skills-library/security/variant-analysis/SKILL.md",
+      "path": "skills-library/security/variant-analysis/SKILL.md",
+      "sha256": "7d13b2914ee20fe2b307d6b7b531f4b83157a9177fce3c02045428d6d8e8d0e7",
+      "size_bytes": 411
+    },
+    {
+      "id": "skill-7fc5a32e9afd",
+      "original_path": "skills-library/skills-library/conversion-optimization/autoresearch/SKILL.md",
+      "path": "skills-library/conversion-optimization/autoresearch/SKILL.md",
+      "sha256": "4c7732e3ad0f4f70472c1102b957d2c4ac92dbc4bb3f0f3afd91f8daa5e7fcab",
+      "size_bytes": 8794
+    },
+    {
+      "id": "skill-c6d38227f5ac",
+      "original_path": "skills-library/skills-library/conversion-optimization/conversion-ops/SKILL.md",
+      "path": "skills-library/conversion-optimization/conversion-ops/SKILL.md",
+      "sha256": "56934509a15f92376c0fc40f6b32b7082661072ae77235e0fb39cfca1201ecbc",
+      "size_bytes": 4657
+    },
+    {
+      "id": "skill-a2dfd8a966dd",
+      "original_path": "skills-library/skills-library/conversion-optimization/form-cro/SKILL.md",
+      "path": "skills-library/conversion-optimization/form-cro/SKILL.md",
+      "sha256": "f8a7964ff2a7848c844794becba8712991af57773cba66bc763fe1e0b543e3e9",
+      "size_bytes": 383
+    },
+    {
+      "id": "skill-0bb41609638f",
+      "original_path": "skills-library/skills-library/conversion-optimization/page-cro/SKILL.md",
+      "path": "skills-library/conversion-optimization/page-cro/SKILL.md",
+      "sha256": "6d636b08bd8ee111142c9dc00d24817a4f346e85736ce1881a3c9faad22ed908",
+      "size_bytes": 401
+    },
+    {
+      "id": "skill-8b2a85f23ac8",
+      "original_path": "skills-library/skills-library/conversion-optimization/popup-cro/SKILL.md",
+      "path": "skills-library/conversion-optimization/popup-cro/SKILL.md",
+      "sha256": "674d5ea43f08163d03e4d71a57e8f624c207eaf174a6adf35c62d0e542f15d88",
+      "size_bytes": 383
+    },
+    {
+      "id": "skill-d00b971ef3df",
+      "original_path": "skills-library/skills-library/conversion-optimization/signup-flow-cro/SKILL.md",
+      "path": "skills-library/conversion-optimization/signup-flow-cro/SKILL.md",
+      "sha256": "783cbc53c50ea62b3d2bd68ae3bd396ab1ce0736c5510a7335eb0de7bf18aa9c",
+      "size_bytes": 409
+    },
+    {
+      "id": "skill-ed8ef0aeae87",
+      "original_path": "skills-library/skills-library/gtm-strategy/buying-signals-6/SKILL.md",
+      "path": "skills-library/gtm-strategy/buying-signals-6/SKILL.md",
+      "sha256": "d85d41575005c617a5dba7291a408b715f09839b8eae6e823fb69b68a9a7ab19",
+      "size_bytes": 4081
+    },
+    {
+      "id": "skill-367797e67a55",
+      "original_path": "skills-library/skills-library/gtm-strategy/claude-persona/SKILL.md",
+      "path": "skills-library/gtm-strategy/claude-persona/SKILL.md",
+      "sha256": "b24ce1ec26bdbb4951c5a695cd001ffcb7b9a45a91f1188e760b153d3bed46d3",
+      "size_bytes": 428
+    },
+    {
+      "id": "skill-09f84ab7db63",
+      "original_path": "skills-library/skills-library/gtm-strategy/competitor-finder/SKILL.md",
+      "path": "skills-library/gtm-strategy/competitor-finder/SKILL.md",
+      "sha256": "41b6fce3d4ca5a2b21c0661679e3e39f2471ee2910708cfea176c90eb17b9d54",
+      "size_bytes": 4547
+    },
+    {
+      "id": "skill-11c6fe47d067",
+      "original_path": "skills-library/skills-library/gtm-strategy/gtm-action-thinker/SKILL.md",
+      "path": "skills-library/gtm-strategy/gtm-action-thinker/SKILL.md",
+      "sha256": "580e7e56c7841f50235273150bf4de9578ba9af3b57ede2d793437ac91332120",
+      "size_bytes": 12097
+    },
+    {
+      "id": "skill-640f363f016a",
+      "original_path": "skills-library/skills-library/gtm-strategy/gtm-philosophy/SKILL.md",
+      "path": "skills-library/gtm-strategy/gtm-philosophy/SKILL.md",
+      "sha256": "27d4fe6bf892dd93c0cbecb4040755a499451107b058836f94f1b3da8a960ddd",
+      "size_bytes": 3379
+    },
+    {
+      "id": "skill-debdb7e4afef",
+      "original_path": "skills-library/skills-library/gtm-strategy/gtm-plays-11/SKILL.md",
+      "path": "skills-library/gtm-strategy/gtm-plays-11/SKILL.md",
+      "sha256": "5573c8cd7c50c23f13dd3d5aac09273446e34acd4f33a7e06de81e257613b493",
+      "size_bytes": 4169
+    },
+    {
+      "id": "skill-5adafea9f665",
+      "original_path": "skills-library/skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "size_bytes": 3736
+    },
+    {
+      "id": "skill-47cf401cac59",
+      "original_path": "skills-library/skills-library/gtm-strategy/market-research-edp/SKILL.md",
+      "path": "skills-library/gtm-strategy/market-research-edp/SKILL.md",
+      "sha256": "eed7dbf48519afe05a93de98fac2f2f0572b5f6de317781c586a74c1e7760b93",
+      "size_bytes": 6725
+    },
+    {
+      "id": "skill-08154f647a95",
+      "original_path": "skills-library/skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "size_bytes": 4163
+    },
+    {
+      "id": "skill-762feec2263e",
+      "original_path": "skills-library/skills-library/gtm-strategy/outreach-4-categories/SKILL.md",
+      "path": "skills-library/gtm-strategy/outreach-4-categories/SKILL.md",
+      "sha256": "dec696a6bde8455d3fc3ab8a9bf3be478fb15ea71e1913159e849f205e689825",
+      "size_bytes": 3313
+    },
+    {
+      "id": "skill-12d1c653c545",
+      "original_path": "skills-library/skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "size_bytes": 4026
+    },
+    {
+      "id": "skill-7d2fc1de96d4",
+      "original_path": "skills-library/skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+      "path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+      "sha256": "34edbf20892973451146ea1805f16c88a0569e97c15d20750cf7ce69edbe9390",
+      "size_bytes": 4412
+    },
+    {
+      "id": "skill-a0c99221b499",
+      "original_path": "skills-library/smartlead/smartlead-api/SKILL.md",
+      "path": "skills-library/smartlead/smartlead-api/SKILL.md",
+      "sha256": "a18fcc3c81e67080ca37378de96277373c5838a56e200c507951b380852d20f3",
+      "size_bytes": 6553
+    },
+    {
+      "id": "skill-0b1372bed580",
+      "original_path": "skills-library/smartlead/smartlead-campaign-upload-public/SKILL.md",
+      "path": "skills-library/smartlead/smartlead-campaign-upload-public/SKILL.md",
+      "sha256": "78c35658528d40467852942232e4c62976870e1839f979ac37a9b73ac51d15d0",
+      "size_bytes": 4980
+    },
+    {
+      "id": "skill-4e16f791bc1a",
+      "original_path": "skills-library/smartlead/smartlead-inbox-manager/SKILL.md",
+      "path": "skills-library/smartlead/smartlead-inbox-manager/SKILL.md",
+      "sha256": "7b60d2889fe8b9feb1f2d7302b3ce335352da48637b854e8ab9bf736ad732b79",
+      "size_bytes": 10365
+    },
+    {
+      "id": "skill-948de04c2197",
+      "original_path": "skills-library/smartlead/smartlead-reply-agent/SKILL.md",
+      "path": "skills-library/smartlead/smartlead-reply-agent/SKILL.md",
+      "sha256": "41adc226b8055ed7056440c132acfef6b3a03919e79fdf8febc76e20a87e2f69",
+      "size_bytes": 3831
+    },
+    {
+      "id": "skill-deb9f366585c",
+      "original_path": "skills-library/smartlead/track-smartlead-reply/SKILL.md",
+      "path": "skills-library/smartlead/track-smartlead-reply/SKILL.md",
+      "sha256": "a69815afc42892b27c84e9b060985bc502d394dbd80f1329c0a0683db7b7b13b",
+      "size_bytes": 1896
+    },
+    {
+      "id": "skill-2bb14f0095f2",
+      "original_path": "skills-library/social-prospecting/linkedin-engager-icp/SKILL.md",
+      "path": "skills-library/social-prospecting/linkedin-engager-icp/SKILL.md",
+      "sha256": "ddf9ee8ad9e9cb4f379e1638b4f59bd55e2615206ac980816ebaf2d21da73093",
+      "size_bytes": 6926
+    },
+    {
+      "id": "skill-58edcfb3832d",
+      "original_path": "skills-library/social-prospecting/social-signal-campaign/SKILL.md",
+      "path": "skills-library/social-prospecting/social-signal-campaign/SKILL.md",
+      "sha256": "afa361f86baea24f413db603c4aa3036271acef86b665a581bfcbfb2224cd05f",
+      "size_bytes": 8000
+    },
+    {
+      "id": "skill-df2ca454fae5",
+      "original_path": "skills-library/strategy-monetization/launch-strategy/SKILL.md",
+      "path": "skills-library/strategy-monetization/launch-strategy/SKILL.md",
+      "sha256": "22828816790299c681398c348c1062276711d04f43f04f29ba4d84006cefa42f",
+      "size_bytes": 424
+    },
+    {
+      "id": "skill-8ddb8a837adb",
+      "original_path": "skills-library/strategy-monetization/marketing-ideas/SKILL.md",
+      "path": "skills-library/strategy-monetization/marketing-ideas/SKILL.md",
+      "sha256": "d5ea46d2d2eb2fb039494e8b545550a6bd5b5b9aedc5e65a228ac514deb018ff",
+      "size_bytes": 5789
+    },
+    {
+      "id": "skill-1b16b957d732",
+      "original_path": "skills-library/strategy-monetization/marketing-psychology/SKILL.md",
+      "path": "skills-library/strategy-monetization/marketing-psychology/SKILL.md",
+      "sha256": "573bbe4f6e300e7fb75299e314f56e26382d284782caa2ae0e0f33eb2e646548",
+      "size_bytes": 21884
+    },
+    {
+      "id": "skill-3e477d5697a7",
+      "original_path": "skills-library/strategy-monetization/pricing-strategy/SKILL.md",
+      "path": "skills-library/strategy-monetization/pricing-strategy/SKILL.md",
+      "sha256": "ec86fd6374dd185b701af9e2325d17df14bd5f6913047cb7bf4162f29f521aa3",
+      "size_bytes": 431
+    },
+    {
+      "id": "skill-d3483ac50a88",
+      "original_path": "skills-library/strategy-monetization/product-marketing-context/SKILL.md",
+      "path": "skills-library/strategy-monetization/product-marketing-context/SKILL.md",
+      "sha256": "c9711c3b08b7336ac971670c7988ef6d3b1a283a62f4b13c2dee8a846e87ab53",
+      "size_bytes": 455
+    },
+    {
+      "id": "skill-ce5c0893e681",
+      "original_path": "skills-library/strategy-monetization/sales-playbook/SKILL.md",
+      "path": "skills-library/strategy-monetization/sales-playbook/SKILL.md",
+      "sha256": "26a42247e6865d539fac349b6b7f17440ec8df5694bea825567feadc8d878ba1",
+      "size_bytes": 3553
+    }
+  ],
+  "original_file_count": 179,
+  "original_category_counts": {
+    "Social content": 1,
+    "agent-orchestration": 1,
+    "analytics": 3,
+    "campaign-launch": 2,
+    "clay-workflows": 3,
+    "content-ops": 3,
+    "copywriting": 1,
+    "data-enrichment": 3,
+    "deliverability": 7,
+    "development": 12,
+    "devops": 2,
+    "email-enrichment": 1,
+    "email-infrastructure": 2,
+    "growth-engineering": 7,
+    "imports": 1,
+    "infrastructure": 1,
+    "linkedin": 5,
+    "list-building": 10,
+    "list-qa": 1,
+    "local-prospecting": 1,
+    "measurement-testing": 3,
+    "offer": 1,
+    "onboarding": 2,
+    "operations": 2,
+    "optimization": 1,
+    "paid-ads": 1,
+    "paid-distribution": 1,
+    "personalization": 9,
+    "prospecting": 1,
+    "qualification": 1,
+    "research": 2,
+    "sales-enablement": 1,
+    "sales-prospecting": 7,
+    "sales-triggers": 14,
+    "sdr-tools": 11,
+    "security": 3,
+    "skills-library": 18,
+    "smartlead": 5,
+    "social-prospecting": 2,
+    "strategy-monetization": 6
+  }
+}
