@@ -2,7 +2,34 @@
 
 A personal, multi-source library for learning GTM engineering, Clay, research, enrichment, prospecting, outbound, CRM operations, and analytics. Use Codex Cloud through the browser; no laptop installation is needed.
 
-**158 collected skill/reference files, 38 categories, zero active skills.** Being in this library does not mean a resource is safe, licensed, complete, compatible, or connected to any service.
+**158 preserved skill/reference files, 38 categories; reviewed imported Markdown can now be applied directly by Codex.** Native installation, code execution, external actions, and redistribution are separate capabilities. Being collected does not establish safety, rights, completeness, or a service connection.
+
+## Get a tailored fictional ICP from Codex
+
+In Codex chat, describe a new fictional business:
+
+> Read and apply the original skills-library/gtm-strategy/icp-definer/SKILL.md to this fictional business: [describe product, price, customers if any, and constraints]. Follow its hypotheses, four-dimension scoring, and top-two ICP cards. Label assumptions and missing proof. No tools, services, or real customer data.
+
+Codex reads the reviewed original file in place and performs its actual method in the conversation. No installation, prewritten segments, Python ICP engine, native auto-discovery, or paid API is needed to interpret Markdown. The original icp-definer is approved for fictional-text application; imported code/tools and external actions remain separately restricted.
+
+Read [the application policy](docs/skill-review-and-activation.md), [the 158-skill inventory](docs/skill-use-inventory.md), and [the actual original-skill result](experiments/imported-icp-application/result.md). The earlier [independent workshop guide](docs/phase-4-dynamic-icp-guide.md) and [three analyses](experiments/phase-4-correction/README.md) remain available as historical, distinct work.
+
+Inspect current reviews without applying a skill:
+
+```bash
+python3 -B scripts/hub.py skill-use icp-definer
+python3 -B scripts/hub.py skill-use
+```
+
+The first command shows the exact original path/hash and permission scope; the second classifies all 158 imports. Codex does the skill application in chat, not in these status commands.
+
+## Try the fictional HarborOps ICP pilot
+
+```bash
+python3 -B scripts/hub.py pilot icp-definer
+```
+
+This legacy command only checks/counts supplied fictional segment hypotheses; it does not perform dynamic ICP reasoning or run the imported skill. Use direct Codex application above for a new description. The legacy code-adapter allowlist stays empty. Read [the pilot guide](docs/phase-4-pilot-guide.md), [the current original-skill review](docs/phase-4-icp-skill-review.md), and [the historical counter result](experiments/phase-4-icp-pilot/result.md).
 
 ## Use the functional hub now
 
@@ -15,7 +42,7 @@ python3 -B scripts/hub.py learn --track foundations
 python3 -B scripts/hub.py demo
 ```
 
-The hub recommends inactive references, explains dependency gaps, and creates task-specific plans. It never executes or activates collected skills. See [the beginner user guide](docs/phase-3-user-guide.md), [the fictional demonstration](workflows/phase-3-fictional-saas-plan.md), and [technical details](docs/phase-3-technical.md).
+The CLI recommends references, explains dependency gaps and current instruction-use scope, and creates task-specific plans. It does not interpret Markdown or activate packages. Codex separately applies reviewed originals in chat. See [the beginner user guide](docs/phase-3-user-guide.md), [the fictional planning demonstration](workflows/phase-3-fictional-saas-plan.md), and [technical details](docs/phase-3-technical.md).
 
 ## Start here
 
@@ -28,11 +55,12 @@ The hub recommends inactive references, explains dependency gaps, and creates ta
 
 | Area | Purpose |
 | --- | --- |
-| `skills-library/<category>/<skill-slug>/SKILL.md` | Inactive, untrusted collected source material |
+| `skills-library/<category>/<skill-slug>/SKILL.md` | Preserved collected material; individually reviewed originals can be applied in place |
 | `catalog/skills.json` and `catalog/index.md` | Generated records and a readable master index |
 | `catalog/sources.json` | Claimed aggregator/upstream provenance and explicit unknowns |
 | `catalog/review-notes.json` | Persistent human annotations keyed by stable ID |
-| `.agents/skills/` | Reserved for separately approved active skills; empty of skills |
+| `hub/skill-use-reviews.json` | Current-hash use decisions and technical classifications, without changing the catalog |
+| `.agents/skills/` | Existing independent original workshop; imports need no copy here for direct application |
 | `experiments/` | Fictional learning exercises |
 | `workflows/` | Candidate combinations; no deployed workflows |
 | `docs/` and `templates/` | Guides, audit findings, migration map, and review forms |
@@ -52,6 +80,6 @@ After approved imports, regenerate with `python3 scripts/catalog.py generate`, t
 
 ## Boundaries
 
-No third-party code, packages, CLIs, MCP servers, account connections, paid APIs, publishing, or skill activation without explicit approval. Never use company/client data or commit secrets. Unknown redistribution rights require review before any future import or publication. Phase 2 was merged into main through PR #2. Phase 3 development is on `phase-3-functional-hub`; see the delivery handoff for its commit/push/PR status. No automatic merge or skill activation is authorized.
+Reviewed local Markdown application is allowed under the owner's standing authorization. No imported code, packages, CLIs, MCP servers, account connections, APIs, publishing, or installation without separate explicit approval. Never use company/client data or commit secrets. Unknown redistribution rights require review before any future import or publication; private instruction application does not establish a license. Phase 2 was merged through PR #2 and Phase 3 through PR #3. Controlled Phase 4 work is on `phase-4-controlled-skill-pilot`. No merge is authorized.
 
 Michael Saruggia's website was the first requested discovery source, not the owner of the entire library. Local imports include ColdIQ-labeled pointers and instructions with unresolved provenance. [Source notes](skills-library/sources/michael-saruggia.md) distinguish historical website access from current local inspection.

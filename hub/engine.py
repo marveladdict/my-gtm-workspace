@@ -8,13 +8,15 @@ from pathlib import Path
 import re
 
 from .config import CAPABILITIES, CONTEXT_FIELDS, GATES, STAGES, WORKFLOWS
+from .native_icp import native_skill_errors
+from .skill_use import load_reviews, capability_status
 
 ROOT = Path(__file__).resolve().parents[1]
 STOP = set('i me my we our you your want need help please build create find make use using for a an the to of in and or with company companies skill skills gtm business businesses how can would like particular'.split())
 SAFETY = {
     'mode': 'planning_only', 'imported_skills_executed': False, 'external_actions': False,
     'activation_performed': False, 'accounts_connected_by_hub': False,
-    'notice': 'Recommendations are inactive reference material. The hub performs discovery, planning, and review checks only.',
+    'notice': 'This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization.',
 }
 
 
@@ -82,7 +84,7 @@ class Hub:
             if hashlib.sha256(path.read_bytes()).hexdigest() != row['content_hash']['value']:
                 raise ValueError('Catalog hash mismatch: ' + row['id'])
             if row['activation_status'] != 'inactive' or row['activation_approval'] is not None:
-                raise ValueError('Phase 3 requires an entirely inactive imported library.')
+                raise ValueError('Preserve the catalog installation snapshot; instruction-use reviews belong in the separate overlay.')
             self.by_id[row['id']] = row
             self.by_slug[slug(row)] = row
             paths.add(row['path'])
@@ -92,9 +94,10 @@ class Hub:
         for row in self.rows:
             if not set(row['related_skill_ids']) <= self.by_id.keys():
                 raise ValueError('Unresolved related-skill ID.')
-        active = self.root / '.agents/skills'
-        if active.exists() and any(path.is_file() and path.name != 'README.md' for path in active.rglob('*')):
-            raise ValueError('Unexpected active skill content: this MVP never runs or activates skills.')
+        native_errors = native_skill_errors(self.root)
+        if native_errors:
+            raise ValueError('; '.join(native_errors))
+        self.skill_use_reviews = load_reviews(self.root, self.rows)
         self.docs = {row['id']: tokens(' '.join([row['name'], slug(row), row['description'] or '', row['category'], *row['capability_tags']])) for row in self.rows}
         self.df = Counter(term for words in self.docs.values() for term in set(words))
         self.average_length = sum(map(len, self.docs.values())) / len(self.rows)
@@ -163,11 +166,18 @@ class Hub:
 
     def describe(self, row):
         signals = row.get('quality_signals', {})
+        use = self.skill_use_reviews[row['id']]
+        allowed = use['instruction_application']['decision'] == 'approved'
         return {'id': row['id'], 'slug': slug(row), 'name': row['name'], 'category': row['category'],
                 'description': row['description'], 'path': row['path'],
                 'quality': row['quality_classification'], 'resource_type': row['resource_type'],
                 'compatibility': row['codex_cloud_compatibility']['assessment'],
-                'activation_status': 'inactive', 'readiness': 'Reference for review only; execution not approved or tested.',
+                'activation_status': 'inactive',
+                'readiness': ('Reviewed fictional-text Markdown application in Codex is approved; code/tools and external actions are not approved.' if allowed
+                              else 'Individual Markdown-use review required; code/tools and external actions are not approved.'),
+                'instruction_use': {'classification': use['classification'], 'reasoning_scope': use['reasoning_scope'],
+                                    'required_resources': use['required_resources'], 'notes': use['notes'],
+                                    'capabilities': capability_status(use)},
                 'inputs_evidence': signals.get('inputs', [])[:4],
                 'dependencies': self.dependencies(row), 'license_status': row['license']['redistribution_permission'],
                 'source_status': row['provenance_status'],
@@ -308,10 +318,24 @@ class Hub:
                           'fictional_demonstration': 'Yes: an original paper/table exercise, not an imported skill run.',
                           'external_execution': 'Not available. Source/license/security/dependency review, approved tests, accounts/cost scope, and explicit action approval are required.',
                           'execution_status': 'not_executed'})
+            if chosen_workflow == 'outbound':
+                preparation = []
+                if key == 'quality':
+                    preparation = [
+                        {'id': 'icp_fit', 'objective': 'Check country, industry, employee bounds, exclusions, and unknowns against the agreed ICP.'},
+                        {'id': 'contact_data_quality', 'objective': 'Validate identifiers/required fields; flag duplicate contacts without merging or deleting.'},
+                        {'id': 'email_verification', 'objective': 'Separate verification step: verify email status using a separately approved provider; hold unknown/invalid addresses.'},
+                    ]
+                elif key == 'messaging':
+                    preparation = [{'id': 'campaign_copy_review', 'objective': 'Human review of claims, evidence, personalization, suppression/opt-out requirements, and tone before any sending.'}]
+                elif key == 'sequence':
+                    preparation = [{'id': 'human_external_action_approval', 'objective': 'Show exact recipients, copy, schedule, account scope, and costs; obtain human approval before any future upload or send.'}]
+                steps[-1]['preparation_steps'] = [{**item, 'status': 'not_executed', 'real_execution_approval_required': True} for item in preparation]
         return {'kind': 'plan', 'status': 'planned', 'interpretation': interpretation, 'workflow': chosen_workflow,
                 'local_capabilities': ['catalog discovery', 'explainable ranking', 'workflow templates', 'learning paths', 'review checklists'],
                 'known_context': known, 'missing_information': [{'field': key, 'question': CONTEXT_FIELDS[key]} for key in sorted(missing_all)],
                 'steps': steps, 'eventual_execution': ['Resolve missing inputs and provenance/license gaps.', 'Review companions, tool scopes, costs, and Codex adaptation.', 'Approve and run a fictional test in a separate execution task.', 'Explicitly approve a selected tested revision and any real external actions.'],
+                'operation_states': {'planning': 'Local planning only.', 'preparing': 'Proposed artifact and quality-check steps; not executed.', 'sending': 'Unsupported by this hub; requires separately reviewed tools and explicit human approval.'},
                 'safety': dict(SAFETY)}
 
     def learn(self, track_id=None):
@@ -346,8 +370,10 @@ class Hub:
         if self.dependencies(row)['missing_companions'] or self.dependencies(row)['unresolved_paths']:
             blockers.append('catalog_companion_paths_unresolved')
         return {'kind': 'review', 'skill': self.describe(row), 'packet': packet, 'blockers': blockers,
+                'review_scope': 'Legacy code/installation/distribution review; not the decision for private Markdown application.',
+                'instruction_use': self.describe(row)['instruction_use'],
                 'status': 'blocked' if blockers else 'ready_for_separate_human_activation_decision',
-                'notice': 'Evidence is self-reported and must be verified by a human. This command never grants permission, changes catalog state, copies files, installs, or activates.',
+                'notice': 'Evidence is self-reported. These legacy gates do not decide local Markdown use; see instruction_use or skill-use. This command never grants permission, changes state, copies files, installs, or activates.',
                 'safety': dict(SAFETY)}
 
     def demo(self):
@@ -404,13 +430,17 @@ def markdown(result):
                           'Fictional demonstration: ' + step['fictional_demonstration'],
                           'Real execution: ' + step['external_execution'], 'Status: not executed.', '']
                 lines += ['Risks/limitations: ' + clean(' '.join(step['risks_or_limitations'])), '']
+                for check in step.get('preparation_steps', []):
+                    lines += ['- Separate preparation step **' + check['id'] + '**: ' + check['objective'] + ' Status: not executed; real execution requires approval.']
+                if step.get('preparation_steps'):
+                    lines.append('')
                 if step['recommended_skill']:
                     skill(step['recommended_skill'])
                 else:
                     lines += ['**Gap:** no distinct catalog reference matched this step.', '']
                 for companion in step['supporting_references']:
                     skill(companion, 'Supporting reference')
-            lines += ['## Eventual execution (separate approval)', ''] + [f'{i}. {line}' for i, line in enumerate(result['eventual_execution'], 1)]
+            lines += ['## Planning, preparing, and sending', '', clean(json.dumps(result['operation_states'])), '', '## Eventual execution (separate approval)', ''] + [f'{i}. {line}' for i, line in enumerate(result['eventual_execution'], 1)]
     elif kind == 'learning':
         for track in result['tracks']:
             lines += [f"## {clean(track['title'])} ({track['id']})", '', clean(track['description']), '']
@@ -421,6 +451,7 @@ def markdown(result):
                 lines.append('')
     elif kind == 'review':
         skill(result['skill'])
+        lines += [result['review_scope'], 'Direct Markdown application: ' + result['instruction_use']['capabilities']['instruction_application'], '']
         lines += ['## Review gates', ''] + [f"- {key}: {gate['status']}" for key, gate in result['packet']['gates'].items()]
         lines += ['', 'Status: **' + result['status'] + '**', 'Blockers: ' + ', '.join(result['blockers']), result['notice']]
     elif kind == 'demo':

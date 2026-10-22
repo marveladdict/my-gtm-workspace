@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "policy": "Legacy fictional code-adapter approvals only; this empty allowlist does not decide Codex Markdown application. See hub/skill-use-reviews.json. Phase 3 packets are not approvals. No local adapter code, installation or external actions are approved here.",
+  "approvals": []
+}

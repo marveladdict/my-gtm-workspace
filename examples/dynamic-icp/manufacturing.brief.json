@@ -1,0 +1,10 @@
+{
+  "kind": "icp_brief",
+  "schema_version": 1,
+  "fictional": true,
+  "description": "Fictional business: ForgeSight sells on-premise monitoring software with retrofit vibration and acoustic sensors for motor-driven food-packaging lines in US factories. It flags possible motor and bearing anomalies for maintenance crews. A pilot can instrument one line while production continues. It does not control PLCs or certify food or worker safety. No verified downtime savings, price, certification, or company-size bounds are supplied.",
+  "brief_sha256": "507a3d4132bd24109f2a8acdab4f9e6c1a4dd3ecde8246b567f92ecf01a72943",
+  "status": "awaiting_codex_reasoning",
+  "workflow": ".agents/skills/fictional-icp-workshop/SKILL.md",
+  "notice": "This helper did not generate ICPs. Give this brief to Codex with $fictional-icp-workshop; Codex must reason from the description, then optionally validate its JSON response."
+}

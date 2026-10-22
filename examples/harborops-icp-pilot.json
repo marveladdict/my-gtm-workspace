@@ -1,0 +1,149 @@
+{
+  "fictional": true,
+  "company": "HarborOps",
+  "product_capabilities": [
+    "shared handoff queue",
+    "owner assignment",
+    "support-to-operations escalation tracking"
+  ],
+  "customer_problems": [
+    "unclear task ownership",
+    "slow cross-team handoffs",
+    "lost escalation context"
+  ],
+  "target_countries": [
+    "US"
+  ],
+  "industries": [
+    "B2B software",
+    "logistics software",
+    "business services"
+  ],
+  "employee_range": {
+    "min": 201,
+    "max": 1000
+  },
+  "buyer_roles": [
+    {
+      "id": "vp-operations",
+      "title": "VP Operations",
+      "kpi": "handoff cycle time"
+    },
+    {
+      "id": "head-support",
+      "title": "Head of Customer Support",
+      "kpi": "escalation resolution time"
+    },
+    {
+      "id": "coo",
+      "title": "Chief Operating Officer",
+      "kpi": "cross-team process consistency"
+    }
+  ],
+  "buying_signals": [
+    "hiring support managers",
+    "appointing a new operations leader",
+    "reorganizing support and operations"
+  ],
+  "monthly_budget_usd": {
+    "min": 1500,
+    "max": 5000
+  },
+  "exclusions": [
+    "outside the US",
+    "fewer than 201 or more than 1000 employees",
+    "no distinct support-to-operations handoff",
+    "no accountable buyer or agreed budget"
+  ],
+  "value_proposition": "Fictional hypothesis: HarborOps makes handoff ownership and escalation context easier to track. No measured performance improvement is claimed.",
+  "segments": [
+    {
+      "id": "growing-b2b-software",
+      "label": "Growing B2B software support teams",
+      "industry": "B2B software",
+      "country": "US",
+      "employees": {
+        "min": 201,
+        "max": 750
+      },
+      "needs": [
+        "shared handoff queue",
+        "owner assignment",
+        "support-to-operations escalation tracking"
+      ],
+      "pains": [
+        "unclear task ownership",
+        "slow cross-team handoffs",
+        "lost escalation context"
+      ],
+      "buyer_role_ids": [
+        "head-support",
+        "vp-operations"
+      ],
+      "triggers": [
+        "hiring support managers",
+        "appointing a new operations leader"
+      ],
+      "monthly_budget_usd": {
+        "min": 2000,
+        "max": 5000
+      }
+    },
+    {
+      "id": "logistics-software",
+      "label": "Logistics software firms with complex escalations",
+      "industry": "logistics software",
+      "country": "US",
+      "employees": {
+        "min": 300,
+        "max": 1000
+      },
+      "needs": [
+        "shared handoff queue",
+        "support-to-operations escalation tracking"
+      ],
+      "pains": [
+        "slow cross-team handoffs",
+        "lost escalation context"
+      ],
+      "buyer_role_ids": [
+        "vp-operations",
+        "head-support"
+      ],
+      "triggers": [
+        "reorganizing support and operations"
+      ],
+      "monthly_budget_usd": {
+        "min": 2500,
+        "max": 5000
+      }
+    },
+    {
+      "id": "multi-team-services",
+      "label": "Multi-team business service firms",
+      "industry": "business services",
+      "country": "US",
+      "employees": {
+        "min": 201,
+        "max": 500
+      },
+      "needs": [
+        "owner assignment"
+      ],
+      "pains": [
+        "unclear task ownership"
+      ],
+      "buyer_role_ids": [
+        "coo"
+      ],
+      "triggers": [
+        "appointing a new operations leader"
+      ],
+      "monthly_budget_usd": {
+        "min": 1500,
+        "max": 3000
+      }
+    }
+  ],
+  "existing_customer_evidence": null
+}

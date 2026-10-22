@@ -10,9 +10,9 @@ from hub.engine import Hub, markdown, clean
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='GTM Skills Hub: discover, plan, and learn. Never executes imported skills.')
+    parser = argparse.ArgumentParser(description='GTM Skills Hub: discover, plan, and inspect skill-use reviews. Codex applies reviewed Markdown in chat; this CLI never interprets it.')
     sub = parser.add_subparsers(dest='command', required=True)
-    for command in ('discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'validate'):
+    for command in ('discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'skill-use', 'pilot', 'execute-approved', 'icp-brief', 'icp-check', 'validate'):
         child = sub.add_parser(command)
         child.add_argument('--json', action='store_true', help='Print structured JSON rather than Markdown.')
         if command in ('discover', 'plan'):
@@ -29,10 +29,30 @@ def main(argv=None):
             child.add_argument('identifier', help='Stable skill ID or directory slug.')
         if command == 'review':
             child.add_argument('--packet', type=Path, help='Read an optional review packet; never changes approval state.')
+        if command == 'skill-use':
+            child.add_argument('identifier', nargs='?', help='Optional stable ID or slug. Omit for all 158 classifications.')
+        if command in ('pilot', 'execute-approved'):
+            child.add_argument('identifier', help='Reviewed candidate ID or slug; only icp-definer has a Phase 4 adapter binding.')
+            child.add_argument('--input', type=Path, help='Fictional input JSON; defaults to the HarborOps example.')
+        if command == 'icp-brief':
+            child.add_argument('description', help='Any new fictional business description, without prewritten segments.')
+            child.add_argument('--fictional', action='store_true', help='Confirm the description is invented, not client/company data.')
+        if command == 'icp-check':
+            child.add_argument('--brief', type=Path, required=True)
+            child.add_argument('--response', type=Path, required=True)
     args = parser.parse_args(argv)
     try:
         hub = Hub()
-        if args.command == 'discover':
+        if args.command == 'skill-use':
+            from hub.skill_use import report
+            result = report(hub.skill_use_reviews, args.identifier)
+        elif args.command == 'icp-brief':
+            from hub.native_icp import prepare_brief
+            result = prepare_brief(args.description, args.fictional)
+        elif args.command == 'icp-check':
+            from hub.native_icp import validate_response
+            result = validate_response(json.loads(args.brief.read_text()), json.loads(args.response.read_text()))
+        elif args.command == 'discover':
             result = hub.discover(args.request, args.limit)
         elif args.command == 'plan':
             context = json.loads(args.context.read_text()) if args.context else None
@@ -41,6 +61,14 @@ def main(argv=None):
             result = hub.learn(args.track)
         elif args.command == 'demo':
             result = hub.demo()
+        elif args.command in ('pilot', 'execute-approved'):
+            from hub.pilot import pilot, execute_approved
+            data = json.loads(args.input.read_text()) if args.input else None
+            if args.command == 'pilot':
+                result = pilot(hub, args.identifier, data)
+            else:
+                data = data if data is not None else json.loads((hub.root / 'examples/harborops-icp-pilot.json').read_text())
+                result = execute_approved(hub, args.identifier, data)
         elif args.command == 'browse':
             rows = [hub.describe(row) for row in hub.rows if args.category is None or row['category'] == args.category]
             if not rows:
@@ -61,11 +89,28 @@ def main(argv=None):
             demo = hub.demo()
             if demo['plan']['status'] != 'planned' or len(demo['plan']['steps']) != 9:
                 raise ValueError('Fictional demo did not produce its expected nine-stage plan.')
+            from hub.pilot import pilot
+            sample = pilot(hub)
+            if sample['test_outcome'] != 'passed' or sample['original_skill_review']['status'] != 'blocked':
+                raise ValueError('Phase 4 must preserve the fictional demonstration and blocked legacy code adapter.')
             result = {'kind': 'validation', 'status': 'passed', 'skills': len(hub.rows), 'tracks': len(hub.learning['tracks']),
-                      'checks': ['Phase 2 validator', 'catalog integrity and inactivity', 'taxonomy/learning references', 'nine-stage fictional demo'],
+                      'checks': ['Phase 2 validator', 'catalog integrity and installation snapshot', '158 current-hash skill-use reviews', 'separate instruction/tool/external capabilities', 'taxonomy/learning references', 'nine-stage fictional demo', 'legacy code-adapter gate'],
                       'not_verified': ['runtime execution', 'external connectivity', 'source authenticity', 'licensing']}
         if args.json:
             print(json.dumps(result, indent=2, ensure_ascii=False))
+        elif args.command == 'skill-use':
+            print(result['notice'])
+            print(result['rights_notice'])
+            print('\nClassifications: ' + json.dumps(result['classification_counts'], sort_keys=True))
+            for row in result['reviews']:
+                print(f"\n{row['skill_id']} | {row['classification']} | Markdown: {row['capabilities']['instruction_application']}\nRead original: {row['path']}\nSHA-256: {row['skill_sha256']}\nScope: {row['instruction_application'].get('scope', 'not approved')}\nCapabilities: {json.dumps(row['capabilities'], sort_keys=True)}\n{row['notes']}")
+            print('\nLocal code/tools and external actions require separate explicit authorization. No skill was applied by this command.')
+        elif args.command == 'icp-brief':
+            print(result['notice'])
+            print('\nIn Codex chat, use:\n\n$fictional-icp-workshop\nFictional business description:\n' + result['description'])
+        elif args.command == 'icp-check':
+            print('PASS: response structure, exact brief/evidence quotes, and safety declarations checked.')
+            print(result['notice'])
         elif result['kind'] == 'browse':
             print('# Inactive skill browser\n\n' + result['notice'] + '\n')
             for row in result['skills']:
@@ -74,6 +119,9 @@ def main(argv=None):
         elif result['kind'] == 'validation':
             print(f"PASS: {result['skills']} inactive catalog records; {result['tracks']} learning tracks; Phase 2 and hub checks passed.")
             print('Runtime, integrations, authenticity, and licensing remain unverified.')
+        elif result['kind'] == 'icp_pilot':
+            from hub.pilot import render
+            print(render(result), end='')
         else:
             print(markdown(result), end='')
         return 0
