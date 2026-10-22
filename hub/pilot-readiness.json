@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reviews": {
+    "skill-5adafea9f665": {
+      "skill_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "status": "blocked",
+      "source_provenance": "unknown",
+      "license_and_usage_rights": "needs_review",
+      "dependencies": "text_only_reviewed",
+      "codex_compatibility": "adaptation_required",
+      "security_review": "reviewed_for_demo_only",
+      "adapter_test": "not_run_for_original",
+      "missing_resources": [],
+      "notes": [
+        "No mandatory companion, CLI, API, or environment variable identified in the focused full-text review.",
+        "HubSpot/Salesforce are examples, not required integrations; preserve the original conservative catalog assessment.",
+        "Original creator, upstream URL/revision, and license are not established.",
+        "Assumption inference and numeric list-size heuristics must not become fabricated evidence.",
+        "Independent fictional demonstration is authorized; original-skill execution and activation are not."
+      ]
+    }
+  }
+}

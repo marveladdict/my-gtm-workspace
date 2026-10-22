@@ -1,0 +1,388 @@
+{
+  "kind": "icp_pilot",
+  "mode": "independent_fictional_demonstration",
+  "original_skill_executed": false,
+  "imported_skill_activated": false,
+  "external_actions": false,
+  "adapter_id": "fictional-icp-v1",
+  "adapter_sha256": "03315f7c1605791fa8fbe36601788627239cc63e17d9303d3e36575124b53e77",
+  "input_schema": "fictional-icp-input-v1",
+  "notice": "Independent deterministic demonstration from fictional supplied inputs. Not execution or validation of the original icp-definer skill.",
+  "status": "demonstration_complete",
+  "company": "HarborOps",
+  "input_sha256": "cfe3b27a6546a2cc022e20f28ff41c5dfe9eb635b2bd15a1973b2cf4a79b2ee8",
+  "inputs_used": {
+    "fictional": true,
+    "company": "HarborOps",
+    "product_capabilities": [
+      "shared handoff queue",
+      "owner assignment",
+      "support-to-operations escalation tracking"
+    ],
+    "customer_problems": [
+      "unclear task ownership",
+      "slow cross-team handoffs",
+      "lost escalation context"
+    ],
+    "target_countries": [
+      "US"
+    ],
+    "industries": [
+      "B2B software",
+      "logistics software",
+      "business services"
+    ],
+    "employee_range": {
+      "min": 201,
+      "max": 1000
+    },
+    "buyer_roles": [
+      {
+        "id": "vp-operations",
+        "title": "VP Operations",
+        "kpi": "handoff cycle time"
+      },
+      {
+        "id": "head-support",
+        "title": "Head of Customer Support",
+        "kpi": "escalation resolution time"
+      },
+      {
+        "id": "coo",
+        "title": "Chief Operating Officer",
+        "kpi": "cross-team process consistency"
+      }
+    ],
+    "buying_signals": [
+      "hiring support managers",
+      "appointing a new operations leader",
+      "reorganizing support and operations"
+    ],
+    "monthly_budget_usd": {
+      "min": 1500,
+      "max": 5000
+    },
+    "exclusions": [
+      "outside the US",
+      "fewer than 201 or more than 1000 employees",
+      "no distinct support-to-operations handoff",
+      "no accountable buyer or agreed budget"
+    ],
+    "value_proposition": "Fictional hypothesis: HarborOps makes handoff ownership and escalation context easier to track. No measured performance improvement is claimed.",
+    "segments": [
+      {
+        "id": "growing-b2b-software",
+        "label": "Growing B2B software support teams",
+        "industry": "B2B software",
+        "country": "US",
+        "employees": {
+          "min": 201,
+          "max": 750
+        },
+        "needs": [
+          "shared handoff queue",
+          "owner assignment",
+          "support-to-operations escalation tracking"
+        ],
+        "pains": [
+          "unclear task ownership",
+          "slow cross-team handoffs",
+          "lost escalation context"
+        ],
+        "buyer_role_ids": [
+          "head-support",
+          "vp-operations"
+        ],
+        "triggers": [
+          "hiring support managers",
+          "appointing a new operations leader"
+        ],
+        "monthly_budget_usd": {
+          "min": 2000,
+          "max": 5000
+        }
+      },
+      {
+        "id": "logistics-software",
+        "label": "Logistics software firms with complex escalations",
+        "industry": "logistics software",
+        "country": "US",
+        "employees": {
+          "min": 300,
+          "max": 1000
+        },
+        "needs": [
+          "shared handoff queue",
+          "support-to-operations escalation tracking"
+        ],
+        "pains": [
+          "slow cross-team handoffs",
+          "lost escalation context"
+        ],
+        "buyer_role_ids": [
+          "vp-operations",
+          "head-support"
+        ],
+        "triggers": [
+          "reorganizing support and operations"
+        ],
+        "monthly_budget_usd": {
+          "min": 2500,
+          "max": 5000
+        }
+      },
+      {
+        "id": "multi-team-services",
+        "label": "Multi-team business service firms",
+        "industry": "business services",
+        "country": "US",
+        "employees": {
+          "min": 201,
+          "max": 500
+        },
+        "needs": [
+          "owner assignment"
+        ],
+        "pains": [
+          "unclear task ownership"
+        ],
+        "buyer_role_ids": [
+          "coo"
+        ],
+        "triggers": [
+          "appointing a new operations leader"
+        ],
+        "monthly_budget_usd": {
+          "min": 1500,
+          "max": 3000
+        }
+      }
+    ],
+    "existing_customer_evidence": null
+  },
+  "missing_inputs": [],
+  "hypotheses": [
+    {
+      "id": "growing-b2b-software",
+      "label": "Growing B2B software support teams",
+      "eligibility": "hypothesis_matches_supplied_filters",
+      "fit_checks": {
+        "geography": true,
+        "industry": true,
+        "employee_range": true,
+        "budget_overlap": true
+      },
+      "firmographic_filters": {
+        "industry": "B2B software",
+        "country": "US",
+        "employees": {
+          "min": 201,
+          "max": 750
+        }
+      },
+      "buyer_personas": [
+        {
+          "id": "head-support",
+          "title": "Head of Customer Support",
+          "kpi": "escalation resolution time"
+        },
+        {
+          "id": "vp-operations",
+          "title": "VP Operations",
+          "kpi": "handoff cycle time"
+        }
+      ],
+      "pain_points": [
+        "lost escalation context",
+        "slow cross-team handoffs",
+        "unclear task ownership"
+      ],
+      "supported_product_capabilities": [
+        "owner assignment",
+        "shared handoff queue",
+        "support-to-operations escalation tracking"
+      ],
+      "buying_signals": [
+        "appointing a new operations leader",
+        "hiring support managers"
+      ],
+      "monthly_budget_assumption_usd": {
+        "min": 2000,
+        "max": 5000
+      },
+      "uncovered_needs": [],
+      "exclusions": [
+        "outside the US",
+        "fewer than 201 or more than 1000 employees",
+        "no distinct support-to-operations handoff",
+        "no accountable buyer or agreed budget"
+      ],
+      "value_proposition_hypothesis": "Fictional hypothesis: HarborOps makes handoff ownership and escalation context easier to track. No measured performance improvement is claimed.",
+      "coverage_points": 8,
+      "scoring_note": "Simple count of supplied matching capabilities, pains, and triggers; not market attractiveness, purchase probability, or the original skill scoring method.",
+      "assumptions_requiring_validation": [
+        "All company/segment information is fictional.",
+        "Budget and buyer authority are not verified.",
+        "Pain, trigger relevance, and willingness to pay need real evidence before commercial use.",
+        "No market-size, contact-count, tool-stack, or measured ROI claim is established."
+      ]
+    },
+    {
+      "id": "logistics-software",
+      "label": "Logistics software firms with complex escalations",
+      "eligibility": "hypothesis_matches_supplied_filters",
+      "fit_checks": {
+        "geography": true,
+        "industry": true,
+        "employee_range": true,
+        "budget_overlap": true
+      },
+      "firmographic_filters": {
+        "industry": "logistics software",
+        "country": "US",
+        "employees": {
+          "min": 300,
+          "max": 1000
+        }
+      },
+      "buyer_personas": [
+        {
+          "id": "vp-operations",
+          "title": "VP Operations",
+          "kpi": "handoff cycle time"
+        },
+        {
+          "id": "head-support",
+          "title": "Head of Customer Support",
+          "kpi": "escalation resolution time"
+        }
+      ],
+      "pain_points": [
+        "lost escalation context",
+        "slow cross-team handoffs"
+      ],
+      "supported_product_capabilities": [
+        "shared handoff queue",
+        "support-to-operations escalation tracking"
+      ],
+      "buying_signals": [
+        "reorganizing support and operations"
+      ],
+      "monthly_budget_assumption_usd": {
+        "min": 2500,
+        "max": 5000
+      },
+      "uncovered_needs": [],
+      "exclusions": [
+        "outside the US",
+        "fewer than 201 or more than 1000 employees",
+        "no distinct support-to-operations handoff",
+        "no accountable buyer or agreed budget"
+      ],
+      "value_proposition_hypothesis": "Fictional hypothesis: HarborOps makes handoff ownership and escalation context easier to track. No measured performance improvement is claimed.",
+      "coverage_points": 5,
+      "scoring_note": "Simple count of supplied matching capabilities, pains, and triggers; not market attractiveness, purchase probability, or the original skill scoring method.",
+      "assumptions_requiring_validation": [
+        "All company/segment information is fictional.",
+        "Budget and buyer authority are not verified.",
+        "Pain, trigger relevance, and willingness to pay need real evidence before commercial use.",
+        "No market-size, contact-count, tool-stack, or measured ROI claim is established."
+      ]
+    },
+    {
+      "id": "multi-team-services",
+      "label": "Multi-team business service firms",
+      "eligibility": "hypothesis_matches_supplied_filters",
+      "fit_checks": {
+        "geography": true,
+        "industry": true,
+        "employee_range": true,
+        "budget_overlap": true
+      },
+      "firmographic_filters": {
+        "industry": "business services",
+        "country": "US",
+        "employees": {
+          "min": 201,
+          "max": 500
+        }
+      },
+      "buyer_personas": [
+        {
+          "id": "coo",
+          "title": "Chief Operating Officer",
+          "kpi": "cross-team process consistency"
+        }
+      ],
+      "pain_points": [
+        "unclear task ownership"
+      ],
+      "supported_product_capabilities": [
+        "owner assignment"
+      ],
+      "buying_signals": [
+        "appointing a new operations leader"
+      ],
+      "monthly_budget_assumption_usd": {
+        "min": 1500,
+        "max": 3000
+      },
+      "uncovered_needs": [],
+      "exclusions": [
+        "outside the US",
+        "fewer than 201 or more than 1000 employees",
+        "no distinct support-to-operations handoff",
+        "no accountable buyer or agreed budget"
+      ],
+      "value_proposition_hypothesis": "Fictional hypothesis: HarborOps makes handoff ownership and escalation context easier to track. No measured performance improvement is claimed.",
+      "coverage_points": 3,
+      "scoring_note": "Simple count of supplied matching capabilities, pains, and triggers; not market attractiveness, purchase probability, or the original skill scoring method.",
+      "assumptions_requiring_validation": [
+        "All company/segment information is fictional.",
+        "Budget and buyer authority are not verified.",
+        "Pain, trigger relevance, and willingness to pay need real evidence before commercial use.",
+        "No market-size, contact-count, tool-stack, or measured ROI claim is established."
+      ]
+    }
+  ],
+  "shortlist_ids": [
+    "growing-b2b-software",
+    "logistics-software"
+  ],
+  "quality_checks": {
+    "at_least_three_hypotheses": true,
+    "buyer_roles_resolve": true,
+    "no_uncovered_needs_in_shortlist": true,
+    "shortlist_matches_filters": true,
+    "exclusions_present": true,
+    "assumptions_labeled": true
+  },
+  "test_outcome": "passed",
+  "unresolved_information": [
+    "Original skill source/license and approval remain unresolved.",
+    "Fictional assumptions are not customer evidence.",
+    "Existing customer evidence is missing."
+  ],
+  "original_skill_review": {
+    "skill_id": "skill-5adafea9f665",
+    "skill_path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+    "skill_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+    "status": "blocked",
+    "blockers": [
+      "No unique explicit execution allowlist entry; the imported skill is unapproved.",
+      "Readiness gate unresolved: status",
+      "Readiness gate unresolved: source_provenance",
+      "Readiness gate unresolved: license_and_usage_rights",
+      "Readiness gate unresolved: dependencies",
+      "Readiness gate unresolved: codex_compatibility",
+      "Readiness gate unresolved: security_review",
+      "Readiness gate unresolved: adapter_test"
+    ],
+    "original_skill_approved": false,
+    "catalog_candidate_approved_for_adapter": false,
+    "original_markdown_execution_supported": false,
+    "scope": "fictional_local_only",
+    "approval_limit": "Trusted reviewed repository configuration, not authenticated or tamper-proof approval. No activation or external-action authority."
+  },
+  "next_approval_step": "Resolve source/rights and compatibility findings, review the exact hash-bound adapter/test package, then obtain explicit owner approval in a later task. No activation is performed."
+}

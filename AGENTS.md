@@ -28,3 +28,10 @@ This is a personal, multi-source GTM learning workspace. Keep explanations begin
 - Curated intent associations and planning templates live in hub/config.py; fictional exercises live in hub/learning_paths.json and examples/fictional-saas.json. Do not treat authored exercises as upstream features or observed outcomes.
 - Run `python3 -B scripts/hub.py validate` and the combined unittest suite when changing the hub. Keep the existing Phase 2 validation intact.
 - Self-reported review packets are not activation authorization. No accounts, credentials, live prospects, imported instructions, packages, paid services, or external writes are part of this MVP. Git branch delivery is allowed only when authorized by the user; do not merge.
+
+## Phase 4 controlled pilot
+
+- `hub/pilot.py` is original fictional demonstration code. It never executes imported Markdown. The real execution allowlist in hub/execution-approvals.json remains empty and the original icp-definer candidate is blocked.
+- `pilot icp-definer` is authorized for fictional local inputs only; successful demonstration output is not original-skill execution or activation. Preserve source files and catalog records.
+- Hash-bound approval/readiness files are trusted reviewed repository configuration, not authenticated permission or an OS sandbox. Do not convert self-reported Phase 3 packets into approvals or add real approvals without explicit later owner authorization.
+- Consequential actions, external integration, original-skill execution, and activation remain unsupported/unapproved. Separate human approval and a reviewed implementation would be needed. Positive approval tests must stay in disposable fictional fixtures.

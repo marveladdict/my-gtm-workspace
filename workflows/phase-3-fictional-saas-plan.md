@@ -304,6 +304,10 @@ Status: not executed.
 
 Risks/limitations: Keep unknown, invalid, catch-all, and valid distinct; never guess emails. Planning template is original hub logic, not execution of the linked skill. Reference for review only; execution not approved or tested. License/provenance: needs_review.
 
+- Separate preparation step **icp_fit**: Check country, industry, employee bounds, exclusions, and unknowns against the agreed ICP. Status: not executed; real execution requires approval.
+- Separate preparation step **contact_data_quality**: Validate identifiers/required fields; flag duplicate contacts without merging or deleting. Status: not executed; real execution requires approval.
+- Separate preparation step **email_verification**: Separate verification step: verify email status using a separately approved provider; hold unknown/invalid addresses. Status: not executed; real execution requires approval.
+
 ### Recommended reference: crm-duplicate-detector
 
 `skill-69c1dfff9966` · growth-engineering · inactive
@@ -355,6 +359,8 @@ Status: not executed.
 
 Risks/limitations: No unsupported claims, invented results, or message sending. Planning template is original hub logic, not execution of the linked skill. Reference for review only; execution not approved or tested. License/provenance: needs_review.
 
+- Separate preparation step **campaign_copy_review**: Human review of claims, evidence, personalization, suppression/opt-out requirements, and tone before any sending. Status: not executed; real execution requires approval.
+
 ### Recommended reference: campaign-angle-finder
 
 `skill-e9ded2106354` · personalization · inactive
@@ -386,6 +392,8 @@ Real execution: Not available. Source/license/security/dependency review, approv
 Status: not executed.
 
 Risks/limitations: A plan does not authorize uploads, sending, or campaign activation. Planning template is original hub logic, not execution of the linked skill. Reference for review only; execution not approved or tested. License/provenance: needs_review.
+
+- Separate preparation step **human_external_action_approval**: Show exact recipients, copy, schedule, account scope, and costs; obtain human approval before any future upload or send. Status: not executed; real execution requires approval.
 
 ### Recommended reference: outbound-campaign-architect
 
@@ -456,6 +464,10 @@ Unresolved external paths: ~/cold-email-ai-skills/profiles/
 Tool/environment names: See full JSON for runtime-tool evidence.
 Not connected by this hub; mentions may be optional or examples.
 Alternatives/complements: analytics-tracking (skill-0e8a1af8b0c8); positive-reply-scoring (skill-6405effa0aa4); closed-loop-analytics-upgrade (skill-64b57d48a3f9); ab-test-setup (skill-d49bfce1016a); Outbound Analyst (skill-e56a2de19d92)
+
+## Planning, preparing, and sending
+
+{"planning": "Local planning only.", "preparing": "Proposed artifact and quality-check steps; not executed.", "sending": "Unsupported by this hub; requires separately reviewed tools and explicit human approval."}
 
 ## Eventual execution (separate approval)
 

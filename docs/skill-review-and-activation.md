@@ -18,3 +18,7 @@ Use [the review form](../templates/skill-review.md). Human annotations do not ov
 ## Phase 3 review packets
 
 The local hub now prints and checks hash-bound review packets: `python3 -B scripts/hub.py review-template offer-definer` and `python3 -B scripts/hub.py review offer-definer`. Nine gates track evidence; self-reported pass statuses cannot clear the catalog's unknown license/provenance or unresolved resource blockers. The commands never save state, install, or activate anything. Follow [the Phase 3 user guide](phase-3-user-guide.md) for optional packet-file validation.
+
+## Phase 4 local adapter gate
+
+A separate execution allowlist and hash-bound readiness review now gate a single registered fictional ICP adapter. The real allowlist is empty, original source/rights remain blocked, and Phase 3 packets cannot enable it. The independently authorized demonstration is separate from imported-skill execution or activation. See [the Phase 4 guide](phase-4-pilot-guide.md) and [candidate review](phase-4-icp-skill-review.md). This gate is trusted repository policy, not authenticated approval or a general-purpose sandbox.

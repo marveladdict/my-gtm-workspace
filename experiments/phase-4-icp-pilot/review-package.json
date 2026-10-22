@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "id": "skill-5adafea9f665",
+    "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+    "sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+    "size_bytes": 3736
+  },
+  "source_and_rights": {
+    "creator": null,
+    "original_source_url": null,
+    "upstream_revision": null,
+    "license": null,
+    "status": "blocked_pending_evidence",
+    "local_history_is_not_upstream_authenticity": true
+  },
+  "readiness_review": "docs/phase-4-icp-skill-review.md",
+  "original_activation_approval": false,
+  "original_execution_approval": false,
+  "proposed_local_adapter": {
+    "id": "fictional-icp-v1",
+    "path": "hub/pilot.py",
+    "sha256": "03315f7c1605791fa8fbe36601788627239cc63e17d9303d3e36575124b53e77",
+    "input_schema": "fictional-icp-input-v1",
+    "inputs": "examples/harborops-icp-pilot.json",
+    "expected_output": "Three supplied fictional segment hypotheses, filter checks, resolved buyer roles, labeled assumptions, quality checks, and up to two study candidates.",
+    "execution_boundary": "No imported Markdown, shell, external accounts, paid providers, source edits, or activation.",
+    "approval_required_later": "Owner must review original source/rights, exact candidate and adapter hashes, readiness evidence, tests, and fiction-only scope. Current allowlist is empty."
+  }
+}

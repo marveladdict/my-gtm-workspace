@@ -12,7 +12,7 @@ from hub.engine import Hub, markdown, clean
 def main(argv=None):
     parser = argparse.ArgumentParser(description='GTM Skills Hub: discover, plan, and learn. Never executes imported skills.')
     sub = parser.add_subparsers(dest='command', required=True)
-    for command in ('discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'validate'):
+    for command in ('discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'pilot', 'execute-approved', 'validate'):
         child = sub.add_parser(command)
         child.add_argument('--json', action='store_true', help='Print structured JSON rather than Markdown.')
         if command in ('discover', 'plan'):
@@ -29,6 +29,9 @@ def main(argv=None):
             child.add_argument('identifier', help='Stable skill ID or directory slug.')
         if command == 'review':
             child.add_argument('--packet', type=Path, help='Read an optional review packet; never changes approval state.')
+        if command in ('pilot', 'execute-approved'):
+            child.add_argument('identifier', help='Reviewed candidate ID or slug; only icp-definer has a Phase 4 adapter binding.')
+            child.add_argument('--input', type=Path, help='Fictional input JSON; defaults to the HarborOps example.')
     args = parser.parse_args(argv)
     try:
         hub = Hub()
@@ -41,6 +44,14 @@ def main(argv=None):
             result = hub.learn(args.track)
         elif args.command == 'demo':
             result = hub.demo()
+        elif args.command in ('pilot', 'execute-approved'):
+            from hub.pilot import pilot, execute_approved
+            data = json.loads(args.input.read_text()) if args.input else None
+            if args.command == 'pilot':
+                result = pilot(hub, args.identifier, data)
+            else:
+                data = data if data is not None else json.loads((hub.root / 'examples/harborops-icp-pilot.json').read_text())
+                result = execute_approved(hub, args.identifier, data)
         elif args.command == 'browse':
             rows = [hub.describe(row) for row in hub.rows if args.category is None or row['category'] == args.category]
             if not rows:
@@ -61,6 +72,10 @@ def main(argv=None):
             demo = hub.demo()
             if demo['plan']['status'] != 'planned' or len(demo['plan']['steps']) != 9:
                 raise ValueError('Fictional demo did not produce its expected nine-stage plan.')
+            from hub.pilot import pilot
+            sample = pilot(hub)
+            if sample['test_outcome'] != 'passed' or sample['original_skill_review']['status'] != 'blocked':
+                raise ValueError('Phase 4 must have a valid fictional demonstration and a blocked original skill.')
             result = {'kind': 'validation', 'status': 'passed', 'skills': len(hub.rows), 'tracks': len(hub.learning['tracks']),
                       'checks': ['Phase 2 validator', 'catalog integrity and inactivity', 'taxonomy/learning references', 'nine-stage fictional demo'],
                       'not_verified': ['runtime execution', 'external connectivity', 'source authenticity', 'licensing']}
@@ -74,6 +89,9 @@ def main(argv=None):
         elif result['kind'] == 'validation':
             print(f"PASS: {result['skills']} inactive catalog records; {result['tracks']} learning tracks; Phase 2 and hub checks passed.")
             print('Runtime, integrations, authenticity, and licensing remain unverified.')
+        elif result['kind'] == 'icp_pilot':
+            from hub.pilot import render
+            print(render(result), end='')
         else:
             print(markdown(result), end='')
         return 0

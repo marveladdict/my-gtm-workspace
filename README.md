@@ -4,6 +4,14 @@ A personal, multi-source library for learning GTM engineering, Clay, research, e
 
 **158 collected skill/reference files, 38 categories, zero active skills.** Being in this library does not mean a resource is safe, licensed, complete, compatible, or connected to any service.
 
+## Try the fictional HarborOps ICP pilot
+
+```bash
+python3 -B scripts/hub.py pilot icp-definer
+```
+
+This runs an independent local demonstration, not the imported skill. Original execution and activation remain blocked. Read [the pilot guide](docs/phase-4-pilot-guide.md), [the readiness review](docs/phase-4-icp-skill-review.md), and [the actual fictional result](experiments/phase-4-icp-pilot/result.md).
+
 ## Use the functional hub now
 
 Ask Codex to run these in the cloud repository, or use the cloud terminal. No installation or account access is needed:
@@ -52,6 +60,6 @@ After approved imports, regenerate with `python3 scripts/catalog.py generate`, t
 
 ## Boundaries
 
-No third-party code, packages, CLIs, MCP servers, account connections, paid APIs, publishing, or skill activation without explicit approval. Never use company/client data or commit secrets. Unknown redistribution rights require review before any future import or publication. Phase 2 was merged into main through PR #2. Phase 3 development is on `phase-3-functional-hub`; see the delivery handoff for its commit/push/PR status. No automatic merge or skill activation is authorized.
+No third-party code, packages, CLIs, MCP servers, account connections, paid APIs, publishing, or skill activation without explicit approval. Never use company/client data or commit secrets. Unknown redistribution rights require review before any future import or publication. Phase 2 was merged into main through PR #2. Phase 3 was merged through PR #3. Controlled Phase 4 work is on `phase-4-controlled-skill-pilot`; see the delivery handoff for commit/push/PR status. No automatic merge or skill activation is authorized.
 
 Michael Saruggia's website was the first requested discovery source, not the owner of the entire library. Local imports include ColdIQ-labeled pointers and instructions with unresolved provenance. [Source notes](skills-library/sources/michael-saruggia.md) distinguish historical website access from current local inspection.

@@ -308,10 +308,24 @@ class Hub:
                           'fictional_demonstration': 'Yes: an original paper/table exercise, not an imported skill run.',
                           'external_execution': 'Not available. Source/license/security/dependency review, approved tests, accounts/cost scope, and explicit action approval are required.',
                           'execution_status': 'not_executed'})
+            if chosen_workflow == 'outbound':
+                preparation = []
+                if key == 'quality':
+                    preparation = [
+                        {'id': 'icp_fit', 'objective': 'Check country, industry, employee bounds, exclusions, and unknowns against the agreed ICP.'},
+                        {'id': 'contact_data_quality', 'objective': 'Validate identifiers/required fields; flag duplicate contacts without merging or deleting.'},
+                        {'id': 'email_verification', 'objective': 'Separate verification step: verify email status using a separately approved provider; hold unknown/invalid addresses.'},
+                    ]
+                elif key == 'messaging':
+                    preparation = [{'id': 'campaign_copy_review', 'objective': 'Human review of claims, evidence, personalization, suppression/opt-out requirements, and tone before any sending.'}]
+                elif key == 'sequence':
+                    preparation = [{'id': 'human_external_action_approval', 'objective': 'Show exact recipients, copy, schedule, account scope, and costs; obtain human approval before any future upload or send.'}]
+                steps[-1]['preparation_steps'] = [{**item, 'status': 'not_executed', 'real_execution_approval_required': True} for item in preparation]
         return {'kind': 'plan', 'status': 'planned', 'interpretation': interpretation, 'workflow': chosen_workflow,
                 'local_capabilities': ['catalog discovery', 'explainable ranking', 'workflow templates', 'learning paths', 'review checklists'],
                 'known_context': known, 'missing_information': [{'field': key, 'question': CONTEXT_FIELDS[key]} for key in sorted(missing_all)],
                 'steps': steps, 'eventual_execution': ['Resolve missing inputs and provenance/license gaps.', 'Review companions, tool scopes, costs, and Codex adaptation.', 'Approve and run a fictional test in a separate execution task.', 'Explicitly approve a selected tested revision and any real external actions.'],
+                'operation_states': {'planning': 'Local planning only.', 'preparing': 'Proposed artifact and quality-check steps; not executed.', 'sending': 'Unsupported by this hub; requires separately reviewed tools and explicit human approval.'},
                 'safety': dict(SAFETY)}
 
     def learn(self, track_id=None):
@@ -404,13 +418,17 @@ def markdown(result):
                           'Fictional demonstration: ' + step['fictional_demonstration'],
                           'Real execution: ' + step['external_execution'], 'Status: not executed.', '']
                 lines += ['Risks/limitations: ' + clean(' '.join(step['risks_or_limitations'])), '']
+                for check in step.get('preparation_steps', []):
+                    lines += ['- Separate preparation step **' + check['id'] + '**: ' + check['objective'] + ' Status: not executed; real execution requires approval.']
+                if step.get('preparation_steps'):
+                    lines.append('')
                 if step['recommended_skill']:
                     skill(step['recommended_skill'])
                 else:
                     lines += ['**Gap:** no distinct catalog reference matched this step.', '']
                 for companion in step['supporting_references']:
                     skill(companion, 'Supporting reference')
-            lines += ['## Eventual execution (separate approval)', ''] + [f'{i}. {line}' for i, line in enumerate(result['eventual_execution'], 1)]
+            lines += ['## Planning, preparing, and sending', '', clean(json.dumps(result['operation_states'])), '', '## Eventual execution (separate approval)', ''] + [f'{i}. {line}' for i, line in enumerate(result['eventual_execution'], 1)]
     elif kind == 'learning':
         for track in result['tracks']:
             lines += [f"## {clean(track['title'])} ({track['id']})", '', clean(track['description']), '']
