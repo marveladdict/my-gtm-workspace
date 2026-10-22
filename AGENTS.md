@@ -21,3 +21,10 @@ This is a personal, multi-source GTM learning workspace. Keep explanations begin
 - Run `python3 scripts/catalog.py validate` after maintenance. Classification and metadata extraction are static evidence, not verified safety, licensing, operational readiness, or activation approval.
 - Keep external access, dependency installation, runtime tests, payments, account connections, and activation pending unless explicitly authorized. Local standard-library maintenance tooling is permitted.
 - Phase 2 work belongs on a separate working branch. Do not push, merge, or publish without explicit approval.
+
+## Phase 3 discovery and planning
+
+- `scripts/hub.py` is original offline, read-only tooling for catalog discovery, workflow plans, learning paths, and review packets. It is not a skill executor. Preserve all Phase 2 catalog records and imported instruction bytes.
+- Curated intent associations and planning templates live in hub/config.py; fictional exercises live in hub/learning_paths.json and examples/fictional-saas.json. Do not treat authored exercises as upstream features or observed outcomes.
+- Run `python3 -B scripts/hub.py validate` and the combined unittest suite when changing the hub. Keep the existing Phase 2 validation intact.
+- Self-reported review packets are not activation authorization. No accounts, credentials, live prospects, imported instructions, packages, paid services, or external writes are part of this MVP. Git branch delivery is allowed only when authorized by the user; do not merge.

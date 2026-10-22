@@ -4,6 +4,19 @@ A personal, multi-source library for learning GTM engineering, Clay, research, e
 
 **158 collected skill/reference files, 38 categories, zero active skills.** Being in this library does not mean a resource is safe, licensed, complete, compatible, or connected to any service.
 
+## Use the functional hub now
+
+Ask Codex to run these in the cloud repository, or use the cloud terminal. No installation or account access is needed:
+
+```bash
+python3 -B scripts/hub.py discover "I want to build an ICP for a SaaS company."
+python3 -B scripts/hub.py plan "Build an outbound strategy for fictional US mid-market buyers."
+python3 -B scripts/hub.py learn --track foundations
+python3 -B scripts/hub.py demo
+```
+
+The hub recommends inactive references, explains dependency gaps, and creates task-specific plans. It never executes or activates collected skills. See [the beginner user guide](docs/phase-3-user-guide.md), [the fictional demonstration](workflows/phase-3-fictional-saas-plan.md), and [technical details](docs/phase-3-technical.md).
+
 ## Start here
 
 1. Browse the [searchable skill index](catalog/index.md).
@@ -39,6 +52,6 @@ After approved imports, regenerate with `python3 scripts/catalog.py generate`, t
 
 ## Boundaries
 
-No third-party code, packages, CLIs, MCP servers, account connections, paid APIs, publishing, or skill activation without explicit approval. Never use company/client data or commit secrets. Unknown redistribution rights require review before any future import or publication. The Phase 2 implementation is on `phase-2-audit-catalog` for review. Branch delivery is separately authorized; see Git history and the delivery handoff for commit/push/PR status. No merge or skill activation is authorized.
+No third-party code, packages, CLIs, MCP servers, account connections, paid APIs, publishing, or skill activation without explicit approval. Never use company/client data or commit secrets. Unknown redistribution rights require review before any future import or publication. Phase 2 was merged into main through PR #2. Phase 3 development is on `phase-3-functional-hub`; see the delivery handoff for its commit/push/PR status. No automatic merge or skill activation is authorized.
 
 Michael Saruggia's website was the first requested discovery source, not the owner of the entire library. Local imports include ColdIQ-labeled pointers and instructions with unresolved provenance. [Source notes](skills-library/sources/michael-saruggia.md) distinguish historical website access from current local inspection.

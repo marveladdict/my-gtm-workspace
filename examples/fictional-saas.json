@@ -1,0 +1,100 @@
+{
+  "request": "Help me build an outbound prospecting strategy for a fictional B2B SaaS company targeting US mid-market businesses.",
+  "context": {
+    "fictional": true,
+    "company_name": "Example HarborOps",
+    "offer": "Fictional support-workflow software that organizes handoffs between support and operations.",
+    "target_segment": "B2B software businesses (fictional planning choice)",
+    "target_geography": "US",
+    "company_size_min": 201,
+    "company_size_max": 1000,
+    "target_roles": [
+      "VP Operations",
+      "Head of Customer Support"
+    ],
+    "differentiator": "Hypothesis: clearer ownership of support-to-operations handoffs.",
+    "channels": [
+      "email drafts only"
+    ],
+    "goals": "Learn whether the fictional problem and buyer-role hypotheses are coherent.",
+    "volume": 50
+  },
+  "expected_examples": {
+    "market": {
+      "artifact": "Hypothesis ledger",
+      "example": "Support/operations handoff friction is an invented hypothesis, not validated market research."
+    },
+    "icp": {
+      "artifact": "Sample fit table",
+      "rows": [
+        {
+          "name": "Example Cirrus",
+          "domain": "cirrus.example",
+          "country": "US",
+          "employees": 520,
+          "expected_fit": "Fit if business-model criteria are also satisfied"
+        },
+        {
+          "name": "Example Maple",
+          "domain": "maple.example",
+          "country": "Canada",
+          "employees": 420,
+          "expected_fit": "Not fit: geography"
+        },
+        {
+          "name": "Example Beacon",
+          "domain": "beacon.example",
+          "country": "US",
+          "employees": null,
+          "expected_fit": "Needs research: headcount"
+        }
+      ],
+      "size_note": "201–1000 is an explicit fictional exercise bound, not a universal definition of mid-market."
+    },
+    "signals": {
+      "artifact": "Evidence policy",
+      "example": "If a hiring signal is chosen, require a fictional posting date, role, and reason; never infer real hiring."
+    },
+    "prospecting": {
+      "artifact": "Source schema",
+      "fields": [
+        "row_id",
+        "company",
+        "domain",
+        "geography",
+        "employees",
+        "source",
+        "evidence_date"
+      ]
+    },
+    "enrichment": {
+      "artifact": "Field map",
+      "example": "role -> proposed provider -> evidence -> review; leave missing data blank. No provider was called."
+    },
+    "quality": {
+      "artifact": "QC checklist",
+      "checks": [
+        "stable row IDs",
+        "deduplicate only as a review signal",
+        "geography and size boundaries",
+        "hold unknown email validation states"
+      ]
+    },
+    "messaging": {
+      "artifact": "Draft angle hypothesis",
+      "example": "Could unclear support handoffs be relevant to this invented operations role? No performance claim or email was sent."
+    },
+    "sequence": {
+      "artifact": "Review-only outline",
+      "steps": [
+        "review relevance hypothesis",
+        "draft value-oriented follow-up",
+        "human review; stop before any sending"
+      ]
+    },
+    "analytics": {
+      "artifact": "Metric contract",
+      "example": "positive reply rate = independently classified positive replies / sent; no observed counts or results exist."
+    }
+  }
+}
