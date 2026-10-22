@@ -14,3 +14,7 @@ Review one candidate at a time:
 This phase does not implement or perform activation. The validator deliberately rejects active packages. If activation is approved in a later phase, update that policy and its tests in a separate reviewable change before activating the selected resource. Record approval and tested revision; do not turn every import on.
 
 Use [the review form](../templates/skill-review.md). Human annotations do not override generated static evidence or automatically promote status. Legal/permission questions require a human decision before further distribution; existing content is retained locally as instructed.
+
+## Phase 3 review packets
+
+The local hub now prints and checks hash-bound review packets: `python3 -B scripts/hub.py review-template offer-definer` and `python3 -B scripts/hub.py review offer-definer`. Nine gates track evidence; self-reported pass statuses cannot clear the catalog's unknown license/provenance or unresolved resource blockers. The commands never save state, install, or activate anything. Follow [the Phase 3 user guide](phase-3-user-guide.md) for optional packet-file validation.

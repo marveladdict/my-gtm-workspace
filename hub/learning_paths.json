@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "notice": "Original fictional learning exercises linked to existing references, not imported execution instructions.",
+  "tracks": [
+    {
+      "id": "foundations",
+      "title": "Track 1 — GTM Foundations",
+      "description": "Learn targeting, evidence, and value before automating anything.",
+      "modules": [
+        {
+          "title": "ICP development",
+          "skills": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "exercise": "For Example HarborOps, compare three fictional segments and write inclusion/exclusion rules.",
+          "outcome": "Explain company fit separately from buyer-role fit.",
+          "scope": "Reference study only; no validated customer research."
+        },
+        {
+          "title": "Market research",
+          "skills": [
+            "market-research-edp",
+            "competitor-finder"
+          ],
+          "exercise": "Compare two invented competitors using supplied fictional claims, labeling every assumption.",
+          "outcome": "Build an evidence ledger and identify unanswered market questions.",
+          "scope": "Do not browse or invent real market evidence."
+        },
+        {
+          "title": "Offer development",
+          "skills": [
+            "offer-definer",
+            "value-prop-lister"
+          ],
+          "exercise": "Turn a fictional support-workflow feature list into an outcome hypothesis and exclusions.",
+          "outcome": "Distinguish an offer from an unsupported performance promise.",
+          "scope": "An original exercise, not an approved imported skill run."
+        },
+        {
+          "title": "Account research",
+          "skills": [
+            "enrich-and-research-account",
+            "enterprise-account-research"
+          ],
+          "exercise": "Write a one-page account brief from three fictional company profiles.",
+          "outcome": "Identify evidence gaps and account-versus-person data.",
+          "scope": "OpenFunnel account access is absent; use only supplied fiction."
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Track 2 — Data and Prospecting",
+      "description": "Practice data contracts and quality before enrichment services.",
+      "modules": [
+        {
+          "title": "List building",
+          "skills": [
+            "lead-research-assistant",
+            "niche-data-finder"
+          ],
+          "exercise": "Design sourcing criteria for five invented accounts with .example domains.",
+          "outcome": "Explain a permitted source and required lineage fields.",
+          "scope": "Do not scrape or source real contacts."
+        },
+        {
+          "title": "Clay workflows",
+          "skills": [
+            "the-clay-expert",
+            "clay-enrichment-9step"
+          ],
+          "exercise": "Draw a fictional Clay table with input, enrichment, evidence, and review columns.",
+          "outcome": "Explain a waterfall and its cost questions.",
+          "scope": "These are install pointers; no Clay connection or bundled operational instructions."
+        },
+        {
+          "title": "Enrichment",
+          "skills": [
+            "deepline-agent-light",
+            "ms-email-waterfall"
+          ],
+          "exercise": "Map missing fictional role/location fields to proposed providers and evidence requirements.",
+          "outcome": "Distinguish finding a value from independently verifying it.",
+          "scope": "Missing companion contracts and external provider access remain blockers."
+        },
+        {
+          "title": "Lead qualification",
+          "skills": [
+            "icp-definer",
+            "icp-prompt-builder"
+          ],
+          "exercise": "Apply stated ICP rules to three fictional profiles, keeping unknowns visible.",
+          "outcome": "Produce a reasoned Fit / Not fit / Needs research table.",
+          "scope": "Original local exercise; referenced qualification helpers are not executed."
+        },
+        {
+          "title": "Data validation",
+          "skills": [
+            "list-quality-scorecard",
+            "crm-duplicate-detector"
+          ],
+          "exercise": "Flag duplicate .example domains and missing values without merging rows.",
+          "outcome": "Preserve originals, stable IDs, and review reasons.",
+          "scope": "Do not claim verified email addresses or merge CRM records."
+        }
+      ]
+    },
+    {
+      "id": "outbound",
+      "title": "Track 3 — Outbound Execution",
+      "description": "Learn how to plan outreach without sending it.",
+      "modules": [
+        {
+          "title": "Cold email strategy",
+          "skills": [
+            "outbound-campaign-architect",
+            "the-cold-email-strategist"
+          ],
+          "exercise": "Outline a fictional audience, hypothesis, channel, and stop condition.",
+          "outcome": "Explain strategy before copy or tools.",
+          "scope": "The orchestrator references absent sub-skills; no campaign is created."
+        },
+        {
+          "title": "Personalization",
+          "skills": [
+            "campaign-angle-finder",
+            "personalization-hooks"
+          ],
+          "exercise": "Draft three relevance hypotheses using only an invented buyer brief.",
+          "outcome": "Tie each draft claim to a supplied fictional fact.",
+          "scope": "No public-profile scraping or private prospect data."
+        },
+        {
+          "title": "Sequences",
+          "skills": [
+            "campaign-copywriting",
+            "linkedin-sequence"
+          ],
+          "exercise": "Sketch three touchpoints and a human review checkpoint for a fictional buyer.",
+          "outcome": "Distinguish drafts, sequence plans, uploads, and sending.",
+          "scope": "Do not send messages or invoke sequencer APIs."
+        },
+        {
+          "title": "Deliverability",
+          "skills": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "exercise": "Given invented sent/bounce totals, list hypotheses and checks without accessing senders.",
+          "outcome": "Separate sender problems, targeting problems, and insufficient evidence.",
+          "scope": "Missing audit scripts and live accounts are not bypassed."
+        },
+        {
+          "title": "Campaign analytics",
+          "skills": [
+            "outbound-analyst",
+            "experiment-design"
+          ],
+          "exercise": "Compare invented aggregate counts with fixed denominators and propose one variable to test.",
+          "outcome": "Identify confounders and distinguish a baseline from a measured improvement.",
+          "scope": "Source benchmarks are unverified; no live analytics or statistical significance claim."
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "title": "Track 4 — GTM Automation",
+      "description": "Understand contracts, permissions, and handoffs before connecting tools.",
+      "modules": [
+        {
+          "title": "CRM workflows",
+          "skills": [
+            "revops",
+            "full-crm"
+          ],
+          "exercise": "Map a fictional qualified lead to lifecycle stages and owner responsibilities.",
+          "outcome": "Explain what would change in a CRM and who approves it.",
+          "scope": "Full CRM is a pointer; no CRM is connected."
+        },
+        {
+          "title": "Data synchronization",
+          "skills": [
+            "full-crm",
+            "crm-duplicate-detector"
+          ],
+          "exercise": "Map fictional source fields to a target table and specify conflict/rollback rules.",
+          "outcome": "Describe idempotency and human duplicate review.",
+          "scope": "No standalone sync engine is implemented or claimed."
+        },
+        {
+          "title": "Workflow orchestration",
+          "skills": [
+            "cold-email-kickoff",
+            "agent-team"
+          ],
+          "exercise": "Draw a dependency graph with blocked prerequisites and review gates.",
+          "outcome": "Separate planning from executing tools or sub-agents.",
+          "scope": "Original diagram exercise; no orchestrator or agents are run."
+        },
+        {
+          "title": "MCP fundamentals",
+          "skills": [
+            "mcp-builder",
+            "skillport"
+          ],
+          "exercise": "Write a fictional read-only tool contract with input/output and permission scope.",
+          "outcome": "Explain the difference between a tool definition and connected access.",
+          "scope": "Both resources are pointers here; no MCP server is installed."
+        },
+        {
+          "title": "Agent-based task planning",
+          "skills": [
+            "agent-team",
+            "personalization-subagent-pattern"
+          ],
+          "exercise": "Break a fictional research brief into independent tasks with explicit boundaries.",
+          "outcome": "Recognize Claude-specific assumptions and missing references.",
+          "scope": "No agents are spawned; no third-party instructions are executed."
+        }
+      ]
+    },
+    {
+      "id": "agency",
+      "title": "Track 5 — Freelancing and Agency Development",
+      "description": "Practice a service-delivery design with fictional clients.",
+      "modules": [
+        {
+          "title": "Client discovery",
+          "skills": [
+            "cold-email-kickoff",
+            "icp-onboarding"
+          ],
+          "exercise": "Interview an invented client with written answers about goals, audience, and constraints.",
+          "outcome": "Identify the difference between missing information and an assumption.",
+          "scope": "Only fictional answers; original intake exercise."
+        },
+        {
+          "title": "Service packaging",
+          "skills": [
+            "offer-definer",
+            "gtm-action-thinker"
+          ],
+          "exercise": "Create a fictional research-only service with deliverables, exclusions, and acceptance criteria.",
+          "outcome": "Define a scoped service instead of promising an entire GTM system.",
+          "scope": "Commercial success and resource estimates are unverified."
+        },
+        {
+          "title": "Pricing",
+          "skills": [
+            "pricing-strategy",
+            "sales-playbook"
+          ],
+          "exercise": "Compare two invented pricing options with explicit cost assumptions and no quote sent.",
+          "outcome": "Explain price assumptions and questions before a client commitment.",
+          "scope": "Pricing is a pointer; playbook helpers are absent; numeric examples are fictional."
+        },
+        {
+          "title": "Proposals",
+          "skills": [
+            "offer-definer",
+            "value-prop-lister"
+          ],
+          "exercise": "Write an original fictional proposal outline: problem, scope, deliverables, exclusions, approvals.",
+          "outcome": "Connect an offer to a reviewable statement of work.",
+          "scope": "Catalog gap: no dedicated proposal-writing skill is established; these support offer framing only."
+        },
+        {
+          "title": "Client onboarding",
+          "skills": [
+            "cold-email-kickoff",
+            "revops"
+          ],
+          "exercise": "Create a fictional kickoff checklist with owners, data boundaries, and access requests.",
+          "outcome": "Define a controlled handoff without gathering credentials.",
+          "scope": "No client data, account access, or integration setup."
+        },
+        {
+          "title": "Reporting and retention",
+          "skills": [
+            "closed-loop-analytics-upgrade",
+            "churn-prevention"
+          ],
+          "exercise": "Draft a fictional monthly report distinguishing activity, outcomes, evidence, and next questions.",
+          "outcome": "Explain retention hypotheses without claiming proven ROI.",
+          "scope": "Churn-prevention is a pointer; no reporting connector or retention automation is connected."
+        }
+      ]
+    }
+  ]
+}
