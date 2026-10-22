@@ -92,7 +92,9 @@ class DemonstrationTests(unittest.TestCase):
         before = {str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths if p.is_file()}
         pilot(self.hub)
         self.assertEqual(before,{p:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in before})
-        self.assertFalse(list((ROOT / '.agents/skills').rglob('SKILL.md')))
+        from hub.native_icp import NATIVE_PATH, native_skill_errors
+        self.assertEqual(list((ROOT / '.agents/skills').rglob('SKILL.md')), [ROOT / NATIVE_PATH])
+        self.assertFalse(native_skill_errors(ROOT))
 
     def test_outbound_quality_steps_are_distinct(self):
         plan = self.hub.plan('Plan an outbound campaign')

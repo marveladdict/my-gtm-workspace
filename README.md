@@ -2,7 +2,17 @@
 
 A personal, multi-source library for learning GTM engineering, Clay, research, enrichment, prospecting, outbound, CRM operations, and analytics. Use Codex Cloud through the browser; no laptop installation is needed.
 
-**158 collected skill/reference files, 38 categories, zero active skills.** Being in this library does not mean a resource is safe, licensed, complete, compatible, or connected to any service.
+**158 collected skill/reference files, 38 categories, zero active imported skills; one original native workflow.** Being in this library does not mean a resource is safe, licensed, complete, compatible, or connected to any service.
+
+## Get a tailored fictional ICP from Codex
+
+In Codex chat, describe a new fictional business:
+
+> Use $fictional-icp-workshop. Fictional business: we provide temporary maintenance technicians for regional factories, day shifts only, for projects lasting a few weeks. Generate tailored ICP hypotheses and show assumptions and evidence gaps. No research or external actions.
+
+Codex does the reasoning in the conversation using an independently authored native workflow. If the skill is not surfaced in your client, ask Codex to read `.agents/skills/fictional-icp-workshop/SKILL.md` and apply it explicitly. No prewritten segments or paid API are required.
+
+Read [the dynamic ICP guide](docs/phase-4-dynamic-icp-guide.md) and [three observed Codex analyses](experiments/phase-4-correction/README.md). All 158 imported skills, including icp-definer, remain blocked/inactive. The one new native workflow is original to this repository.
 
 ## Try the fictional HarborOps ICP pilot
 
@@ -10,7 +20,7 @@ A personal, multi-source library for learning GTM engineering, Clay, research, e
 python3 -B scripts/hub.py pilot icp-definer
 ```
 
-This runs an independent local demonstration, not the imported skill. Original execution and activation remain blocked. Read [the pilot guide](docs/phase-4-pilot-guide.md), [the readiness review](docs/phase-4-icp-skill-review.md), and [the actual fictional result](experiments/phase-4-icp-pilot/result.md).
+This legacy command only checks/counts supplied fictional segment hypotheses; it does not perform dynamic ICP reasoning or run the imported skill. Use the native Codex workflow above for a new description. Original imported-skill execution and activation remain blocked. Read [the pilot guide](docs/phase-4-pilot-guide.md), [the readiness review](docs/phase-4-icp-skill-review.md), and [the actual fictional result](experiments/phase-4-icp-pilot/result.md).
 
 ## Use the functional hub now
 

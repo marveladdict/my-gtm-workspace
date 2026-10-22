@@ -27,3 +27,21 @@ python3 -B scripts/hub.py pilot icp-definer
 - All 224 owned-document links resolve and Git whitespace checks pass.
 
 The positive execution fixture did not modify real repository approval state. The independent output contains 3 fictional input-derived hypotheses, coverage points 8/5/3, and two shortlisted study candidates. Those scores and QA results are not evidence of original-skill execution, validated customer demand, or actual commercial performance.
+
+## Corrective implementation and observed behavior
+
+The prior 61-test pilot was a deterministic check/count over prewritten segment hypotheses. It remains preserved as a legacy teaching example and is not evidence of dynamic ICP generation or original-skill execution.
+
+The correction adds one independently authored native-compatible Codex workflow and small optional brief/response checkers. The current Codex conversation explicitly read the workflow and generated two tailored hypotheses each for three new plain fictional descriptions: SaaS support/engineering handoffs, temporary CNC/maintenance staffing, and on-premise factory motor monitoring. No Python scenario routing or prewritten answer was used to generate new recommendations. Raw briefs, model responses, and a separate qualitative self-review are recorded in experiments/phase-4-correction/. Automatic native discovery in a fresh cloud task was not verified.
+
+Observed checks:
+
+- 73 tests passed: the 61 previous tests (with the inactive-area assertion updated to permit only the exact new original workflow) plus 12 new contract/safety regressions. No skips or expected failures.
+- All three response checks passed exact brief/hash, quote membership, structure, inferred-role/signal labels, and empty external-action/imported-skill declarations. These checks do not grade semantic truth or model performance.
+- Logical evaluation reviewed each recommendation against the supplied fiction and recorded weak assumptions/counterexamples. It is Codex self-review, not independent evaluation or customer validation.
+- Hub and catalog validation passed. All 158 imports and catalog records are unchanged; legacy pilot code/output/approval stores are unchanged and the imported allowlist remains empty.
+- Only the exact independently authored native SKILL.md path/hash is accepted; unexpected files, changed bytes, and symlinks fail the active-area policy. No imported skill was activated.
+- All 240 owned-document links resolve, and Git whitespace checks pass.
+- Read-only inspection of public Codex source and a possible related skill collection occurred under the corrective review request. No external accounts, paid APIs, model subprocess, installation, imported instruction execution, or real customer data were used. Source/rights of imported icp-definer remain unknown.
+
+Native instructions guide Codex reasoning; they are not an OS sandbox. New fictional descriptions can be analyzed in chat without JSON or prewritten segments. The Python CLI alone has no LLM and honestly reports that it only prepares/checks data. No code test is claimed as proof of unrestricted dynamic reasoning.

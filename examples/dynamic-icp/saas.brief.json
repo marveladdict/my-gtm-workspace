@@ -1,0 +1,10 @@
+{
+  "kind": "icp_brief",
+  "schema_version": 1,
+  "fictional": true,
+  "description": "Fictional business: QueueBridge is B2B SaaS for US software vendors. It links customer-support ticket exports to engineering issue exports, identifies repeated escalations, and drafts internal status summaries for support teams. The problem is repeated re-triage and customers waiting while support and engineering lose context. It works from exports, not a live integration. No headcount range, budget, validated customers, or measured time savings are supplied.",
+  "brief_sha256": "456e67320272509ff19a4d2da4b9f5c59b841f6d4dc398a79e884a12c97d2e81",
+  "status": "awaiting_codex_reasoning",
+  "workflow": ".agents/skills/fictional-icp-workshop/SKILL.md",
+  "notice": "This helper did not generate ICPs. Give this brief to Codex with $fictional-icp-workshop; Codex must reason from the description, then optionally validate its JSON response."
+}

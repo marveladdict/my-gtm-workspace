@@ -1,0 +1,10 @@
+{
+  "kind": "icp_brief",
+  "schema_version": 1,
+  "fictional": true,
+  "description": "Fictional business: ShiftHarbor Staffing supplies screened temporary CNC machinists and maintenance technicians to contract manufacturers in the US Midwest. Assignments last 2\u201312 weeks and cover day shifts only. It helps factories cover skills gaps during production surges or planned maintenance. It does not provide permanent executive recruitment or travel outside the region. No placement history, prices, or verified fill rates are supplied.",
+  "brief_sha256": "74310c79dc487e41b71683c66cc2dbda7c4c4eef28c1d9e822eea07cf02e8676",
+  "status": "awaiting_codex_reasoning",
+  "workflow": ".agents/skills/fictional-icp-workshop/SKILL.md",
+  "notice": "This helper did not generate ICPs. Give this brief to Codex with $fictional-icp-workshop; Codex must reason from the description, then optionally validate its JSON response."
+}

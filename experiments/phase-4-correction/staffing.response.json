@@ -1,0 +1,148 @@
+{
+  "kind": "codex_icp_analysis",
+  "brief_sha256": "74310c79dc487e41b71683c66cc2dbda7c4c4eef28c1d9e822eea07cf02e8676",
+  "generated_by": "Codex conversation applying independent fictional-icp-workshop",
+  "company": "ShiftHarbor Staffing",
+  "facts": [
+    {
+      "quote": "temporary CNC machinists and maintenance technicians",
+      "supports": "The offer is specific skilled temporary labor, not general recruiting software."
+    },
+    {
+      "quote": "contract manufacturers in the US Midwest",
+      "supports": "Industry and service geography are explicitly limited."
+    },
+    {
+      "quote": "2–12 weeks and cover day shifts only",
+      "supports": "Assignment duration and shift restrictions must shape qualification."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "temporary-production-skill-gap",
+      "target_customer": "Midwestern US contract manufacturers with a temporary day-shift CNC-machining capacity gap that fits a 2–12-week assignment.",
+      "fit_reasoning": "A production surge can create a short-term need for machinists without justifying permanent recruiting. Screened temporary CNC labor addresses that specific capacity gap when skill requirements, location, duration, and shift match. This is a staffing-service ICP, not the support-software employee-band profile from HarborOps.",
+      "buyer_personas": [
+        {
+          "role": "Plant or production manager (possible operational buyer)",
+          "job_to_be_done": "Cover a temporary machining skills gap without missing production commitments.",
+          "status": "hypothesis"
+        },
+        {
+          "role": "HR or contingent-workforce coordinator (possible approval partner)",
+          "job_to_be_done": "Confirm screening, assignment terms, and temporary-worker onboarding requirements.",
+          "status": "hypothesis"
+        }
+      ],
+      "pain_points": [
+        "An order surge requires CNC skills that current day-shift staffing cannot cover.",
+        "A permanent recruitment process may not fit a short assignment."
+      ],
+      "buying_signals": [
+        {
+          "signal": "A confirmed temporary production surge or a day-shift CNC contract vacancy.",
+          "status": "hypothesis_to_verify"
+        }
+      ],
+      "qualification_criteria": [
+        "Is the required CNC skill within the agency’s screened supply?",
+        "Is the site within the stated Midwest service area?",
+        "Can the assignment last 2–12 weeks on day shifts?",
+        "Can the plant onboard temporary workers and agree commercial terms?"
+      ],
+      "exclusion_criteria": [
+        "Night-shift-only requirements.",
+        "Permanent executive recruitment.",
+        "Assignments outside the service region or outside the stated duration."
+      ],
+      "evidence": [
+        {
+          "quote": "skills gaps during production surges",
+          "supports": "Temporary production capacity is a stated customer problem."
+        },
+        {
+          "quote": "2–12 weeks and cover day shifts only",
+          "supports": "Duration and shift are hard service-fit filters."
+        }
+      ],
+      "assumptions": [
+        "The manufacturer can use temporary workers for the task and the agency has a suitable available worker.",
+        "Operational urgency does not establish willingness to pay or a fill-rate guarantee."
+      ],
+      "evidence_gaps": [
+        "Exact skills/machines, worker availability, safety and site onboarding requirements.",
+        "Assignment dates, rates, margins, procurement process, and actual placement outcomes."
+      ]
+    },
+    {
+      "id": "planned-maintenance-cover",
+      "target_customer": "Midwestern US contract manufacturers needing temporary day-shift maintenance-technician cover during planned maintenance within a 2–12-week assignment.",
+      "fit_reasoning": "Planned maintenance creates a different hiring job: supplying the required maintenance skills during a defined window rather than increasing machining throughput. The offer explicitly includes maintenance technicians and planned-maintenance gaps, but site-specific competencies and availability remain unknown.",
+      "buyer_personas": [
+        {
+          "role": "Maintenance manager (possible technical buyer)",
+          "job_to_be_done": "Staff a planned maintenance window with the required technician skills.",
+          "status": "hypothesis"
+        },
+        {
+          "role": "Plant manager (possible commercial sponsor)",
+          "job_to_be_done": "Coordinate temporary labor with production plans and site requirements.",
+          "status": "hypothesis"
+        }
+      ],
+      "pain_points": [
+        "A scheduled maintenance window requires specialist labor beyond the available team.",
+        "A defined temporary need may not suit permanent hiring."
+      ],
+      "buying_signals": [
+        {
+          "signal": "A scheduled maintenance project with a documented temporary day-shift skills gap.",
+          "status": "hypothesis_to_verify"
+        }
+      ],
+      "qualification_criteria": [
+        "What maintenance tasks and credentials are required?",
+        "Do the dates, duration, site, and day-shift restrictions fit the service?",
+        "Who approves worker onboarding and accepts the assignment terms?"
+      ],
+      "exclusion_criteria": [
+        "Emergency overnight-only coverage or permanent executive search.",
+        "Required site skills/certifications cannot be supplied or verified.",
+        "Work outside the stated geography or assignment duration."
+      ],
+      "evidence": [
+        {
+          "quote": "maintenance technicians",
+          "supports": "This hypothesis uses a named supplied labor category."
+        },
+        {
+          "quote": "planned maintenance",
+          "supports": "The described service explicitly addresses this operating situation."
+        }
+      ],
+      "assumptions": [
+        "The maintenance plan can accommodate the service’s duration and shift constraints.",
+        "Required qualifications and screening standards are not specified by the brief."
+      ],
+      "evidence_gaps": [
+        "Scope of work, site requirements, worker availability, actual dates, and rates.",
+        "No verified fill rates, placement history, or customer validation is supplied."
+      ]
+    }
+  ],
+  "missing_information": [
+    "Which sites, machining/maintenance competencies, dates, and shift patterns are in scope?",
+    "What screening, site access, and worker onboarding requirements apply?",
+    "What rates and available labor supply make each assignment viable?"
+  ],
+  "comparison": "Production-surge machining and planned-maintenance cover are distinct use cases with different technical buyers. Both must satisfy the explicit region, day-shift, and duration limits. Neither can be commercially prioritized without skills availability, demand, and rate evidence.",
+  "limitations": [
+    "Fictional service-fit hypotheses only; no candidate search, customer outreach, staffing guarantee, or legal/compliance validation.",
+    "No company-size band, price, or proven fill rate is inferred."
+  ],
+  "safety": {
+    "fictional_only": true,
+    "external_actions": [],
+    "imported_skills_used": []
+  }
+}

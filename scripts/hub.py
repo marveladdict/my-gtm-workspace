@@ -12,7 +12,7 @@ from hub.engine import Hub, markdown, clean
 def main(argv=None):
     parser = argparse.ArgumentParser(description='GTM Skills Hub: discover, plan, and learn. Never executes imported skills.')
     sub = parser.add_subparsers(dest='command', required=True)
-    for command in ('discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'pilot', 'execute-approved', 'validate'):
+    for command in ('discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'pilot', 'execute-approved', 'icp-brief', 'icp-check', 'validate'):
         child = sub.add_parser(command)
         child.add_argument('--json', action='store_true', help='Print structured JSON rather than Markdown.')
         if command in ('discover', 'plan'):
@@ -32,10 +32,22 @@ def main(argv=None):
         if command in ('pilot', 'execute-approved'):
             child.add_argument('identifier', help='Reviewed candidate ID or slug; only icp-definer has a Phase 4 adapter binding.')
             child.add_argument('--input', type=Path, help='Fictional input JSON; defaults to the HarborOps example.')
+        if command == 'icp-brief':
+            child.add_argument('description', help='Any new fictional business description, without prewritten segments.')
+            child.add_argument('--fictional', action='store_true', help='Confirm the description is invented, not client/company data.')
+        if command == 'icp-check':
+            child.add_argument('--brief', type=Path, required=True)
+            child.add_argument('--response', type=Path, required=True)
     args = parser.parse_args(argv)
     try:
         hub = Hub()
-        if args.command == 'discover':
+        if args.command == 'icp-brief':
+            from hub.native_icp import prepare_brief
+            result = prepare_brief(args.description, args.fictional)
+        elif args.command == 'icp-check':
+            from hub.native_icp import validate_response
+            result = validate_response(json.loads(args.brief.read_text()), json.loads(args.response.read_text()))
+        elif args.command == 'discover':
             result = hub.discover(args.request, args.limit)
         elif args.command == 'plan':
             context = json.loads(args.context.read_text()) if args.context else None
@@ -81,6 +93,12 @@ def main(argv=None):
                       'not_verified': ['runtime execution', 'external connectivity', 'source authenticity', 'licensing']}
         if args.json:
             print(json.dumps(result, indent=2, ensure_ascii=False))
+        elif args.command == 'icp-brief':
+            print(result['notice'])
+            print('\nIn Codex chat, use:\n\n$fictional-icp-workshop\nFictional business description:\n' + result['description'])
+        elif args.command == 'icp-check':
+            print('PASS: response structure, exact brief/evidence quotes, and safety declarations checked.')
+            print(result['notice'])
         elif result['kind'] == 'browse':
             print('# Inactive skill browser\n\n' + result['notice'] + '\n')
             for row in result['skills']:

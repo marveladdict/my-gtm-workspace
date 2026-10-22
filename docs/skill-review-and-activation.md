@@ -22,3 +22,7 @@ The local hub now prints and checks hash-bound review packets: `python3 -B scrip
 ## Phase 4 local adapter gate
 
 A separate execution allowlist and hash-bound readiness review now gate a single registered fictional ICP adapter. The real allowlist is empty, original source/rights remain blocked, and Phase 3 packets cannot enable it. The independently authorized demonstration is separate from imported-skill execution or activation. See [the Phase 4 guide](phase-4-pilot-guide.md) and [candidate review](phase-4-icp-skill-review.md). This gate is trusted repository policy, not authenticated approval or a general-purpose sandbox.
+
+## Corrective native workflow boundary
+
+The user's correction authorizes an original repository-native fictional ICP workflow, not any imported skill. The validators distinguish its exact path/hash from the 158 immutable collected references. Neither copying an import into the native area nor changing a self-reported review packet permits execution. The custom Phase 4 adapter remains a legacy teaching example; native conversational reasoning does not need that adapter or a paid model API.

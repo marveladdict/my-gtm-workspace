@@ -1,5 +1,7 @@
-# Active skills
+# Native skills and imported references
 
-No skills are active. This README is documentation, not a Codex skill.
+One independently authored repository workflow is available: [fictional-icp-workshop](fictional-icp-workshop/SKILL.md), created for the user's corrective Phase 4 request. It asks Codex to reason from a new fictional business description; it is not imported icp-definer or a copy/adaptation of it.
 
-Only add `<approved-skill>/SKILL.md` after explicit user approval to activate that specific skill. Review the actual instructions, supported runtime, license, dependencies, tools, account permissions, and safe test results first. Mirror the approval and tested revision in the catalog. Approval to collect a resource is not approval to activate it.
+All 158 collected skills remain inactive under skills-library/. Do not move or copy them here without their separate explicit approval and required review. The existing imported-skill allowlist is empty.
+
+The validators permit only the exact original native workflow path/hash. Unexpected files, symlinks, or changed workflow bytes require review and fail validation. Native automatic discovery may require a fresh client/session; the current correction explicitly read/applied the file and does not claim an automatic-discovery runtime test.

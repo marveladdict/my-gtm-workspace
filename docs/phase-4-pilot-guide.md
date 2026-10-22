@@ -1,3 +1,5 @@
+> Correction: this page documents the preserved legacy counter-based pilot. It requires prewritten segment hypotheses and does not generate new ICPs. For actual Codex reasoning from a natural-language fictional description, use [the dynamic ICP guide](phase-4-dynamic-icp-guide.md). The original imported skill remains blocked.
+
 # Run the HarborOps fictional ICP pilot
 
 Use Codex Cloud; no laptop setup, credentials, account connection, or paid API is needed.

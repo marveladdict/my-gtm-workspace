@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 
 from .config import CAPABILITIES, CONTEXT_FIELDS, GATES, STAGES, WORKFLOWS
+from .native_icp import native_skill_errors
 
 ROOT = Path(__file__).resolve().parents[1]
 STOP = set('i me my we our you your want need help please build create find make use using for a an the to of in and or with company companies skill skills gtm business businesses how can would like particular'.split())
@@ -92,9 +93,9 @@ class Hub:
         for row in self.rows:
             if not set(row['related_skill_ids']) <= self.by_id.keys():
                 raise ValueError('Unresolved related-skill ID.')
-        active = self.root / '.agents/skills'
-        if active.exists() and any(path.is_file() and path.name != 'README.md' for path in active.rglob('*')):
-            raise ValueError('Unexpected active skill content: this MVP never runs or activates skills.')
+        native_errors = native_skill_errors(self.root)
+        if native_errors:
+            raise ValueError('; '.join(native_errors))
         self.docs = {row['id']: tokens(' '.join([row['name'], slug(row), row['description'] or '', row['category'], *row['capability_tags']])) for row in self.rows}
         self.df = Counter(term for words in self.docs.values() for term in set(words))
         self.average_length = sum(map(len, self.docs.values())) / len(self.rows)

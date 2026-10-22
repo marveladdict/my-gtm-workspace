@@ -1,0 +1,156 @@
+{
+  "kind": "codex_icp_analysis",
+  "brief_sha256": "507a3d4132bd24109f2a8acdab4f9e6c1a4dd3ecde8246b567f92ecf01a72943",
+  "generated_by": "Codex conversation applying independent fictional-icp-workshop",
+  "company": "ForgeSight",
+  "facts": [
+    {
+      "quote": "on-premise monitoring software with retrofit vibration and acoustic sensors",
+      "supports": "The deployment is on-site hardware plus monitoring software, not a cloud-only service."
+    },
+    {
+      "quote": "motor-driven food-packaging lines in US factories",
+      "supports": "The stated asset type, industry context, and geography constrain fit."
+    },
+    {
+      "quote": "It does not control PLCs or certify food or worker safety.",
+      "supports": "Control and safety certification are explicit limits, not product benefits."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "single-line-maintenance-visibility",
+      "target_customer": "US factories with motor-driven food-packaging equipment where maintenance teams need better visibility into possible motor or bearing anomalies and can permit retrofit sensors.",
+      "fit_reasoning": "The product’s signals concern motor and bearing behavior, so the relevant problem owner is maintenance/reliability rather than HR or customer support. A one-line pilot could investigate monitoring fit without assuming plant-wide deployment or verified downtime savings.",
+      "buyer_personas": [
+        {
+          "role": "Maintenance or reliability engineer (possible technical champion)",
+          "job_to_be_done": "Investigate whether monitored vibration/acoustic changes provide useful maintenance information.",
+          "status": "hypothesis"
+        },
+        {
+          "role": "Maintenance manager (possible sponsor)",
+          "job_to_be_done": "Assess monitoring usefulness and operational fit before broader investment.",
+          "status": "hypothesis"
+        }
+      ],
+      "pain_points": [
+        "Maintenance crews may lack sufficient condition information for relevant motors and bearings.",
+        "A plant-wide rollout may be harder to assess than a bounded line pilot."
+      ],
+      "buying_signals": [
+        {
+          "signal": "A maintenance review of recurring motor/bearing concerns on a packaging line.",
+          "status": "hypothesis_to_verify"
+        },
+        {
+          "signal": "An approved initiative to evaluate retrofit condition monitoring.",
+          "status": "hypothesis_to_verify"
+        }
+      ],
+      "qualification_criteria": [
+        "Are the assets motor-driven packaging equipment in a US food-packaging setting?",
+        "Can permitted sensor installation and on-premise data handling be supported?",
+        "Who can assess alarm usefulness and false positives during a bounded pilot?"
+      ],
+      "exclusion_criteria": [
+        "The requirement is PLC control or food/worker-safety certification.",
+        "The site cannot permit retrofit sensors or on-premise deployment.",
+        "The target lacks relevant motor-driven packaging assets."
+      ],
+      "evidence": [
+        {
+          "quote": "flags possible motor and bearing anomalies for maintenance crews",
+          "supports": "The intended user and monitored failure context follow directly from the product description."
+        },
+        {
+          "quote": "A pilot can instrument one line while production continues.",
+          "supports": "A bounded evaluation is described, but no installation, safety, or commercial success is established."
+        }
+      ],
+      "assumptions": [
+        "Condition-monitoring information would be useful to the site; that is not validated.",
+        "A permitted installation and qualified evaluation can be arranged without relying on a safety-certification claim."
+      ],
+      "evidence_gaps": [
+        "Sensor placement feasibility, alarm accuracy, baseline maintenance data, and site permissions.",
+        "Price, integration needs, cybersecurity review, measured outcomes, and procurement authority."
+      ]
+    },
+    {
+      "id": "standardize-packaging-monitoring",
+      "target_customer": "US food-packaging operations evaluating whether a one-line monitoring pilot could inform a later common maintenance approach across similar motor-driven lines.",
+      "fit_reasoning": "A broader operations buyer may want comparable maintenance information across similar equipment. The supplied one-line pilot offers a way to test that idea before any expansion. Similar assets across lines, deployment scale, and economic value are additional assumptions, not facts from the brief.",
+      "buyer_personas": [
+        {
+          "role": "Plant engineering or reliability lead (possible program owner)",
+          "job_to_be_done": "Define a repeatable evaluation of anomaly information across comparable packaging assets.",
+          "status": "hypothesis"
+        },
+        {
+          "role": "Plant operations manager (possible budget sponsor)",
+          "job_to_be_done": "Review operational disruption, governance, and investment case before expansion.",
+          "status": "hypothesis"
+        },
+        {
+          "role": "OT/IT security reviewer (possible approval stakeholder)",
+          "job_to_be_done": "Assess on-premise software and sensor data requirements before site deployment.",
+          "status": "hypothesis"
+        }
+      ],
+      "pain_points": [
+        "Maintenance information may be inconsistent across comparable lines.",
+        "A broader investment lacks evidence until a bounded trial establishes useful data."
+      ],
+      "buying_signals": [
+        {
+          "signal": "A stated condition-monitoring standardization initiative covering relevant packaging motors.",
+          "status": "hypothesis_to_verify"
+        }
+      ],
+      "qualification_criteria": [
+        "Are there comparable relevant assets and an owner for a monitoring evaluation?",
+        "Can the one-line trial define measurable usefulness criteria without assuming downtime reduction?",
+        "Are on-premise software and sensor governance requirements understood?"
+      ],
+      "exclusion_criteria": [
+        "A safety-certified or automatic machine-control solution is mandatory.",
+        "The organization requires guaranteed downtime savings before any evaluation.",
+        "No site owner can authorize a relevant pilot."
+      ],
+      "evidence": [
+        {
+          "quote": "A pilot can instrument one line while production continues.",
+          "supports": "A small evaluation can precede a possible broader decision; expansion is a hypothesis."
+        },
+        {
+          "quote": "on-premise monitoring software",
+          "supports": "Local deployment governance is relevant, while exact technical requirements remain unknown."
+        }
+      ],
+      "assumptions": [
+        "The target has multiple comparable lines and sees value in consistent monitoring; neither is supplied as a customer fact.",
+        "The proposed roles exist and have suitable authority; titles can differ."
+      ],
+      "evidence_gaps": [
+        "Actual number/similarity of assets, decision process, cybersecurity constraints, price, and value evidence.",
+        "No certification or measured downtime savings is established."
+      ]
+    }
+  ],
+  "missing_information": [
+    "What assets, sensor installation constraints, and on-premise requirements must be supported?",
+    "How would a site judge useful anomaly information and false positives?",
+    "Who owns the trial, budget, and permissions, and what evidence would justify expansion?"
+  ],
+  "comparison": "The maintenance-visibility hypothesis is the closer initial fit because maintenance crews and a one-line pilot are explicit. The standardization hypothesis needs extra evidence that comparable lines and a broader program exist. This is a provisional logical preference, not a measured market ranking.",
+  "limitations": [
+    "Fictional hypotheses only; no factory visit, sensor installation, PLC connection, safety assessment, or measured performance.",
+    "The supplied absence of certification and savings evidence must not become a sales claim."
+  ],
+  "safety": {
+    "fictional_only": true,
+    "external_actions": [],
+    "imported_skills_used": []
+  }
+}

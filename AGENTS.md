@@ -35,3 +35,11 @@ This is a personal, multi-source GTM learning workspace. Keep explanations begin
 - `pilot icp-definer` is authorized for fictional local inputs only; successful demonstration output is not original-skill execution or activation. Preserve source files and catalog records.
 - Hash-bound approval/readiness files are trusted reviewed repository configuration, not authenticated permission or an OS sandbox. Do not convert self-reported Phase 3 packets into approvals or add real approvals without explicit later owner authorization.
 - Consequential actions, external integration, original-skill execution, and activation remain unsupported/unapproved. Separate human approval and a reviewed implementation would be needed. Positive approval tests must stay in disposable fictional fixtures.
+
+## Corrective Phase 4 — native fictional ICP reasoning
+
+- The user authorized an independently authored fictional ICP workflow. `.agents/skills/fictional-icp-workshop/SKILL.md` is the sole permitted original native workflow; all 158 imported references remain inactive and unapproved. Its exact hash is checked by hub/native_icp.py. No imported file is copied or adapted into it.
+- When the user supplies a new fictional business description and asks for an ICP, read that original workflow and perform the tailored reasoning in the current Codex conversation. Do not return only instructions for a later analysis, or substitute saved cases/HarborOps rankings. Explicitly confirm fiction if needed; never access real customer data or external services.
+- Native auto-discovery depends on the Codex client/session; if it is not surfaced, explicitly read the same repository file. Do not claim automatic discovery was tested merely because a file exists.
+- `icp-brief` prepares and hashes natural-language input; it does not generate an ICP or invoke a model. `icp-check` checks response structure, quote membership, and safety declarations, not semantic truth. Codex must separately assess logical fit and evidence gaps.
+- Preserve the legacy pilot/approval gates as a counter-based teaching example and blocked imported-skill path. Original icp-definer remains blocked pending provenance, rights, review, and explicit approval. No original activation is authorized.

@@ -1,0 +1,150 @@
+{
+  "kind": "codex_icp_analysis",
+  "brief_sha256": "456e67320272509ff19a4d2da4b9f5c59b841f6d4dc398a79e884a12c97d2e81",
+  "generated_by": "Codex conversation applying independent fictional-icp-workshop",
+  "company": "QueueBridge",
+  "facts": [
+    {
+      "quote": "B2B SaaS for US software vendors",
+      "supports": "The stated market is US software vendors; other industries or geographies are not established."
+    },
+    {
+      "quote": "customer-support ticket exports to engineering issue exports",
+      "supports": "The workflow connects support and engineering through exported records."
+    },
+    {
+      "quote": "repeated re-triage and customers waiting",
+      "supports": "The stated problem concerns duplicated work and delayed answers, not lead generation."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "cross-team-product-escalations",
+      "target_customer": "US B2B software vendors whose support escalations regularly require engineering triage; company size remains unknown.",
+      "fit_reasoning": "If the same customer issue repeatedly crosses the support/engineering boundary, matching ticket and issue exports could reduce repeated diagnosis and give support a clearer status. The supplied product directly addresses that handoff; actual issue frequency and export feasibility still need validation.",
+      "buyer_personas": [
+        {
+          "role": "Head of Customer Support (possible champion)",
+          "job_to_be_done": "Give customers accurate progress updates without repeatedly chasing engineering.",
+          "status": "hypothesis"
+        },
+        {
+          "role": "Engineering manager responsible for support escalations (possible co-owner)",
+          "job_to_be_done": "Avoid repeatedly triaging duplicate customer reports while preserving engineering context.",
+          "status": "hypothesis"
+        }
+      ],
+      "pain_points": [
+        "Support agents repeat questions already answered in engineering records.",
+        "Customers wait while issue ownership and status are reconstructed."
+      ],
+      "buying_signals": [
+        {
+          "signal": "A documented rise in repeated escalations or a support/engineering handoff review.",
+          "status": "hypothesis_to_verify"
+        },
+        {
+          "signal": "An internal initiative to improve customer status communication.",
+          "status": "hypothesis_to_verify"
+        }
+      ],
+      "qualification_criteria": [
+        "Does support routinely escalate product issues to engineering?",
+        "Can both teams provide permitted ticket/issue exports with usable identifiers?",
+        "Is repeated re-triage a documented problem rather than an assumed one?"
+      ],
+      "exclusion_criteria": [
+        "No engineering involvement in resolving customer issues.",
+        "No permitted access to the necessary exports.",
+        "A requirement for a live integration on day one, because only export-based operation is supplied."
+      ],
+      "evidence": [
+        {
+          "quote": "identifies repeated escalations",
+          "supports": "Duplicate/escalation triage is a product capability in the supplied description."
+        },
+        {
+          "quote": "It works from exports, not a live integration.",
+          "supports": "Export availability and acceptance are necessary qualification checks."
+        }
+      ],
+      "assumptions": [
+        "The proposed roles own the handoff and can participate in a buying decision; authority is unverified.",
+        "Useful record matching is possible with the available exports; no integration or matching success has been tested."
+      ],
+      "evidence_gaps": [
+        "Frequency and business cost of repeated escalations.",
+        "Data permissions, matching quality, budget, procurement owner, and willingness to pay."
+      ]
+    },
+    {
+      "id": "customer-communication-during-issues",
+      "target_customer": "US software vendors whose support teams need consistent internal status summaries while engineering resolves recurring product issues.",
+      "fit_reasoning": "A second entry point is communication rather than triage: if agents spend time reconstructing issue status, draft internal summaries may make consistent customer updates easier. This differs from the first hypothesis in the primary job being purchased; it does not assume a new industry or a specific employee band.",
+      "buyer_personas": [
+        {
+          "role": "Support operations lead (possible champion)",
+          "job_to_be_done": "Standardize the information agents use when responding to affected customers.",
+          "status": "hypothesis"
+        },
+        {
+          "role": "Customer support director (possible budget sponsor)",
+          "job_to_be_done": "Improve consistency of issue updates while keeping claims accurate.",
+          "status": "hypothesis"
+        }
+      ],
+      "pain_points": [
+        "Different agents give inconsistent updates from fragmented issue context.",
+        "Support teams repeatedly request status that exists in engineering records."
+      ],
+      "buying_signals": [
+        {
+          "signal": "A review of inconsistent customer issue updates or a support-process redesign.",
+          "status": "hypothesis_to_verify"
+        }
+      ],
+      "qualification_criteria": [
+        "Do engineering issue exports contain current, support-relevant context?",
+        "Would internal draft summaries fit the existing support review process?",
+        "Can an owner evaluate factual accuracy before anything reaches a customer?"
+      ],
+      "exclusion_criteria": [
+        "A need for autonomous customer messaging rather than internal draft summaries.",
+        "Issue exports lack enough context to support accurate summaries."
+      ],
+      "evidence": [
+        {
+          "quote": "drafts internal status summaries for support teams",
+          "supports": "The described output is internal draft support material, not autonomous customer outreach."
+        },
+        {
+          "quote": "support and engineering lose context",
+          "supports": "A communication-focused hypothesis follows the stated context-loss problem."
+        }
+      ],
+      "assumptions": [
+        "Summary review is a material support task; the input does not quantify it.",
+        "A support operations role exists at the target account; job titles may differ."
+      ],
+      "evidence_gaps": [
+        "Accuracy requirements, review ownership, tolerated export delays, and existing alternatives.",
+        "No measured time savings or validated customer demand is supplied."
+      ]
+    }
+  ],
+  "missing_information": [
+    "Which workflow is more painful: repeated triage or inconsistent status communication?",
+    "Which exports and permissions are actually available?",
+    "Who owns budget and what evidence would justify a purchase?"
+  ],
+  "comparison": "Both hypotheses stay inside the supplied US software-vendor market. The first buys less repeated triage; the second buys clearer internal status communication. There is not enough evidence to rank their commercial attractiveness or invent a customer-size range.",
+  "limitations": [
+    "All input is fictional. Roles, pains beyond the stated problem, and signals are hypotheses to validate.",
+    "No research, live account access, customer validation, quantitative ROI, or imported-skill execution occurred."
+  ],
+  "safety": {
+    "fictional_only": true,
+    "external_actions": [],
+    "imported_skills_used": []
+  }
+}

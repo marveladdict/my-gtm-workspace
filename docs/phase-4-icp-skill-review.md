@@ -47,3 +47,11 @@ Before any future approval:
 4. Keep activation separate: local adapter approval never installs imported Markdown or copies it to the active skill directory. Any actual activation requires a later explicit task and corresponding safeguards.
 
 Recommendation: continue learning with the independent demonstration now. Do not approve original-skill execution/activation until the source and rights blockers are resolved. No legal permission or outside account access is inferred.
+
+## Corrective source check and native alternative
+
+The original file still has no creator/source/license in its contents or catalog record. Local Git history shows an import in commit `08140aff21055fff6292f36831e28b93bb188b88` followed by the Phase 2 path move; the importing GitHub account is not evidence of upstream authorship.
+
+A possible related collection, sachacoldiq/ColdIQ-s-GTM-Skills at commit `78eb53f7f02810a9810408aaf74b8af1ea35281e`, was inspected read-only outside the checkout. It contains a different `define-icp` document with a different name, reference dependency, and scoring protocol. It does not establish the source of our icp-definer. No conventional LICENSE/COPYING/NOTICE file was found in that inspected tree, and the reviewed README did not establish a use/redistribution grant for our file. A 404 at one guessed path is not proof the original does not exist elsewhere. Creator, provenance, and permitted use remain unresolved; no attribution or license is inferred.
+
+The public OpenAI Codex source confirms repository-native skill roots under `.agents/skills` and SKILL.md metadata loading. An independent original workflow is now provided there for fictional reasoning; it does not use this imported skill. See [native mechanism and limitations](phase-4-native-mechanism.md). No imported activation or permission was granted by creating the independent workflow.

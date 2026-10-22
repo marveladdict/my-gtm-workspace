@@ -12,6 +12,8 @@ import sys
 from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from hub.native_icp import is_native_workflow, native_skill_errors
 SCHEMA = 2
 QUALITY = {'complete_reference', 'external_reference_only', 'missing_dependencies', 'requires_review'}
 COMPATIBILITY = {'compatible_unverified', 'adaptation_required', 'external_runtime_required', 'insufficient_information'}
@@ -272,6 +274,8 @@ def discover():
         if '.git' in path.relative_to(ROOT).parts:
             continue
         if path.name.lower().startswith('skill.md'):
+            if is_native_workflow(ROOT, path):
+                continue  # Original, explicitly scoped native workflow; not a collected import.
             if path.is_symlink() or not path.is_file():
                 raise ValueError('Unsafe/non-file skill path: ' + str(path))
             if not path.resolve().is_relative_to(ROOT / 'skills-library'):
@@ -485,13 +489,13 @@ def validate():
         if '.git' in path.relative_to(ROOT).parts:
             continue
         if path.is_file() and path.name.lower().startswith('skill.md'):
+            if is_native_workflow(ROOT, path):
+                continue
             if path.name != 'SKILL.md' or path.relative_to(ROOT).parts.count('skills-library') != 1:
                 errors.append('Malformed skill filename or duplicate prefix: ' + str(path.relative_to(ROOT)))
         if path.is_dir() and path.relative_to(ROOT).parts.count('skills-library') > 1:
             errors.append('Duplicated library directory prefix: ' + str(path.relative_to(ROOT)))
-    active = ROOT / '.agents/skills'
-    if active.exists() and any(p.is_file() and p.name != 'README.md' for p in active.rglob('*')):
-        errors.append('Unexpected active-area content')
+    errors.extend(native_skill_errors(ROOT))
     findings = credential_findings()
     if findings:
         errors.append('Credential-like patterns (values redacted): ' + json.dumps(findings))
