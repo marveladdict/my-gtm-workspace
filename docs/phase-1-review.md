@@ -1,3 +1,7 @@
+# Historical record — Phase 1
+
+The following is the Phase 1 handoff, not current repository state. See [Phase 2 audit](phase-2-audit-report.md) and [current catalog](../catalog/index.md) for the imported collection. Its statements about uncommitted work and an empty catalog describe that earlier phase.
+
 # Phase 1 review inventory
 
 Modified: `README.md` — beginner entry point.

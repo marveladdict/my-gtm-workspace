@@ -1,5 +1,5 @@
-# Functional index
+# Functional navigation
 
-Suggested categories: prospect-research, qualification, data-enrichment, outbound, linkedin, clay, automation, and data-quality.
+Use [the generated index](../../catalog/index.md) to browse every category and [analysis.json](../../catalog/analysis.json) for functional overlap groups. Each category has one canonical directory; a skill can belong to multiple conceptual workflows through related IDs without making extra copies.
 
-Create an index for a category when verified entries exist. Link to stable catalog IDs and source notes rather than making duplicate copies. A skill may appear in several indexes while keeping one master record.
+Search with `python3 scripts/catalog.py search <term>` from the repository root. Capabilities are conservative labels from existing tags and canonical category names; the tool does not claim that those capabilities are operational.

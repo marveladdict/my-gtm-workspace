@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "migrations": [
+    {
+      "old_path": "skills-library/Social content/SKILL.md",
+      "new_path": "skills-library/content-ops/social-content/SKILL.md",
+      "reason": "Social publishing belongs to content operations; normalize case and add skill slug"
+    },
+    {
+      "old_path": "skills-library/content-ops/content-ops/SKILL.md",
+      "new_path": "skills-library/content-ops/expert-panel/SKILL.md",
+      "reason": "Use the actual frontmatter skill name; original directory misidentified the evaluator"
+    },
+    {
+      "old_path": "skills-library/development/ad-creative/SKILL.md",
+      "new_path": "skills-library/paid-distribution/ad-creative/SKILL.md",
+      "reason": "Ad creation belongs to paid distribution rather than development"
+    },
+    {
+      "old_path": "skills-library/development/revops/SKILL.md",
+      "new_path": "skills-library/operations/revops/SKILL.md",
+      "reason": "Revenue operations belongs to operations rather than development"
+    },
+    {
+      "old_path": "skills-library/devops/mcp-builder/SKILL.md   Copy",
+      "new_path": "skills-library/devops/mcp-builder/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/imports/michael-saruggia/icp/icp-onboarding/SKILL.md",
+      "new_path": "skills-library/qualification/icp-onboarding/SKILL.md",
+      "reason": "Flatten import provenance path; preserve source context in baseline/catalog"
+    },
+    {
+      "old_path": "skills-library/linkedin/the-linkedin-creator/SKILL.md   Copy",
+      "new_path": "skills-library/linkedin/the-linkedin-creator/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/paid-ads/SKILL.md",
+      "new_path": "skills-library/paid-distribution/paid-ads/SKILL.md",
+      "reason": "Paid advertising belongs to paid distribution; add skill slug"
+    },
+    {
+      "old_path": "skills-library/sdr-tools/skills-library/hubspot-automation/SKILL.md",
+      "new_path": "skills-library/sdr-tools/hubspot-automation/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/sdr-tools/skills-library/sdr-outbound-rules/SKILL.md",
+      "new_path": "skills-library/sdr-tools/sdr-outbound-rules/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/sdr-tools/skills-library/sdr-tools/full-crm/SKILL.md",
+      "new_path": "skills-library/sdr-tools/full-crm/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/sdr-tools/skills-library/sdr-tools/full-sequence/SKILL.md",
+      "new_path": "skills-library/sdr-tools/full-sequence/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/security/static-analysis/SKILL.md   Copy",
+      "new_path": "skills-library/security/static-analysis/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/conversion-optimization/autoresearch/SKILL.md",
+      "new_path": "skills-library/conversion-optimization/autoresearch/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/conversion-optimization/conversion-ops/SKILL.md",
+      "new_path": "skills-library/conversion-optimization/conversion-ops/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/conversion-optimization/form-cro/SKILL.md",
+      "new_path": "skills-library/conversion-optimization/form-cro/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/conversion-optimization/page-cro/SKILL.md",
+      "new_path": "skills-library/conversion-optimization/page-cro/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/conversion-optimization/popup-cro/SKILL.md",
+      "new_path": "skills-library/conversion-optimization/popup-cro/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/conversion-optimization/signup-flow-cro/SKILL.md",
+      "new_path": "skills-library/conversion-optimization/signup-flow-cro/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/buying-signals-6/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/buying-signals-6/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/claude-persona/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/claude-persona/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/competitor-finder/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/competitor-finder/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/gtm-action-thinker/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/gtm-action-thinker/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/gtm-philosophy/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/gtm-philosophy/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/gtm-plays-11/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/gtm-plays-11/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/market-research-edp/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/market-research-edp/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/outreach-4-categories/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/outreach-4-categories/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+      "new_path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+      "reason": "Normalize duplicated directory prefixes and/or malformed filename"
+    },
+    {
+      "old_path": "skills-library/sales-prospecting/competitor-engagers/SKILL.md",
+      "new_path": "skills-library/social-prospecting/competitor-engagers/SKILL.md",
+      "reason": "Engagement-based lead sourcing belongs to social prospecting"
+    }
+  ]
+}

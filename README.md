@@ -1,34 +1,44 @@
 # My Personal GTM Skills Hub
 
-A growing workspace for learning go-to-market (GTM) research, Clay, enrichment, outbound sales, LinkedIn growth, and AI automation. Resources can come from many creators and websites. This is a learning library, not a running application.
+A personal, multi-source library for learning GTM engineering, Clay, research, enrichment, prospecting, outbound, CRM operations, and analytics. Use Codex Cloud through the browser; no laptop installation is needed.
+
+**158 collected skill/reference files, 38 categories, zero active skills.** Being in this library does not mean a resource is safe, licensed, complete, compatible, or connected to any service.
 
 ## Start here
 
-1. Read [the beginner guide](docs/getting-started.md).
-2. Browse [the catalog](catalog/README.md) and [five learning recommendations](docs/beginner-recommendations.md).
-3. Review [the first source](skills-library/sources/michael-saruggia.md). Website access is currently blocked, so no individual skills from it are verified.
-4. Choose an experiment. Nothing is installed or activated.
+1. Browse the [searchable skill index](catalog/index.md).
+2. Read [the Phase 2 audit](docs/phase-2-audit-report.md) for quality and dependency gaps.
+3. Read [getting started](docs/getting-started.md) and [how review/activation works](docs/skill-review-and-activation.md).
+4. Use the [fictional starter exercises](experiments/README.md) before introducing external tools.
 
-## Where things live
+## Workspace map
 
-| Folder | Purpose |
+| Area | Purpose |
 | --- | --- |
-| `catalog/` | Searchable master index and source records |
-| `skills-library/` | Inactive references, organized by source and function |
-| `.agents/skills/` | Only explicitly approved, Codex-compatible active skills |
-| `experiments/` | Fictional-data learning exercises |
-| `workflows/` | Future combinations of compatible skills |
-| `docs/` | Guides, review process, and troubleshooting |
-| `templates/` | Reusable review and experiment forms |
+| `skills-library/<category>/<skill-slug>/SKILL.md` | Inactive, untrusted collected source material |
+| `catalog/skills.json` and `catalog/index.md` | Generated records and a readable master index |
+| `catalog/sources.json` | Claimed aggregator/upstream provenance and explicit unknowns |
+| `catalog/review-notes.json` | Persistent human annotations keyed by stable ID |
+| `.agents/skills/` | Reserved for separately approved active skills; empty of skills |
+| `experiments/` | Fictional learning exercises |
+| `workflows/` | Candidate combinations; no deployed workflows |
+| `docs/` and `templates/` | Guides, audit findings, migration map, and review forms |
+| `scripts/catalog.py` and `tests/` | Original local maintenance tool and its regression tests |
 
-A **skill** is a set of instructions for an AI assistant. An **API** lets software communicate with another service. A **workflow** combines steps to reach a useful result. Collecting a link does not install or approve it.
+## Find and maintain resources
 
-## Safety and review
+Ask Codex: “Find inactive skills about qualification and show their missing dependencies.” Or use the cloud terminal:
 
-Use Codex Cloud in your browser; no local installation is needed. Never add company data or credentials. No third-party code, packages, scripts, account connections, paid APIs, or skill activation without explicit approval. Check source authenticity and licensing before copying materials. Unknown licensing means links and original metadata only.
+```bash
+cd /workspace/my-gtm-workspace
+python3 scripts/catalog.py search qualification
+python3 scripts/catalog.py validate
+```
 
-Changes in this phase are left uncommitted for review; nothing has been merged or pushed. See [the change inventory](docs/phase-1-review.md).
+After approved imports, regenerate with `python3 scripts/catalog.py generate`, then validate. These commands use the Python standard library and never execute imported instructions. See [maintenance](docs/catalog-maintenance.md) and [adding sources](docs/adding-sources.md).
 
-## Add another source
+## Boundaries
 
-Send: “Review this source: <URL>. Explain what it contains, compare it with my catalog, and recommend what to add. Do not install or activate anything.” See [the intake guide](docs/adding-sources.md).
+No third-party code, packages, CLIs, MCP servers, account connections, paid APIs, publishing, or skill activation without explicit approval. Never use company/client data or commit secrets. Unknown redistribution rights require review before any future import or publication. The Phase 2 implementation is on `phase-2-audit-catalog` for review. Branch delivery is separately authorized; see Git history and the delivery handoff for commit/push/PR status. No merge or skill activation is authorized.
+
+Michael Saruggia's website was the first requested discovery source, not the owner of the entire library. Local imports include ColdIQ-labeled pointers and instructions with unresolved provenance. [Source notes](skills-library/sources/michael-saruggia.md) distinguish historical website access from current local inspection.

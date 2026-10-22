@@ -1,13 +1,10 @@
-# First source: Michael Saruggia skills page
+# First requested discovery source
 
-- Requested URL: https://michaelsaruggia.com/skills
-- Source ID: `source-michael-saruggia-skills`
-- Checked: 2026-10-21
-- Result: HTTPS access blocked by the environment proxy (CONNECT tunnel returned HTTP 403).
-- A draft custom allowance for `michaelsaruggia.com` was saved. Saving does not apply it to this machine or establish website access.
-- Verified individual skills: none.
-- Unknown: available skill names, categories, creators, original links, licenses, installation requirements, subscriptions, permissions, Codex compatibility, and use cases.
+- URL: https://michaelsaruggia.com/skills
+- Registry ID: `source-michael-saruggia-skills`
+- Phase 1 observation (2026-10-21): the environment proxy blocked HTTPS with CONNECT HTTP 403. A draft domain allowance was saved, not verified as applied.
+- Phase 2: no external retry or source fetching was performed. The current local collection was inspected independently. One original import path included `imports/michael-saruggia/icp/icp-onboarding`; that path is preserved in the baseline, not treated as independent proof of authorship or rights.
 
-The name above identifies the user-provided source, not verified authorship of every resource it might list. Do not infer authenticity or redistribution rights from a domain name.
+Local inventory now contains 158 files, so the old empty-library description no longer applies. That count does not establish which files the website lists. ColdIQ-labeled local metadata, claimed creator names, upstream install targets, and unattributed instructions are distinguished in [the registry](../../catalog/sources.json).
 
-Next: review and save network settings, publish the environment as instructed by the UI, then retry the page. If it redirects to another blocked host, inspect that destination before requesting an additional allowance. Alternatively, provide an export of the page or upstream links; assess those materials with the same provenance and license checks. Store metadata only until permissions are clear.
+Any new source access, provenance verification, permission assessment, or upstream download remains pending appropriate approval. No creator's permission is assumed to cover third-party material. This workspace is multi-source, not dedicated to this website.

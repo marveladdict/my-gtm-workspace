@@ -1,13 +1,13 @@
 # Getting started
 
-You can do all work in Codex Cloud through the browser. GitHub stores files and their history; Codex helps you review and edit them. A branch holds proposed changes. A pull request lets you review a branch before merging it into `main`.
+A skill is an instruction document for an AI assistant. An API connects software to a service. An MCP server exposes tools to an assistant. None of these is installed just because its name appears here.
 
-1. Review the README and the file changes in Codex.
-2. Read the beginner recommendations and choose one fictional-data exercise.
-3. Ask Codex to walk through its input, process, and output without external tools.
-4. Review the result before approving any skill import or activation.
-5. Ask for a branch and pull request when you want to publish the reviewed changes. This phase does not commit, push, or merge for you.
+1. Open [the index](../catalog/index.md), then choose a skill by purpose and quality class.
+2. Open its source file as reference material. Never follow its commands as part of browsing.
+3. Ask Codex to explain its inputs, steps, outputs, external tools, missing companions, and unknown license status.
+4. Record questions in `catalog/review-notes.json` using the stable ID. Follow [the review process](skill-review-and-activation.md).
+5. For learning today, use [fictional qualification](../experiments/01-icp-qualification/README.md) or [data cleanup](../experiments/02-data-cleanup/README.md). These are original exercises, not executions of imported skills.
 
-No development server, package installation, account connection, or API key is required for this foundation. JSON files contain organized records; Markdown files are readable notes.
+The catalog is a static inventory, not an execution engine. Most entries are pointers or need dependencies/review. No server, local installation, account connection, or API key is required to browse it.
 
-Trouble opening a website? See [troubleshooting](troubleshooting.md). To add a new source, use [the intake guide](adding-sources.md).
+A Git branch contains proposed changes; a pull request lets you review them before merging into `main`. Phase 2 stays on a working branch until you explicitly approve any push or merge.

@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "scope": "Local static functional review. Preferences are study recommendations, not activation approval.",
+  "groups": [
+    {
+      "name": "ICP and qualification",
+      "skill_slugs": [
+        "icp-definer",
+        "persona-definer",
+        "icp-onboarding",
+        "icp-prompt-builder"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "icp-definer selects company segments; persona-definer selects people; icp-onboarding translates intake into provider filters; icp-prompt-builder iterates a scoring prompt. Onboarding and prompt-builder lack referenced helpers."
+    },
+    {
+      "name": "Research depth",
+      "skill_slugs": [
+        "competitor-analysis",
+        "competitor-finder",
+        "enterprise-account-research",
+        "lead-dossier"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "competitor-analysis defines an evidence-driven report; competitor-finder maps positioning; enterprise-account-research uses OpenFunnel team data; lead-dossier expects absent research/enrichment scripts. Choose by evidence source and depth."
+    },
+    {
+      "name": "List building",
+      "skill_slugs": [
+        "the-list-architect",
+        "lead-research-assistant",
+        "niche-data-finder",
+        "lead-sources-guide",
+        "full-prospecting"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "The architect routes to missing sub-skills; the assistant outlines a research process; niche-data-finder ranks data sources; lead-sources-guide lists channels; full-prospecting is only a FullEnrich install pointer."
+    },
+    {
+      "name": "Account enrichment",
+      "skill_slugs": [
+        "enrich-and-research-account",
+        "enrich-accounts-with-contacts-and-emails",
+        "enterprise-account-research"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Interactive single-account exploration, batch contact/email enrichment, and enterprise team mapping differ in scope. All describe OpenFunnel-dependent operations; none is connected."
+    },
+    {
+      "name": "Personalization and LinkedIn",
+      "skill_slugs": [
+        "personalization-6-buckets",
+        "personalization-hooks",
+        "linkedin-outbound-angle",
+        "full-outreach",
+        "personalization-subagent-pattern"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Buckets categorize evidence; hooks tie evidence to relevance; outbound-angle analyzes a profile; full-outreach is an install pointer; the subagent pattern scales variants and lacks referenced examples."
+    },
+    {
+      "name": "Messaging frameworks",
+      "skill_slugs": [
+        "sdr-outbound-rules",
+        "campaign-copywriting",
+        "linkedin-sequence",
+        "cold-call-scripts"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Writing rules are cross-channel; campaign-copywriting uses staged email review; linkedin-sequence drafts post-connection DMs; cold-call-scripts covers spoken openers. Do not treat drafting as sending authorization."
+    },
+    {
+      "name": "Sales triggers and social prospecting",
+      "skill_slugs": [
+        "trigger-finder",
+        "intent-signal-analyzer",
+        "buying-signals-6",
+        "social-signal-campaign",
+        "competitor-engagers",
+        "linkedin-engager-icp"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Trigger-finder interprets timing; intent-signal-analyzer routes missing sub-skills; buying-signals-6 ranks signal types; the social tools collect/filter engagers with different monitoring inputs and destinations."
+    },
+    {
+      "name": "GTM strategy and monetization",
+      "skill_slugs": [
+        "gtm-action-thinker",
+        "gtm-philosophy",
+        "marketing-ideas",
+        "pricing-strategy",
+        "offer-definer",
+        "sales-playbook"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Action-thinker challenges ideas; philosophy supplies principles; marketing-ideas lists tactics but lacks references; pricing-strategy is a pointer; offer-definer shapes an offer; sales-playbook expects absent pricing scripts."
+    },
+    {
+      "name": "Analytics and experimentation",
+      "skill_slugs": [
+        "outbound-analyst",
+        "positive-reply-scoring",
+        "experiment-design",
+        "ab-test-setup",
+        "closed-loop-analytics-upgrade",
+        "analytics-tracking"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Outbound-analyst interprets supplied metrics; positive-reply-scoring needs reply scripts; experiment-design defines controlled comparisons; ab-test-setup and analytics-tracking are pointers; closed-loop-analytics-upgrade defines evidence/readback governance."
+    },
+    {
+      "name": "Campaign orchestration",
+      "skill_slugs": [
+        "auto-research-public",
+        "automated-campaign-full-v1",
+        "full-sequence",
+        "outbound-campaign-architect",
+        "smartlead-campaign-upload-public"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Auto-research-public targets a live campaign; full-v1 specifies paused campaigns; full-sequence is an install pointer; the architect designs channel strategy; upload-public is a draft upload layer. Execution boundaries and missing helpers differ."
+    },
+    {
+      "name": "CRM coverage",
+      "skill_slugs": [
+        "revops",
+        "full-crm",
+        "crm-duplicate-detector",
+        "pipeline-analysis",
+        "sales-pipeline"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Revops defines lifecycle/routing; full-crm is an install pointer; duplicate-detector proposes record matches; pipeline-analysis scores deal flow; sales-pipeline expects automation scripts. Duplicate review is not permission to merge records."
+    },
+    {
+      "name": "Development and DevOps",
+      "skill_slugs": [
+        "skill-creator",
+        "claude-skills-cli",
+        "openskills-loader",
+        "skillport",
+        "mcp-builder",
+        "agent-browser"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Creation guidance, installation/distribution tools, MCP server guidance, and browser automation are distinct resources. Each is only a pointer here; none can be assessed from the pointer alone."
+    },
+    {
+      "name": "Content scoring",
+      "skill_slugs": [
+        "expert-panel",
+        "content-eval",
+        "autoresearch"
+      ],
+      "recommendation": "preferred_and_alternatives",
+      "practical_difference": "Prefer the expert-panel document as the conceptual quality-gate reference after dependency review; content-eval adds idea intake and scheduling; autoresearch describes API-backed iterations. This preference is for study only and grants no activation permission."
+    },
+    {
+      "name": "Content operations",
+      "skill_slugs": [
+        "social-content",
+        "marketing-team",
+        "the-linkedin-creator"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "social-content is a multi-platform install pointer; marketing-team orchestrates repurposing and publishing; the-linkedin-creator routes LinkedIn-specific sub-skills that are not bundled."
+    },
+    {
+      "name": "Paid distribution",
+      "skill_slugs": [
+        "paid-ads",
+        "ad-creative",
+        "the-linkedin-ads-strategist"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "paid-ads and ad-creative are separate pointers to campaign management and creative work; the strategist routes LinkedIn audience/creative sub-skills. Shared upstream collections do not imply duplicate content."
+    },
+    {
+      "name": "Email verification",
+      "skill_slugs": [
+        "ms-verify-email",
+        "ms-email-waterfall",
+        "email-deliverability-audit",
+        "ms-cold-email-domain-health-check"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "Verification checks address validity; waterfall finds and verifies addresses; deliverability-audit checks sender infrastructure and performance; domain-health-check audits Smartlead sender health. They need different provider access and missing helpers."
+    },
+    {
+      "name": "Lead magnets",
+      "skill_slugs": [
+        "lead-magnets",
+        "lead-magnet-brainstorm",
+        "free-tool-strategy"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "lead-magnets is a broad install pointer; brainstorm supplies an idea-scoring process; free-tool-strategy is a pointer focused on engineering-as-marketing. No equivalent upstream instructions are available for the pointers."
+    },
+    {
+      "name": "Social trigger variants",
+      "skill_slugs": [
+        "spot-companies-hiring-for-specific-problems",
+        "spot-companies-using-specific-tech-stack",
+        "spot-companies-with-active-pain-points",
+        "spot-people-changing-jobs"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "These share OpenFunnel auth and signal polling structure but target different evidence: hiring, technology, pain narratives, and new roles. Similar boilerplate is not sufficient to merge them."
+    },
+    {
+      "name": "Smartlead operations",
+      "skill_slugs": [
+        "smartlead-api",
+        "smartlead-inbox-manager",
+        "smartlead-reply-agent",
+        "track-smartlead-reply"
+      ],
+      "recommendation": "keep_complementary",
+      "practical_difference": "API reference, sender configuration, automated replies, and reply tracking affect different objects. Missing scripts and deployment state prevent operational readiness; API reference alone is not a deployed integration."
+    }
+  ]
+}

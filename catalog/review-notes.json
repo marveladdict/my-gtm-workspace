@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "scope": "Non-secret static review annotations keyed by stable skill ID; not approvals.",
+  "reviews": {
+    "skill-6fe26c357e14": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'linkedin-content' differs from directory slug 'the-linkedin-creator'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/linkedin/the-linkedin-creator/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-b8dda3fe8844": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'list-building' differs from directory slug 'the-list-architect'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/list-building/the-list-architect/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-47fbcd85ce8f": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'linkedin-ads' differs from directory slug 'the-linkedin-ads-strategist'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/paid-distribution/the-linkedin-ads-strategist/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-ec4b49f2a8d5": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'dream-100' differs from directory slug 'dream-100-prospecting'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/prospecting/dream-100-prospecting/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-cbaa62204855": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'enrich-and-research' differs from directory slug 'enrich-and-research-account'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/sales-prospecting/enrich-and-research-account/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-6dd86c3ee0f3": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'cold-email' differs from directory slug 'the-cold-email-strategist'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/sales-prospecting/the-cold-email-strategist/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-5ce6c74e68b7": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'signal-sourcer' differs from directory slug 'intent-signal-analyzer'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/sales-triggers/intent-signal-analyzer/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-f7ee2d6bedec": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'score-and-tier' differs from directory slug 'score-and-tier-accounts'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/sales-triggers/score-and-tier-accounts/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-2db97a126809": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'spot-companies-hiring-to-solve-specific-problems' differs from directory slug 'spot-companies-hiring-for-specific-problems'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/sales-triggers/spot-companies-hiring-for-specific-problems/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-3c56c972a5ef": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Frontmatter name 'spot-companies-and-people-with-active-pain-points' differs from directory slug 'spot-companies-with-active-pain-points'. Preserve original instructions; review naming and routing before any future activation."
+      ],
+      "evidence": [
+        "skills-library/sales-triggers/spot-companies-with-active-pain-points/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-3ecb3acd5d40": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Contains startup telemetry/version commands and refers to missing local scripts. No telemetry or version check was executed."
+      ],
+      "evidence": [
+        "skills-library/analytics/revenue-intelligence/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-e546f8a2f5c4": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "The document ends with a deletion proposal for domains/addresses. Static audit grants no permission to delete or contact any account."
+      ],
+      "evidence": [
+        "skills-library/deliverability/ms-cold-email-domain-health-check/SKILL.md"
+      ],
+      "test_result": "Not run"
+    },
+    "skill-58edcfb3832d": {
+      "status": "needs_review",
+      "method": "local_static_inspection",
+      "notes": [
+        "Contains a preset external campaign name and numeric destination ID, personal-email processing, and upload instructions. Do not reuse preset account configuration; obtain explicit scope, data-handling, and write approval in any future execution."
+      ],
+      "evidence": [
+        "skills-library/social-prospecting/social-signal-campaign/SKILL.md"
+      ],
+      "test_result": "Not run"
+    }
+  }
+}
