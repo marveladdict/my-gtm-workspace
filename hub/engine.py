@@ -9,13 +9,14 @@ import re
 
 from .config import CAPABILITIES, CONTEXT_FIELDS, GATES, STAGES, WORKFLOWS
 from .native_icp import native_skill_errors
+from .skill_use import load_reviews, capability_status
 
 ROOT = Path(__file__).resolve().parents[1]
 STOP = set('i me my we our you your want need help please build create find make use using for a an the to of in and or with company companies skill skills gtm business businesses how can would like particular'.split())
 SAFETY = {
     'mode': 'planning_only', 'imported_skills_executed': False, 'external_actions': False,
     'activation_performed': False, 'accounts_connected_by_hub': False,
-    'notice': 'Recommendations are inactive reference material. The hub performs discovery, planning, and review checks only.',
+    'notice': 'This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization.',
 }
 
 
@@ -83,7 +84,7 @@ class Hub:
             if hashlib.sha256(path.read_bytes()).hexdigest() != row['content_hash']['value']:
                 raise ValueError('Catalog hash mismatch: ' + row['id'])
             if row['activation_status'] != 'inactive' or row['activation_approval'] is not None:
-                raise ValueError('Phase 3 requires an entirely inactive imported library.')
+                raise ValueError('Preserve the catalog installation snapshot; instruction-use reviews belong in the separate overlay.')
             self.by_id[row['id']] = row
             self.by_slug[slug(row)] = row
             paths.add(row['path'])
@@ -96,6 +97,7 @@ class Hub:
         native_errors = native_skill_errors(self.root)
         if native_errors:
             raise ValueError('; '.join(native_errors))
+        self.skill_use_reviews = load_reviews(self.root, self.rows)
         self.docs = {row['id']: tokens(' '.join([row['name'], slug(row), row['description'] or '', row['category'], *row['capability_tags']])) for row in self.rows}
         self.df = Counter(term for words in self.docs.values() for term in set(words))
         self.average_length = sum(map(len, self.docs.values())) / len(self.rows)
@@ -164,11 +166,18 @@ class Hub:
 
     def describe(self, row):
         signals = row.get('quality_signals', {})
+        use = self.skill_use_reviews[row['id']]
+        allowed = use['instruction_application']['decision'] == 'approved'
         return {'id': row['id'], 'slug': slug(row), 'name': row['name'], 'category': row['category'],
                 'description': row['description'], 'path': row['path'],
                 'quality': row['quality_classification'], 'resource_type': row['resource_type'],
                 'compatibility': row['codex_cloud_compatibility']['assessment'],
-                'activation_status': 'inactive', 'readiness': 'Reference for review only; execution not approved or tested.',
+                'activation_status': 'inactive',
+                'readiness': ('Reviewed fictional-text Markdown application in Codex is approved; code/tools and external actions are not approved.' if allowed
+                              else 'Individual Markdown-use review required; code/tools and external actions are not approved.'),
+                'instruction_use': {'classification': use['classification'], 'reasoning_scope': use['reasoning_scope'],
+                                    'required_resources': use['required_resources'], 'notes': use['notes'],
+                                    'capabilities': capability_status(use)},
                 'inputs_evidence': signals.get('inputs', [])[:4],
                 'dependencies': self.dependencies(row), 'license_status': row['license']['redistribution_permission'],
                 'source_status': row['provenance_status'],
@@ -361,8 +370,10 @@ class Hub:
         if self.dependencies(row)['missing_companions'] or self.dependencies(row)['unresolved_paths']:
             blockers.append('catalog_companion_paths_unresolved')
         return {'kind': 'review', 'skill': self.describe(row), 'packet': packet, 'blockers': blockers,
+                'review_scope': 'Legacy code/installation/distribution review; not the decision for private Markdown application.',
+                'instruction_use': self.describe(row)['instruction_use'],
                 'status': 'blocked' if blockers else 'ready_for_separate_human_activation_decision',
-                'notice': 'Evidence is self-reported and must be verified by a human. This command never grants permission, changes catalog state, copies files, installs, or activates.',
+                'notice': 'Evidence is self-reported. These legacy gates do not decide local Markdown use; see instruction_use or skill-use. This command never grants permission, changes state, copies files, installs, or activates.',
                 'safety': dict(SAFETY)}
 
     def demo(self):
@@ -440,6 +451,7 @@ def markdown(result):
                 lines.append('')
     elif kind == 'review':
         skill(result['skill'])
+        lines += [result['review_scope'], 'Direct Markdown application: ' + result['instruction_use']['capabilities']['instruction_application'], '']
         lines += ['## Review gates', ''] + [f"- {key}: {gate['status']}" for key, gate in result['packet']['gates'].items()]
         lines += ['', 'Status: **' + result['status'] + '**', 'Blockers: ' + ', '.join(result['blockers']), result['notice']]
     elif kind == 'demo':

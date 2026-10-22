@@ -1,1 +1,1 @@
-"""Local discovery and planning, with no imported-skill execution."""
+"""Local discovery, planning and instruction-use reviews; Codex applies Markdown."""

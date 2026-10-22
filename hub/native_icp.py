@@ -63,7 +63,7 @@ def validate_response(brief, response):
     if response['generated_by'] != 'Codex conversation applying independent fictional-icp-workshop':
         raise ValueError('Do not claim Python, the imported skill, or external research generated this analysis.')
     if not isinstance(response['safety'], dict) or set(response['safety']) != {'fictional_only', 'external_actions', 'imported_skills_used'} or response['safety']['fictional_only'] is not True or response['safety']['external_actions'] != [] or response['safety']['imported_skills_used'] != []:
-        raise ValueError('External actions and imported-skill use are not authorized.')
+        raise ValueError('External actions/imported-use claims do not belong in this independent-workshop response schema; use the separate imported-skill workflow.')
 
     def prose(value, field):
         if not isinstance(value, str) or not value.strip() or len(value) > 5000:

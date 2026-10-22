@@ -1,5 +1,7 @@
 # Use your GTM Skills Hub
 
+**Current addition:** this page describes the original planning CLI. Codex can now separately apply reviewed imported Markdown directly in chat. Use `python3 -B scripts/hub.py skill-use icp-definer` to inspect its current scope and see [the application policy](skill-review-and-activation.md). Older activation/redistribution gates below apply to installation/code, not private instruction application.
+
 The hub works now in Codex Cloud. No laptop installation, API key, account connection, or paid service is needed. It finds inactive references and builds plans; it does not run those references.
 
 ## Start with the demonstration

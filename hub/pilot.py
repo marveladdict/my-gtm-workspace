@@ -168,7 +168,7 @@ def execution_readiness(hub, identifier):
     approval = approvals[0] if len(approvals) == 1 else None
     fields = {'skill_id', 'skill_sha256', 'adapter_id', 'adapter_sha256', 'scope', 'decision', 'human_approval_evidence'}
     if approval is None:
-        blockers.append('No unique explicit execution allowlist entry; the imported skill is unapproved.')
+        blockers.append('No unique explicit code-adapter allowlist entry; this legacy adapter is unapproved.')
     elif set(approval) != fields:
         blockers.append('Invalid approval fields; Phase 3 packets do not grant execution.')
     else:
@@ -193,7 +193,11 @@ def execution_readiness(hub, identifier):
     blockers.extend('Readiness gate unresolved: ' + key for key, value in required.items() if review.get(key) != value)
     if review.get('missing_resources') != []:
         blockers.append('Required resource status is unresolved.')
+    instruction_use = getattr(hub, 'skill_use_reviews', {}).get(row['id'], {}).get('instruction_application', {'decision': 'review_required'})
+    if current_hash != row['content_hash']['value']:
+        instruction_use = {'decision': 'blocked', 'reason': 'Source hash changed; re-review required.'}
     return {'skill_id': row['id'], 'skill_path': row['path'], 'skill_sha256': row['content_hash']['value'],
+            'review_scope': 'legacy_code_adapter_only', 'instruction_application': instruction_use,
             'status': 'blocked' if blockers else 'approved_for_local_adapter', 'blockers': blockers,
             'original_skill_approved': False, 'catalog_candidate_approved_for_adapter': not blockers,
             'original_markdown_execution_supported': False, 'scope': 'fictional_local_only',
@@ -221,7 +225,7 @@ def pilot(hub, identifier='icp-definer', data=None):
         data = json.loads((hub.root / 'examples/harborops-icp-pilot.json').read_text())
     result = independent_icp(data)
     result['original_skill_review'] = execution_readiness(hub, identifier)
-    result['next_approval_step'] = 'Resolve source/rights and compatibility findings, review the exact hash-bound adapter/test package, then obtain explicit owner approval in a later task. No activation is performed.'
+    result['next_approval_step'] = 'This legacy code adapter stays blocked. For separately reviewed direct Markdown application by Codex, use skill-use and the instruction-use policy. Any adapter code, installation or external action still requires its own authorization.'
     return result
 
 
@@ -231,7 +235,7 @@ def render(result):
              'Mode: ' + result['mode'], 'Original skill executed: false. Imported skills activated: false. External actions: false.', '']
     if 'original_skill_review' in result:
         review = result['original_skill_review']
-        lines += ['Original candidate readiness: **' + review['status'] + '**', 'Imported Markdown execution/activation: unsupported.', 'Source SHA-256: `' + review['skill_sha256'] + '`', '']
+        lines += ['Legacy code-adapter readiness: **' + review['status'] + '**', 'This Python command does not interpret Markdown. Direct application by Codex has a separate skill-use review.', 'Source SHA-256: `' + review['skill_sha256'] + '`', '']
         lines += ['- ' + clean(item) for item in review['blockers']]
         lines.append('')
     if result['status'] == 'needs_input':

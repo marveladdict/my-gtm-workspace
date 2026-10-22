@@ -1,5 +1,7 @@
 # Phase 4 validation record
 
+**Current scope:** the earlier runs below are historical. The instruction-use correction now permits reviewed original Markdown application separately from the blocked legacy code adapter. See [the restriction audit](skill-use-restriction-audit.md), [inventory](skill-use-inventory.md), and [actual imported-skill application](../experiments/imported-icp-application/result.md). No source bytes or catalog records were changed. Later policy/renderer changes do not rewrite historical saved output/code hashes.
+
 Phase 4 starts from current main after Phase 3 merge PR #3, on `phase-4-controlled-skill-pilot`. Delivery status and commit/PR details are reported in the task handoff. No imported skill activation or original-skill execution is authorized.
 
 The independent adapter's actual result is saved under `experiments/phase-4-icp-pilot/`; its input and adapter hashes distinguish it from a hand-authored expected answer. It computes coverage/filter/persona outputs from supplied fiction, records quality outcomes, and labels all market assumptions. It does not run imported Markdown.
@@ -45,3 +47,19 @@ Observed checks:
 - Read-only inspection of public Codex source and a possible related skill collection occurred under the corrective review request. No external accounts, paid APIs, model subprocess, installation, imported instruction execution, or real customer data were used. Source/rights of imported icp-definer remain unknown.
 
 Native instructions guide Codex reasoning; they are not an OS sandbox. New fictional descriptions can be analyzed in chat without JSON or prewritten segments. The Python CLI alone has no LLM and honestly reports that it only prepares/checks data. No code test is claimed as proof of unrestricted dynamic reasoning.
+
+## Imported instruction-use correction
+
+The owner requested direct use of collected skills, rather than a separate replacement workflow. AGENTS and current policy now distinguish instruction application, imported local code/tools, and external actions. The latter capabilities are not granted by an instruction review. The native-directory copy guard and legacy code-adapter allowlist remain; they do not prohibit reviewed in-place Markdown use.
+
+Observed validation on 2026-10-22:
+
+- All 87 automated tests passed: the preceding 73 plus 14 instruction-use/metadata boundary regressions. No skips or expected failures.
+- Hub validation and the original catalog validator passed. The current-hash overlay covers all 158 imports.
+- All source files and existing catalog files match corrective commit `6b35622`; no third-party bytes were modified or added to native roots. The legacy code-adapter allowlist remains empty.
+- Original icp-definer was explicitly read/applied by the current Codex conversation to a new fictional CivicBinder brief. Its actual three hypotheses, four-dimension scores, top-two cards and evidence limitations are recorded in [the result](../experiments/imported-icp-application/result.md), with [qualitative review](../experiments/imported-icp-application/evaluation.md). No independent-workshop schema or Python ICP engine generated it.
+- Collection full-text assessment: 42 scoped local text methods, 50 missing-resource workflows, 48 installation pointers, 14 external-access workflows, 4 local-tool workflows. Only original icp-definer has the focused instruction-use approval and observed application in this change.
+- Source/license of that import remain unknown; no express private-use restriction was identified. The narrow owner-authorized in-place use is not a license grant or redistribution permission. No imported tool, service/account, live data or payment was used.
+- All 413 owned-document local links resolved before this appended record; links added in this record are checked in the final delivery check. Whitespace checks passed.
+
+The tests validate structure, current source binding, inventory coverage, capability separation, legacy-gate compatibility, and saved method/scoring shape. They do not establish model fidelity in every future task, legal clearance, research accuracy, or market validation.

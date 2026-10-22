@@ -20,7 +20,7 @@ class DemonstrationTests(unittest.TestCase):
         cls.hub = Hub()
         cls.inputs = json.loads((ROOT / 'examples/harborops-icp-pilot.json').read_text())
 
-    def test_pilot_is_independent_and_original_is_blocked(self):
+    def test_pilot_is_independent_and_legacy_adapter_is_blocked(self):
         result = pilot(self.hub)
         self.assertEqual(result['status'], 'demonstration_complete')
         self.assertEqual(result['mode'], 'independent_fictional_demonstration')
@@ -73,7 +73,7 @@ class DemonstrationTests(unittest.TestCase):
         self.assertEqual(sum(h['eligibility']=='exclude_by_supplied_filters' for h in result['hypotheses']),2)
         self.assertEqual(result['test_outcome'], 'needs_review')
 
-    def test_original_skills_cannot_execute(self):
+    def test_instruction_use_does_not_authorize_legacy_code_adapter(self):
         for slug in ('icp-definer', 'offer-definer', 'the-clay-expert'):
             with self.subTest(slug=slug), self.assertRaises(PermissionError):
                 execute_approved(self.hub, slug, self.inputs)

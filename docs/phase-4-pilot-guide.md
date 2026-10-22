@@ -1,4 +1,4 @@
-> Correction: this page documents the preserved legacy counter-based pilot. It requires prewritten segment hypotheses and does not generate new ICPs. For actual Codex reasoning from a natural-language fictional description, use [the dynamic ICP guide](phase-4-dynamic-icp-guide.md). The original imported skill remains blocked.
+> Current scope: this page documents the preserved legacy counter-based pilot and its blocked code-adapter path. It does not interpret imported Markdown. Codex can now apply reviewed original icp-definer directly under [the current policy](skill-review-and-activation.md); see [the actual original-skill result](../experiments/imported-icp-application/result.md). Historical adapter approval requirements below do not govern local instruction application.
 
 # Run the HarborOps fictional ICP pilot
 
@@ -9,7 +9,7 @@ cd /workspace/my-gtm-workspace
 python3 -B scripts/hub.py pilot icp-definer
 ```
 
-Ask Codex to explain that output. The command runs original local demonstration code using invented HarborOps inputs. **It does not execute the original icp-definer instructions and does not activate a skill.** The original candidate remains blocked.
+Ask Codex to explain that output. The command runs original local demonstration code using invented HarborOps inputs. **It does not apply the original icp-definer instructions or install a skill.** The legacy adapter remains blocked; reviewed Markdown application by Codex is separately allowed.
 
 ## What you will see
 

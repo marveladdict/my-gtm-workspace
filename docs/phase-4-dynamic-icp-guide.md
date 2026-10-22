@@ -1,5 +1,7 @@
 # Give Codex a new fictional business and get a tailored ICP
 
+**Scope update:** this guide describes the independent workshop only. To use original imported icp-definer, follow [the current application policy](skill-review-and-activation.md) and [actual original-skill example](../experiments/imported-icp-application/result.md). The workshop's JSON checks do not govern imported skill use.
+
 Use Codex chat in this repository. You do not need to write segments, select buyer roles, install a package, or provide an API key.
 
 Example request:

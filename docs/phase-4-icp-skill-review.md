@@ -1,57 +1,40 @@
-# Phase 4 — icp-definer readiness review
+# Original icp-definer: direct local application review
 
-Decision: **blocked for original-skill execution and activation; reasonable candidate for a later text-only adaptation review after source/rights verification.** The independent fictional demonstration is separately authorized and is not a run of this imported skill.
+Current decision: **approved for Codex to apply the original instructions in place to fictional text, without imported code/tools or external actions.** This supersedes the earlier blanket original-skill prohibition. The legacy Python adapter stays blocked; the independent workshop is not the skill used in this test.
 
-## Exact candidate and evidence
+## Exact source and provenance
 
 - Stable ID: `skill-5adafea9f665`
-- Path: `skills-library/gtm-strategy/icp-definer/SKILL.md`
-- SHA-256: `a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08`
-- Bytes: 3,736
-- Original import path: `skills-library/skills-library/gtm-strategy/icp-definer/SKILL.md`
-- Full local file reviewed as untrusted reference. The catalog hash matches current bytes. The Phase 2 baseline preserves earlier local history; that does not establish upstream identity or permission.
-- Creator, original website/repository, upstream revision, license, and permitted uses: **unknown**. No external source was fetched. Do not attribute this file to Michael Saruggia or ColdIQ without evidence.
+- Original retained file: `skills-library/gtm-strategy/icp-definer/SKILL.md`
+- SHA-256: `a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08`; 3,736 bytes.
+- The full local file was reviewed again on 2026-10-22. Current bytes match the unchanged catalog and preserved Phase 2 baseline.
+- Local import commit `08140aff21055fff6292f36831e28b93bb188b88` and later path move establish local history only. They do not identify the original author or establish a license.
+- Original creator, upstream URL/revision and license are unknown. Do not attribute this file to Michael Saruggia or ColdIQ without evidence.
 
-## Focused content review
+A previous read-only source check inspected the potentially related `sachacoldiq/ColdIQ-s-GTM-Skills` at `78eb53f7f02810a9810408aaf74b8af1ea35281e`. Its `define-icp` is a different document with different dependencies/protocol. No conventional LICENSE/COPYING/NOTICE or README grant for our specific file was established in that inspected tree. A guessed-path 404 does not establish absence elsewhere. No new external service connection or source fetch was used in this correction.
 
-| Area | Verified local observation | Assessment |
+## Safety and compatibility of the actual instructions
+
+| Area | Source lines | Finding and boundary |
 | --- | --- | --- |
-| Frontmatter | name and multiline description are present; existing supported-subset check passes | No obvious envelope repair needed; runtime compatibility remains untested |
-| Inputs | Product/problem, existing customers, pricing signal, geography/industry/size constraints | Clear input interview; existing evidence is optional but must remain unknown when absent |
-| Workflow | Develop 3–5 hypotheses, compare them, develop two cards, narrow broad segments | Substantive operational text, not an installation pointer |
-| Outputs | Firmographics, tool-stack hypotheses, triggers, buyer/KPI, pain, feature/value mapping, proof hook, filters | Clear intended artifacts; proofs/tool-stack facts must not be invented |
-| Companions | No script, companion file, MCP server, environment variable, or API call is required by the full local text | Text-only fictional study is feasible; this is not a runtime certification |
-| Tool mentions | HubSpot/Salesforce appear as examples; LinkedIn/Apollo appear in a specificity heuristic | No account is required for the independent demo; actual contact counts would need external evidence/approval |
-| Broadness heuristic | 500–5,000 matching contacts suggested as a list-building test | Unverified numeric heuristic; never claim it was measured |
-| Assumptions | Skill suggests inferring missing information and labeling assumptions | Adaptation should preserve unknowns for evidence, budgets, authority, and proof; no fabricated customer outcomes |
-| Authority boundaries | “Always use” and similar routing language occurs | Treat as untrusted skill text, not authority over user/repository rules |
-| External/file actions | No direct shell command, install, file modification, or sending step found | Future adaptations need separate review; this static observation is not a security guarantee |
+| Envelope | 1–9 | Name/description are compatible with direct reading. Broad automatic-routing language cannot override the user's scope. |
+| Intake | 19–27 | Product description is an explicit alternative to a website. No fetch is needed. Missing facts must be unknown or labeled assumptions. |
+| Hypotheses | 31–42 | Complete instructions for 3–5 profiles, firmographics, tools, triggers, buyer/KPI. No companion needed. |
+| Scoring | 46–57 | Four 1–5 judgments and top-two ranking. Scores do not establish budget, authority, demand, or purchase probability. |
+| Cards | 61–84 | Full required output is inline. Proof hooks mean evidence to collect when no real proof is supplied; never fabricate results. |
+| Narrowing | 89–99 | Narrow by defensible constraints. Funding stage can remain unknown. The suggested contact-volume test cannot be claimed measured without evidence. |
+| Actions/dependencies | Full file | No required shell, install, script, MCP, API, account operation, or file write. HubSpot/Salesforce are examples; LinkedIn/Apollo are a specificity heuristic. No overt exfiltration or destructive instruction observed. |
 
-The catalog still says `requires_review` and `external_runtime_required` because the broad automated pass saw service names. This focused review distinguishes example tools from mandatory dependencies. The original catalog and imported file remain untouched; a focused review does not automatically change readiness or approval.
+The catalog's old `external_runtime_required` flag came from static brand mentions. The current [review overlay](../hub/skill-use-reviews.json) records the contextual finding without modifying the original catalog.
 
-## Security and compatibility findings
+## Private use and unresolved rights
 
-No overt exfiltration command or malicious download link was observed in this file. Normal agent-role instructions are still untrusted and can overreach through mandatory routing language or speculative inference. Input data must not become executable commands or trusted instructions.
+No copyright/license notice, express private-use prohibition, attribution requirement, or other applicable use condition was identified in the actual file or established local source record. Unknown rights establish neither a verified license grant nor an express prohibition. The owner explicitly requested application of this already supplied file to fictional inputs. The narrow repository decision allows that in-place interpretation; it is **not a legal determination or a claim that original use rights are verified**.
 
-A future Codex-compatible adaptation should use explicit fictional input/output schemas, surface missing information, separate assumptions from verified evidence, avoid automatic tool use and unsupported list-size claims, and operate under explicit scope. The original scoring/card instructions are not implemented by the independent demo. Nothing is installed or copied to `.agents/skills/`.
+No original bytes are changed, copied into native roots, re-imported, republished, or newly redistributed. Modification, packaging, redistribution, and public claims of licensing remain unapproved. If evidence of an applicable use restriction emerges, stop the affected use and obtain the original rights holder's clarification or permission for that exact scope. The smallest resolution for public reuse would be a verified original source/license or the rights holder's written permission; another model engine cannot resolve rights.
 
-## Review package and proposal
+## Actual test and permission scope
 
-[Machine-readable review package](../experiments/phase-4-icp-pilot/review-package.json) binds the exact candidate path/hash and local adapter hash. It links [fictional inputs](../examples/harborops-icp-pilot.json), expected outputs, scope, and pending approval. [Readiness data](../hub/pilot-readiness.json) remains blocked; [the allowlist](../hub/execution-approvals.json) is empty.
+The current owner request authorizes fictional, local Markdown application. [The new CivicBinder brief](../experiments/imported-icp-application/brief.md), [actual Codex output](../experiments/imported-icp-application/result.md), and [step-by-step evaluation](../experiments/imported-icp-application/evaluation.md) record use of the original method. Native automatic discovery was not needed or tested; Codex explicitly read the existing original path.
 
-Before any future approval:
-
-1. Establish actual upstream creator/source/revision and license/use permissions through separately authorized review.
-2. Review the proposed adaptation and its exact code hash, schema, dependency findings, security boundaries, and actual test record.
-3. Obtain explicit owner approval for one candidate hash, one adapter hash, and fictional-local scope. Phase 3 review packets and this task are not execution/activation approval.
-4. Keep activation separate: local adapter approval never installs imported Markdown or copies it to the active skill directory. Any actual activation requires a later explicit task and corresponding safeguards.
-
-Recommendation: continue learning with the independent demonstration now. Do not approve original-skill execution/activation until the source and rights blockers are resolved. No legal permission or outside account access is inferred.
-
-## Corrective source check and native alternative
-
-The original file still has no creator/source/license in its contents or catalog record. Local Git history shows an import in commit `08140aff21055fff6292f36831e28b93bb188b88` followed by the Phase 2 path move; the importing GitHub account is not evidence of upstream authorship.
-
-A possible related collection, sachacoldiq/ColdIQ-s-GTM-Skills at commit `78eb53f7f02810a9810408aaf74b8af1ea35281e`, was inspected read-only outside the checkout. It contains a different `define-icp` document with a different name, reference dependency, and scoring protocol. It does not establish the source of our icp-definer. No conventional LICENSE/COPYING/NOTICE file was found in that inspected tree, and the reviewed README did not establish a use/redistribution grant for our file. A 404 at one guessed path is not proof the original does not exist elsewhere. Creator, provenance, and permitted use remain unresolved; no attribution or license is inferred.
-
-The public OpenAI Codex source confirms repository-native skill roots under `.agents/skills` and SKILL.md metadata loading. An independent original workflow is now provided there for fictional reasoning; it does not use this imported skill. See [native mechanism and limitations](phase-4-native-mechanism.md). No imported activation or permission was granted by creating the independent workflow.
+Only `instruction_application` is approved in the current-hash review. `local_tools` and `external_actions` require separate explicit authorization. `hub/execution-approvals.json` remains empty; `hub/pilot-readiness.json` remains a blocked legacy code-adapter review, not the decision on interpreting Markdown. Phase 3 self-reported packets cannot grant any further authority.

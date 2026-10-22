@@ -10,9 +10,9 @@ from hub.engine import Hub, markdown, clean
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='GTM Skills Hub: discover, plan, and learn. Never executes imported skills.')
+    parser = argparse.ArgumentParser(description='GTM Skills Hub: discover, plan, and inspect skill-use reviews. Codex applies reviewed Markdown in chat; this CLI never interprets it.')
     sub = parser.add_subparsers(dest='command', required=True)
-    for command in ('discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'pilot', 'execute-approved', 'icp-brief', 'icp-check', 'validate'):
+    for command in ('discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'skill-use', 'pilot', 'execute-approved', 'icp-brief', 'icp-check', 'validate'):
         child = sub.add_parser(command)
         child.add_argument('--json', action='store_true', help='Print structured JSON rather than Markdown.')
         if command in ('discover', 'plan'):
@@ -29,6 +29,8 @@ def main(argv=None):
             child.add_argument('identifier', help='Stable skill ID or directory slug.')
         if command == 'review':
             child.add_argument('--packet', type=Path, help='Read an optional review packet; never changes approval state.')
+        if command == 'skill-use':
+            child.add_argument('identifier', nargs='?', help='Optional stable ID or slug. Omit for all 158 classifications.')
         if command in ('pilot', 'execute-approved'):
             child.add_argument('identifier', help='Reviewed candidate ID or slug; only icp-definer has a Phase 4 adapter binding.')
             child.add_argument('--input', type=Path, help='Fictional input JSON; defaults to the HarborOps example.')
@@ -41,7 +43,10 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         hub = Hub()
-        if args.command == 'icp-brief':
+        if args.command == 'skill-use':
+            from hub.skill_use import report
+            result = report(hub.skill_use_reviews, args.identifier)
+        elif args.command == 'icp-brief':
             from hub.native_icp import prepare_brief
             result = prepare_brief(args.description, args.fictional)
         elif args.command == 'icp-check':
@@ -87,12 +92,19 @@ def main(argv=None):
             from hub.pilot import pilot
             sample = pilot(hub)
             if sample['test_outcome'] != 'passed' or sample['original_skill_review']['status'] != 'blocked':
-                raise ValueError('Phase 4 must have a valid fictional demonstration and a blocked original skill.')
+                raise ValueError('Phase 4 must preserve the fictional demonstration and blocked legacy code adapter.')
             result = {'kind': 'validation', 'status': 'passed', 'skills': len(hub.rows), 'tracks': len(hub.learning['tracks']),
-                      'checks': ['Phase 2 validator', 'catalog integrity and inactivity', 'taxonomy/learning references', 'nine-stage fictional demo'],
+                      'checks': ['Phase 2 validator', 'catalog integrity and installation snapshot', '158 current-hash skill-use reviews', 'separate instruction/tool/external capabilities', 'taxonomy/learning references', 'nine-stage fictional demo', 'legacy code-adapter gate'],
                       'not_verified': ['runtime execution', 'external connectivity', 'source authenticity', 'licensing']}
         if args.json:
             print(json.dumps(result, indent=2, ensure_ascii=False))
+        elif args.command == 'skill-use':
+            print(result['notice'])
+            print(result['rights_notice'])
+            print('\nClassifications: ' + json.dumps(result['classification_counts'], sort_keys=True))
+            for row in result['reviews']:
+                print(f"\n{row['skill_id']} | {row['classification']} | Markdown: {row['capabilities']['instruction_application']}\nRead original: {row['path']}\nSHA-256: {row['skill_sha256']}\nScope: {row['instruction_application'].get('scope', 'not approved')}\nCapabilities: {json.dumps(row['capabilities'], sort_keys=True)}\n{row['notes']}")
+            print('\nLocal code/tools and external actions require separate explicit authorization. No skill was applied by this command.')
         elif args.command == 'icp-brief':
             print(result['notice'])
             print('\nIn Codex chat, use:\n\n$fictional-icp-workshop\nFictional business description:\n' + result['description'])
