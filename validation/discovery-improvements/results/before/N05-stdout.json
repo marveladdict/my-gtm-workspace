@@ -1,0 +1,121 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Synthesize customer interview notes into recurring pains with verbatim evidence.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-d815f012126a",
+      "slug": "enterprise-account-research",
+      "name": "enterprise-account-research",
+      "category": "sales-prospecting",
+      "description": "Break into F500 accounts — find which team has the pain, who leads it, and the evidence",
+      "path": "skills-library/sales-prospecting/enterprise-account-research/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "api.sh",
+          "signup.sh",
+          "OpenFunnel API/account and credit scope"
+        ],
+        "notes": "The enterprise research workflow depends on absent auth/API scripts and external records. Its team-grouping rules can be studied or applied to supplied fictional JSON, without claiming an actual account-research run.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 31,
+          "text": "## Input"
+        },
+        {
+          "line": 60,
+          "text": "3. **Wait for user input at every decision point.** Do not auto-proceed."
+        },
+        {
+          "line": 92,
+          "text": "Wait for user input. Then:"
+        },
+        {
+          "line": 99,
+          "text": "3. Wait for input. Call `bash \"$SIGNUP\" verify \"<user_email>\" \"<code>\"`"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "OpenFunnel"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [
+          "~/.agents/skills"
+        ],
+        "unresolved_skill_or_route_references": [
+          "advanced-account-setup"
+        ],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-09f84ab7db63",
+          "name": "competitor-finder",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-6ae633e62223",
+          "name": "competitor-analysis",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-96d222e94162",
+          "name": "Lead Dossier Skill",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-af59c6c9142d",
+          "name": "enrich-accounts-with-contacts-and-emails",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-cbaa62204855",
+          "name": "enrich-and-research",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 11.677,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: evidence, into (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied."
+      ]
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

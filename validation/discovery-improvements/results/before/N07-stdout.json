@@ -1,0 +1,529 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "A fictional account just raised capital. Identify purchase triggers and when to contact it.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-ed13cb5dccc2",
+      "slug": "trigger-finder",
+      "name": "trigger-finder",
+      "category": "sales-triggers",
+      "description": "Buying trigger analysis skill for outbound sales teams. Identifies and interprets trigger events (funding, hiring, tool changes, job changes, LinkedIn activity, M&A, etc.) to help time outreach and sharpen messaging. Works in two modes: (1) Strategic — given an ICP, recommends the best triggers to activate and the right messaging angle for each; (2) Tactical — given a specific company or signal, explains how to exploit it right now. ALWAYS use this skill when the user mentions signals, triggers, buying intent, \"right time to reach out\", timing outreach, \"they just raised\", \"they just hired\", \"they changed jobs\", job postings, funding rounds, tech stack changes, LinkedIn activity, or any event-based prospecting. Use it even if the user just says \"when should I reach out to X\".",
+      "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Strategic trigger cards and tactical interpretation can be produced from fictional product/ICP/event inputs using the supplied framework. Tool feature and timing claims require qualification; detection/setup is separate.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 33,
+          "text": "Read the user's input carefully. There are two modes:"
+        },
+        {
+          "line": 43,
+          "text": "If the input is ambiguous, ask one question: \"Are you looking to build a trigger strategy for a segment, or react to a specific signal for one company?\""
+        },
+        {
+          "line": 49,
+          "text": "When working strategically, ask for:"
+        },
+        {
+          "line": 81,
+          "text": "When reacting to a specific signal, ask for (if not already given):"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "HubSpot",
+          "Salesforce",
+          "lemlist"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-2bb14f0095f2",
+          "name": "linkedin-engager-icp",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-58edcfb3832d",
+          "name": "social-signal-campaign",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5b7ed5c3d2b0",
+          "name": "competitor-engagers",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5ce6c74e68b7",
+          "name": "signal-sourcer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-ed8ef0aeae87",
+          "name": "buying-signals-6",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 14.296,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: it, just, raised, triggers (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-d815f012126a",
+      "slug": "enterprise-account-research",
+      "name": "enterprise-account-research",
+      "category": "sales-prospecting",
+      "description": "Break into F500 accounts — find which team has the pain, who leads it, and the evidence",
+      "path": "skills-library/sales-prospecting/enterprise-account-research/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "api.sh",
+          "signup.sh",
+          "OpenFunnel API/account and credit scope"
+        ],
+        "notes": "The enterprise research workflow depends on absent auth/API scripts and external records. Its team-grouping rules can be studied or applied to supplied fictional JSON, without claiming an actual account-research run.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 31,
+          "text": "## Input"
+        },
+        {
+          "line": 60,
+          "text": "3. **Wait for user input at every decision point.** Do not auto-proceed."
+        },
+        {
+          "line": 92,
+          "text": "Wait for user input. Then:"
+        },
+        {
+          "line": 99,
+          "text": "3. Wait for input. Call `bash \"$SIGNUP\" verify \"<user_email>\" \"<code>\"`"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "OpenFunnel"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [
+          "~/.agents/skills"
+        ],
+        "unresolved_skill_or_route_references": [
+          "advanced-account-setup"
+        ],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-09f84ab7db63",
+          "name": "competitor-finder",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-6ae633e62223",
+          "name": "competitor-analysis",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-96d222e94162",
+          "name": "Lead Dossier Skill",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-af59c6c9142d",
+          "name": "enrich-accounts-with-contacts-and-emails",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-cbaa62204855",
+          "name": "enrich-and-research",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 10.597,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: account, it (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-172ec6121e4d",
+      "slug": "website-scraper",
+      "name": "website-scraper",
+      "category": "list-building",
+      "description": "Scrapes structured data from any website and exports it to a clean CSV file. Use this skill whenever the user provides a URL and wants to extract specific information from it — even if they just say \"scrape this site\", \"extract all the contacts from this page\", \"get me the pricing from this URL\", \"pull all the job listings\", or \"grab the data from this website into a CSV\". Handles single pages, paginated results, sitemaps, and multi-page scraping. Always produces a downloadable CSV file as output.",
+      "path": "skills-library/list-building/website-scraper/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "external_access_required",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "Authorized target website access",
+          "Local CSV output tooling",
+          "Optional requests/BeautifulSoup/lxml runtime"
+        ],
+        "notes": "Primary operation fetches/crawls an external site and exports a CSV. A supplied local page snapshot permits only extraction subset; live scraping, robots checks and optional Python execution require separately scoped authorization. Embedded sample code also needs repair/review before any use.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 36,
+          "text": "Ask the user to list exactly what they want. Examples:"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [
+          {
+            "line": 52,
+            "text": "Use the `web_fetch` tool to retrieve the target URL."
+          },
+          {
+            "line": 55,
+            "text": "- Try adding `User-Agent` simulation via Python requests (see script below)"
+          },
+          {
+            "line": 57,
+            "text": "use the fallback Python approach with `requests` + `BeautifulSoup`"
+          },
+          {
+            "line": 78,
+            "text": "### Strategy A — Direct web_fetch (simple pages)"
+          },
+          {
+            "line": 81,
+            "text": "Fetch with `web_fetch`, parse the returned markdown/text, extract fields using"
+          },
+          {
+            "line": 84,
+            "text": "### Strategy B — Python requests + BeautifulSoup (complex pages)"
+          },
+          {
+            "line": 87,
+            "text": "```python"
+          },
+          {
+            "line": 88,
+            "text": "import requests"
+          },
+          {
+            "line": 89,
+            "text": "from bs4 import BeautifulSoup"
+          },
+          {
+            "line": 101,
+            "text": "response = requests.get(url, headers=headers, timeout=15)"
+          },
+          {
+            "line": 103,
+            "text": "return BeautifulSoup(response.text, \"html.parser\")"
+          },
+          {
+            "line": 120,
+            "text": "time.sleep(1)  # polite delay between requests"
+          },
+          {
+            "line": 126,
+            "text": "```python"
+          },
+          {
+            "line": 127,
+            "text": "import requests"
+          },
+          {
+            "line": 128,
+            "text": "from bs4 import BeautifulSoup"
+          },
+          {
+            "line": 137,
+            "text": "r = requests.get(url, timeout=10)"
+          },
+          {
+            "line": 139,
+            "text": "soup = BeautifulSoup(r.content, \"xml\")"
+          },
+          {
+            "line": 146,
+            "text": "1. Check the page source for API calls (look for `fetch(`, `axios.get(`, XHR requests)"
+          },
+          {
+            "line": 147,
+            "text": "2. If found → call the JSON endpoint directly with `web_fetch` or `requests`"
+          },
+          {
+            "line": 150,
+            "text": "```python"
+          },
+          {
+            "line": 151,
+            "text": "import requests, json"
+          },
+          {
+            "line": 153,
+            "text": "response = requests.get(\"https://example.com/api/listings?page=1\", headers=headers)"
+          },
+          {
+            "line": 188,
+            "text": "```python"
+          },
+          {
+            "line": 262,
+            "text": "```python"
+          },
+          {
+            "line": 267,
+            "text": "r = requests.get(url, headers=headers, timeout=15)"
+          },
+          {
+            "line": 280,
+            "text": "```python"
+          },
+          {
+            "line": 298,
+            "text": "```python"
+          },
+          {
+            "line": 309,
+            "text": "```python"
+          },
+          {
+            "line": 321,
+            "text": "```python"
+          },
+          {
+            "line": 335,
+            "text": "```python"
+          },
+          {
+            "line": 349,
+            "text": "```python"
+          },
+          {
+            "line": 367,
+            "text": "pip install requests beautifulsoup4 lxml --break-system-packages"
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 8.54,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: it, just (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-61ea97e80d42",
+      "slug": "pain-identifier",
+      "name": "pain-identifier",
+      "category": "personalization",
+      "description": "Identify and prioritize evidence-based pain points a target company likely faces, based on growth signals, tech stack, hiring activity, and industry context. Use when asked \"what are [company]'s pain points\", \"research pain points for [company]\", \"why would [company] buy\", \"what problems does [company] face\", \"qualify this lead\", \"account research for [company]\", \"help me personalize outreach to [company]\", or \"what signals should I mention in my email to [company]\".",
+      "path": "skills-library/personalization/pain-identifier/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional company profile, solution and observable signals"
+        ],
+        "notes": "The signal-to-pain mapping, weighted rubric, output and confidence categories are inline. Complete supplied fictional facts permit local analysis; external LinkedIn/website/Crunchbase collection is an additional scope, never implied by this classification.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 20,
+          "text": "## Step 1 — Gather inputs"
+        },
+        {
+          "line": 22,
+          "text": "Ask for:"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "HubSpot",
+          "Salesforce"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 7.936,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: account, identify (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-12d1c653c545",
+      "slug": "persona-definer",
+      "name": "persona-definer",
+      "category": "gtm-strategy",
+      "description": "Identify and prioritize buyer personas at the contact level for outbound targeting. Use when asked \"who should I email\", \"define buyer persona\", \"what role to target\", \"who is the decision maker\", \"who has this pain\", \"which title to reach out to\", \"should I target VPs or Directors\", or \"contact-level targeting\". Use AFTER ICP is defined (ICP = which companies, Persona = which person at those companies).",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "compatible_unverified",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 19,
+          "text": "## Step 1 — Gather inputs"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-49c12448cc30",
+          "name": "icp-onboarding",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5adafea9f665",
+          "name": "icp-definer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-63e4d8e872ec",
+          "name": "icp-prompt-builder",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 6.548,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: contact, identify (BM25 relevance, capped at 18 points)."
+      ]
+    }
+  ],
+  "deferred_overlaps": [
+    {
+      "id": "skill-af59c6c9142d",
+      "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+    },
+    {
+      "id": "skill-cbaa62204855",
+      "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+    },
+    {
+      "id": "skill-6ae633e62223",
+      "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+    }
+  ],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

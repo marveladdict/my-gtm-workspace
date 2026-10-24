@@ -1,0 +1,204 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Define MQL to SQL handoff, lead ownership and lifecycle stage exit criteria.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-aafb5334ea89",
+      "slug": "revops",
+      "name": "revops",
+      "category": "operations",
+      "description": "When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes. Also use when the user mentions 'RevOps,' 'revenue operations,' 'lead scoring,' 'outbound pipeline stages,' 'lead routing,' 'MQL,' 'SQL,' 'pipeline stages,' 'deal desk,' 'CRM automation,' 'marketing-to-sales handoff,' 'data hygiene,' 'leads aren't getting to sales,' 'pipeline management,' 'lead qualification,' or 'when should marketing hand off to sales.' Use this for anything involving the systems and processes that connect marketing to revenue. For cold outreach emails, see cold-email. For email drip campaigns, see emails. For pricing decisions, see pricing.",
+      "path": "skills-library/operations/revops/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional GTM context and desired recommendation scope"
+        ],
+        "notes": "Core lifecycle, scoring, routing and dashboard recommendation frameworks are inline and culminate in documents. Detailed platform implementations and the special inbound-routing branch reference absent playbooks; do not claim those implementations or external automation were completed.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 15,
+          "text": "If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task."
+        },
+        {
+          "line": 26,
+          "text": "Work with whatever the user gives you. If they have a clear problem area, start there. Don't block on missing inputs — use what you have and note what would strengthen the solution."
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Clay",
+          "HubSpot",
+          "Salesforce"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [
+          "references/automation-playbooks.md",
+          "references/inbound-routing.md",
+          "references/lifecycle-definitions.md",
+          "references/routing-rules.md",
+          "references/scoring-models.md"
+        ],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-3f781f0b8003",
+          "name": "pipeline-analysis",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-69c1dfff9966",
+          "name": "crm-duplicate-detector",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-be513055f70c",
+          "name": "FULL CRM",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-fe3ca6706680",
+          "name": "AI Sales Pipeline",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 15.0,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: handoff, lead, lifecycle, mql, sql (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-49c12448cc30",
+      "slug": "icp-onboarding",
+      "name": "icp-onboarding",
+      "category": "qualification",
+      "description": "Conversational intake for cold email campaigns. Interviews the user about their business, ICP (Ideal Customer Profile), offer, lead magnets, and hard vs soft filters. Outputs a structured `client-profile.yaml` that every other skill in the repo reads from. Use at the very start of a new campaign or when onboarding a new business. Triggers on \"onboard me\", \"set up my ICP\", \"new client\", \"new business intake\", \"help me define my ICP\".",
+      "path": "skills-library/qualification/icp-onboarding/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "references/prospeo-industries.md",
+          "Optional scrape-website.ts for URL path"
+        ],
+        "notes": "The description-only intake path is local, but the required exact Prospeo industry mapping relies on an absent taxonomy. A generic profile can be drafted only as partial output, without claiming provider-compatible filters.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 3,
+          "text": "description: Conversational intake for cold email campaigns. Interviews the user about their business, ICP (Ideal Customer Profile), offer, lead magnets, and hard vs soft filters. Outputs a structured `client-profile.yaml` that every other skill in the repo reads from. Use at the very start of a new campaign or when onboarding a new business. Triggers on \"onboard me\", \"set up my ICP\", \"new client\", \"new business intake\", \"help me define my ICP\"."
+        },
+        {
+          "line": 8,
+          "text": "Conversational intake. The user arrives with a business; this skill produces a `client-profile.yaml` every other skill in the repo consumes. Without it, downstream skills guess at targeting and write generic copy."
+        },
+        {
+          "line": 16,
+          "text": "## Inputs"
+        },
+        {
+          "line": 28,
+          "text": "### 1. Ask for the website URL FIRST (required)"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Prospeo"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [
+          "references/example-profiles/",
+          "references/prospeo-industries.md",
+          "scripts/scrape-website.ts"
+        ],
+        "unresolved_paths": [
+          "/tmp/scrape.json",
+          "~/cold-email-ai-skills/profiles/"
+        ],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [
+          {
+            "line": 37,
+            "text": "npx tsx scripts/scrape-website.ts --url=https://example.com --out=/tmp/scrape.json"
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-12d1c653c545",
+          "name": "persona-definer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5adafea9f665",
+          "name": "icp-definer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-63e4d8e872ec",
+          "name": "icp-prompt-builder",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 1.713,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: define, lead (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

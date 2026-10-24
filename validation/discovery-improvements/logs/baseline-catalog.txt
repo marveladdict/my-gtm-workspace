@@ -1,0 +1,2 @@
+FAIL: Invalid JSON: validation/discovery-improvements/logs/baseline-hub.json: Expecting value: line 1 column 1 (char 0)
+FAIL: Invalid JSON: validation/discovery-improvements/logs/before-metrics.json: Expecting value: line 1 column 1 (char 0)

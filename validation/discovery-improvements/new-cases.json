@@ -1,0 +1,445 @@
+{
+  "protocol": "Frozen before implementation or evaluation. All expectations are authored from task semantics and catalog metadata. No expectation edits after evaluation. N29/N30 intentionally underspecified; primary is a convention, not unique ground truth. All fictional or generic tasks. Metrics are on all 32; no cherry-picking. This is a single-author independent request set, not an external blind benchmark.",
+  "cases": [
+    {
+      "id": "N01",
+      "request": "Before we source accounts, establish firmographic inclusion and exclusion criteria for our fictional product.",
+      "primary_expected": "icp-definer",
+      "expected": [
+        "icp-definer"
+      ],
+      "relevant": [
+        "icp-definer",
+        "persona-definer",
+        "icp-prompt-builder"
+      ]
+    },
+    {
+      "id": "N02",
+      "request": "Which types of businesses are most likely to benefit from this fictional offer?",
+      "primary_expected": "icp-definer",
+      "expected": [
+        "icp-definer"
+      ],
+      "relevant": [
+        "icp-definer",
+        "persona-definer",
+        "offer-definer"
+      ]
+    },
+    {
+      "id": "N03",
+      "request": "Map economic buyers, champions and end users, including their goals and objections.",
+      "primary_expected": "persona-definer",
+      "expected": [
+        "persona-definer"
+      ],
+      "relevant": [
+        "persona-definer",
+        "persona-insights-analysis",
+        "pain-identifier"
+      ]
+    },
+    {
+      "id": "N04",
+      "request": "Sketch a buyer persona for a fictional finance manager; the company segment is already decided.",
+      "primary_expected": "persona-definer",
+      "expected": [
+        "persona-definer"
+      ],
+      "relevant": [
+        "persona-definer",
+        "persona-insights-analysis"
+      ]
+    },
+    {
+      "id": "N05",
+      "request": "Synthesize customer interview notes into recurring pains with verbatim evidence.",
+      "primary_expected": "persona-insights-analysis",
+      "expected": [
+        "persona-insights-analysis"
+      ],
+      "relevant": [
+        "persona-insights-analysis",
+        "pain-identifier",
+        "persona-definer"
+      ]
+    },
+    {
+      "id": "N06",
+      "request": "Code these discovery-call transcripts for themes and feature requests without inventing quotations.",
+      "primary_expected": "persona-insights-analysis",
+      "expected": [
+        "persona-insights-analysis"
+      ],
+      "relevant": [
+        "persona-insights-analysis",
+        "pain-identifier"
+      ]
+    },
+    {
+      "id": "N07",
+      "request": "A fictional account just raised capital. Identify purchase triggers and when to contact it.",
+      "primary_expected": "trigger-finder",
+      "expected": [
+        "trigger-finder",
+        "buying-signals-6"
+      ],
+      "relevant": [
+        "trigger-finder",
+        "buying-signals-6",
+        "bridgebound-firmographic-15",
+        "intent-signal-analyzer"
+      ]
+    },
+    {
+      "id": "N08",
+      "request": "A newly appointed CFO has a fresh mandate. Assess whether now is a good time to reach out.",
+      "primary_expected": "trigger-finder",
+      "expected": [
+        "trigger-finder"
+      ],
+      "relevant": [
+        "trigger-finder",
+        "buying-signals-6",
+        "spot-people-changing-jobs"
+      ]
+    },
+    {
+      "id": "N09",
+      "request": "Find organizations posting vacancies that suggest a specific operational problem.",
+      "primary_expected": "spot-companies-hiring-for-specific-problems",
+      "expected": [
+        "spot-companies-hiring-for-specific-problems"
+      ],
+      "relevant": [
+        "spot-companies-hiring-for-specific-problems",
+        "trigger-finder",
+        "clay-buying-signals-5"
+      ]
+    },
+    {
+      "id": "N10",
+      "request": "Write a LinkedIn connection opener plus followups depending on whether the recipient answers.",
+      "primary_expected": "linkedin-sequence",
+      "expected": [
+        "linkedin-sequence",
+        "linkedin-outbound-angle"
+      ],
+      "relevant": [
+        "linkedin-sequence",
+        "linkedin-outbound-angle",
+        "linkedin-campaign-complete"
+      ]
+    },
+    {
+      "id": "N11",
+      "request": "Design a LinkedIn message cadence with a branch for silence and another for interest.",
+      "primary_expected": "linkedin-sequence",
+      "expected": [
+        "linkedin-sequence"
+      ],
+      "relevant": [
+        "linkedin-sequence",
+        "linkedin-outbound-angle",
+        "linkedin-campaign-complete"
+      ]
+    },
+    {
+      "id": "N12",
+      "request": "Brainstorm distinct outreach angles and matching subject lines before writing the full emails.",
+      "primary_expected": "campaign-angle-finder",
+      "expected": [
+        "campaign-angle-finder"
+      ],
+      "relevant": [
+        "campaign-angle-finder",
+        "campaign-copywriting",
+        "personalization-hooks"
+      ]
+    },
+    {
+      "id": "N13",
+      "request": "Give me alternative messaging angles for a fictional buyer, with a hook for each.",
+      "primary_expected": "campaign-angle-finder",
+      "expected": [
+        "campaign-angle-finder"
+      ],
+      "relevant": [
+        "campaign-angle-finder",
+        "personalization-hooks",
+        "campaign-copywriting"
+      ]
+    },
+    {
+      "id": "N14",
+      "request": "Draft personalized cold emails from this fictional value proposition and evidence.",
+      "primary_expected": "campaign-copywriting",
+      "expected": [
+        "campaign-copywriting"
+      ],
+      "relevant": [
+        "campaign-copywriting",
+        "campaign-angle-finder",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "outbound-campaign-architect"
+      ]
+    },
+    {
+      "id": "N15",
+      "request": "Lay out the channels, touchpoints and spacing for a multi-touch outbound sequence.",
+      "primary_expected": "outbound-campaign-architect",
+      "expected": [
+        "outbound-campaign-architect"
+      ],
+      "relevant": [
+        "outbound-campaign-architect",
+        "campaign-copywriting",
+        "full-sequence",
+        "the-cold-email-strategist"
+      ]
+    },
+    {
+      "id": "N16",
+      "request": "Compare sent, delivered, replied and booked totals and diagnose the weakest campaign step.",
+      "primary_expected": "outbound-analyst",
+      "expected": [
+        "outbound-analyst",
+        "email-metrics-benchmarks"
+      ],
+      "relevant": [
+        "outbound-analyst",
+        "email-metrics-benchmarks",
+        "closed-loop-analytics-upgrade",
+        "positive-reply-scoring"
+      ]
+    },
+    {
+      "id": "N17",
+      "request": "We got lots of opens but almost no meetings from our email campaign. What explains the funnel?",
+      "primary_expected": "outbound-analyst",
+      "expected": [
+        "outbound-analyst"
+      ],
+      "relevant": [
+        "outbound-analyst",
+        "email-metrics-benchmarks",
+        "positive-reply-scoring",
+        "closed-loop-analytics-upgrade"
+      ]
+    },
+    {
+      "id": "N18",
+      "request": "Specify an A/B test with one variable, sample size, stopping rule and a success metric.",
+      "primary_expected": "experiment-design",
+      "expected": [
+        "experiment-design"
+      ],
+      "relevant": [
+        "experiment-design",
+        "ab-test-setup"
+      ]
+    },
+    {
+      "id": "N19",
+      "request": "Test two subject lines while keeping audience and body constant; define the decision rule.",
+      "primary_expected": "experiment-design",
+      "expected": [
+        "experiment-design"
+      ],
+      "relevant": [
+        "experiment-design",
+        "ab-test-setup"
+      ]
+    },
+    {
+      "id": "N20",
+      "request": "Define MQL to SQL handoff, lead ownership and lifecycle stage exit criteria.",
+      "primary_expected": "revops",
+      "expected": [
+        "revops"
+      ],
+      "relevant": [
+        "revops",
+        "full-crm",
+        "crm-duplicate-detector"
+      ]
+    },
+    {
+      "id": "N21",
+      "request": "Design lead scoring and routing with an SLA between marketing and sales.",
+      "primary_expected": "revops",
+      "expected": [
+        "revops"
+      ],
+      "relevant": [
+        "revops",
+        "full-crm",
+        "score-and-tier-accounts"
+      ]
+    },
+    {
+      "id": "N22",
+      "request": "Build a company ICP and then map the purchasing committee for that segment.",
+      "primary_expected": "icp-definer",
+      "expected": [
+        "icp-definer",
+        "persona-definer"
+      ],
+      "relevant": [
+        "icp-definer",
+        "persona-definer",
+        "icp-prompt-builder",
+        "persona-insights-analysis"
+      ]
+    },
+    {
+      "id": "N23",
+      "request": "Diagnose our cold email results, then propose a controlled test of the weakest step.",
+      "primary_expected": "outbound-analyst",
+      "expected": [
+        "outbound-analyst",
+        "experiment-design"
+      ],
+      "relevant": [
+        "outbound-analyst",
+        "experiment-design",
+        "email-metrics-benchmarks",
+        "ab-test-setup",
+        "closed-loop-analytics-upgrade",
+        "positive-reply-scoring"
+      ]
+    },
+    {
+      "id": "N24",
+      "request": "Assess purchase signals for this fictional account, then draft a LinkedIn follow-up sequence.",
+      "primary_expected": "trigger-finder",
+      "expected": [
+        "trigger-finder",
+        "linkedin-sequence"
+      ],
+      "relevant": [
+        "trigger-finder",
+        "linkedin-sequence",
+        "buying-signals-6",
+        "linkedin-outbound-angle",
+        "linkedin-campaign-complete"
+      ]
+    },
+    {
+      "id": "N25",
+      "request": "Clean duplicate contacts in a prospect spreadsheet without merging records automatically.",
+      "primary_expected": "crm-duplicate-detector",
+      "expected": [
+        "crm-duplicate-detector"
+      ],
+      "relevant": [
+        "crm-duplicate-detector",
+        "list-quality-scorecard",
+        "revops"
+      ]
+    },
+    {
+      "id": "N26",
+      "request": "Enrich missing work emails in a lead table with Clay and explain credit constraints.",
+      "primary_expected": "the-clay-expert",
+      "expected": [
+        "the-clay-expert"
+      ],
+      "relevant": [
+        "the-clay-expert",
+        "clay-enrichment-9step",
+        "clay-buying-signals-5",
+        "ms-email-waterfall",
+        "enrich-accounts-with-contacts-and-emails"
+      ]
+    },
+    {
+      "id": "N27",
+      "request": "Package a fictional GTM consulting service with deliverables and scope exclusions.",
+      "primary_expected": "offer-definer",
+      "expected": [
+        "offer-definer"
+      ],
+      "relevant": [
+        "offer-definer",
+        "sales-playbook",
+        "pricing-strategy",
+        "cold-email-kickoff"
+      ]
+    },
+    {
+      "id": "N28",
+      "request": "Review SPF, DKIM, DMARC and inbox placement before an email launch.",
+      "primary_expected": "email-deliverability-audit",
+      "expected": [
+        "email-deliverability-audit"
+      ],
+      "relevant": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check",
+        "the-cold-email-strategist"
+      ]
+    },
+    {
+      "id": "N29",
+      "request": "I need help with targeting.",
+      "primary_expected": "icp-definer",
+      "expected": [
+        "icp-definer"
+      ],
+      "relevant": [
+        "icp-definer",
+        "persona-definer",
+        "icp-prompt-builder",
+        "icp-onboarding"
+      ]
+    },
+    {
+      "id": "N30",
+      "request": "Improve our campaign.",
+      "primary_expected": "outbound-campaign-architect",
+      "expected": [
+        "outbound-campaign-architect"
+      ],
+      "relevant": [
+        "outbound-campaign-architect",
+        "campaign-copywriting",
+        "outbound-analyst",
+        "the-cold-email-strategist"
+      ]
+    },
+    {
+      "id": "N31",
+      "request": "Plan an email experiment locally, without credentials or paid APIs.",
+      "primary_expected": "experiment-design",
+      "expected": [
+        "experiment-design"
+      ],
+      "relevant": [
+        "experiment-design",
+        "ab-test-setup"
+      ]
+    },
+    {
+      "id": "N32",
+      "request": "Outline a cold call opener and a script for a missed appointment.",
+      "primary_expected": "cold-call-scripts",
+      "expected": [
+        "cold-call-scripts"
+      ],
+      "relevant": [
+        "cold-call-scripts",
+        "sdr-outbound-rules"
+      ]
+    }
+  ],
+  "negative_cases": [
+    "How do I bake a birthday cake?",
+    "Forecast the temperature next week.",
+    "Write a poem about moonlight.",
+    "What is the capital of Portugal?"
+  ]
+}
