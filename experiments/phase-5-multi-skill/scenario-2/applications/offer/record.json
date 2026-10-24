@@ -1,0 +1,91 @@
+{
+  "skill_id": "skill-08154f647a95",
+  "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+  "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+  "reason": "Convert scoped recruitment work into an outcome-led offer without placement guarantees.",
+  "step": "offer",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+    "reviewer": "Codex in this conversation",
+    "reviewed_on": "2026-10-24",
+    "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read original in tool output, read saved input/upstream artifacts, reasoned and authored this output. Python only saves, hashes and checks evidence. No autonomous/model API executor.",
+  "input": {
+    "path": "applications/offer/input.json",
+    "sha256": "9e86508c23a49341504045c90df2fa455f0ad90de5b215fb56658bf06f4078d3"
+  },
+  "output": {
+    "path": "applications/offer/output.md",
+    "sha256": "b6941d1b3fd75300b9813648049fa4642c8108e3c5b7400402a1903a8b68d73a"
+  },
+  "method_requirements_followed": [
+    {
+      "requirement": "Feature-to-outcome ladder and extracted core",
+      "output_excerpt": "Feature: specialist screening"
+    },
+    {
+      "requirement": "Three levels including three one-liners",
+      "output_excerpt": "### Level 3 \u2014 full offer"
+    },
+    {
+      "requirement": "Channel-specific subjects/opener/LinkedIn",
+      "output_excerpt": "LinkedIn version, under the source"
+    },
+    {
+      "requirement": "Quality review and missing proof",
+      "output_excerpt": "No real customer proof exists."
+    }
+  ],
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "offer",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "63d1b8a421a16e7eca991a92dd06ab6e917d2a81938b0cfe2da60e6dbc5b208a",
+      "source_excerpt": "H1 deadline-linked verification vacancies",
+      "consumer_excerpt": "H1 deadline-linked verification vacancies",
+      "data_used": "Stale verification vacancies plus 6\u201312 week milestone",
+      "transformation": "Turn segment-specific staffing pain into offer scope.",
+      "omissions": "Generic software vacancies not treated as demand.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "offer",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "8018023e6a1b1143c971a128c0b2237d16045e02f3afc22816dcc3b5f36bf676",
+      "source_excerpt": "agree the verification evidence rubric before screening another resume",
+      "consumer_excerpt": "agree the verification evidence rubric before screening another resume",
+      "data_used": "Director technical owner, talent vendor gate and VP sponsor",
+      "transformation": "Use rubric alignment as outcome, not guaranteed placement.",
+      "omissions": "Unknown candidate availability and proof remain unknown.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "H1 + Director rubric pain becomes an outcome-led, bounded six-week service.",
+    "Subject options are six/seven words, LinkedIn below80 characters; price/compensation exclusions preserve brief. No guaranteed fill, market claim or invented proof."
+  ],
+  "evaluation_method": "same-model qualitative review after writing output; not independent",
+  "status": "PASS"
+}

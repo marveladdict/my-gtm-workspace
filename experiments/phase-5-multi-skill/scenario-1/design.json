@@ -1,0 +1,74 @@
+{
+  "queries": [
+    "Find three distinct campaign messaging angles for a Director of Engineering facing missing release approval owners."
+  ],
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "pricing",
+        "target_market",
+        "existing_customers",
+        "constraints"
+      ],
+      "reason": "Choose narrow company hypotheses before contact selection; retain unvalidated counts."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "product",
+        "pricing",
+        "current_users"
+      ],
+      "reason": "Turn the top company cards into specific champion/economic-buyer roles at $24k/year."
+    },
+    {
+      "id": "triggers",
+      "skill": "trigger-finder",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "product",
+        "current_triggers",
+        "evidence"
+      ],
+      "reason": "Use strategic timing cards to link release ownership changes to selected roles."
+    },
+    {
+      "id": "angles",
+      "skill": "campaign-angle-finder",
+      "depends_on": [
+        "persona",
+        "triggers"
+      ],
+      "requires": [
+        "product",
+        "constraints",
+        "evidence"
+      ],
+      "reason": "Generate three different tensions and constrained hooks for the chosen buyer and real fictional trigger inputs."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "depends_on": [
+        "icp",
+        "angles"
+      ],
+      "requires": [
+        "baseline",
+        "constraints"
+      ],
+      "reason": "Isolate a single opener change after separating healthy synthetic baseline metrics from live results."
+    }
+  ]
+}

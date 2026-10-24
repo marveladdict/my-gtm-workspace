@@ -1,0 +1,96 @@
+{
+  "brief_sha256": "da86182a9b2de585eb5e97bf07600af472443025b30aa00ff1360f11d50dc566",
+  "operator": "Codex",
+  "contributions": [
+    {
+      "producer": "icp",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "a89812040ba9ffceb495ecfa90c7df453b7b9a08ac0444f9b561fad8f99846b8",
+      "source_excerpt": "H1 release ownership transition",
+      "consumer_excerpt": "H1 release ownership transition",
+      "data_used": "Top H1 company bounds and score",
+      "transformation": "Focus first cohort; hold migration cohort separate.",
+      "omissions": "Other hypotheses deferred.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "dc22b37b84d7f141fd59fbfb67ab3593809fe92e1c1f6d9307d4d7be215cd7f8",
+      "source_excerpt": "Director of Engineering",
+      "consumer_excerpt": "Director of Engineering",
+      "data_used": "Director champion and VP approval chain",
+      "transformation": "Turn role hierarchy into qualification questions.",
+      "omissions": "No authority asserted as verified.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    },
+    {
+      "producer": "triggers",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/triggers/output.md",
+      "source_sha256": "b54d9c217304ccf4690c881e32481d74a918f1ee6ce384fd08512e944c09e7f3",
+      "source_excerpt": "T3 explicit ownership complaint",
+      "consumer_excerpt": "T3 explicit ownership complaint",
+      "data_used": "Complaint/hiring/migration priorities",
+      "transformation": "Route two invented accounts to distinct initial drafts.",
+      "omissions": "No platform setup or detection.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    },
+    {
+      "producer": "angles",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/angles/output.md",
+      "source_sha256": "b3137a05a6467505bd4bf146e0f77350fb99f5537b0a8c91b3cb3565e019636a",
+      "source_excerpt": "Your release quality hire faces an ownership gap whenever exceptions outlive their approval trail.",
+      "consumer_excerpt": "Your release quality hire faces an ownership gap whenever exceptions outlive their approval trail.",
+      "data_used": "Exact angle1 opener",
+      "transformation": "Use as selected experimental variant and explain source of email tension.",
+      "omissions": "Angles2/3 conditional; no causal cross-segment winner.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    },
+    {
+      "producer": "experiment",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/experiment/output.md",
+      "source_sha256": "6981f62c17c73c0347d1fb946c4b418973660ecb8129f840e1ffcd213c0f39bb",
+      "source_excerpt": "Plan 2,000 sends per arm",
+      "consumer_excerpt": "Plan 2,000 sends per arm",
+      "data_used": "Controlled opener experiment and observation date",
+      "transformation": "Consolidate measurement protocol without claiming launch.",
+      "omissions": "Heuristic sample size, no power analysis.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    }
+  ]
+}

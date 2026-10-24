@@ -1,0 +1,151 @@
+[
+  {
+    "skill_id": "skill-5adafea9f665",
+    "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+    "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+      "reviewer": "Codex in this conversation",
+      "reviewed_on": "2026-10-24",
+      "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+    },
+    "method_review": "Full standalone ICP instructions specify intake, 3\u20135 hypotheses, four 1\u20135 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+    "complete_source_read": true,
+    "references": [],
+    "rights": "No express applicable private-use restriction identified in full file; provenance/license remain unresolved. No imported text copied or redistribution permission inferred.",
+    "safety": "Direct text reasoning only. No required code. Cross-skill launch/setup suggestions excluded from local deliverable scope. Source example claims are not verified facts.",
+    "scope_notes": "3-5 hypotheses, four scores, top-two cards and specificity check; contact counts not known."
+  },
+  {
+    "skill_id": "skill-08154f647a95",
+    "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+    "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+      "reviewer": "Codex in this conversation",
+      "reviewed_on": "2026-10-24",
+      "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+    },
+    "method_review": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+    "complete_source_read": true,
+    "references": [],
+    "rights": "No express applicable private-use restriction identified in full file; provenance/license remain unresolved. No imported text copied or redistribution permission inferred.",
+    "safety": "Direct text reasoning only. No required code. Cross-skill launch/setup suggestions excluded from local deliverable scope. Source example claims are not verified facts.",
+    "scope_notes": "After ICP/persona; outcome ladder, three levels and channel versions. Missing proof remains unknown."
+  },
+  {
+    "skill_id": "skill-12d1c653c545",
+    "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+    "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+      "reviewer": "Codex in this conversation",
+      "reviewed_on": "2026-10-24",
+      "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+    },
+    "method_review": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+    "complete_source_read": true,
+    "references": [],
+    "rights": "No express applicable private-use restriction identified in full file; provenance/license remain unresolved. No imported text copied or redistribution permission inferred.",
+    "safety": "Direct text reasoning only. No required code. Cross-skill launch/setup suggestions excluded from local deliverable scope. Source example claims are not verified facts.",
+    "scope_notes": "After ICP; 2-4 roles, four scores, top-two cards; authority inferred, not verified."
+  },
+  {
+    "skill_id": "skill-764451ec2f90",
+    "path": "skills-library/optimization/experiment-design/SKILL.md",
+    "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+      "reviewer": "Codex in this conversation",
+      "reviewed_on": "2026-10-24",
+      "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+    },
+    "method_review": "The core experiment-design deliverable is an inline plan with hypothesis, one variable, controls and success criteria. Launch, metrics retrieval, exact power calculations and later result evaluation are separate scopes; the sample-size table is an unverified heuristic.",
+    "complete_source_read": true,
+    "references": [
+      {
+        "path": "skills-library/optimization/experiment-design/references/sample-size-calculator.md",
+        "status": "absent",
+        "effect": "Optional worked examples/power calculation unavailable; source sample sizes are heuristics."
+      },
+      {
+        "path": "skills-library/optimization/experiment-design/references/example-experiments",
+        "status": "absent",
+        "effect": "Optional worked examples/power calculation unavailable; source sample sizes are heuristics."
+      }
+    ],
+    "rights": "No express applicable private-use restriction identified in full file; provenance/license remain unresolved. No imported text copied or redistribution permission inferred.",
+    "safety": "Direct text reasoning only. No required code. Cross-skill launch/setup suggestions excluded from local deliverable scope. Source example claims are not verified facts.",
+    "scope_notes": "Planning deliverable only; source YAML results mapping repaired in generated plan. Authorized evidence-tree path replaces home-directory destination. No launching, measurement, or winner claimed."
+  },
+  {
+    "skill_id": "skill-e9ded2106354",
+    "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+    "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+      "reviewer": "Codex in this conversation",
+      "reviewed_on": "2026-10-24",
+      "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+    },
+    "method_review": "A complete context-to-three-angles workflow with hooks, subject constraints, sequence logic and comparison. All drafting can occur in the current conversation; no sends are part of generating angles.",
+    "complete_source_read": true,
+    "references": [],
+    "rights": "No express applicable private-use restriction identified in full file; provenance/license remain unresolved. No imported text copied or redistribution permission inferred.",
+    "safety": "Direct text reasoning only. No required code. Cross-skill launch/setup suggestions excluded from local deliverable scope. Source example claims are not verified facts.",
+    "scope_notes": "Exactly three differentiated angles and constrained hooks/subjects. Source 50-send elimination rule will be treated as a directional triage heuristic, not significance."
+  },
+  {
+    "skill_id": "skill-ed13cb5dccc2",
+    "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+    "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+      "reviewer": "Codex in this conversation",
+      "reviewed_on": "2026-10-24",
+      "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+    },
+    "method_review": "Strategic trigger cards and tactical interpretation can be produced from fictional product/ICP/event inputs using the supplied framework. Tool feature and timing claims require qualification; detection/setup is separate.",
+    "complete_source_read": true,
+    "references": [],
+    "rights": "No express applicable private-use restriction identified in full file; provenance/license remain unresolved. No imported text copied or redistribution permission inferred.",
+    "safety": "Direct text reasoning only. No required code. Cross-skill launch/setup suggestions excluded from local deliverable scope. Source example claims are not verified facts.",
+    "scope_notes": "Strategic mode; 5-7 cards, priorities, sequencing. Source feature availability is attributed and unverified; no setup."
+  }
+]

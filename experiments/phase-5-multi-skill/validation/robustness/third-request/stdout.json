@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "kind": "multi_skill_plan",
+  "objective": "Plan LinkedIn messages and cold-call scripts for a fictional industrial calibration service.",
+  "operator": "Codex",
+  "notice": "Python discovers, checks dependencies and validates saved evidence. Codex must separately read each complete original and author its output. No model, imported code, service, send or CRM operation is dispatched.",
+  "discovery": [
+    {
+      "query": "Plan LinkedIn messages and cold-call scripts for a fictional industrial calibration service.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Plan LinkedIn messages and cold-call scripts for a fictional industrial calibration service.",
+          "primary_intent": "outbound",
+          "capabilities": {
+            "sequence": [
+              "linkedin",
+              "messages",
+              "cold call"
+            ]
+          },
+          "task_facets": {
+            "linkedin-messages": [
+              "linkedin",
+              "messages"
+            ],
+            "phone-script": [
+              "cold call"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-f21e330a0c98",
+            "slug": "linkedin-sequence",
+            "name": "linkedin-sequence",
+            "category": "linkedin",
+            "description": "Writes a 2-message LinkedIn DM sequence sent after a connection request is accepted. Use this skill whenever the user wants to write LinkedIn outreach messages, says \"write me a LinkedIn sequence\", \"draft my LinkedIn DMs\", \"what do I send after they accept my connection?\", or asks for LinkedIn-specific outreach copy. Works for any industry, any product, any seniority level. Always produces a complete 2-message LinkedIn sequence calibrated for the platform's conversational context and character constraints.",
+            "path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "external_runtime_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "The complete two-message drafting workflow accepts existing context, has fallback angle inference and bans fabricated proof. It needs no service to write the three M1/M2A/M2B drafts; sending is a separate action.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 27,
+                "text": "## Phase 1 — Gather Context"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [
+                "Instantly"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-036098fe26fc",
+                "name": "sdr-outbound-rules",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-12f281253d9f",
+                "name": "cold-call-scripts",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-d966f033c77f",
+                "name": "campaign-copywriting",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 151.098,
+            "matched_capabilities": [
+              "sequence"
+            ],
+            "why": [
+              "Task-specific method: linkedin-messages; evidence: linkedin, messages (+140 points).",
+              "Metadata evidence: linkedin, messages (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-12f281253d9f",
+            "slug": "cold-call-scripts",
+            "name": "cold-call-scripts",
+            "category": "sdr-tools",
+            "description": "1-minute cold call script (5 steps) and no-show phone script. Use when training SDRs on calls, building call frameworks, or handling common phone scenarios.",
+            "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+            "quality": "missing_dependencies",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Core cold-call, no-show, and voicemail drafting templates are present. Missing optional references/objections.md limits objection-specific tasks. Use fictional context; do not fabricate social proof or place calls.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ"
+              ],
+              "environment_variable_names": [
+                "COLDIQ_API_KEY"
+              ],
+              "mcp_tools": [
+                "mcp__coldiq__*",
+                "mcp__coldiq__enrich_person",
+                "mcp__coldiq__extract_post_engagement",
+                "mcp__coldiq__fetch_page_content",
+                "mcp__coldiq__find_phone",
+                "mcp__coldiq__find_signals"
+              ],
+              "missing_companions": [
+                "references/objections.md"
+              ],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-036098fe26fc",
+                "name": "sdr-outbound-rules",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-d966f033c77f",
+                "name": "campaign-copywriting",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-f21e330a0c98",
+                "name": "linkedin-sequence",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 134.335,
+            "matched_capabilities": [
+              "sequence"
+            ],
+            "why": [
+              "Task-specific method: phone-script; evidence: cold call (+118 points).",
+              "Metadata evidence: call, cold, scripts (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-afe2977a350f",
+            "slug": "linkedin-outbound-angle",
+            "name": "linkedin-outbound-angle",
+            "category": "linkedin",
+            "description": "Analyzes a LinkedIn profile and identifies the perfect outbound attack angle for personalized outreach. Use this skill whenever the user shares a LinkedIn profile URL, a screenshot, or copy-pasted profile data and wants to know how to approach this prospect — even if they just say \"analyze this profile\", \"how do I reach out to this person\", \"find me an angle for this lead\", \"write me an icebreaker for this prospect\", or \"what's the best hook for this LinkedIn profile\". Always asks for company context, ICP, and value prop before analyzing. Produces a prioritized angle recommendation with ready-to-use outreach hooks.",
+            "path": "skills-library/linkedin/linkedin-outbound-angle/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "external_runtime_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Copy-pasted profile data or a plain-language fictional profile is explicitly accepted. Codex can score fit and draft evidence-linked primary/back-up hooks without fetching LinkedIn. Behavioral inferences must remain hypotheses, never inferred personal facts.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 25,
+                "text": "## Phase 1 — Gather Context First"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [
+                "Clay"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [
+                {
+                  "line": 69,
+                  "text": "If the user shares a LinkedIn URL → use `web_fetch` to retrieve the page."
+                }
+              ],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-050a26e40d7e",
+                "name": "personalization-subagent-pattern",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-43c94893feae",
+                "name": "personalization-6-buckets",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-617dd9832808",
+                "name": "personalization-hooks",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-eba3a03625ba",
+                "name": "FULL OUTREACH",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 62.739,
+            "matched_capabilities": [
+              "sequence"
+            ],
+            "why": [
+              "Task-specific method: linkedin-messages; evidence: linkedin, messages (+55 points).",
+              "Metadata evidence: linkedin (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-db1f67a26949",
+            "slug": "linkedin-campaign-complete",
+            "name": "linkedin-campaign-complete",
+            "category": "linkedin",
+            "description": "Complete LinkedIn campaign guide - targeting strategy, copywriting rules, human-like campaign steps, and message templates. Use when building LinkedIn outreach sequences, writing LinkedIn messages, or planning multi-touch campaigns.",
+            "path": "skills-library/linkedin/linkedin-campaign-complete/SKILL.md",
+            "quality": "missing_dependencies",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "The copy rules, target prioritization and sequence timings support a complete fictional outreach plan with supplied signals. Templates are optional missing enrichment, not a mandatory router. Profile actions and sending remain external, unperformed actions.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ"
+              ],
+              "environment_variable_names": [
+                "COLDIQ_API_KEY"
+              ],
+              "mcp_tools": [
+                "mcp__coldiq__*",
+                "mcp__coldiq__enrich_person",
+                "mcp__coldiq__extract_post_engagement",
+                "mcp__coldiq__fetch_page_content",
+                "mcp__coldiq__find_emails",
+                "mcp__coldiq__find_signals",
+                "mcp__coldiq__verify_email"
+              ],
+              "missing_companions": [
+                "references/templates.md"
+              ],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [],
+            "score": 56.44,
+            "matched_capabilities": [
+              "sequence"
+            ],
+            "why": [
+              "Task-specific method: linkedin-messages; evidence: linkedin, messages (+47 points).",
+              "Metadata evidence: linkedin, messages (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": false
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-036098fe26fc",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    }
+  ],
+  "external_actions": [],
+  "steps": [
+    {
+      "id": "linkedin",
+      "skill": "linkedin-sequence",
+      "depends_on": [],
+      "reason": "Platform-specific LinkedIn drafting method matches the request.",
+      "skill_id": "skill-f21e330a0c98",
+      "path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+      "source_sha256": "dcdc60bdabedf70166d1d34984e441ab12ccac31fd5dc1f785cb0c2a7819a7d1",
+      "review": {
+        "skill_id": "skill-f21e330a0c98",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": false,
+        "evidence_lines": [
+          27,
+          36,
+          45,
+          47,
+          98,
+          228,
+          284
+        ],
+        "notes": "The complete two-message drafting workflow accepts existing context, has fallback angle inference and bans fabricated proof. It needs no service to write the three M1/M2A/M2B drafts; sending is a separate action.",
+        "path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+        "skill_sha256": "dcdc60bdabedf70166d1d34984e441ab12ccac31fd5dc1f785cb0c2a7819a7d1",
+        "instruction_application": {
+          "decision": "review_required"
+        }
+      },
+      "readiness": "REVIEW_REQUIRED",
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "phone",
+      "skill": "cold-call-scripts",
+      "depends_on": [
+        "linkedin"
+      ],
+      "reason": "Prepare a complementary phone script; no calling.",
+      "skill_id": "skill-12f281253d9f",
+      "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+      "source_sha256": "eda3e3c1810cf3a6d20c65ff50f139e9b0ad43f648275798dc2439b9a980a70f",
+      "review": {
+        "skill_id": "skill-12f281253d9f",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          13,
+          20,
+          22,
+          24,
+          48,
+          60
+        ],
+        "notes": "Core cold-call, no-show, and voicemail drafting templates are present. Missing optional references/objections.md limits objection-specific tasks. Use fictional context; do not fabricate social proof or place calls.",
+        "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+        "skill_sha256": "eda3e3c1810cf3a6d20c65ff50f139e9b0ad43f648275798dc2439b9a980a70f",
+        "instruction_application": {
+          "decision": "review_required"
+        }
+      },
+      "readiness": "REVIEW_REQUIRED",
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    }
+  ],
+  "missing_information": [],
+  "status": "review_required"
+}

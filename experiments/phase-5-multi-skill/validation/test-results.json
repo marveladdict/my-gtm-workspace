@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "unit_tests": 119,
+  "new_tests": 21,
+  "baseline_tests": 98,
+  "unittest_exit_code": 0,
+  "hub_catalog_validation": "PASS,158 skills",
+  "evidence_validation": "PASS,9 applications/13 skill handoffs/9 final contributions",
+  "robustness_cases": 3,
+  "initial_failure": "One historical test assumed offer-definer stayed unreviewed forever. Replaced with explicit unreviewed fixture; policy still rejects local_complete without a current approval. Initial failed log preserved.",
+  "log_capture_fix": "Validator scans every JSON file: results are captured outside the repo and saved after success, not redirected into empty JSON files during validation."
+}

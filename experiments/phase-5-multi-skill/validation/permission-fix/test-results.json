@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "unittest": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s tests -v",
+    "exit_code": 0,
+    "tests": 140,
+    "existing_tests": 119,
+    "new_authorization_tests": 21,
+    "new_cases": [
+      "test_changed_original_source_rejected",
+      "test_cli_preserves_history_and_refuses_borrowed_authorization",
+      "test_copy_cannot_use_live_grant_in_a_different_directory",
+      "test_expired_or_unbounded_active_grants_rejected",
+      "test_forged_historical_receipt_is_rejected",
+      "test_forged_id_or_inline_approval_is_rejected",
+      "test_historical_runs_validate_with_no_global_phase5_approvals",
+      "test_incomplete_review_cannot_be_authorized_by_a_registry_binding",
+      "test_malformed_or_duplicate_registry_rejected",
+      "test_mismatched_run_objective_brief_and_design_are_rejected",
+      "test_mismatched_source_binding_rejected",
+      "test_missing_registry_does_not_fall_back_to_standing_permission",
+      "test_new_authorized_plan_can_be_archived_and_validated_without_global_promotion",
+      "test_new_explicit_review_and_run_grant_can_prepare_workflow",
+      "test_new_workflow_cannot_inherit_historical_or_standing_workflow_permission",
+      "test_only_preexisting_standing_approval_remains",
+      "test_review_evidence_path_escape_and_symlink_rejected",
+      "test_revoked_or_out_of_scope_grants_rejected",
+      "test_stale_review_file_and_rehashed_forgery_are_rejected",
+      "test_unreviewed_run_entry_rejected_even_if_hashes_match",
+      "test_unreviewed_skill_cannot_borrow_another_skill_grant"
+    ]
+  },
+  "hub_catalog_validation": {
+    "command": "python3 -B scripts/hub.py validate --json",
+    "exit_code": 0,
+    "status": "PASS",
+    "skills": 158
+  },
+  "standalone_catalog_validation": {
+    "command": "python3 -B scripts/catalog.py validate",
+    "exit_code": 0,
+    "status": "PASS"
+  },
+  "phase5_evidence_validation": {
+    "command": "python3 -B experiments/phase-5-multi-skill/validation/check_evidence.py",
+    "exit_code": 0,
+    "status": "PASS",
+    "applications": 9,
+    "skill_handoffs": 13,
+    "final_contributions": 9
+  },
+  "preservation": "PASS: 214 pre-existing protected/source/scenario files unchanged; global overlay byte-identical to PR base.",
+  "policy_state": {
+    "standing_approvals": 1,
+    "archived_run_grants": 2,
+    "active_run_grants": 0
+  },
+  "limitations": [
+    "Registry is trusted repository policy, not a signed identity service or OS sandbox.",
+    "Full-text-read and GTM semantic evidence remain same-model, not authenticated observations."
+  ]
+}

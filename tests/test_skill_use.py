@@ -65,10 +65,13 @@ class InstructionUseTests(unittest.TestCase):
                 require_capability(ROOT, name, 'instruction_application', fictional=True)
 
     def test_potential_local_status_is_not_automatic_approval(self):
-        other = self.reviews[self.hub.by_slug['offer-definer']['id']]
+        # Use an explicit unreviewed fixture: later individually reviewed uses
+        # must not make this policy test depend on the current approval roster.
+        other = deepcopy(self.reviews[self.hub.by_slug['offer-definer']['id']])
+        other['instruction_application'] = {'decision': 'review_required'}
         self.assertEqual(other['classification'], 'local_complete')
         self.assertEqual(capability_status(other)['instruction_application'], 'review_required')
-        with self.assertRaises(PermissionError):
+        with patch('hub.skill_use.load_reviews', return_value={other['skill_id']: other}), self.assertRaises(PermissionError):
             require_capability(ROOT, 'offer-definer', 'instruction_application', fictional=True)
 
     def test_unknown_license_is_retained_without_claiming_redistribution_rights(self):

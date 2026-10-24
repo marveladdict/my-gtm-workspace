@@ -1,0 +1,109 @@
+{
+  "skill_id": "skill-ed13cb5dccc2",
+  "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "reason": "Rank role-specific vacancies and milestones against the scoped offer before acquisition drafts.",
+  "step": "triggers",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+    "reviewer": "Codex in this conversation",
+    "reviewed_on": "2026-10-24",
+    "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read original in tool output, read saved input/upstream artifacts, reasoned and authored this output. Python only saves, hashes and checks evidence. No autonomous/model API executor.",
+  "input": {
+    "path": "applications/triggers/input.json",
+    "sha256": "6d60e74057e1f02bcb3172ed0dfbdec1fccfde7ac1a8690e79e1a0f47d8aaf71"
+  },
+  "output": {
+    "path": "applications/triggers/output.md",
+    "sha256": "ff4b361d6581594900ce56866364c7390d1d66c2b2f0fcd8b7698b031e4ee325"
+  },
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode and product-specific buying window",
+      "output_excerpt": "Mode A, strategic."
+    },
+    {
+      "requirement": "Five full trigger cards with detection/platform scope",
+      "output_excerpt": "| T5 external verification contract nearing end"
+    },
+    {
+      "requirement": "Three priorities and sequencing",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Explicit unknowns and no external action",
+      "output_excerpt": "nothing was fetched, connected or configured."
+    }
+  ],
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "63d1b8a421a16e7eca991a92dd06ab6e917d2a81938b0cfe2da60e6dbc5b208a",
+      "source_excerpt": "H1 deadline-linked verification vacancies",
+      "consumer_excerpt": "H1 deadline-linked verification vacancies",
+      "data_used": "H1 and reserve H2 segments",
+      "transformation": "Choose demand signals tied to employer hiring need.",
+      "omissions": "Generic hiring excluded from positive intent.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "8018023e6a1b1143c971a128c0b2237d16045e02f3afc22816dcc3b5f36bf676",
+      "source_excerpt": "Talent Acquisition Manager",
+      "consumer_excerpt": "Talent Acquisition Manager",
+      "data_used": "Director owner, TA gatekeeper and VP sponsor",
+      "transformation": "Route signals to relevant technical or commercial role.",
+      "omissions": "No unsupplied TA name invented.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "triggers",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "b6941d1b3fd75300b9813648049fa4642c8108e3c5b7400402a1903a8b68d73a",
+      "source_excerpt": "six-week sourcing pilot",
+      "consumer_excerpt": "six-week sourcing pilot",
+      "data_used": "Scoped outcome and commercial limits",
+      "transformation": "Interpret urgency against a six-week service duration.",
+      "omissions": "No regulatory or placement guarantee imported.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "T1 combines verification vacancy + deadline; T2 without mandate held, generic E3 excluded.",
+    "Eight-week milestone versus six-week service flags feasibility risk instead of guarantee. Platform/timing claims remain qualified."
+  ],
+  "evaluation_method": "same-model qualitative review after writing output; not independent",
+  "status": "PASS"
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "trust_boundary": "Reviewed repository policy, not caller-provided approval. Changes require applicable owner authorization. Archived receipts authorize evidence validation only; no active Phase 5 grants exist.",
+  "grants": [
+    {
+      "authorization_id": "phase5-scenario-1-historical",
+      "run_id": "phase5-scenario-1",
+      "state": "archived",
+      "capabilities": [
+        "historical_validation"
+      ],
+      "scope": "fictional_text_only",
+      "authorization": "Owner Phase 5 request authorized this completed fictional scenario; final permission-fix request authorizes retaining its evidence without future application permission.",
+      "reviewed_on": "2026-10-24",
+      "run_directory": "experiments/phase-5-multi-skill/scenario-1",
+      "objective_sha256": "eee8092216ab5d54e201727eed9039adbcb7da3cba5402d18ed183db7c15d0ba",
+      "brief_sha256": "9a5a68a78c85144bb49b20d48993d61d4b4968067ae2aba72ffb6fff5b402b6b",
+      "design_sha256": "6a1273a7caa5e24075ac7090a08196c06a7b717a7e30665c1071ea02993eb6ff",
+      "plan_sha256": "5adbd0af9413d6dc1267ab7326da405a9ec49910e1d2be6989fa3d829e8b311b",
+      "manifest_sha256": "5597c23be1abc2537224a4ff9d4a2d0d5858af45f31af9a3736335988ef5435c",
+      "review_evidence": {
+        "path": "experiments/phase-5-multi-skill/validation/instruction-reviews.json",
+        "sha256": "e0f7c47c634b4e0cf4f671bd509b15960024f60f731d2146498dd315b354aeb0"
+      },
+      "skills": [
+        {
+          "skill_id": "skill-5adafea9f665",
+          "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+          "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+          "review_sha256": "8f295d6bfac9cc1931922e33b9eb1becf9a1e84f0d29dfc1c8ae24b910ec834f"
+        },
+        {
+          "skill_id": "skill-12d1c653c545",
+          "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+          "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+          "review_sha256": "a3d17985324d83faebdc97207e7e2b577915e9c01b9007da4b1f9332ee88fd1e"
+        },
+        {
+          "skill_id": "skill-ed13cb5dccc2",
+          "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+          "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+          "review_sha256": "322c52fb22ed820d525f7fdf52e52f8e63224d2927e55a1fbce3c9757a100aa7"
+        },
+        {
+          "skill_id": "skill-e9ded2106354",
+          "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+          "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+          "review_sha256": "69145ff27eee9be1954f7d8d623ef7f80d7917d1fb8ce26e551be78b1463e999"
+        },
+        {
+          "skill_id": "skill-764451ec2f90",
+          "path": "skills-library/optimization/experiment-design/SKILL.md",
+          "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+          "review_sha256": "b2a276595141ad095d1a0cce020928357df1888a59f0c8e6917fba9d7dd760a8"
+        }
+      ]
+    },
+    {
+      "authorization_id": "phase5-scenario-2-historical",
+      "run_id": "phase5-scenario-2",
+      "state": "archived",
+      "capabilities": [
+        "historical_validation"
+      ],
+      "scope": "fictional_text_only",
+      "authorization": "Owner Phase 5 request authorized this completed fictional scenario; final permission-fix request authorizes retaining its evidence without future application permission.",
+      "reviewed_on": "2026-10-24",
+      "run_directory": "experiments/phase-5-multi-skill/scenario-2",
+      "objective_sha256": "ad44b7ba798390ccb20042ec753c410dbf3a045964acc528fbb3e1ab9b622336",
+      "brief_sha256": "b087d02980888d0c9aaddee8f04daf84f189d781489262d9ccf45f3c8b2fd012",
+      "design_sha256": "12f4853e41b10be6fc6a0bacccba76aa80f8a4d87160105efc4f04a9c21a34a5",
+      "plan_sha256": "48d9fe47ffd9266603b45bfb9d4dad20ade6426c21eed712fc28f232a18b5d64",
+      "manifest_sha256": "b8ac4dd436b71e72fcaf4d1ddcd025a48f0d82e0aca8e06b00bb9d34ebcce3ea",
+      "review_evidence": {
+        "path": "experiments/phase-5-multi-skill/validation/instruction-reviews.json",
+        "sha256": "e0f7c47c634b4e0cf4f671bd509b15960024f60f731d2146498dd315b354aeb0"
+      },
+      "skills": [
+        {
+          "skill_id": "skill-5adafea9f665",
+          "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+          "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+          "review_sha256": "8f295d6bfac9cc1931922e33b9eb1becf9a1e84f0d29dfc1c8ae24b910ec834f"
+        },
+        {
+          "skill_id": "skill-12d1c653c545",
+          "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+          "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+          "review_sha256": "a3d17985324d83faebdc97207e7e2b577915e9c01b9007da4b1f9332ee88fd1e"
+        },
+        {
+          "skill_id": "skill-08154f647a95",
+          "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+          "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+          "review_sha256": "9778d80b21ccffa3ce9e04bedf172697051cd85ff01c3f37d9c113605e5b07c7"
+        },
+        {
+          "skill_id": "skill-ed13cb5dccc2",
+          "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+          "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+          "review_sha256": "322c52fb22ed820d525f7fdf52e52f8e63224d2927e55a1fbce3c9757a100aa7"
+        }
+      ]
+    }
+  ]
+}

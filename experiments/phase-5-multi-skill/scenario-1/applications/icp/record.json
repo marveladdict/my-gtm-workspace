@@ -1,0 +1,54 @@
+{
+  "skill_id": "skill-5adafea9f665",
+  "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+  "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+  "reason": "Choose narrow company hypotheses before contact selection; retain unvalidated counts.",
+  "step": "icp",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+    "reviewer": "Codex in this conversation",
+    "reviewed_on": "2026-10-24",
+    "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read original in tool output, read saved input/upstream artifacts, reasoned and authored this output. Python only saves, hashes and checks evidence. No autonomous/model API executor.",
+  "input": {
+    "path": "applications/icp/input.json",
+    "sha256": "bc7230cbab743235c10db56fe976b5a7d4fc6c2f71288ba61a7306a1070be845"
+  },
+  "output": {
+    "path": "applications/icp/output.md",
+    "sha256": "a89812040ba9ffceb495ecfa90c7df453b7b9a08ac0444f9b561fad8f99846b8"
+  },
+  "method_requirements_followed": [
+    {
+      "requirement": "Gather product, price, customer proof and constraints",
+      "output_excerpt": "Price: $24,000/year."
+    },
+    {
+      "requirement": "Generate 3\u20135 hypotheses and four-dimension scores",
+      "output_excerpt": "| H4 multi-product standardization"
+    },
+    {
+      "requirement": "Develop only the top two cards",
+      "output_excerpt": "## Top card 2 \u2014 H2 approval system migration"
+    },
+    {
+      "requirement": "Narrow and assess list-building specificity without inventing a count",
+      "output_excerpt": "actual contact counts and TAM remain unknown"
+    }
+  ],
+  "handoffs": [],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Four narrow hypotheses; totals 17,15,13,12 recomputed. H1/H2 map product capabilities to different triggers.",
+    "No proof/customer count asserted; original specificity benchmark explicitly unverified. PASS covers local ICP deliverable, not market validation."
+  ],
+  "evaluation_method": "same-model qualitative review after writing output; not independent",
+  "status": "PASS"
+}

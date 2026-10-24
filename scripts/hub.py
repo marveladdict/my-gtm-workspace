@@ -10,11 +10,20 @@ from hub.engine import Hub, markdown, clean
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='GTM Skills Hub: discover, plan, and inspect skill-use reviews. Codex applies reviewed Markdown in chat; this CLI never interprets it.')
+    parser = argparse.ArgumentParser(description='GTM Skills Hub: discover, plan Codex workflows, check saved evidence, and inspect reviews. Codex applies reviewed Markdown in chat; this CLI never interprets it.')
     sub = parser.add_subparsers(dest='command', required=True)
-    for command in ('discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'skill-use', 'pilot', 'execute-approved', 'icp-brief', 'icp-check', 'validate'):
+    for command in ('workflow-plan', 'workflow-check', 'discover', 'plan', 'learn', 'demo', 'browse', 'review', 'review-template', 'skill-use', 'pilot', 'execute-approved', 'icp-brief', 'icp-check', 'validate'):
         child = sub.add_parser(command)
         child.add_argument('--json', action='store_true', help='Print structured JSON rather than Markdown.')
+        if command == 'workflow-plan':
+            child.add_argument('request')
+            child.add_argument('--brief', type=Path)
+            child.add_argument('--design', type=Path, help='Codex-selected discovery queries and dependency DAG; no execution.')
+            child.add_argument('--authorization', help='ID in the reviewed workflow authorization registry; never inferred from past runs.')
+            child.add_argument('--run-id', help='Identity of this specific new run.')
+            child.add_argument('--run-dir', type=Path, help='Exact directory authorized for the new run.')
+        if command == 'workflow-check':
+            child.add_argument('run_dir', type=Path)
         if command in ('discover', 'plan'):
             child.add_argument('request', help='Describe a GTM task in quotes.')
         if command == 'discover':
@@ -43,7 +52,16 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         hub = Hub()
-        if args.command == 'skill-use':
+        if args.command == 'workflow-plan':
+            from hub.multi_skill import prepare
+            result = prepare(hub, args.request,
+                             json.loads(args.brief.read_text()) if args.brief else None,
+                             json.loads(args.design.read_text()) if args.design else None,
+                             authorization_id=args.authorization, run_id=args.run_id, run_dir=args.run_dir)
+        elif args.command == 'workflow-check':
+            from hub.multi_skill import check_run
+            result = check_run(hub, args.run_dir)
+        elif args.command == 'skill-use':
             from hub.skill_use import report
             result = report(hub.skill_use_reviews, args.identifier)
         elif args.command == 'icp-brief':
@@ -96,7 +114,7 @@ def main(argv=None):
             result = {'kind': 'validation', 'status': 'passed', 'skills': len(hub.rows), 'tracks': len(hub.learning['tracks']),
                       'checks': ['Phase 2 validator', 'catalog integrity and installation snapshot', '158 current-hash skill-use reviews', 'separate instruction/tool/external capabilities', 'taxonomy/learning references', 'nine-stage fictional demo', 'legacy code-adapter gate'],
                       'not_verified': ['runtime execution', 'external connectivity', 'source authenticity', 'licensing']}
-        if args.json:
+        if args.json or args.command in ('workflow-plan', 'workflow-check'):
             print(json.dumps(result, indent=2, ensure_ascii=False))
         elif args.command == 'skill-use':
             print(result['notice'])

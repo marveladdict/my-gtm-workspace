@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "scripts/hub.py",
+    "workflow-plan",
+    "Verify email addresses with a provider and sync the contacts into HubSpot for a fictional campaign.",
+    "--brief",
+    "experiments/phase-5-multi-skill/validation/robustness/unavailable-service/brief.json",
+    "--design",
+    "experiments/phase-5-multi-skill/validation/robustness/unavailable-service/design.json",
+    "--json"
+  ],
+  "exit_code": 0
+}

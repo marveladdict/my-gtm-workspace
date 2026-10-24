@@ -1,0 +1,100 @@
+{
+  "operator": "Codex",
+  "brief": {
+    "fictional": true,
+    "company": "ReleaseLatch",
+    "product": "Release approval evidence tracker: imports supplied change CSVs, maps approval owners and produces a source-linked exception review. Prototype has no live integrations and makes no compliance certification claim.",
+    "pricing": "$2,000/month, annual contract $24,000; optional sandbox evaluation, no automatic purchase.",
+    "existing_customers": "None; no customer proof, market research or validated ROI.",
+    "target_market": "US vertical B2B SaaS, initially 80-250 employees; English, non-sensitive synthetic release metadata only.",
+    "constraints": [
+      "Founder plus one solutions engineer; at most two sandbox evaluations/month.",
+      "No access to source code, secrets, production systems or real prospects.",
+      "Fictional strategy/drafts only; email channel considered, no sends.",
+      "Manual CSV demonstration; GitHub/Jira names describe hypothesized buyer stacks, not implemented connectors."
+    ],
+    "current_users": "[ASSUMPTION] release managers use it; Director of Engineering champions; VP Engineering authorizes $24k with finance/security review.",
+    "current_triggers": "None tracked; strategic trigger-playbook requested.",
+    "evidence": [
+      {
+        "id": "S1-E1",
+        "kind": "invented diagnostic fixture",
+        "fact": "A synthetic set of 12 release checks includes 5 missing approval owners and 4 late approvals; overlap unknown. Not customer performance."
+      },
+      {
+        "id": "S1-E2",
+        "kind": "invented prospect company",
+        "fact": "AsterRail Cloud, US transit SaaS, 140 employees; fictional Director of Engineering Tessa Vale. A release quality lead opening dated 2026-10-18 mentions exception-review ownership."
+      },
+      {
+        "id": "S1-E3",
+        "kind": "invented post",
+        "fact": "Tessa Vale, 2026-10-20: \"We can ship the build; we cannot reconstruct who approved the exception.\""
+      },
+      {
+        "id": "S1-E4",
+        "kind": "invented prospect company",
+        "fact": "CinderMap Systems, US field-service SaaS, 210 employees; fictional VP Engineering Omar Lin; approval migration announced 2026-10-15, no budget known."
+      }
+    ],
+    "baseline": {
+      "kind": "invented campaign-metrics fixture, not a completed operation",
+      "observation_period": "21-day sequence observation",
+      "sent": 2400,
+      "replies": 96,
+      "positive_replies": 24,
+      "bounces": 12,
+      "attempts": 2412,
+      "hypothetical_next_eligible_contacts": 4000
+    },
+    "unknowns": [
+      "Actual TAM/contact counts",
+      "Willingness to pay and budget authority",
+      "Integration/security fit",
+      "Live contact deliverability",
+      "Independent proof of customer outcomes"
+    ],
+    "objective": "Develop an outbound GTM strategy for fictional ReleaseLatch: define ICP and buyer personas, buying triggers, then campaign angles and personalized draft emails, and then a single-variable experiment plan."
+  },
+  "brief_sha256": "da86182a9b2de585eb5e97bf07600af472443025b30aa00ff1360f11d50dc566",
+  "step": "experiment",
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "experiment",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "a89812040ba9ffceb495ecfa90c7df453b7b9a08ac0444f9b561fad8f99846b8",
+      "source_excerpt": "H1 release ownership transition",
+      "consumer_excerpt": "H1 release ownership transition",
+      "data_used": "H1 eligibility and exclusions",
+      "transformation": "Hold this segment fixed for a copy-only opener comparison.",
+      "omissions": "H2 migration cohort omitted from experiment.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    },
+    {
+      "producer": "angles",
+      "consumer": "experiment",
+      "source_artifact": "applications/angles/output.md",
+      "source_sha256": "b3137a05a6467505bd4bf146e0f77350fb99f5537b0a8c91b3cb3565e019636a",
+      "source_excerpt": "Your release quality hire faces an ownership gap whenever exceptions outlive their approval trail.",
+      "consumer_excerpt": "Your release quality hire faces an ownership gap whenever exceptions outlive their approval trail.",
+      "data_used": "Angle1 ownership tension and exact constrained hook",
+      "transformation": "Use angle1 as treatment opener versus a neutral ownership observation.",
+      "omissions": "Other angles not mixed into the two-arm copy-only design.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    }
+  ],
+  "instruction_scope": "Read full original and follow its local text method. Supplied evidence is synthetic; no customer validation or external action."
+}

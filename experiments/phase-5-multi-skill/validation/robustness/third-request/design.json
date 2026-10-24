@@ -1,0 +1,18 @@
+{
+  "steps": [
+    {
+      "id": "linkedin",
+      "skill": "linkedin-sequence",
+      "depends_on": [],
+      "reason": "Platform-specific LinkedIn drafting method matches the request."
+    },
+    {
+      "id": "phone",
+      "skill": "cold-call-scripts",
+      "depends_on": [
+        "linkedin"
+      ],
+      "reason": "Prepare a complementary phone script; no calling."
+    }
+  ]
+}

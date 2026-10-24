@@ -1,0 +1,60 @@
+{
+  "queries": [],
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "pricing",
+        "target_market",
+        "constraints",
+        "existing_customers"
+      ],
+      "reason": "Select employer segments needing verification capacity; avoid candidate-acquisition targeting."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "pricing",
+        "product",
+        "current_users"
+      ],
+      "reason": "Distinguish verification owner, sponsor and talent gatekeeper before packaging."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "product",
+        "pricing",
+        "service_scope",
+        "existing_customers"
+      ],
+      "reason": "Convert scoped recruitment work into an outcome-led offer without placement guarantees."
+    },
+    {
+      "id": "triggers",
+      "skill": "trigger-finder",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "current_triggers",
+        "evidence"
+      ],
+      "reason": "Rank role-specific vacancies and milestones against the scoped offer before acquisition drafts."
+    }
+  ]
+}

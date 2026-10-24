@@ -1,0 +1,54 @@
+{
+  "skill_id": "skill-5adafea9f665",
+  "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+  "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+  "reason": "Select employer segments needing verification capacity; avoid candidate-acquisition targeting.",
+  "step": "icp",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+    "reviewer": "Codex in this conversation",
+    "reviewed_on": "2026-10-24",
+    "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read original in tool output, read saved input/upstream artifacts, reasoned and authored this output. Python only saves, hashes and checks evidence. No autonomous/model API executor.",
+  "input": {
+    "path": "applications/icp/input.json",
+    "sha256": "ed814d5184a6f1038a2dc0443e36a284a0167c0d387eb7895f0afcf7e191c1dc"
+  },
+  "output": {
+    "path": "applications/icp/output.md",
+    "sha256": "63d1b8a421a16e7eca991a92dd06ab6e917d2a81938b0cfe2da60e6dbc5b208a"
+  },
+  "method_requirements_followed": [
+    {
+      "requirement": "Input extraction and constraints",
+      "output_excerpt": "Potential assignment spend $15,000"
+    },
+    {
+      "requirement": "3\u20135 narrow hypotheses with 1\u20135 scores",
+      "output_excerpt": "| H4 generic software hiring"
+    },
+    {
+      "requirement": "Top-two full cards",
+      "output_excerpt": "## Top card 2 \u2014 H2 verification leader building team"
+    },
+    {
+      "requirement": "Narrowness and unknown information",
+      "output_excerpt": "500\u20135,000-contact specificity benchmark remains an unverified planning check"
+    }
+  ],
+  "handoffs": [],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Four hypotheses, totals17/14/13/11; targets purchasing employers, not job seekers.",
+    "Deadline+vacancy combination separates H1 from leadership-only H2. Actual market size and authority remain unknown."
+  ],
+  "evaluation_method": "same-model qualitative review after writing output; not independent",
+  "status": "PASS"
+}

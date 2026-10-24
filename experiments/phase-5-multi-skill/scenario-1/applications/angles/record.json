@@ -1,0 +1,91 @@
+{
+  "skill_id": "skill-e9ded2106354",
+  "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+  "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+  "reason": "Generate three different tensions and constrained hooks for the chosen buyer and real fictional trigger inputs.",
+  "step": "angles",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+    "reviewer": "Codex in this conversation",
+    "reviewed_on": "2026-10-24",
+    "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read original in tool output, read saved input/upstream artifacts, reasoned and authored this output. Python only saves, hashes and checks evidence. No autonomous/model API executor.",
+  "input": {
+    "path": "applications/angles/input.json",
+    "sha256": "bbeed169d856b52bada377fdf42bfdecd360e1a3aaa46d4d968348e477736599"
+  },
+  "output": {
+    "path": "applications/angles/output.md",
+    "sha256": "b3137a05a6467505bd4bf146e0f77350fb99f5537b0a8c91b3cb3565e019636a"
+  },
+  "method_requirements_followed": [
+    {
+      "requirement": "Context and persona deconstruction",
+      "output_excerpt": "Persona pressure: approval completeness"
+    },
+    {
+      "requirement": "Exactly three complete differentiated angles",
+      "output_excerpt": "## ANGLE 3 \u2014 Review handoff ambiguity"
+    },
+    {
+      "requirement": "Original constrained subject/hook format",
+      "output_excerpt": "Subject line: release ownership"
+    },
+    {
+      "requirement": "Comparison, trigger-led recommendation and measurement",
+      "output_excerpt": "Start angle1: the T3 complaint and T1 role notice support its ownership tension."
+    }
+  ],
+  "handoffs": [
+    {
+      "producer": "persona",
+      "consumer": "angles",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "dc22b37b84d7f141fd59fbfb67ab3593809fe92e1c1f6d9307d4d7be215cd7f8",
+      "source_excerpt": "Director of Engineering",
+      "consumer_excerpt": "Director of Engineering",
+      "data_used": "Director approval KPI, personal frustration and sober tone",
+      "transformation": "Generate three different tensions for this persona.",
+      "omissions": "VP migration segment is not mixed into a controlled H1 copy experiment.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    },
+    {
+      "producer": "triggers",
+      "consumer": "angles",
+      "source_artifact": "applications/triggers/output.md",
+      "source_sha256": "b54d9c217304ccf4690c881e32481d74a918f1ee6ce384fd08512e944c09e7f3",
+      "source_excerpt": "T3 explicit ownership complaint",
+      "consumer_excerpt": "T3 explicit ownership complaint",
+      "data_used": "T3 complaint plus T1 ownership hire, E2/E3 supporting context",
+      "transformation": "Lead with evidence-based ownership tension; retain weaker backup angles.",
+      "omissions": "No claimed detector or audit deadline.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Exactly3 angles with different pains; hooks14/15/15 words, subjects2 lowercase words.",
+    "No invented proof. Fifty-send rule qualified as triage; controlled plan will not infer causality from different cohorts."
+  ],
+  "evaluation_method": "same-model qualitative review after writing output; not independent",
+  "status": "PASS"
+}
