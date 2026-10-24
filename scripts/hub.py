@@ -19,6 +19,9 @@ def main(argv=None):
             child.add_argument('request')
             child.add_argument('--brief', type=Path)
             child.add_argument('--design', type=Path, help='Codex-selected discovery queries and dependency DAG; no execution.')
+            child.add_argument('--authorization', help='ID in the reviewed workflow authorization registry; never inferred from past runs.')
+            child.add_argument('--run-id', help='Identity of this specific new run.')
+            child.add_argument('--run-dir', type=Path, help='Exact directory authorized for the new run.')
         if command == 'workflow-check':
             child.add_argument('run_dir', type=Path)
         if command in ('discover', 'plan'):
@@ -53,7 +56,8 @@ def main(argv=None):
             from hub.multi_skill import prepare
             result = prepare(hub, args.request,
                              json.loads(args.brief.read_text()) if args.brief else None,
-                             json.loads(args.design.read_text()) if args.design else None)
+                             json.loads(args.design.read_text()) if args.design else None,
+                             authorization_id=args.authorization, run_id=args.run_id, run_dir=args.run_dir)
         elif args.command == 'workflow-check':
             from hub.multi_skill import check_run
             result = check_run(hub, args.run_dir)

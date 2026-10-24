@@ -48,6 +48,8 @@ Discovery now uses specific GTM task facets and current local-usability reviews.
 
 Phase 5 adds [Codex-operated multi-skill workflows](experiments/phase-5-multi-skill/README.md): two completed fictional strategies, actual artifact handoffs and hash-bound evidence. `workflow-plan` uses existing discovery and a Codex-supplied dependency design; `workflow-check` validates saved evidence. Python does not apply the skills or operate external services.
 
+Phase 5 case approvals are archived for historical validation only. A new workflow needs a new, matching per-run review and authorization; it cannot inherit these case approvals. The pre-existing standing ICP permission is preserved. See [run authorization](docs/skill-review-and-activation.md#multi-skill-run-authorization).
+
 ## Start here
 
 1. Browse the [searchable skill index](catalog/index.md).

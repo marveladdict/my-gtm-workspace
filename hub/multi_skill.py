@@ -1,9 +1,10 @@
 """Discovery-backed Codex work orders and evidence checks; no LLM/tool executor."""
 import hashlib
+from copy import copy, deepcopy
 import json
 from pathlib import Path
 
-from .skill_use import require_capability
+from .skill_use import require_run_capability
 
 
 NOTICE = ('Python discovers, checks dependencies and validates saved evidence. '
@@ -49,7 +50,7 @@ def ordered(steps):
     return result
 
 
-def prepare(hub, request, brief=None, design=None):
+def prepare(hub, request, brief=None, design=None, *, authorization_id=None, run_id=None, run_dir=None):
     """A model supplies deliverable queries and a DAG, never a Python skill selector."""
     brief = {} if brief is None else brief
     design = {} if design is None else design
@@ -86,25 +87,50 @@ def prepare(hub, request, brief=None, design=None):
             raise ValueError('Required brief keys must be a string list.')
         missing = [key for key in requires if brief.get(key) in (None, '', [], {})]
         review = hub.skill_use_reviews[row['id']]
+        authorization = {'status': 'required', 'reason': 'Every new workflow needs its own registered review and authorization.'}
         if review['classification'] != 'local_complete' or review['reasoning_scope'] != 'complete':
             readiness = 'BLOCKED'
         elif review['instruction_application']['decision'] == 'blocked':
             readiness = 'BLOCKED'
-        elif review['instruction_application']['decision'] != 'approved':
-            readiness = 'REVIEW_REQUIRED'
         elif brief.get('fictional') is not True:
             readiness = 'BLOCKED'
         else:
-            readiness = 'READY_FOR_CODEX'
+            readiness = 'REVIEW_REQUIRED'
+            if authorization_id is not None:
+                try:
+                    run_review = require_run_capability(hub.root, row['id'], authorization_id, run_id=run_id,
+                                                       run_dir=run_dir, objective=request, brief=brief, design=design)
+                except (PermissionError, ValueError, OSError, TypeError) as error:
+                    authorization = {'status': 'rejected', 'reason': str(error)}
+                    readiness = 'BLOCKED'
+                else:
+                    review = {**review, 'instruction_application': run_review['decision']}
+                    authorization = {'status': 'approved', 'authorization_id': authorization_id, 'run_id': run_id}
+                    readiness = 'READY_FOR_CODEX'
         result['steps'].append({**spec, 'skill_id': row['id'], 'path': row['path'],
                                 'source_sha256': row['content_hash']['value'],
                                 'review': review, 'readiness': readiness,
+                                'authorization': authorization,
                                 'missing_inputs': missing, 'execution_status': 'not_executed'})
         result['missing_information'].extend(f"{spec['id']}: {key}" for key in missing)
     states = {s['readiness'] for s in result['steps']}
     result['status'] = ('blocked' if 'BLOCKED' in states else
                         'needs_information' if result['missing_information'] else
                         'review_required' if 'REVIEW_REQUIRED' in states else 'ready_for_codex')
+    return result
+
+
+def retrieval_snapshot(plan):
+    """Compare retrieval/design, excluding mutable permission status. No authority."""
+    result = deepcopy(plan)
+    result.pop('status', None)
+    for step in result['steps']:
+        step.pop('authorization', None)
+        step.pop('readiness', None)
+    for query in result['discovery']:
+        for row in query['result']['results']:
+            row.pop('readiness', None)
+            row['instruction_use']['capabilities'].pop('instruction_application', None)
     return result
 
 
@@ -123,9 +149,27 @@ def check_run(hub, run_dir, minimum=4):
         raise ValueError('A fictional Codex-operated run is required.')
     if manifest.get('external_actions') != [] or manifest.get('imported_code_executed') is not False:
         raise ValueError('Only text applications with no declared external operations are allowed.')
-    if plan != prepare(hub, plan['objective'], brief, design):
+    receipt = json.loads(local_file(root, 'authorization.json').read_text())
+    historical_reviews = {}
+    for spec in plan['steps']:
+        reviewed = require_run_capability(hub.root, spec['skill_id'], receipt.get('authorization_id'),
+                                         run_id=receipt.get('run_id'), run_dir=root,
+                                         objective=plan['objective'], brief=brief, design=design,
+                                         purpose='historical_validation',
+                                         plan_sha256=digest(local_file(root, 'plan.json')),
+                                         manifest_sha256=digest(local_file(root, 'run.json')))
+        if reviewed['decision'] != spec['review']['instruction_application']:
+            raise ValueError('Historical review snapshot drift.')
+        historical_reviews[spec['skill_id']] = reviewed
+    # Archived permissions are used only as pinned historical metadata for
+    # retrieval replay, never as the current authority for a new application.
+    historical_hub = copy(hub)
+    historical_hub.skill_use_reviews = deepcopy(hub.skill_use_reviews)
+    for key, reviewed in historical_reviews.items():
+        historical_hub.skill_use_reviews[key]['instruction_application'] = reviewed['decision']
+    if retrieval_snapshot(plan) != retrieval_snapshot(prepare(historical_hub, plan['objective'], brief, design)):
         raise ValueError('Plan/discovery/review snapshot drift; inspect and regenerate plan.')
-    if plan['status'] != 'ready_for_codex':
+    if plan['status'] != 'ready_for_codex' or any(s['readiness'] != 'READY_FOR_CODEX' for s in plan['steps']):
         raise ValueError('Run was not ready for Codex.')
     steps = {s['id']: s for s in plan['steps']}
     applications = manifest['applications']
@@ -138,8 +182,7 @@ def check_run(hub, run_dir, minimum=4):
         for key in ('skill_id', 'path', 'source_sha256', 'reason'):
             if record[key] != spec[key]:
                 raise ValueError('Application identity/selection mismatch: ' + key)
-        require_capability(hub.root, spec['skill_id'], 'instruction_application', fictional=True)
-        if record['review'] != spec['review']['instruction_application']:
+        if record['review'] != historical_reviews[spec['skill_id']]['decision']:
             raise ValueError('Application review is stale.')
         if record.get('status') not in {'PASS', 'PARTIAL', 'FAIL', 'BLOCKED'}:
             raise ValueError('Invalid application status.')
@@ -235,6 +278,7 @@ def check_run(hub, run_dir, minimum=4):
             raise ValueError('Synthesis uncertainty missing.')
     return {'status': 'PASS', 'applications': len(applications), 'handoffs': handoff_count,
             'final_contributions': len(synthesis['contributions']),
+            'authorization': 'historical_validation_only; no new skill application authorized',
             'application_statuses': statuses, 'semantic_evaluation': 'same_model_only',
             'notice': 'Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions.'}
 

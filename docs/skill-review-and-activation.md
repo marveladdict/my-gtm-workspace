@@ -23,6 +23,24 @@ Use [the review form](../templates/skill-review.md). For another complete local 
 
 ## Collection inventory
 
+### Multi-skill run authorization
+
+Keep technical assessments and legitimate standing decisions in `hub/skill-use-reviews.json`. The original ICP approval predates Phase 5 and remains unchanged. A scenario-specific review belongs in that run's evidence and never silently promotes its skills to standing approval.
+
+`require_run_capability` enforces a separate registry, `hub/workflow-authorizations.json`. `workflow-plan` requires an explicit authorization ID, run ID and run directory for new use, even when an individual skill has a standing permission. Without them it returns `review_required`; an invalid supplied grant returns `blocked`. A caller-provided `approved` flag, an old record or a familiar skill slug cannot grant permission.
+
+A reviewed active grant must have a future, timezone-aware `expires_at`, `fictional_text_only` scope, permitted capabilities, the exact run directory, run ID, and canonical SHA-256 bindings for objective/brief/design. Its review-evidence path and byte hash, per-skill ID/path/source hash and per-review canonical hash must agree. The review must confirm full original reading, completeness, compatibility, safety, rights uncertainty and the applicable authorization. Current source/catalog/hash checks and explicit current blockers still apply. Expired, revoked, mismatched, incomplete or unsafe-path grants fail closed. No grant can authorize imported tools or external actions.
+
+The registry is repository policy reviewed like code; a new applicable owner instruction and recorded full-text review are needed before adding a new run grant. The CLI cannot issue or activate grants. This is not a signed identity service: someone authorized to modify trusted code/policy can change the rules. Untrusted briefs/designs/outputs cannot modify that trust anchor.
+
+The two completed Phase 5 grants are `archived` and allow only `historical_validation`. Their saved plans and run manifests are also hash-bound. `workflow-check` uses them to verify the historical review and artifacts; it does not call the current instruction-application permission check or grant new use. Audit copies may be checked without becoming executable runs. After a future run completes, replace its active permission with a reviewed, snapshot-bound archive grant for evidence validation. Do not retain an active permission merely to keep past evidence checks passing.
+
+Example preparation after a genuinely new review/registered authorization (placeholders are not valid grants):
+
+```bash
+python3 -B scripts/hub.py workflow-plan "<objective>" --brief <brief.json> --design <design.json> --authorization <registered-id> --run-id <new-run-id> --run-dir <authorized-run-directory> --json
+```
+
 The [review overlay](../hub/skill-use-reviews.json) covers all 158 unchanged imports. Primary categories are mutually exclusive: `local_complete`, `missing_resources`, `installation_pointer`, `external_access_required`, and `local_tools_required`. Required-resource lists can record additional blockers. `reasoning_scope: partial` means useful text work is possible, not completion of the source's full method. See [the inventory summary](skill-use-inventory.md).
 
 `catalog/` stays the historical authoritative identity/hash snapshot. Its static service-name flags and `inactive` installation status are preserved; current instruction-use findings live in the overlay and appear in hub discovery. Installation inactivity does not prohibit approved in-place application.

@@ -40,7 +40,8 @@ class MultiSkillTests(unittest.TestCase):
         with patch.object(self.hub, 'discover', wraps=self.hub.discover) as discover:
             result = prepare(self.hub, brief['objective'], brief, design)
         self.assertEqual([c.args[0] for c in discover.call_args_list], [brief['objective'], *design['queries']])
-        self.assertEqual(result['status'], 'ready_for_codex')
+        self.assertEqual(result['status'], 'review_required')
+        self.assertTrue(all(s['authorization']['status'] == 'required' for s in result['steps']))
         self.assertTrue(all(s['execution_status'] == 'not_executed' for s in result['steps']))
 
     def test_no_design_does_not_claim_execution(self):
@@ -136,7 +137,7 @@ class MultiSkillTests(unittest.TestCase):
     def test_source_snapshot_tamper_rejected(self):
         root = self.copied_run()
         self.rewrite(root, 'plan.json', lambda d: d['steps'][0].update(source_sha256='0' * 64))
-        with self.assertRaisesRegex(ValueError, 'snapshot drift'):
+        with self.assertRaisesRegex((ValueError, PermissionError), 'snapshot drift'):
             check_run(self.hub, root)
 
     def test_path_escape_and_symlink_rejected(self):
@@ -150,7 +151,7 @@ class MultiSkillTests(unittest.TestCase):
                     (root / 'alias').symlink_to(external)
                 path = '../external.txt' if kind == 'escape' else 'alias'
                 self.rewrite(root, 'run.json', lambda d: d.update(final_deliverable={'path': path, 'sha256': digest(external)}))
-                with self.assertRaises(ValueError):
+                with self.assertRaises((ValueError, PermissionError)):
                     check_run(self.hub, root)
 
     def test_additional_yaml_is_bound(self):
@@ -175,7 +176,7 @@ class MultiSkillTests(unittest.TestCase):
         root = self.copied_run()
         self.rewrite(root, 'synthesis-input.json', lambda d: d['contributions'].pop())
         self.rewrite(root, 'run.json', lambda d: d['synthesis_input'].update(sha256=digest(root / 'synthesis-input.json')))
-        with self.assertRaisesRegex(ValueError, 'consume every'):
+        with self.assertRaisesRegex(PermissionError, 'manifest mismatch'):
             check_run(self.hub, root)
 
 

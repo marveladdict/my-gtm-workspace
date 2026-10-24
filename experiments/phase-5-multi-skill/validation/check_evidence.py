@@ -11,6 +11,15 @@ from hub.engine import Hub
 from hub.multi_skill import check_preservation, check_run
 
 
+def retrieval_only(plan):
+    """Old logs retain their historical approvals, never current authority."""
+    from hub.multi_skill import retrieval_snapshot
+    result = retrieval_snapshot(plan)
+    for step in result['steps']:
+        step['review'].pop('instruction_application', None)
+    return result
+
+
 def validate():
     base = Path(__file__).resolve().parents[1]
     hub = Hub()
@@ -44,8 +53,16 @@ def validate():
         saved = json.loads((p / 'stdout.json').read_text())
         from hub.multi_skill import prepare
         actual = prepare(hub, saved['objective'], json.loads((p / 'brief.json').read_text()), json.loads((p / 'design.json').read_text()))
-        if actual != saved or actual['status'] != expected:
+        if retrieval_only(actual) != retrieval_only(saved) or actual['status'] != expected:
             raise ValueError('Robustness result drift: ' + case)
+    permission_base = base / 'validation/permission-fix/starting-integrity.json'
+    if permission_base.exists():
+        from hub.multi_skill import digest
+        checkpoint = json.loads(permission_base.read_text())
+        if any(digest(ROOT / path) != sha for path, sha in checkpoint['preserved_files'].items()):
+            raise ValueError('Original Phase 5 evidence or protected sources changed during permission correction.')
+        if digest(ROOT / 'hub/skill-use-reviews.json') != checkpoint['global_review_baseline_sha256']:
+            raise ValueError('Global approval overlay differs from the pre-Phase-5 baseline.')
     return {'status': 'PASS', 'runs': runs, 'preservation': preservation,
             'content_checks': ['three constrained angle hooks/subjects', 'eight ICP score totals', 'null experiment IDs/results', 'three replayed robustness plans'],
             'limits': 'Structure, hashes and exact excerpts only. Same-model semantic evaluation is separate; no live effectiveness or authenticated operation audit.'}

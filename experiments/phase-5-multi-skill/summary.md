@@ -1,5 +1,7 @@
 # Phase 5 assessment
 
+Permission correction: historical Phase 5 approval is now enforced through two archived, validation-only run grants. The global review overlay is restored exactly to the pre-Phase-5 base, including the legitimate standing ICP decision. New workflows require their own reviewed, expiring, input/source-bound grant. The original scenario outputs and evidence below are unchanged. See [the correction and current verification results](validation/permission-fix/README.md); the119-test results below describe the original execution.
+
 **PASS for the requested Codex-operated fictional multi-skill system.** Two independently authored fictional projects are complete, each with at least four actual imported-method applications, actual artifact handoffs, final strategy/drafts and separate same-model evaluation. No autonomous Python/model executor or live integration readiness is claimed. Live operations remain BLOCKED; market effectiveness is unverified.
 
 Starting latest main: `84176b8b691b290fa32db3512d43a025c2d070df`, including merged functional validation and Phase4.5 discovery improvements. Work is isolated on `phase-5-multi-skill-workflows`, for PR review only; no merge authorized. Shell Git transport failed, so the exact signed base and tree were obtained through the GitHub connector and verified by Git hashes. The previous branch is retained; the local base is a shallow boundary.
