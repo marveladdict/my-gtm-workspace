@@ -1,0 +1,203 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+    "primary_intent": "icp",
+    "capabilities": {
+      "persona": [
+        "transcripts",
+        "pain"
+      ]
+    },
+    "task_facets": {
+      "interview-insights": [
+        "transcripts",
+        "pain"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-d19bdedf2044",
+      "slug": "persona-insights-analysis",
+      "name": "persona-insights-analysis",
+      "category": "personalization",
+      "description": "Analyzes sales call transcripts to produce deep, structured persona intelligence reports. Use this skill whenever the user wants to understand their buyers better, extract insights from call recordings, build persona profiles, or analyze patterns across discovery calls — even if they just say \"analyze my calls\", \"what are my buyers saying\", \"build a persona\", \"extract insights from transcripts\", or share transcripts via CSV, MCP (Claap, Modjo, Gong, Chorus), or raw text paste. Always produces a full persona report with goals, pains, objections, feature requests, verbatims, buying signals, and strategic recommendations.",
+      "path": "skills-library/personalization/persona-insights-analysis/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional transcript text",
+          "Explicit structured-document output choice"
+        ],
+        "notes": "Raw-text transcript ingestion and the entire written persona-report method are inline. MCP retrieval and React output are alternatives, not requirements for the structured-document path. Never manufacture missing verbatims to meet quota or equate sample count with validated certainty.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 51,
+          "text": "Accept transcripts from any of the following sources. Normalize all inputs"
+        },
+        {
+          "line": 170,
+          "text": "What did they ask for that doesn't exist (or they didn't know exists)?"
+        },
+        {
+          "line": 235,
+          "text": "Ranked list with % of calls where each request appeared — direct product roadmap input."
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Gong",
+          "lemlist"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [
+          {
+            "line": 10,
+            "text": "pains, objections, feature requests, verbatims, buying signals, and strategic recommendations."
+          },
+          {
+            "line": 169,
+            "text": "### 4.5 — Feature Requests & Product Gaps"
+          },
+          {
+            "line": 171,
+            "text": "- Explicit requests (\"I wish it could…\", \"do you have…?\", \"we need…\")"
+          },
+          {
+            "line": 206,
+            "text": "- Requests for a business case or ROI calculation"
+          },
+          {
+            "line": 234,
+            "text": "### Top feature requests (ranked by frequency)"
+          },
+          {
+            "line": 276,
+            "text": "- Feature requests (explicit + implied)"
+          },
+          {
+            "line": 300,
+            "text": "#### Feature Requests"
+          },
+          {
+            "line": 326,
+            "text": "- Feature requests to escalate to product team"
+          },
+          {
+            "line": 354,
+            "text": "- Minimum verbatims per persona: 5 (goals/pains), 3 (objections), 3 (feature requests)"
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 165,
+      "matched_capabilities": [
+        "persona"
+      ],
+      "why": [
+        "Task-specific method: interview-insights; evidence: transcripts, pain (+140 points).",
+        "Metadata evidence: feature, objections, report, requests, transcripts (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-61ea97e80d42",
+      "slug": "pain-identifier",
+      "name": "pain-identifier",
+      "category": "personalization",
+      "description": "Identify and prioritize evidence-based pain points a target company likely faces, based on growth signals, tech stack, hiring activity, and industry context. Use when asked \"what are [company]'s pain points\", \"research pain points for [company]\", \"why would [company] buy\", \"what problems does [company] face\", \"qualify this lead\", \"account research for [company]\", \"help me personalize outreach to [company]\", or \"what signals should I mention in my email to [company]\".",
+      "path": "skills-library/personalization/pain-identifier/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional company profile, solution and observable signals"
+        ],
+        "notes": "The signal-to-pain mapping, weighted rubric, output and confidence categories are inline. Complete supplied fictional facts permit local analysis; external LinkedIn/website/Crunchbase collection is an additional scope, never implied by this classification.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 20,
+          "text": "## Step 1 — Gather inputs"
+        },
+        {
+          "line": 22,
+          "text": "Ask for:"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "HubSpot",
+          "Salesforce"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 66.428,
+      "matched_capabilities": [
+        "persona"
+      ],
+      "why": [
+        "Task-specific method: interview-insights; evidence: transcripts, pain (+55 points).",
+        "Metadata evidence: pain (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": false
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Assess purchase signals for this fictional account, then draft a LinkedIn follow-up sequence.",
+    "primary_intent": "outbound",
+    "capabilities": {
+      "sequence": [
+        "sequence",
+        "linkedin",
+        "follow up"
+      ],
+      "signals": [
+        "signals"
+      ]
+    },
+    "task_facets": {
+      "linkedin-messages": [
+        "linkedin",
+        "follow up"
+      ],
+      "event-timing": [
+        "signals"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-ed13cb5dccc2",
+      "slug": "trigger-finder",
+      "name": "trigger-finder",
+      "category": "sales-triggers",
+      "description": "Buying trigger analysis skill for outbound sales teams. Identifies and interprets trigger events (funding, hiring, tool changes, job changes, LinkedIn activity, M&A, etc.) to help time outreach and sharpen messaging. Works in two modes: (1) Strategic — given an ICP, recommends the best triggers to activate and the right messaging angle for each; (2) Tactical — given a specific company or signal, explains how to exploit it right now. ALWAYS use this skill when the user mentions signals, triggers, buying intent, \"right time to reach out\", timing outreach, \"they just raised\", \"they just hired\", \"they changed jobs\", job postings, funding rounds, tech stack changes, LinkedIn activity, or any event-based prospecting. Use it even if the user just says \"when should I reach out to X\".",
+      "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Strategic trigger cards and tactical interpretation can be produced from fictional product/ICP/event inputs using the supplied framework. Tool feature and timing claims require qualification; detection/setup is separate.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 33,
+          "text": "Read the user's input carefully. There are two modes:"
+        },
+        {
+          "line": 43,
+          "text": "If the input is ambiguous, ask one question: \"Are you looking to build a trigger strategy for a segment, or react to a specific signal for one company?\""
+        },
+        {
+          "line": 49,
+          "text": "When working strategically, ask for:"
+        },
+        {
+          "line": 81,
+          "text": "When reacting to a specific signal, ask for (if not already given):"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "HubSpot",
+          "Salesforce",
+          "lemlist"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-2bb14f0095f2",
+          "name": "linkedin-engager-icp",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-58edcfb3832d",
+          "name": "social-signal-campaign",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5b7ed5c3d2b0",
+          "name": "competitor-engagers",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5ce6c74e68b7",
+          "name": "signal-sourcer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-ed8ef0aeae87",
+          "name": "buying-signals-6",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 150.864,
+      "matched_capabilities": [
+        "signals"
+      ],
+      "why": [
+        "Task-specific method: event-timing; evidence: signals (+140 points).",
+        "Metadata evidence: linkedin, signals (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-f21e330a0c98",
+      "slug": "linkedin-sequence",
+      "name": "linkedin-sequence",
+      "category": "linkedin",
+      "description": "Writes a 2-message LinkedIn DM sequence sent after a connection request is accepted. Use this skill whenever the user wants to write LinkedIn outreach messages, says \"write me a LinkedIn sequence\", \"draft my LinkedIn DMs\", \"what do I send after they accept my connection?\", or asks for LinkedIn-specific outreach copy. Works for any industry, any product, any seniority level. Always produces a complete 2-message LinkedIn sequence calibrated for the platform's conversational context and character constraints.",
+      "path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "The complete two-message drafting workflow accepts existing context, has fallback angle inference and bans fabricated proof. It needs no service to write the three M1/M2A/M2B drafts; sending is a separate action.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 27,
+          "text": "## Phase 1 — Gather Context"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Instantly"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-036098fe26fc",
+          "name": "sdr-outbound-rules",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-12f281253d9f",
+          "name": "cold-call-scripts",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-d966f033c77f",
+          "name": "campaign-copywriting",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 131.433,
+      "matched_capabilities": [
+        "sequence"
+      ],
+      "why": [
+        "Task-specific method: linkedin-messages; evidence: linkedin, follow up (+118 points).",
+        "Metadata evidence: linkedin, sequence (BM25 relevance, capped at 18 points).",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-ed8ef0aeae87",
+      "slug": "buying-signals-6",
+      "name": "buying-signals-6",
+      "category": "gtm-strategy",
+      "description": "6 buying signals ranked by purchase correlation - Former Customers, New Leadership, High-Intent Website, Tech Stack Change, Expansion, and Hiring/Downsizing. Use when prioritizing outreach, building signal-based campaigns, or setting up intent tracking.",
+      "path": "skills-library/gtm-strategy/buying-signals-6/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "The signal taxonomy can be applied to supplied fictional facts to prioritize hypotheses without live service access. ColdIQ calls are conditional on live data/connection. Numerical performance claims are unverified source assertions, not validated outputs.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ",
+          "Salesforce"
+        ],
+        "environment_variable_names": [
+          "COLDIQ_API_KEY"
+        ],
+        "mcp_tools": [
+          "mcp__coldiq__*",
+          "mcp__coldiq__find_emails",
+          "mcp__coldiq__find_people",
+          "mcp__coldiq__find_signals",
+          "mcp__coldiq__search_jobs",
+          "mcp__coldiq__search_web"
+        ],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-2bb14f0095f2",
+          "name": "linkedin-engager-icp",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-58edcfb3832d",
+          "name": "social-signal-campaign",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5b7ed5c3d2b0",
+          "name": "competitor-engagers",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5ce6c74e68b7",
+          "name": "signal-sourcer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-ed13cb5dccc2",
+          "name": "trigger-finder",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 69.859,
+      "matched_capabilities": [
+        "signals"
+      ],
+      "why": [
+        "Task-specific method: event-timing; evidence: signals (+55 points).",
+        "Metadata evidence: purchase, signals, up (BM25 relevance, capped at 18 points).",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-afe2977a350f",
+      "slug": "linkedin-outbound-angle",
+      "name": "linkedin-outbound-angle",
+      "category": "linkedin",
+      "description": "Analyzes a LinkedIn profile and identifies the perfect outbound attack angle for personalized outreach. Use this skill whenever the user shares a LinkedIn profile URL, a screenshot, or copy-pasted profile data and wants to know how to approach this prospect — even if they just say \"analyze this profile\", \"how do I reach out to this person\", \"find me an angle for this lead\", \"write me an icebreaker for this prospect\", or \"what's the best hook for this LinkedIn profile\". Always asks for company context, ICP, and value prop before analyzing. Produces a prioritized angle recommendation with ready-to-use outreach hooks.",
+      "path": "skills-library/linkedin/linkedin-outbound-angle/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Copy-pasted profile data or a plain-language fictional profile is explicitly accepted. Codex can score fit and draft evidence-linked primary/back-up hooks without fetching LinkedIn. Behavioral inferences must remain hypotheses, never inferred personal facts.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 25,
+          "text": "## Phase 1 — Gather Context First"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Clay"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [
+          {
+            "line": 69,
+            "text": "If the user shares a LinkedIn URL → use `web_fetch` to retrieve the page."
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-050a26e40d7e",
+          "name": "personalization-subagent-pattern",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-43c94893feae",
+          "name": "personalization-6-buckets",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-617dd9832808",
+          "name": "personalization-hooks",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-eba3a03625ba",
+          "name": "FULL OUTREACH",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 62.739,
+      "matched_capabilities": [
+        "sequence"
+      ],
+      "why": [
+        "Task-specific method: linkedin-messages; evidence: linkedin, follow up (+55 points).",
+        "Metadata evidence: linkedin (BM25 relevance, capped at 18 points).",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-db1f67a26949",
+      "slug": "linkedin-campaign-complete",
+      "name": "linkedin-campaign-complete",
+      "category": "linkedin",
+      "description": "Complete LinkedIn campaign guide - targeting strategy, copywriting rules, human-like campaign steps, and message templates. Use when building LinkedIn outreach sequences, writing LinkedIn messages, or planning multi-touch campaigns.",
+      "path": "skills-library/linkedin/linkedin-campaign-complete/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "The copy rules, target prioritization and sequence timings support a complete fictional outreach plan with supplied signals. Templates are optional missing enrichment, not a mandatory router. Profile actions and sending remain external, unperformed actions.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ"
+        ],
+        "environment_variable_names": [
+          "COLDIQ_API_KEY"
+        ],
+        "mcp_tools": [
+          "mcp__coldiq__*",
+          "mcp__coldiq__enrich_person",
+          "mcp__coldiq__extract_post_engagement",
+          "mcp__coldiq__fetch_page_content",
+          "mcp__coldiq__find_emails",
+          "mcp__coldiq__find_signals",
+          "mcp__coldiq__verify_email"
+        ],
+        "missing_companions": [
+          "references/templates.md"
+        ],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 52.304,
+      "matched_capabilities": [
+        "sequence"
+      ],
+      "why": [
+        "Task-specific method: linkedin-messages; evidence: linkedin, follow up (+47 points).",
+        "Metadata evidence: linkedin (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": false
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

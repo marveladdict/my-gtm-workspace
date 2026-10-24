@@ -17,6 +17,8 @@ Python standard library only. No server, package installation, database, embeddi
 
 ## Explainable retrieval
 
+Phase 4.5 supersedes the general-discovery ranking below with task facets in `hub/discovery.py`, stricter metadata fallback, current-hash usability adjustments and complement protection. Stage-specific planning retains the capability contracts. The historical Phase 3 rules below explain the starting point; see [the current implementation report and reproducible evaluation](../validation/discovery-improvements/report.md) for the resulting behavior.
+
 1. Match a controlled vocabulary of phrases/synonyms to task capabilities. Prioritize diagnostic analytics over the campaign words in a diagnostic request; explicit Clay requirements are retained.
 2. Associate catalog records with capabilities through curated slug mappings, Phase 2 categories, and available capability tags. Exact ID/slug/name requests bypass intent filtering so all 158 resources are individually addressable.
 3. Add 32/29/26 points for preferred references and 10 for category/tag associations. Associations for the inferred primary task receive weight 2 in general discovery; stage-specific discovery receives weight 1.

@@ -1,0 +1,286 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Enrich missing work emails in a lead table with Clay and explain credit constraints.",
+    "primary_intent": "enrichment",
+    "capabilities": {
+      "enrichment": [
+        "enrich"
+      ],
+      "clay": [
+        "clay",
+        "clay"
+      ]
+    },
+    "task_facets": {
+      "clay-workflow": [
+        "clay"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-369b217e1af4",
+      "slug": "the-clay-expert",
+      "name": "The Clay Expert",
+      "category": "clay-workflows",
+      "description": "Clay platform consultant for B2B data enrichment and workflow automation. Covers tables, waterfall enrichment, credits, Claygent, and integrations.",
+      "path": "skills-library/clay-workflows/the-clay-expert/SKILL.md",
+      "quality": "external_reference_only",
+      "resource_type": "external_reference_pointer",
+      "compatibility": "insufficient_information",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "installation_pointer",
+        "reasoning_scope": "none",
+        "required_resources": [
+          "Upstream skill body/package"
+        ],
+        "notes": "This local file contains descriptive metadata and an external install pointer, not the actual operational instructions. Installation is not authorized.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ",
+          "Clay"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "claimed_in_file_not_verified",
+      "alternatives_and_complements": [],
+      "score": 150.391,
+      "matched_capabilities": [
+        "clay"
+      ],
+      "why": [
+        "Task-specific method: clay-workflow; evidence: clay (+140 points).",
+        "Metadata evidence: clay (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -5: external_reference_only; no execution approval implied.",
+        "Explicit Clay preference: retain provider-specific pointers with their limitations.",
+        "Current-hash usability review: installation_pointer (-10); scope none. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-d3ebf33b43d5",
+      "slug": "clay-enrichment-9step",
+      "name": "clay-enrichment-9step",
+      "category": "clay-workflows",
+      "description": "9-step workflow for 90%+ data coverage plus 58 Clay templates across 8 categories.",
+      "path": "skills-library/clay-workflows/clay-enrichment-9step/SKILL.md",
+      "quality": "external_reference_only",
+      "resource_type": "external_reference_pointer",
+      "compatibility": "insufficient_information",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "installation_pointer",
+        "reasoning_scope": "none",
+        "required_resources": [
+          "Upstream skill body/package"
+        ],
+        "notes": "This local file contains descriptive metadata and an external install pointer, not the actual operational instructions. Installation is not authorized.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ",
+          "Clay"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "claimed_in_file_not_verified",
+      "alternatives_and_complements": [],
+      "score": 65.461,
+      "matched_capabilities": [
+        "clay"
+      ],
+      "why": [
+        "Task-specific method: clay-workflow; evidence: clay (+55 points).",
+        "Metadata evidence: clay (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -5: external_reference_only; no execution approval implied.",
+        "Explicit Clay preference: retain provider-specific pointers with their limitations.",
+        "Current-hash usability review: installation_pointer (-10); scope none. No execution approval implied."
+      ],
+      "overlap_protected": false
+    },
+    {
+      "id": "skill-e613aa4cbd13",
+      "slug": "clay-buying-signals-5",
+      "name": "clay-buying-signals-5",
+      "category": "clay-workflows",
+      "description": "5 buying signals for Clay: Job Changes, Hiring, Website Visitors, Funding, Tech Changes with setup instructions.",
+      "path": "skills-library/clay-workflows/clay-buying-signals-5/SKILL.md",
+      "quality": "external_reference_only",
+      "resource_type": "external_reference_pointer",
+      "compatibility": "insufficient_information",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "installation_pointer",
+        "reasoning_scope": "none",
+        "required_resources": [
+          "Upstream skill body/package"
+        ],
+        "notes": "This local file contains descriptive metadata and an external install pointer, not the actual operational instructions. Installation is not authorized.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ",
+          "Clay"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "claimed_in_file_not_verified",
+      "alternatives_and_complements": [],
+      "score": 57.391,
+      "matched_capabilities": [
+        "clay"
+      ],
+      "why": [
+        "Task-specific method: clay-workflow; evidence: clay (+47 points).",
+        "Metadata evidence: clay (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -5: external_reference_only; no execution approval implied.",
+        "Explicit Clay preference: retain provider-specific pointers with their limitations.",
+        "Current-hash usability review: installation_pointer (-10); scope none. No execution approval implied."
+      ],
+      "overlap_protected": false
+    },
+    {
+      "id": "skill-af59c6c9142d",
+      "slug": "enrich-accounts-with-contacts-and-emails",
+      "name": "enrich-accounts-with-contacts-and-emails",
+      "category": "list-building",
+      "description": "Enrich a list of company domains into account IDs, relevant contacts, and work emails. Use when the user has multiple accounts or domains and wants OpenFunnel to return account-level contact lists with email coverage.",
+      "path": "skills-library/list-building/enrich-accounts-with-contacts-and-emails/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "signup.sh",
+          "api.sh",
+          "OpenFunnel account and enrichment credits"
+        ],
+        "notes": "Mandatory authentication/API wrappers are absent from the collected folder. Full contact discovery also requires external authenticated credit-consuming APIs; local intake/normalization is only partial.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 38,
+          "text": "2. **Prefer the batch-first path.** For domain inputs, start with batch account enrichment. Then run fast people enrichment for each resolved account. Do not use deep enrichment unless the user explicitly asks for it."
+        },
+        {
+          "line": 71,
+          "text": "Wait for user input. Then:"
+        },
+        {
+          "line": 75,
+          "text": "2. If the call succeeds, tell the user a 6-digit verification code was sent and ask for it:"
+        },
+        {
+          "line": 83,
+          "text": "3. Wait for user input. Then run `bash \"$SIGNUP\" verify \"<user_email>\" \"<code>\"`"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "OpenFunnel"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [
+          "~/.agents/skills"
+        ],
+        "unresolved_skill_or_route_references": [
+          "advanced-account-setup"
+        ],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-cbaa62204855",
+          "name": "enrich-and-research",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-d815f012126a",
+          "name": "enterprise-account-research",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 6.877,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: emails, enrich, work (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: missing_resources (-8); scope partial. No execution approval implied."
+      ],
+      "overlap_protected": false
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}
