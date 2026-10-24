@@ -1,0 +1,66 @@
+{
+  "original-cases.json": {
+    "rank1": {
+      "numerator": 8,
+      "denominator": 8,
+      "percent": 100.0
+    },
+    "top5": {
+      "numerator": 8,
+      "denominator": 8,
+      "percent": 100.0
+    },
+    "required_skill_coverage": {
+      "numerator": 12,
+      "denominator": 12,
+      "percent": 100.0
+    },
+    "irrelevant_recommendations": {
+      "numerator": 0,
+      "denominator": 16,
+      "percent": 0.0
+    },
+    "cases_with_irrelevant": {
+      "numerator": 0,
+      "denominator": 8,
+      "percent": 0.0
+    },
+    "negative_correct_abstentions": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    }
+  },
+  "new-cases.json": {
+    "rank1": {
+      "numerator": 32,
+      "denominator": 32,
+      "percent": 100.0
+    },
+    "top5": {
+      "numerator": 32,
+      "denominator": 32,
+      "percent": 100.0
+    },
+    "required_skill_coverage": {
+      "numerator": 38,
+      "denominator": 38,
+      "percent": 100.0
+    },
+    "irrelevant_recommendations": {
+      "numerator": 1,
+      "denominator": 65,
+      "percent": 1.54
+    },
+    "cases_with_irrelevant": {
+      "numerator": 1,
+      "denominator": 32,
+      "percent": 3.12
+    },
+    "negative_correct_abstentions": {
+      "numerator": 4,
+      "denominator": 4,
+      "percent": 100.0
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Clean duplicate contacts in a prospect spreadsheet without merging records automatically.",
+    "primary_intent": "quality",
+    "capabilities": {
+      "quality": [
+        "duplicate contacts",
+        "duplicate"
+      ]
+    },
+    "task_facets": {
+      "duplicate-data": [
+        "duplicate"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-69c1dfff9966",
+      "slug": "crm-duplicate-detector",
+      "name": "crm-duplicate-detector",
+      "category": "growth-engineering",
+      "description": "Detects, scores, and resolves duplicate contacts and company accounts in CRM systems. Use this skill whenever the user mentions duplicate records, dirty CRM data, double contacts, merged accounts, data quality issues, or asks to \"clean up the CRM\", \"find duplicates\", \"deduplicate contacts\", or \"fix our HubSpot / Salesforce data\". Accepts CSV exports, HubSpot MCP, or Salesforce MCP as input. Produces a scored duplicate report, a field-level merge plan, a bulk merge CSV, and prevention rules.",
+      "path": "skills-library/growth-engineering/crm-duplicate-detector/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_tools_required",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "Local artifact renderer for interactive React output",
+          "Authorized output-file creation"
+        ],
+        "notes": "Fictional CSV is an explicit offline input alternative; CRM APIs are optional. Matching, scoring and merge recommendations are usable as text, but the complete required interactive artifact and CSV file need local tool/output authorization. Actual CRM merges remain separately restricted.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 8,
+          "text": "Accepts CSV exports, HubSpot MCP, or Salesforce MCP as input. Produces a scored"
+        },
+        {
+          "line": 355,
+          "text": "| Missing `id` column | Warn user — merge plan cannot be generated without record IDs. Ask for re-export with IDs. |"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Clay",
+          "HubSpot",
+          "Salesforce"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-3f781f0b8003",
+          "name": "pipeline-analysis",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-aafb5334ea89",
+          "name": "revops",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-be513055f70c",
+          "name": "FULL CRM",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-fe3ca6706680",
+          "name": "AI Sales Pipeline",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 154.211,
+      "matched_capabilities": [
+        "quality"
+      ],
+      "why": [
+        "Task-specific method: duplicate-data; evidence: duplicate (+140 points).",
+        "Metadata evidence: clean, contacts, duplicate, records (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: local_tools_required (-5); scope partial. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-bb193b06c5f0",
+      "slug": "list-quality-scorecard",
+      "name": "list-quality-scorecard",
+      "category": "list-qa",
+      "description": "Pre-send quality scorecard for any lead list. Grades duplicate rate, title diversity, bad-title patterns, catch-all domain density, ICP fit, email verification coverage. Outputs a letter grade + action items BEFORE you send. Catches bad lists before they burn inboxes. Run after email enrichment, before Smartlead upload.",
+      "path": "skills-library/list-qa/list-quality-scorecard/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "scripts/score-list.ts",
+          "Supplied verification status and declared ICP for scoring"
+        ],
+        "notes": "The rubric supports a limited manual critique, but the documented runnable grader is absent and several score decay rules are underspecified. Do not claim the original numeric grader ran.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 20,
+          "text": "## Inputs"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Smartlead",
+          "Prospeo",
+          "MillionVerifier"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [
+          "scripts/score-list.ts"
+        ],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [
+          "blitz-list-builder",
+          "disco-like",
+          "list-builder",
+          "prospeo-full-export"
+        ],
+        "runtime_tool_evidence": [
+          {
+            "line": 42,
+            "text": "npx tsx scripts/score-list.ts --list=leads.csv --icp-file=client-profile.yaml --out=scorecard.md"
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 47.51,
+      "matched_capabilities": [
+        "quality"
+      ],
+      "why": [
+        "Task-specific method: duplicate-data; evidence: duplicate (+55 points).",
+        "Metadata evidence: duplicate (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+        "Current-hash usability review: missing_resources (-8); scope partial. No execution approval implied."
+      ],
+      "overlap_protected": false
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

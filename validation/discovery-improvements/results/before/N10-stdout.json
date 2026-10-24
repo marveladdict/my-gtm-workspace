@@ -1,0 +1,430 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Write a LinkedIn connection opener plus followups depending on whether the recipient answers.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-f21e330a0c98",
+      "slug": "linkedin-sequence",
+      "name": "linkedin-sequence",
+      "category": "linkedin",
+      "description": "Writes a 2-message LinkedIn DM sequence sent after a connection request is accepted. Use this skill whenever the user wants to write LinkedIn outreach messages, says \"write me a LinkedIn sequence\", \"draft my LinkedIn DMs\", \"what do I send after they accept my connection?\", or asks for LinkedIn-specific outreach copy. Works for any industry, any product, any seniority level. Always produces a complete 2-message LinkedIn sequence calibrated for the platform's conversational context and character constraints.",
+      "path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "The complete two-message drafting workflow accepts existing context, has fallback angle inference and bans fabricated proof. It needs no service to write the three M1/M2A/M2B drafts; sending is a separate action.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 27,
+          "text": "## Phase 1 — Gather Context"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Instantly"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-036098fe26fc",
+          "name": "sdr-outbound-rules",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-12f281253d9f",
+          "name": "cold-call-scripts",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-d966f033c77f",
+          "name": "campaign-copywriting",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 13.786,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: connection, linkedin, write (BM25 relevance, capped at 18 points)."
+      ]
+    },
+    {
+      "id": "skill-afe2977a350f",
+      "slug": "linkedin-outbound-angle",
+      "name": "linkedin-outbound-angle",
+      "category": "linkedin",
+      "description": "Analyzes a LinkedIn profile and identifies the perfect outbound attack angle for personalized outreach. Use this skill whenever the user shares a LinkedIn profile URL, a screenshot, or copy-pasted profile data and wants to know how to approach this prospect — even if they just say \"analyze this profile\", \"how do I reach out to this person\", \"find me an angle for this lead\", \"write me an icebreaker for this prospect\", or \"what's the best hook for this LinkedIn profile\". Always asks for company context, ICP, and value prop before analyzing. Produces a prioritized angle recommendation with ready-to-use outreach hooks.",
+      "path": "skills-library/linkedin/linkedin-outbound-angle/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Copy-pasted profile data or a plain-language fictional profile is explicitly accepted. Codex can score fit and draft evidence-linked primary/back-up hooks without fetching LinkedIn. Behavioral inferences must remain hypotheses, never inferred personal facts.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 25,
+          "text": "## Phase 1 — Gather Context First"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Clay"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [
+          {
+            "line": 69,
+            "text": "If the user shares a LinkedIn URL → use `web_fetch` to retrieve the page."
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-050a26e40d7e",
+          "name": "personalization-subagent-pattern",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-43c94893feae",
+          "name": "personalization-6-buckets",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-617dd9832808",
+          "name": "personalization-hooks",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-eba3a03625ba",
+          "name": "FULL OUTREACH",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 6.136,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: linkedin, write (BM25 relevance, capped at 18 points)."
+      ]
+    },
+    {
+      "id": "skill-6fe26c357e14",
+      "slug": "the-linkedin-creator",
+      "name": "linkedin-content",
+      "category": "linkedin",
+      "description": "Expert LinkedIn organic content strategist for B2B founders and GTM leaders. Use when the user asks about LinkedIn posting strategy, LinkedIn algorithm, LinkedIn hooks, LinkedIn carousels, LinkedIn content writing, LinkedIn profile optimization, LinkedIn engagement strategy, LinkedIn newsletter, LinkedIn comment strategy, or growing a LinkedIn audience. Also triggers on \"LinkedIn post\", \"LinkedIn content\", \"LinkedIn hook\", \"LinkedIn algorithm\", \"LinkedIn carousel\", \"LinkedIn profile\", \"LinkedIn engagement\", \"LinkedIn reach\", \"LinkedIn followers\", \"LinkedIn headline\", \"LinkedIn banner\", \"write a LinkedIn post\", \"LinkedIn strategy\". Do NOT use for LinkedIn Ads (use linkedin-ads skill) or LinkedIn outbound messaging/cold outreach sequences (use cold-email skill).",
+      "path": "skills-library/linkedin/the-linkedin-creator/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          ".claude/skills hooks/storytelling/formats/scheduling/engagement/cta/repurposing",
+          "resources/voice/coldiq-writing-guide.md",
+          "Referenced performance/templates resources"
+        ],
+        "notes": "Primary behavior routes every content task to absent subskills and requires missing voice/performance resources. Local high-level pillars are useful context but do not constitute the full routed workflow.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ"
+        ],
+        "environment_variable_names": [
+          "COLDIQ_API_KEY"
+        ],
+        "mcp_tools": [
+          "mcp__coldiq__*",
+          "mcp__coldiq__extract_post_engagement",
+          "mcp__coldiq__find_influencers",
+          "mcp__coldiq__find_signals"
+        ],
+        "missing_companions": [],
+        "unresolved_paths": [
+          "{SKILL_BASE}/.claude/skills/cta/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/engagement/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/formats/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/hooks/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/repurposing/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/scheduling/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/storytelling/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/{sub-skill}/SKILL.md",
+          "{SKILL_BASE}/resources/",
+          "{SKILL_BASE}/resources/design/graphic-design-briefs.md",
+          "{SKILL_BASE}/resources/performance/engagement-data-analysis.md",
+          "{SKILL_BASE}/resources/posts/kenny-posts-reference.csv",
+          "{SKILL_BASE}/resources/posts/mich-posts-reference.csv",
+          "{SKILL_BASE}/resources/references/content-strategy.md",
+          "{SKILL_BASE}/resources/references/linkedin-algorithm.md",
+          "{SKILL_BASE}/resources/references/linkedin-campaigns.md",
+          "{SKILL_BASE}/resources/templates/post-structure-templates.md",
+          "{SKILL_BASE}/resources/voice/coldiq-writing-guide.md"
+        ],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-8591e93da899",
+          "name": "social-content",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-c1728a8be5e6",
+          "name": "marketing-team",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 5.081,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: linkedin, on, write (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-47fbcd85ce8f",
+      "slug": "the-linkedin-ads-strategist",
+      "name": "linkedin-ads",
+      "category": "paid-distribution",
+      "description": "Expert LinkedIn Ads strategist for B2B companies. Use when the user asks about LinkedIn advertising, LinkedIn campaign setup, LinkedIn ad targeting, LinkedIn bidding strategies, LinkedIn ad formats, LinkedIn retargeting, LinkedIn ABM campaigns, LinkedIn Thought Leader Ads, LinkedIn funnel architecture, LinkedIn ads measurement/attribution, LinkedIn ads troubleshooting, LinkedIn creative best practices, or any B2B paid social strategy involving LinkedIn. Also triggers on \"LinkedIn campaign\", \"LinkedIn CPM\", \"LinkedIn CTR\", \"LinkedIn lead gen\", \"B2B ads\", \"demand gen on LinkedIn\", \"sponsored content\", or \"LinkedIn ads not working\". Do NOT use for LinkedIn organic content/posting (use linkedin-content skill) or LinkedIn outbound messaging (use cold-email skill).",
+      "path": "skills-library/paid-distribution/the-linkedin-ads-strategist/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          ".claude/skills audiences, bidding, campaign-setup, copy, creative and other routed subskills",
+          "references/ playbooks"
+        ],
+        "notes": "A routing shell with missing primary subskills and reference playbooks. A few principles are present; producing the routed full strategy would silently replace missing content.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ",
+          "HubSpot"
+        ],
+        "environment_variable_names": [
+          "COLDIQ_API_KEY"
+        ],
+        "mcp_tools": [
+          "mcp__coldiq__*",
+          "mcp__coldiq__enrich_company",
+          "mcp__coldiq__find_people",
+          "mcp__coldiq__find_signals",
+          "mcp__coldiq__search_ads"
+        ],
+        "missing_companions": [],
+        "unresolved_paths": [
+          "{SKILL_BASE}/.claude/skills/abm-strategy/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/ads-outbound-sync/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/audiences/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/bidding/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/campaign-setup/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/copy/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/creative/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/measurement/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/optimization/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/{sub-skill}/SKILL.md",
+          "{SKILL_BASE}/references/",
+          "{SKILL_BASE}/references/abm/ads-outbound-signaling-guide.md",
+          "{SKILL_BASE}/references/abm/linkedin-ads-abm-guide.md",
+          "{SKILL_BASE}/references/ad-formats.md",
+          "{SKILL_BASE}/references/benchmarks.md",
+          "{SKILL_BASE}/references/bidding-objectives.md",
+          "{SKILL_BASE}/references/competitive-research.md",
+          "{SKILL_BASE}/references/creative-strategy.md",
+          "{SKILL_BASE}/references/funnel-architecture.md",
+          "{SKILL_BASE}/references/measurement-attribution.md",
+          "{SKILL_BASE}/references/targeting-audiences.md",
+          "{SKILL_BASE}/references/troubleshooting.md"
+        ],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-02c08bf9e838",
+          "name": "Ad Creative",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-faf67218d8fc",
+          "name": "paid-ads",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 2.962,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: linkedin, on (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-ec4b49f2a8d5",
+      "slug": "dream-100-prospecting",
+      "name": "dream-100",
+      "category": "prospecting",
+      "description": "Deep-research prospecting on LinkedIn contacts. Parallel agent research producing sales rep reports: company intel, competitors, tech stack, funding, headcount, news, case study matching, personalized outreach drafting. Triggers on: dream 100, prospect research, linkedin research, sales research, contact research.",
+      "path": "skills-library/prospecting/dream-100-prospecting/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "external_access_required",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "Serper MCP/API",
+          "Exa MCP/API",
+          "Case-study data/reference",
+          "Reviewed delegation compatibility"
+        ],
+        "notes": "The full workflow explicitly requires live Serper/Exa research and Claude-style agents. Case-study reference template is included but needs actual supplied data; public research and bypass-permissions directives cannot be followed under Markdown-only scope.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 24,
+          "text": "## Step 0 — Intake"
+        },
+        {
+          "line": 335,
+          "text": "Ask for specific offer (e.g., \"Free audit\", \"$1 to start\", \"3 meetings or don't pay\")."
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "HubSpot",
+          "Salesforce",
+          "Serper",
+          "Exa",
+          "GA4",
+          "Apify",
+          "Instantly"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [
+          "mcp__apify__builtwith--builtwith-official-technology-scraper",
+          "mcp__apify__harvestapi--linkedin-profile-scraper",
+          "mcp__exa__web_search_exa",
+          "mcp__serper__google_search",
+          "mcp__serper__google_search_news"
+        ],
+        "missing_companions": [],
+        "unresolved_paths": [
+          "/Users/yourname/.claude/skills/dream-100",
+          "{{SKILL_DIR}}/references/case-study-matching.md",
+          "~/.claude/skills/dream-100/SKILL.md",
+          "~/.claude/skills/dream-100/references/case-study-matching.md",
+          "~/Downloads/dream100_report_{timestamp}.md",
+          "~/Downloads/dream100_result_*.json",
+          "~/Downloads/dream100_result_{slug}.json"
+        ],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 2.208,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: linkedin, on (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    }
+  ],
+  "deferred_overlaps": [
+    {
+      "id": "skill-eba3a03625ba",
+      "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+    }
+  ],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

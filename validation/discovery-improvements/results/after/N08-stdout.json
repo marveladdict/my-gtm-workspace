@@ -1,0 +1,214 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "A newly appointed CFO has a fresh mandate. Assess whether now is a good time to reach out.",
+    "primary_intent": "hiring",
+    "capabilities": {
+      "signals": [
+        "newly appointed"
+      ]
+    },
+    "task_facets": {
+      "event-timing": [
+        "newly appointed"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-ed13cb5dccc2",
+      "slug": "trigger-finder",
+      "name": "trigger-finder",
+      "category": "sales-triggers",
+      "description": "Buying trigger analysis skill for outbound sales teams. Identifies and interprets trigger events (funding, hiring, tool changes, job changes, LinkedIn activity, M&A, etc.) to help time outreach and sharpen messaging. Works in two modes: (1) Strategic — given an ICP, recommends the best triggers to activate and the right messaging angle for each; (2) Tactical — given a specific company or signal, explains how to exploit it right now. ALWAYS use this skill when the user mentions signals, triggers, buying intent, \"right time to reach out\", timing outreach, \"they just raised\", \"they just hired\", \"they changed jobs\", job postings, funding rounds, tech stack changes, LinkedIn activity, or any event-based prospecting. Use it even if the user just says \"when should I reach out to X\".",
+      "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Strategic trigger cards and tactical interpretation can be produced from fictional product/ICP/event inputs using the supplied framework. Tool feature and timing claims require qualification; detection/setup is separate.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 33,
+          "text": "Read the user's input carefully. There are two modes:"
+        },
+        {
+          "line": 43,
+          "text": "If the input is ambiguous, ask one question: \"Are you looking to build a trigger strategy for a segment, or react to a specific signal for one company?\""
+        },
+        {
+          "line": 49,
+          "text": "When working strategically, ask for:"
+        },
+        {
+          "line": 81,
+          "text": "When reacting to a specific signal, ask for (if not already given):"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "HubSpot",
+          "Salesforce",
+          "lemlist"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-2bb14f0095f2",
+          "name": "linkedin-engager-icp",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-58edcfb3832d",
+          "name": "social-signal-campaign",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5b7ed5c3d2b0",
+          "name": "competitor-engagers",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5ce6c74e68b7",
+          "name": "signal-sourcer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-ed8ef0aeae87",
+          "name": "buying-signals-6",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 159.035,
+      "matched_capabilities": [
+        "signals"
+      ],
+      "why": [
+        "Task-specific method: event-timing; evidence: newly appointed (+140 points).",
+        "Metadata evidence: now, out, reach, time (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-ed8ef0aeae87",
+      "slug": "buying-signals-6",
+      "name": "buying-signals-6",
+      "category": "gtm-strategy",
+      "description": "6 buying signals ranked by purchase correlation - Former Customers, New Leadership, High-Intent Website, Tech Stack Change, Expansion, and Hiring/Downsizing. Use when prioritizing outreach, building signal-based campaigns, or setting up intent tracking.",
+      "path": "skills-library/gtm-strategy/buying-signals-6/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "The signal taxonomy can be applied to supplied fictional facts to prioritize hypotheses without live service access. ColdIQ calls are conditional on live data/connection. Numerical performance claims are unverified source assertions, not validated outputs.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ",
+          "Salesforce"
+        ],
+        "environment_variable_names": [
+          "COLDIQ_API_KEY"
+        ],
+        "mcp_tools": [
+          "mcp__coldiq__*",
+          "mcp__coldiq__find_emails",
+          "mcp__coldiq__find_people",
+          "mcp__coldiq__find_signals",
+          "mcp__coldiq__search_jobs",
+          "mcp__coldiq__search_web"
+        ],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-2bb14f0095f2",
+          "name": "linkedin-engager-icp",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-58edcfb3832d",
+          "name": "social-signal-campaign",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5b7ed5c3d2b0",
+          "name": "competitor-engagers",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5ce6c74e68b7",
+          "name": "signal-sourcer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-ed13cb5dccc2",
+          "name": "trigger-finder",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 59,
+      "matched_capabilities": [
+        "signals"
+      ],
+      "why": [
+        "Task-specific method: event-timing; evidence: newly appointed (+55 points).",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": true
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Write a poem about moonlight.",
+    "primary_intent": null,
+    "capabilities": {},
+    "task_facets": {},
+    "constraints": [],
+    "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "no_match",
+  "results": [],
+  "deferred_overlaps": [],
+  "next_action": "No confident local match. Try a concrete GTM task, provider, skill name, or stable ID.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

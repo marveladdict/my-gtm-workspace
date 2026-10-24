@@ -1,0 +1,272 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Find organizations posting vacancies that suggest a specific operational problem.",
+    "primary_intent": "hiring",
+    "capabilities": {
+      "hiring": [
+        "vacancies"
+      ]
+    },
+    "task_facets": {
+      "hiring-problems": [
+        "vacancies"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-2db97a126809",
+      "slug": "spot-companies-hiring-for-specific-problems",
+      "name": "spot-companies-hiring-to-solve-specific-problems",
+      "category": "sales-triggers",
+      "description": "Spot companies hiring to solve specific problems (daily). Job posts are modern RFPs — budget is committed, leadership is aligned, they're ready to act. Inferred pain-points from hiring events are leading indicators of buying behavior.",
+      "path": "skills-library/sales-triggers/spot-companies-hiring-for-specific-problems/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "api.sh",
+          "signup.sh",
+          "OpenFunnel authenticated API/account"
+        ],
+        "notes": "Actual hiring-signal discovery and deployment depend on absent helper scripts and authenticated paid service. The intake rules alone do not produce the advertised results.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 40,
+          "text": "1. **NEVER rewrite or reframe the user's query.** Use the user's exact words as the search query. Do not add your own interpretation, expand abbreviations, add synonyms, or \"improve\" the query. If you think the query could be more specific, ask the user — do not modify it yourself."
+        },
+        {
+          "line": 73,
+          "text": "Wait for user input. Then:"
+        },
+        {
+          "line": 99,
+          "text": "**Examples of good inputs:**"
+        },
+        {
+          "line": 145,
+          "text": "Wait for user input."
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "OpenFunnel"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [
+          "~/.agents/skills"
+        ],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-3c56c972a5ef",
+          "name": "spot-companies-and-people-with-active-pain-points",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-a322836c7b94",
+          "name": "spot-companies-using-specific-tech-stack",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-fa61fef16d23",
+          "name": "spot-people-changing-jobs",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 139.173,
+      "matched_capabilities": [
+        "hiring"
+      ],
+      "why": [
+        "Task-specific method: hiring-problems; evidence: vacancies (+140 points).",
+        "Metadata evidence: specific (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: missing_resources (-8); scope partial. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-ed13cb5dccc2",
+      "slug": "trigger-finder",
+      "name": "trigger-finder",
+      "category": "sales-triggers",
+      "description": "Buying trigger analysis skill for outbound sales teams. Identifies and interprets trigger events (funding, hiring, tool changes, job changes, LinkedIn activity, M&A, etc.) to help time outreach and sharpen messaging. Works in two modes: (1) Strategic — given an ICP, recommends the best triggers to activate and the right messaging angle for each; (2) Tactical — given a specific company or signal, explains how to exploit it right now. ALWAYS use this skill when the user mentions signals, triggers, buying intent, \"right time to reach out\", timing outreach, \"they just raised\", \"they just hired\", \"they changed jobs\", job postings, funding rounds, tech stack changes, LinkedIn activity, or any event-based prospecting. Use it even if the user just says \"when should I reach out to X\".",
+      "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Strategic trigger cards and tactical interpretation can be produced from fictional product/ICP/event inputs using the supplied framework. Tool feature and timing claims require qualification; detection/setup is separate.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 33,
+          "text": "Read the user's input carefully. There are two modes:"
+        },
+        {
+          "line": 43,
+          "text": "If the input is ambiguous, ask one question: \"Are you looking to build a trigger strategy for a segment, or react to a specific signal for one company?\""
+        },
+        {
+          "line": 49,
+          "text": "When working strategically, ask for:"
+        },
+        {
+          "line": 81,
+          "text": "When reacting to a specific signal, ask for (if not already given):"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "HubSpot",
+          "Salesforce",
+          "lemlist"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-2bb14f0095f2",
+          "name": "linkedin-engager-icp",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-58edcfb3832d",
+          "name": "social-signal-campaign",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5b7ed5c3d2b0",
+          "name": "competitor-engagers",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5ce6c74e68b7",
+          "name": "signal-sourcer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-ed8ef0aeae87",
+          "name": "buying-signals-6",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 63.679,
+      "matched_capabilities": [
+        "hiring"
+      ],
+      "why": [
+        "Task-specific method: hiring-problems; evidence: vacancies (+55 points).",
+        "Metadata evidence: specific (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": false
+    },
+    {
+      "id": "skill-e613aa4cbd13",
+      "slug": "clay-buying-signals-5",
+      "name": "clay-buying-signals-5",
+      "category": "clay-workflows",
+      "description": "5 buying signals for Clay: Job Changes, Hiring, Website Visitors, Funding, Tech Changes with setup instructions.",
+      "path": "skills-library/clay-workflows/clay-buying-signals-5/SKILL.md",
+      "quality": "external_reference_only",
+      "resource_type": "external_reference_pointer",
+      "compatibility": "insufficient_information",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "installation_pointer",
+        "reasoning_scope": "none",
+        "required_resources": [
+          "Upstream skill body/package"
+        ],
+        "notes": "This local file contains descriptive metadata and an external install pointer, not the actual operational instructions. Installation is not authorized.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ",
+          "Clay"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "claimed_in_file_not_verified",
+      "alternatives_and_complements": [],
+      "score": 32,
+      "matched_capabilities": [
+        "hiring"
+      ],
+      "why": [
+        "Task-specific method: hiring-problems; evidence: vacancies (+47 points).",
+        "Documentation adjustment -5: external_reference_only; no execution approval implied.",
+        "Current-hash usability review: installation_pointer (-10); scope none. No execution approval implied."
+      ],
+      "overlap_protected": false
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

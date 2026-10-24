@@ -8,11 +8,12 @@ from pathlib import Path
 import re
 
 from .config import CAPABILITIES, CONTEXT_FIELDS, GATES, STAGES, WORKFLOWS
+from .discovery import TASKS, task_matches, subject_affinities
 from .native_icp import native_skill_errors
 from .skill_use import load_reviews, capability_status
 
 ROOT = Path(__file__).resolve().parents[1]
-STOP = set('i me my we our you your want need help please build create find make use using for a an the to of in and or with company companies skill skills gtm business businesses how can would like particular'.split())
+STOP = set('i me my we our you your want need help please build create find make use using for a an the to of in and or with company companies skill skills gtm business businesses how can would like particular is are was be been this that these those it its us about from into then before after do does give get write draft plan design define improve show tell explain next week what'.split())
 SAFETY = {
     'mode': 'planning_only', 'imported_skills_executed': False, 'external_actions': False,
     'activation_performed': False, 'accounts_connected_by_hub': False,
@@ -106,6 +107,9 @@ class Hub:
             for module in track['modules']:
                 if not set(module['skills']) <= self.by_slug.keys():
                     raise ValueError('Learning module references an unknown skill.')
+        for _, _, preferred in TASKS.values():
+            if not set(preferred) <= self.by_slug.keys():
+                raise ValueError('Discovery task references an unknown skill.')
         for _, _, _, preferred in CAPABILITIES.values():
             if not set(preferred) <= self.by_slug.keys():
                 raise ValueError('Task taxonomy references an unknown skill.')
@@ -117,8 +121,18 @@ class Hub:
         hits = {key: [phrase for phrase in config[1] if phrase_in(text, phrase)]
                 for key, config in CAPABILITIES.items()}
         hits = {key: phrases for key, phrases in hits.items() if phrases}
-        if 'analytics' in hits and re.search(r'underperform|analy[sz]|performance|reply rate|replies dropped', text):
+        facets = task_matches(request)
+        for key, evidence in facets.items():
+            capability = TASKS[key][0]
+            hits.setdefault(capability, []).extend(evidence)
+        if 'campaign-diagnosis' in facets:
             primary = 'analytics'
+        elif 'analytics' in hits and re.search(r'underperform|analy[sz]|performance|reply rate|replies dropped', text):
+            primary = 'analytics'
+        elif 'controlled-test' in facets:
+            primary = 'analytics'
+        elif 'revenue-process' in facets:
+            primary = 'crm'
         elif 'service' in hits or 'pricing' in hits:
             primary = 'service'
         elif 'enrichment' in hits or 'clay' in hits:
@@ -148,8 +162,8 @@ class Hub:
         constraints = []
         if re.search(r'without paid|no paid|offline|no api|without api|without credentials|free only', text):
             constraints.append('Prefer low-dependency study references; no external execution is available in this hub.')
-        return {'request': request.strip(), 'primary_intent': primary, 'capabilities': hits,
-                'constraints': constraints, 'method': 'Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings.'}
+        return {'request': request.strip(), 'primary_intent': primary, 'capabilities': hits, 'task_facets': facets,
+                'constraints': constraints, 'method': 'Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings.'}
 
     def dependencies(self, row):
         deps = row['dependencies']
@@ -194,9 +208,15 @@ class Hub:
         query_words = set(tokens(request)) - STOP
         direct = request.strip().casefold()
         results = []
+        affinities = subject_affinities(interpretation['task_facets']) if capabilities is None else {}
         for row in self.rows:
             score, why, matched = 0.0, [], []
-            for key in intent_keys:
+            overlap_protected = False
+            if slug(row) in affinities:
+                score, task, overlap_protected = affinities[slug(row)]
+                matched = [TASKS[k][0] for k in interpretation['task_facets'] if slug(row) in TASKS[k][2]]
+                why.append(f'Task-specific method: {task}; evidence: ' + ', '.join(interpretation['task_facets'][task]) + f' (+{score} points).')
+            for key in ([] if affinities else intent_keys):
                 title, _, categories, preferred = CAPABILITIES[key]
                 affinity = 0
                 if slug(row) in preferred:
@@ -210,11 +230,9 @@ class Hub:
                     why.append(f'{title}: +{affinity * weight} task-association points from catalog subject/category' + (' (primary intent).' if weight == 2 else '.'))
             exact = direct in (row['id'].casefold(), slug(row).casefold(), row['name'].casefold())
             if exact:
-                score += 120
+                score += 500
                 why.append('Exact stable ID, slug, or skill name match.')
             if capabilities is not None and not matched:
-                continue
-            if intent_keys and not matched and not exact:
                 continue
             words = self.docs[row['id']]
             freq = Counter(words)
@@ -226,7 +244,15 @@ class Hub:
                     lexical += idf * freq[word] * 2.2 / (freq[word] + 1.2 * (.25 + .75 * len(words) / self.average_length))
                 score += min(lexical, 18)
                 why.append('Metadata evidence: ' + ', '.join(sorted(useful)) + ' (BM25 relevance, capped at 18 points).')
-            if not (matched or exact or lexical >= 4):
+            title_words = set(tokens(row['name'] + ' ' + slug(row))) - STOP
+            strong_lexical = lexical >= 6 and len(useful) >= 2 and bool(useful & title_words)
+            if not (matched or exact or strong_lexical):
+                continue
+            # A metadata-only alternative needs substantial evidence and must not
+            # pad a focused task with distant matches. Broad workflow associations
+            # are kept only when no narrower task was recognized.
+            rare_title_matches = {word for word in useful & title_words if self.df[word] / len(self.rows) < .1}
+            if affinities and not matched and not exact and not (lexical >= 8 and len(rare_title_matches) >= 2):
                 continue
             # Readiness informs ordering within relevant candidates; never substitutes for relevance.
             quality_adjustment = {'complete_reference': 3, 'external_reference_only': -5, 'missing_dependencies': -3, 'requires_review': 0}[row['quality_classification']]
@@ -240,7 +266,16 @@ class Hub:
             if 'clay' in intent_keys and row['category'] == 'clay-workflows':
                 score += 18
                 why.append('Explicit Clay preference: retain provider-specific pointers with their limitations.')
-            results.append({**self.describe(row), 'score': round(score, 3), 'matched_capabilities': matched, 'why': why})
+            if capabilities is None:
+                review = self.skill_use_reviews[row['id']]
+                adjustment = {'local_complete': 4, 'missing_resources': -8, 'installation_pointer': -10,
+                              'external_access_required': -6, 'local_tools_required': -5}[review['classification']]
+                if interpretation['constraints'] and review['classification'] != 'local_complete':
+                    adjustment -= 10
+                score += adjustment
+                why.append(f'Current-hash usability review: {review["classification"]} ({adjustment:+}); scope {review["reasoning_scope"]}. No execution approval implied.')
+            results.append({**self.describe(row), 'score': round(score, 3), 'matched_capabilities': matched, 'why': why,
+                            'overlap_protected': overlap_protected})
         results.sort(key=lambda row: (-row['score'], row['id']))
         # Collapse only proven same-resource identities; keep functional alternatives visible.
         selected, deferred, identities = [], [], set()
@@ -256,7 +291,7 @@ class Hub:
             if source_key:
                 identities.add(source_key)
             # Prefer coverage of different capabilities before repeating related variants.
-            redundant = diversify and any(result['id'] in self.by_id[chosen['id']]['related_skill_ids'] and set(result['matched_capabilities']) == set(chosen['matched_capabilities']) for chosen in selected)
+            redundant = diversify and not result['overlap_protected'] and any(result['id'] in self.by_id[chosen['id']]['related_skill_ids'] and set(result['matched_capabilities']) == set(chosen['matched_capabilities']) for chosen in selected)
             if redundant:
                 deferred.append({'id': result['id'], 'reason': 'Functional overlap; shown as a related alternative rather than a redundant top recommendation.'})
             else:

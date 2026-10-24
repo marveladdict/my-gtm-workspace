@@ -1,0 +1,263 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+    "primary_intent": "outbound",
+    "capabilities": {
+      "sequence": [
+        "campaign"
+      ],
+      "messaging": [
+        "angles",
+        "distinct"
+      ]
+    },
+    "task_facets": {
+      "campaign-angles": [
+        "angles",
+        "distinct"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-e9ded2106354",
+      "slug": "campaign-angle-finder",
+      "name": "campaign-angle-finder",
+      "category": "personalization",
+      "description": "Analyzes a target persona and context to generate 3 distinct campaign angles for outbound sequences. Use this skill whenever the user wants to find the right angle for a campaign, asks \"what angle should I use for this persona\", \"give me campaign ideas for this target\", \"how should I approach this audience\", or provides a target and some context before writing emails. Always produces exactly 3 differentiated angles with rationale, campaign hook, and pain focus for each.",
+      "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "compatible_unverified",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Fictional target persona, offer, and context"
+        ],
+        "notes": "A complete context-to-three-angles workflow with hooks, subject constraints, sequence logic and comparison. All drafting can occur in the current conversation; no sends are part of generating angles.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 23,
+          "text": "## Phase 1 — Gather Context"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 165,
+      "matched_capabilities": [
+        "messaging"
+      ],
+      "why": [
+        "Task-specific method: campaign-angles; evidence: angles, distinct (+140 points).",
+        "Metadata evidence: angles, campaign, distinct, each, generate, hook (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-d966f033c77f",
+      "slug": "campaign-copywriting",
+      "name": "campaign-copywriting",
+      "category": "copywriting",
+      "description": "Creates cold email copy through a stepwise confirmation process. Use when writing email campaigns, given a campaign strategy document, website, or client context. Confirms direction at each step before outputting final copy.",
+      "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Full conversational copywriting workflow, templates, and QA rubric are present. Supplied fictional strategy/context supports draft copy and serialized YAML without research or upload. Preserve its decision checkpoints; downstream launch is separate and optional when no list exists.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 24,
+          "text": "## Input Sources"
+        },
+        {
+          "line": 573,
+          "text": "Input: Our capabilities are:"
+        },
+        {
+          "line": 885,
+          "text": "3. **Generate more on request** - If they ask for more ideas, provide them"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Smartlead",
+          "Prospeo",
+          "lemlist"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [
+          "campaign-strategy",
+          "disco-like",
+          "prospeo-full-export"
+        ],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-036098fe26fc",
+          "name": "sdr-outbound-rules",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-12f281253d9f",
+          "name": "cold-call-scripts",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-f21e330a0c98",
+          "name": "linkedin-sequence",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 68.669,
+      "matched_capabilities": [
+        "messaging"
+      ],
+      "why": [
+        "Task-specific method: campaign-angles; evidence: angles, distinct (+55 points).",
+        "Metadata evidence: campaign, each (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied.",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": false
+    },
+    {
+      "id": "skill-617dd9832808",
+      "slug": "personalization-hooks",
+      "name": "personalization-hooks",
+      "category": "personalization",
+      "description": "Personalization Hooks to Relevance - Strong Hook vs Lite Hook patterns with examples. Use when connecting research to messaging, choosing hook strength, or crafting personalized opening lines.",
+      "path": "skills-library/personalization/personalization-hooks/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional quotes/themes and approved claims"
+        ],
+        "notes": "Strong/lite hook selection and drafting patterns are inline and work on pasted fictional content. ColdIQ is a sourcing option; never invent evidence or copy the unverified customer-outcome numbers in examples.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ"
+        ],
+        "environment_variable_names": [
+          "COLDIQ_API_KEY"
+        ],
+        "mcp_tools": [
+          "mcp__coldiq__*",
+          "mcp__coldiq__enrich_person",
+          "mcp__coldiq__extract_post_engagement",
+          "mcp__coldiq__fetch_page_content",
+          "mcp__coldiq__find_emails",
+          "mcp__coldiq__find_signals",
+          "mcp__coldiq__verify_email"
+        ],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-050a26e40d7e",
+          "name": "personalization-subagent-pattern",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-43c94893feae",
+          "name": "personalization-6-buckets",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-afe2977a350f",
+          "name": "linkedin-outbound-angle",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-eba3a03625ba",
+          "name": "FULL OUTREACH",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 61.851,
+      "matched_capabilities": [
+        "messaging"
+      ],
+      "why": [
+        "Task-specific method: campaign-angles; evidence: angles, distinct (+47 points).",
+        "Metadata evidence: hook, opening (BM25 relevance, capped at 18 points).",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": false
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

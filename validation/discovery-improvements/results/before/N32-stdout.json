@@ -1,0 +1,227 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Outline a cold call opener and a script for a missed appointment.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-12f281253d9f",
+      "slug": "cold-call-scripts",
+      "name": "cold-call-scripts",
+      "category": "sdr-tools",
+      "description": "1-minute cold call script (5 steps) and no-show phone script. Use when training SDRs on calls, building call frameworks, or handling common phone scenarios.",
+      "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Core cold-call, no-show, and voicemail drafting templates are present. Missing optional references/objections.md limits objection-specific tasks. Use fictional context; do not fabricate social proof or place calls.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ"
+        ],
+        "environment_variable_names": [
+          "COLDIQ_API_KEY"
+        ],
+        "mcp_tools": [
+          "mcp__coldiq__*",
+          "mcp__coldiq__enrich_person",
+          "mcp__coldiq__extract_post_engagement",
+          "mcp__coldiq__fetch_page_content",
+          "mcp__coldiq__find_phone",
+          "mcp__coldiq__find_signals"
+        ],
+        "missing_companions": [
+          "references/objections.md"
+        ],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-036098fe26fc",
+          "name": "sdr-outbound-rules",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-d966f033c77f",
+          "name": "campaign-copywriting",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-f21e330a0c98",
+          "name": "linkedin-sequence",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 10.295,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: call, cold, script (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-5d03f1241541",
+      "slug": "outbound-triggers-6",
+      "name": "outbound-triggers-6",
+      "category": "sales-triggers",
+      "description": "6 Outbound premises from Flip The Script - CXO Passdown, Groundswell strategies, Multi-Persona, and Cold Outbound. Use when running pure cold outreach, building top-down or bottom-up campaigns, or multi-threading accounts.",
+      "path": "skills-library/sales-triggers/outbound-triggers-6/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "The targeting and messaging framework and example templates are self-contained for fictional drafting. Sourcing contacts and sending messages are separate unapproved actions; never invent adoption proof.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 28,
+          "text": "- Ask for direction to right person"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ"
+        ],
+        "environment_variable_names": [
+          "COLDIQ_API_KEY"
+        ],
+        "mcp_tools": [
+          "mcp__coldiq__*",
+          "mcp__coldiq__enrich_person",
+          "mcp__coldiq__find_emails",
+          "mcp__coldiq__find_people",
+          "mcp__coldiq__find_signals",
+          "mcp__coldiq__verify_email"
+        ],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 5.638,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: cold, script (BM25 relevance, capped at 18 points)."
+      ]
+    },
+    {
+      "id": "skill-eba3a03625ba",
+      "slug": "full-outreach",
+      "name": "FULL OUTREACH",
+      "category": "personalization",
+      "description": "Use when the user wants to craft hyper-personalized outreach messages for B2B contacts. Acts as a senior outreach strategist: captures the user's voice and value prop through a discovery questionnaire, pulls rich contact data (work history, education, skills) from FullEnrich, and drafts cold emails, LinkedIn DMs, or cold call scripts that feel hand-written. Triggers on: \"write outreach\", \"draft a cold email\", \"help me reach out\", \"write a message for\", \"prepare outreach\", \"let's do some outreach\", or any request to contact prospects with personalized messaging.",
+      "path": "skills-library/personalization/full-outreach/SKILL.md",
+      "quality": "external_reference_only",
+      "resource_type": "external_reference_pointer",
+      "compatibility": "insufficient_information",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "installation_pointer",
+        "reasoning_scope": "none",
+        "required_resources": [
+          "FullEnrich MCP installation/account",
+          "Upstream full-outreach instructions"
+        ],
+        "notes": "A FullEnrich install pointer and description, without the detailed discovery or drafting procedure.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ",
+          "FullEnrich"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "claimed_in_file_not_verified",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-050a26e40d7e",
+          "name": "personalization-subagent-pattern",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-43c94893feae",
+          "name": "personalization-6-buckets",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-617dd9832808",
+          "name": "personalization-hooks",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-afe2977a350f",
+          "name": "linkedin-outbound-angle",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": -0.014,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: call, cold (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -5: external_reference_only; no execution approval implied."
+      ]
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

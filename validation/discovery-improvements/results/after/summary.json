@@ -1,0 +1,2473 @@
+{
+  "label": "after",
+  "fixture_sha256": {
+    "original-cases.json": "52c588b01638e705783ae7f356fe6395b2125a69b0497a1a5ff0a7d8fa0d4528",
+    "new-cases.json": "8de09eba488a90924b1796e2781f13ce0e3f12e14d539a94214118930dd3273e"
+  },
+  "groups": {
+    "original-cases.json": {
+      "metrics": {
+        "rank1": {
+          "numerator": 8,
+          "denominator": 8,
+          "percent": 100.0
+        },
+        "top5": {
+          "numerator": 8,
+          "denominator": 8,
+          "percent": 100.0
+        },
+        "required_skill_coverage": {
+          "numerator": 12,
+          "denominator": 12,
+          "percent": 100.0
+        },
+        "irrelevant_recommendations": {
+          "numerator": 0,
+          "denominator": 16,
+          "percent": 0.0
+        },
+        "cases_with_irrelevant": {
+          "numerator": 0,
+          "denominator": 8,
+          "percent": 0.0
+        },
+        "negative_correct_abstentions": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        }
+      },
+      "cases": [
+        {
+          "id": "D01",
+          "request": "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+          "primary_expected": "icp-definer",
+          "expected": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "relevant": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "icp": [
+                "which companies"
+              ],
+              "persona": [
+                "buyer roles"
+              ]
+            },
+            "task_facets": {
+              "company-fit": [
+                "which companies"
+              ],
+              "buyer-roles": [
+                "buyer roles"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "icp-definer": "local_complete",
+            "persona-definer": "local_complete"
+          }
+        },
+        {
+          "id": "D02",
+          "request": "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+          "primary_expected": "linkedin-sequence",
+          "expected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle"
+          ],
+          "relevant": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "linkedin-outbound-angle",
+            "linkedin-sequence"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "linkedin",
+                "opening"
+              ]
+            },
+            "task_facets": {
+              "linkedin-messages": [
+                "linkedin",
+                "opening"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "linkedin-sequence": "local_complete",
+            "linkedin-outbound-angle": "local_complete",
+            "linkedin-campaign-complete": "local_complete"
+          }
+        },
+        {
+          "id": "D03",
+          "request": "Our fictional campaign delivered 1000 messages and got eight replies. Diagnose the numbers and suggest what to change.",
+          "primary_expected": "outbound-analyst",
+          "expected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "relevant": [
+            "outbound-analyst",
+            "email-metrics-benchmarks",
+            "closed-loop-analytics-upgrade",
+            "positive-reply-scoring"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Our fictional campaign delivered 1000 messages and got eight replies. Diagnose the numbers and suggest what to change.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "email-metrics-benchmarks",
+            "outbound-analyst"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Our fictional campaign delivered 1000 messages and got eight replies. Diagnose the numbers and suggest what to change.",
+            "primary_intent": "analytics",
+            "capabilities": {
+              "sequence": [
+                "campaign"
+              ],
+              "analytics": [
+                "campaign",
+                "diagnose"
+              ]
+            },
+            "task_facets": {
+              "campaign-diagnosis": [
+                "campaign",
+                "diagnose"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "outbound-analyst": "local_complete",
+            "email-metrics-benchmarks": "local_complete"
+          }
+        },
+        {
+          "id": "D04",
+          "request": "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+          "primary_expected": "campaign-angle-finder",
+          "expected": [
+            "campaign-angle-finder"
+          ],
+          "relevant": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "campaign-angle-finder"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "campaign"
+              ],
+              "messaging": [
+                "angles",
+                "distinct"
+              ]
+            },
+            "task_facets": {
+              "campaign-angles": [
+                "angles",
+                "distinct"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "campaign-angle-finder": "local_complete",
+            "campaign-copywriting": "local_complete",
+            "personalization-hooks": "local_complete"
+          }
+        },
+        {
+          "id": "D05",
+          "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+          "primary_expected": "persona-insights-analysis",
+          "expected": [
+            "persona-insights-analysis"
+          ],
+          "relevant": [
+            "persona-insights-analysis",
+            "persona-definer",
+            "pain-identifier"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "persona-insights-analysis"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "persona": [
+                "transcripts",
+                "pain"
+              ]
+            },
+            "task_facets": {
+              "interview-insights": [
+                "transcripts",
+                "pain"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "persona-insights-analysis": "local_complete",
+            "pain-identifier": "local_complete"
+          }
+        },
+        {
+          "id": "D06",
+          "request": "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+          "primary_expected": "experiment-design",
+          "expected": [
+            "experiment-design"
+          ],
+          "relevant": [
+            "experiment-design",
+            "ab-test-setup"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "experiment-design"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "experiment-design"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+            "primary_intent": "analytics",
+            "capabilities": {
+              "offer": [
+                "offer"
+              ],
+              "experiments": [
+                "experiment",
+                "experiment"
+              ]
+            },
+            "task_facets": {
+              "controlled-test": [
+                "experiment"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "experiment-design": "local_complete"
+          }
+        },
+        {
+          "id": "D07",
+          "request": "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+          "primary_expected": "trigger-finder",
+          "expected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "relevant": [
+            "trigger-finder",
+            "buying-signals-6",
+            "spot-people-changing-jobs"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "buying-signals-6",
+            "trigger-finder"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "outreach"
+              ],
+              "signals": [
+                "new support leader"
+              ]
+            },
+            "task_facets": {
+              "event-timing": [
+                "new support leader"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "trigger-finder": "local_complete",
+            "buying-signals-6": "local_complete"
+          }
+        },
+        {
+          "id": "D08",
+          "request": "Our fictional leads have no owners and marketing hands poorly qualified contacts to sales. Define qualification, routing and lifecycle stages.",
+          "primary_expected": "revops",
+          "expected": [
+            "revops"
+          ],
+          "relevant": [
+            "revops",
+            "full-crm",
+            "crm-duplicate-detector"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Our fictional leads have no owners and marketing hands poorly qualified contacts to sales. Define qualification, routing and lifecycle stages.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "revops"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "revops"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Our fictional leads have no owners and marketing hands poorly qualified contacts to sales. Define qualification, routing and lifecycle stages.",
+            "primary_intent": "crm",
+            "capabilities": {
+              "icp": [
+                "qualification"
+              ],
+              "crm": [
+                "routing"
+              ]
+            },
+            "task_facets": {
+              "revenue-process": [
+                "routing"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "revops": "local_complete"
+          }
+        }
+      ]
+    },
+    "new-cases.json": {
+      "metrics": {
+        "rank1": {
+          "numerator": 32,
+          "denominator": 32,
+          "percent": 100.0
+        },
+        "top5": {
+          "numerator": 32,
+          "denominator": 32,
+          "percent": 100.0
+        },
+        "required_skill_coverage": {
+          "numerator": 38,
+          "denominator": 38,
+          "percent": 100.0
+        },
+        "irrelevant_recommendations": {
+          "numerator": 1,
+          "denominator": 65,
+          "percent": 1.54
+        },
+        "cases_with_irrelevant": {
+          "numerator": 1,
+          "denominator": 32,
+          "percent": 3.12
+        },
+        "negative_correct_abstentions": {
+          "numerator": 4,
+          "denominator": 4,
+          "percent": 100.0
+        }
+      },
+      "cases": [
+        {
+          "id": "N01",
+          "request": "Before we source accounts, establish firmographic inclusion and exclusion criteria for our fictional product.",
+          "primary_expected": "icp-definer",
+          "expected": [
+            "icp-definer"
+          ],
+          "relevant": [
+            "icp-definer",
+            "persona-definer",
+            "icp-prompt-builder"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Before we source accounts, establish firmographic inclusion and exclusion criteria for our fictional product.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "icp-definer"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "icp-definer"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Before we source accounts, establish firmographic inclusion and exclusion criteria for our fictional product.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "icp": [
+                "firmographic"
+              ]
+            },
+            "task_facets": {
+              "company-fit": [
+                "firmographic"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "icp-definer": "local_complete"
+          }
+        },
+        {
+          "id": "N02",
+          "request": "Which types of businesses are most likely to benefit from this fictional offer?",
+          "primary_expected": "icp-definer",
+          "expected": [
+            "icp-definer"
+          ],
+          "relevant": [
+            "icp-definer",
+            "persona-definer",
+            "offer-definer"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Which types of businesses are most likely to benefit from this fictional offer?",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "icp-definer"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "icp-definer"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Which types of businesses are most likely to benefit from this fictional offer?",
+            "primary_intent": "icp",
+            "capabilities": {
+              "offer": [
+                "offer"
+              ],
+              "icp": [
+                "types of businesses"
+              ]
+            },
+            "task_facets": {
+              "company-fit": [
+                "types of businesses"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "icp-definer": "local_complete"
+          }
+        },
+        {
+          "id": "N03",
+          "request": "Map economic buyers, champions and end users, including their goals and objections.",
+          "primary_expected": "persona-definer",
+          "expected": [
+            "persona-definer"
+          ],
+          "relevant": [
+            "persona-definer",
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Map economic buyers, champions and end users, including their goals and objections.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "persona-definer"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "persona-definer"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Map economic buyers, champions and end users, including their goals and objections.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "persona": [
+                "economic buyers"
+              ]
+            },
+            "task_facets": {
+              "buyer-roles": [
+                "economic buyers"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "persona-definer": "local_complete"
+          }
+        },
+        {
+          "id": "N04",
+          "request": "Sketch a buyer persona for a fictional finance manager; the company segment is already decided.",
+          "primary_expected": "persona-definer",
+          "expected": [
+            "persona-definer"
+          ],
+          "relevant": [
+            "persona-definer",
+            "persona-insights-analysis"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Sketch a buyer persona for a fictional finance manager; the company segment is already decided.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "persona-definer"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "persona-definer"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Sketch a buyer persona for a fictional finance manager; the company segment is already decided.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "persona": [
+                "persona",
+                "persona"
+              ]
+            },
+            "task_facets": {
+              "buyer-roles": [
+                "persona"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "persona-definer": "local_complete"
+          }
+        },
+        {
+          "id": "N05",
+          "request": "Synthesize customer interview notes into recurring pains with verbatim evidence.",
+          "primary_expected": "persona-insights-analysis",
+          "expected": [
+            "persona-insights-analysis"
+          ],
+          "relevant": [
+            "persona-insights-analysis",
+            "pain-identifier",
+            "persona-definer"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Synthesize customer interview notes into recurring pains with verbatim evidence.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "persona-insights-analysis"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Synthesize customer interview notes into recurring pains with verbatim evidence.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "persona": [
+                "interview notes",
+                "synthesize"
+              ]
+            },
+            "task_facets": {
+              "interview-insights": [
+                "interview notes",
+                "synthesize"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "persona-insights-analysis": "local_complete",
+            "pain-identifier": "local_complete"
+          }
+        },
+        {
+          "id": "N06",
+          "request": "Code these discovery-call transcripts for themes and feature requests without inventing quotations.",
+          "primary_expected": "persona-insights-analysis",
+          "expected": [
+            "persona-insights-analysis"
+          ],
+          "relevant": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Code these discovery-call transcripts for themes and feature requests without inventing quotations.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "persona-insights-analysis"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Code these discovery-call transcripts for themes and feature requests without inventing quotations.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "persona": [
+                "transcripts",
+                "code"
+              ]
+            },
+            "task_facets": {
+              "interview-insights": [
+                "transcripts",
+                "code"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "persona-insights-analysis": "local_complete",
+            "pain-identifier": "local_complete"
+          }
+        },
+        {
+          "id": "N07",
+          "request": "A fictional account just raised capital. Identify purchase triggers and when to contact it.",
+          "primary_expected": "trigger-finder",
+          "expected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "relevant": [
+            "trigger-finder",
+            "buying-signals-6",
+            "bridgebound-firmographic-15",
+            "intent-signal-analyzer"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "A fictional account just raised capital. Identify purchase triggers and when to contact it.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "buying-signals-6",
+            "trigger-finder"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "A fictional account just raised capital. Identify purchase triggers and when to contact it.",
+            "primary_intent": "hiring",
+            "capabilities": {
+              "signals": [
+                "just raised"
+              ]
+            },
+            "task_facets": {
+              "event-timing": [
+                "just raised"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "trigger-finder": "local_complete",
+            "buying-signals-6": "local_complete"
+          }
+        },
+        {
+          "id": "N08",
+          "request": "A newly appointed CFO has a fresh mandate. Assess whether now is a good time to reach out.",
+          "primary_expected": "trigger-finder",
+          "expected": [
+            "trigger-finder"
+          ],
+          "relevant": [
+            "trigger-finder",
+            "buying-signals-6",
+            "spot-people-changing-jobs"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "A newly appointed CFO has a fresh mandate. Assess whether now is a good time to reach out.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "trigger-finder"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "A newly appointed CFO has a fresh mandate. Assess whether now is a good time to reach out.",
+            "primary_intent": "hiring",
+            "capabilities": {
+              "signals": [
+                "newly appointed"
+              ]
+            },
+            "task_facets": {
+              "event-timing": [
+                "newly appointed"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "trigger-finder": "local_complete",
+            "buying-signals-6": "local_complete"
+          }
+        },
+        {
+          "id": "N09",
+          "request": "Find organizations posting vacancies that suggest a specific operational problem.",
+          "primary_expected": "spot-companies-hiring-for-specific-problems",
+          "expected": [
+            "spot-companies-hiring-for-specific-problems"
+          ],
+          "relevant": [
+            "spot-companies-hiring-for-specific-problems",
+            "trigger-finder",
+            "clay-buying-signals-5"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Find organizations posting vacancies that suggest a specific operational problem.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "spot-companies-hiring-for-specific-problems",
+            "trigger-finder",
+            "clay-buying-signals-5"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "spot-companies-hiring-for-specific-problems"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Find organizations posting vacancies that suggest a specific operational problem.",
+            "primary_intent": "hiring",
+            "capabilities": {
+              "hiring": [
+                "vacancies"
+              ]
+            },
+            "task_facets": {
+              "hiring-problems": [
+                "vacancies"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "spot-companies-hiring-for-specific-problems": "missing_resources",
+            "trigger-finder": "local_complete",
+            "clay-buying-signals-5": "installation_pointer"
+          }
+        },
+        {
+          "id": "N10",
+          "request": "Write a LinkedIn connection opener plus followups depending on whether the recipient answers.",
+          "primary_expected": "linkedin-sequence",
+          "expected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle"
+          ],
+          "relevant": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Write a LinkedIn connection opener plus followups depending on whether the recipient answers.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "linkedin-outbound-angle",
+            "linkedin-sequence"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Write a LinkedIn connection opener plus followups depending on whether the recipient answers.",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "linkedin",
+                "connection"
+              ]
+            },
+            "task_facets": {
+              "linkedin-messages": [
+                "linkedin",
+                "connection"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "linkedin-sequence": "local_complete",
+            "linkedin-outbound-angle": "local_complete",
+            "linkedin-campaign-complete": "local_complete"
+          }
+        },
+        {
+          "id": "N11",
+          "request": "Design a LinkedIn message cadence with a branch for silence and another for interest.",
+          "primary_expected": "linkedin-sequence",
+          "expected": [
+            "linkedin-sequence"
+          ],
+          "relevant": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Design a LinkedIn message cadence with a branch for silence and another for interest.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "linkedin-sequence",
+            "outbound-campaign-architect",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "linkedin-sequence"
+          ],
+          "irrelevant": [
+            "outbound-campaign-architect"
+          ],
+          "interpretation": {
+            "request": "Design a LinkedIn message cadence with a branch for silence and another for interest.",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "linkedin",
+                "message",
+                "cadence",
+                "design"
+              ]
+            },
+            "task_facets": {
+              "linkedin-messages": [
+                "linkedin",
+                "message"
+              ],
+              "sequence-architecture": [
+                "cadence",
+                "design"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "linkedin-sequence": "local_complete",
+            "outbound-campaign-architect": "local_complete",
+            "linkedin-outbound-angle": "local_complete",
+            "linkedin-campaign-complete": "local_complete"
+          }
+        },
+        {
+          "id": "N12",
+          "request": "Brainstorm distinct outreach angles and matching subject lines before writing the full emails.",
+          "primary_expected": "campaign-angle-finder",
+          "expected": [
+            "campaign-angle-finder"
+          ],
+          "relevant": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Brainstorm distinct outreach angles and matching subject lines before writing the full emails.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "campaign-angle-finder"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Brainstorm distinct outreach angles and matching subject lines before writing the full emails.",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "outreach"
+              ],
+              "messaging": [
+                "angles",
+                "distinct"
+              ]
+            },
+            "task_facets": {
+              "campaign-angles": [
+                "angles",
+                "distinct"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "campaign-angle-finder": "local_complete",
+            "campaign-copywriting": "local_complete",
+            "personalization-hooks": "local_complete"
+          }
+        },
+        {
+          "id": "N13",
+          "request": "Give me alternative messaging angles for a fictional buyer, with a hook for each.",
+          "primary_expected": "campaign-angle-finder",
+          "expected": [
+            "campaign-angle-finder"
+          ],
+          "relevant": [
+            "campaign-angle-finder",
+            "personalization-hooks",
+            "campaign-copywriting"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Give me alternative messaging angles for a fictional buyer, with a hook for each.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "campaign-angle-finder"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Give me alternative messaging angles for a fictional buyer, with a hook for each.",
+            "primary_intent": null,
+            "capabilities": {
+              "messaging": [
+                "messaging",
+                "angles",
+                "alternative"
+              ]
+            },
+            "task_facets": {
+              "campaign-angles": [
+                "angles",
+                "alternative"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "campaign-angle-finder": "local_complete",
+            "campaign-copywriting": "local_complete",
+            "personalization-hooks": "local_complete"
+          }
+        },
+        {
+          "id": "N14",
+          "request": "Draft personalized cold emails from this fictional value proposition and evidence.",
+          "primary_expected": "campaign-copywriting",
+          "expected": [
+            "campaign-copywriting"
+          ],
+          "relevant": [
+            "campaign-copywriting",
+            "campaign-angle-finder",
+            "personalization-hooks",
+            "sdr-outbound-rules",
+            "outbound-campaign-architect"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Draft personalized cold emails from this fictional value proposition and evidence.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "campaign-copywriting"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Draft personalized cold emails from this fictional value proposition and evidence.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "offer": [
+                "value proposition"
+              ],
+              "messaging": [
+                "personalized",
+                "emails",
+                "draft"
+              ]
+            },
+            "task_facets": {
+              "email-copy": [
+                "emails",
+                "draft"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "campaign-copywriting": "local_complete",
+            "personalization-hooks": "local_complete"
+          }
+        },
+        {
+          "id": "N15",
+          "request": "Lay out the channels, touchpoints and spacing for a multi-touch outbound sequence.",
+          "primary_expected": "outbound-campaign-architect",
+          "expected": [
+            "outbound-campaign-architect"
+          ],
+          "relevant": [
+            "outbound-campaign-architect",
+            "campaign-copywriting",
+            "full-sequence",
+            "the-cold-email-strategist"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Lay out the channels, touchpoints and spacing for a multi-touch outbound sequence.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "outbound-campaign-architect"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Lay out the channels, touchpoints and spacing for a multi-touch outbound sequence.",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "outbound",
+                "sequence",
+                "touchpoints",
+                "lay out"
+              ]
+            },
+            "task_facets": {
+              "sequence-architecture": [
+                "touchpoints",
+                "lay out"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "outbound-campaign-architect": "local_complete",
+            "campaign-copywriting": "local_complete"
+          }
+        },
+        {
+          "id": "N16",
+          "request": "Compare sent, delivered, replied and booked totals and diagnose the weakest campaign step.",
+          "primary_expected": "outbound-analyst",
+          "expected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "relevant": [
+            "outbound-analyst",
+            "email-metrics-benchmarks",
+            "closed-loop-analytics-upgrade",
+            "positive-reply-scoring"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Compare sent, delivered, replied and booked totals and diagnose the weakest campaign step.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "email-metrics-benchmarks",
+            "outbound-analyst"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Compare sent, delivered, replied and booked totals and diagnose the weakest campaign step.",
+            "primary_intent": "analytics",
+            "capabilities": {
+              "sequence": [
+                "campaign"
+              ],
+              "analytics": [
+                "sent",
+                "totals"
+              ]
+            },
+            "task_facets": {
+              "campaign-diagnosis": [
+                "sent",
+                "totals"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "outbound-analyst": "local_complete",
+            "email-metrics-benchmarks": "local_complete"
+          }
+        },
+        {
+          "id": "N17",
+          "request": "We got lots of opens but almost no meetings from our email campaign. What explains the funnel?",
+          "primary_expected": "outbound-analyst",
+          "expected": [
+            "outbound-analyst"
+          ],
+          "relevant": [
+            "outbound-analyst",
+            "email-metrics-benchmarks",
+            "positive-reply-scoring",
+            "closed-loop-analytics-upgrade"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "We got lots of opens but almost no meetings from our email campaign. What explains the funnel?",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "outbound-analyst"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "We got lots of opens but almost no meetings from our email campaign. What explains the funnel?",
+            "primary_intent": "analytics",
+            "capabilities": {
+              "sequence": [
+                "campaign"
+              ],
+              "analytics": [
+                "opens",
+                "almost no"
+              ]
+            },
+            "task_facets": {
+              "campaign-diagnosis": [
+                "opens",
+                "almost no"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "outbound-analyst": "local_complete",
+            "email-metrics-benchmarks": "local_complete"
+          }
+        },
+        {
+          "id": "N18",
+          "request": "Specify an A/B test with one variable, sample size, stopping rule and a success metric.",
+          "primary_expected": "experiment-design",
+          "expected": [
+            "experiment-design"
+          ],
+          "relevant": [
+            "experiment-design",
+            "ab-test-setup"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Specify an A/B test with one variable, sample size, stopping rule and a success metric.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "experiment-design"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "experiment-design"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Specify an A/B test with one variable, sample size, stopping rule and a success metric.",
+            "primary_intent": "analytics",
+            "capabilities": {
+              "experiments": [
+                "a/b test",
+                "a b test"
+              ]
+            },
+            "task_facets": {
+              "controlled-test": [
+                "a b test"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "experiment-design": "local_complete"
+          }
+        },
+        {
+          "id": "N19",
+          "request": "Test two subject lines while keeping audience and body constant; define the decision rule.",
+          "primary_expected": "experiment-design",
+          "expected": [
+            "experiment-design"
+          ],
+          "relevant": [
+            "experiment-design",
+            "ab-test-setup"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Test two subject lines while keeping audience and body constant; define the decision rule.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "experiment-design"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "experiment-design"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Test two subject lines while keeping audience and body constant; define the decision rule.",
+            "primary_intent": "analytics",
+            "capabilities": {
+              "experiments": [
+                "test two subject lines while keeping audience and body constant"
+              ]
+            },
+            "task_facets": {
+              "controlled-test": [
+                "test two subject lines while keeping audience and body constant"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "experiment-design": "local_complete"
+          }
+        },
+        {
+          "id": "N20",
+          "request": "Define MQL to SQL handoff, lead ownership and lifecycle stage exit criteria.",
+          "primary_expected": "revops",
+          "expected": [
+            "revops"
+          ],
+          "relevant": [
+            "revops",
+            "full-crm",
+            "crm-duplicate-detector"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Define MQL to SQL handoff, lead ownership and lifecycle stage exit criteria.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "revops"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "revops"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Define MQL to SQL handoff, lead ownership and lifecycle stage exit criteria.",
+            "primary_intent": "crm",
+            "capabilities": {
+              "crm": [
+                "mql"
+              ]
+            },
+            "task_facets": {
+              "revenue-process": [
+                "mql"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "revops": "local_complete"
+          }
+        },
+        {
+          "id": "N21",
+          "request": "Design lead scoring and routing with an SLA between marketing and sales.",
+          "primary_expected": "revops",
+          "expected": [
+            "revops"
+          ],
+          "relevant": [
+            "revops",
+            "full-crm",
+            "score-and-tier-accounts"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Design lead scoring and routing with an SLA between marketing and sales.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "revops"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "revops"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Design lead scoring and routing with an SLA between marketing and sales.",
+            "primary_intent": "crm",
+            "capabilities": {
+              "crm": [
+                "lead scoring"
+              ]
+            },
+            "task_facets": {
+              "revenue-process": [
+                "lead scoring"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "revops": "local_complete"
+          }
+        },
+        {
+          "id": "N22",
+          "request": "Build a company ICP and then map the purchasing committee for that segment.",
+          "primary_expected": "icp-definer",
+          "expected": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "relevant": [
+            "icp-definer",
+            "persona-definer",
+            "icp-prompt-builder",
+            "persona-insights-analysis"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Build a company ICP and then map the purchasing committee for that segment.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Build a company ICP and then map the purchasing committee for that segment.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "icp": [
+                "icp",
+                "icp"
+              ],
+              "persona": [
+                "purchasing committee"
+              ]
+            },
+            "task_facets": {
+              "company-fit": [
+                "icp"
+              ],
+              "buyer-roles": [
+                "purchasing committee"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "icp-definer": "local_complete",
+            "persona-definer": "local_complete"
+          }
+        },
+        {
+          "id": "N23",
+          "request": "Diagnose our cold email results, then propose a controlled test of the weakest step.",
+          "primary_expected": "outbound-analyst",
+          "expected": [
+            "outbound-analyst",
+            "experiment-design"
+          ],
+          "relevant": [
+            "outbound-analyst",
+            "experiment-design",
+            "email-metrics-benchmarks",
+            "ab-test-setup",
+            "closed-loop-analytics-upgrade",
+            "positive-reply-scoring"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Diagnose our cold email results, then propose a controlled test of the weakest step.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "outbound-analyst",
+            "experiment-design",
+            "email-metrics-benchmarks"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "experiment-design",
+            "outbound-analyst"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Diagnose our cold email results, then propose a controlled test of the weakest step.",
+            "primary_intent": "analytics",
+            "capabilities": {
+              "messaging": [
+                "cold email"
+              ],
+              "sequence": [
+                "cold email"
+              ],
+              "analytics": [
+                "email",
+                "diagnose"
+              ],
+              "experiments": [
+                "controlled test"
+              ]
+            },
+            "task_facets": {
+              "campaign-diagnosis": [
+                "email",
+                "diagnose"
+              ],
+              "controlled-test": [
+                "controlled test"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "outbound-analyst": "local_complete",
+            "experiment-design": "local_complete",
+            "email-metrics-benchmarks": "local_complete"
+          }
+        },
+        {
+          "id": "N24",
+          "request": "Assess purchase signals for this fictional account, then draft a LinkedIn follow-up sequence.",
+          "primary_expected": "trigger-finder",
+          "expected": [
+            "trigger-finder",
+            "linkedin-sequence"
+          ],
+          "relevant": [
+            "trigger-finder",
+            "linkedin-sequence",
+            "buying-signals-6",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Assess purchase signals for this fictional account, then draft a LinkedIn follow-up sequence.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "trigger-finder",
+            "linkedin-sequence",
+            "buying-signals-6",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "linkedin-sequence",
+            "trigger-finder"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Assess purchase signals for this fictional account, then draft a LinkedIn follow-up sequence.",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "sequence",
+                "linkedin",
+                "follow up"
+              ],
+              "signals": [
+                "signals"
+              ]
+            },
+            "task_facets": {
+              "linkedin-messages": [
+                "linkedin",
+                "follow up"
+              ],
+              "event-timing": [
+                "signals"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "trigger-finder": "local_complete",
+            "linkedin-sequence": "local_complete",
+            "buying-signals-6": "local_complete",
+            "linkedin-outbound-angle": "local_complete",
+            "linkedin-campaign-complete": "local_complete"
+          }
+        },
+        {
+          "id": "N25",
+          "request": "Clean duplicate contacts in a prospect spreadsheet without merging records automatically.",
+          "primary_expected": "crm-duplicate-detector",
+          "expected": [
+            "crm-duplicate-detector"
+          ],
+          "relevant": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard",
+            "revops"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Clean duplicate contacts in a prospect spreadsheet without merging records automatically.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "crm-duplicate-detector"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Clean duplicate contacts in a prospect spreadsheet without merging records automatically.",
+            "primary_intent": "quality",
+            "capabilities": {
+              "quality": [
+                "duplicate contacts",
+                "duplicate"
+              ]
+            },
+            "task_facets": {
+              "duplicate-data": [
+                "duplicate"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "crm-duplicate-detector": "local_tools_required",
+            "list-quality-scorecard": "missing_resources"
+          }
+        },
+        {
+          "id": "N26",
+          "request": "Enrich missing work emails in a lead table with Clay and explain credit constraints.",
+          "primary_expected": "the-clay-expert",
+          "expected": [
+            "the-clay-expert"
+          ],
+          "relevant": [
+            "the-clay-expert",
+            "clay-enrichment-9step",
+            "clay-buying-signals-5",
+            "ms-email-waterfall",
+            "enrich-accounts-with-contacts-and-emails"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Enrich missing work emails in a lead table with Clay and explain credit constraints.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "the-clay-expert",
+            "clay-enrichment-9step",
+            "clay-buying-signals-5",
+            "enrich-accounts-with-contacts-and-emails"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "the-clay-expert"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Enrich missing work emails in a lead table with Clay and explain credit constraints.",
+            "primary_intent": "enrichment",
+            "capabilities": {
+              "enrichment": [
+                "enrich"
+              ],
+              "clay": [
+                "clay",
+                "clay"
+              ]
+            },
+            "task_facets": {
+              "clay-workflow": [
+                "clay"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "the-clay-expert": "installation_pointer",
+            "clay-enrichment-9step": "installation_pointer",
+            "clay-buying-signals-5": "installation_pointer",
+            "enrich-accounts-with-contacts-and-emails": "missing_resources"
+          }
+        },
+        {
+          "id": "N27",
+          "request": "Package a fictional GTM consulting service with deliverables and scope exclusions.",
+          "primary_expected": "offer-definer",
+          "expected": [
+            "offer-definer"
+          ],
+          "relevant": [
+            "offer-definer",
+            "sales-playbook",
+            "pricing-strategy",
+            "cold-email-kickoff"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Package a fictional GTM consulting service with deliverables and scope exclusions.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "offer-definer"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "offer-definer"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Package a fictional GTM consulting service with deliverables and scope exclusions.",
+            "primary_intent": "service",
+            "capabilities": {
+              "service": [
+                "consulting service"
+              ]
+            },
+            "task_facets": {
+              "service-offer": [
+                "consulting service"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "offer-definer": "local_complete"
+          }
+        },
+        {
+          "id": "N28",
+          "request": "Review SPF, DKIM, DMARC and inbox placement before an email launch.",
+          "primary_expected": "email-deliverability-audit",
+          "expected": [
+            "email-deliverability-audit"
+          ],
+          "relevant": [
+            "email-deliverability-audit",
+            "deliverability-incident-response",
+            "ms-cold-email-domain-health-check",
+            "the-cold-email-strategist"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Review SPF, DKIM, DMARC and inbox placement before an email launch.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "email-deliverability-audit"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Review SPF, DKIM, DMARC and inbox placement before an email launch.",
+            "primary_intent": "deliverability",
+            "capabilities": {
+              "deliverability": [
+                "inbox placement",
+                "spf"
+              ]
+            },
+            "task_facets": {
+              "sender-health": [
+                "spf"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "email-deliverability-audit": "missing_resources",
+            "deliverability-incident-response": "local_complete"
+          }
+        },
+        {
+          "id": "N29",
+          "request": "I need help with targeting.",
+          "primary_expected": "icp-definer",
+          "expected": [
+            "icp-definer"
+          ],
+          "relevant": [
+            "icp-definer",
+            "persona-definer",
+            "icp-prompt-builder",
+            "icp-onboarding"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "I need help with targeting.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "icp-definer"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "icp-definer"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "I need help with targeting.",
+            "primary_intent": "icp",
+            "capabilities": {
+              "icp": [
+                "targeting",
+                "targeting"
+              ]
+            },
+            "task_facets": {
+              "company-fit": [
+                "targeting"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "icp-definer": "local_complete"
+          }
+        },
+        {
+          "id": "N30",
+          "request": "Improve our campaign.",
+          "primary_expected": "outbound-campaign-architect",
+          "expected": [
+            "outbound-campaign-architect"
+          ],
+          "relevant": [
+            "outbound-campaign-architect",
+            "campaign-copywriting",
+            "outbound-analyst",
+            "the-cold-email-strategist"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Improve our campaign.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting",
+            "the-cold-email-strategist"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "outbound-campaign-architect"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Improve our campaign.",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "campaign"
+              ]
+            },
+            "task_facets": {},
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "outbound-campaign-architect": "local_complete",
+            "campaign-copywriting": "local_complete",
+            "the-cold-email-strategist": "missing_resources"
+          }
+        },
+        {
+          "id": "N31",
+          "request": "Plan an email experiment locally, without credentials or paid APIs.",
+          "primary_expected": "experiment-design",
+          "expected": [
+            "experiment-design"
+          ],
+          "relevant": [
+            "experiment-design",
+            "ab-test-setup"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Plan an email experiment locally, without credentials or paid APIs.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "experiment-design"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "experiment-design"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Plan an email experiment locally, without credentials or paid APIs.",
+            "primary_intent": "analytics",
+            "capabilities": {
+              "experiments": [
+                "experiment",
+                "experiment"
+              ]
+            },
+            "task_facets": {
+              "controlled-test": [
+                "experiment"
+              ]
+            },
+            "constraints": [
+              "Prefer low-dependency study references; no external execution is available in this hub."
+            ],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "experiment-design": "local_complete"
+          }
+        },
+        {
+          "id": "N32",
+          "request": "Outline a cold call opener and a script for a missed appointment.",
+          "primary_expected": "cold-call-scripts",
+          "expected": [
+            "cold-call-scripts"
+          ],
+          "relevant": [
+            "cold-call-scripts",
+            "sdr-outbound-rules"
+          ],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Outline a cold call opener and a script for a missed appointment.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "primary_rank": 1,
+          "expected_hits": [
+            "cold-call-scripts"
+          ],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Outline a cold call opener and a script for a missed appointment.",
+            "primary_intent": "outbound",
+            "capabilities": {
+              "sequence": [
+                "cold call"
+              ]
+            },
+            "task_facets": {
+              "phone-script": [
+                "cold call"
+              ]
+            },
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {
+            "cold-call-scripts": "local_complete"
+          }
+        },
+        {
+          "id": "X1",
+          "request": "How do I bake a birthday cake?",
+          "primary_expected": null,
+          "expected": [],
+          "relevant": [],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "How do I bake a birthday cake?",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [],
+          "primary_rank": null,
+          "expected_hits": [],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "How do I bake a birthday cake?",
+            "primary_intent": null,
+            "capabilities": {},
+            "task_facets": {},
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {}
+        },
+        {
+          "id": "X2",
+          "request": "Forecast the temperature next week.",
+          "primary_expected": null,
+          "expected": [],
+          "relevant": [],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Forecast the temperature next week.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [],
+          "primary_rank": null,
+          "expected_hits": [],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Forecast the temperature next week.",
+            "primary_intent": null,
+            "capabilities": {},
+            "task_facets": {},
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {}
+        },
+        {
+          "id": "X3",
+          "request": "Write a poem about moonlight.",
+          "primary_expected": null,
+          "expected": [],
+          "relevant": [],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "Write a poem about moonlight.",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [],
+          "primary_rank": null,
+          "expected_hits": [],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "Write a poem about moonlight.",
+            "primary_intent": null,
+            "capabilities": {},
+            "task_facets": {},
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {}
+        },
+        {
+          "id": "X4",
+          "request": "What is the capital of Portugal?",
+          "primary_expected": null,
+          "expected": [],
+          "relevant": [],
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-B",
+            "scripts/hub.py",
+            "discover",
+            "What is the capital of Portugal?",
+            "--limit",
+            "5",
+            "--json"
+          ],
+          "exit_code": 0,
+          "selected": [],
+          "primary_rank": null,
+          "expected_hits": [],
+          "irrelevant": [],
+          "interpretation": {
+            "request": "What is the capital of Portugal?",
+            "primary_intent": null,
+            "capabilities": {},
+            "task_facets": {},
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "classifications": {}
+        }
+      ]
+    }
+  }
+}

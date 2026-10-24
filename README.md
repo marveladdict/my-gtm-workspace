@@ -44,6 +44,8 @@ python3 -B scripts/hub.py demo
 
 The CLI recommends references, explains dependency gaps and current instruction-use scope, and creates task-specific plans. It does not interpret Markdown or activate packages. Codex separately applies reviewed originals in chat. See [the beginner user guide](docs/phase-3-user-guide.md), [the fictional planning demonstration](workflows/phase-3-fictional-saas-plan.md), and [technical details](docs/phase-3-technical.md).
 
+Discovery now uses specific GTM task facets and current local-usability reviews. See the [Phase 4.5 implementation and measured results](validation/discovery-improvements/report.md), including the frozen 32-request benchmark and remaining limitations.
+
 ## Start here
 
 1. Browse the [searchable skill index](catalog/index.md).

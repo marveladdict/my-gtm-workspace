@@ -1,0 +1,113 @@
+{
+  "scope": "Eight fictional natural-language requests. Expected skills fixed before invoking actual CLI; discovery is programmatic retrieval, not skill execution or native auto-trigger verification.",
+  "criteria": "Report primary skill present at ranks1\u20135, primary rank1, and recall of expected set. Inspect irrelevant/missing-resource alternatives separately; do not tune requests after results.",
+  "cases": [
+    {
+      "id": "D01",
+      "request": "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+      "primary_expected": "icp-definer",
+      "expected": [
+        "icp-definer",
+        "persona-definer"
+      ],
+      "relevant": [
+        "icp-definer",
+        "persona-definer"
+      ]
+    },
+    {
+      "id": "D02",
+      "request": "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+      "primary_expected": "linkedin-sequence",
+      "expected": [
+        "linkedin-sequence",
+        "linkedin-outbound-angle"
+      ],
+      "relevant": [
+        "linkedin-sequence",
+        "linkedin-outbound-angle",
+        "linkedin-campaign-complete"
+      ]
+    },
+    {
+      "id": "D03",
+      "request": "Our fictional campaign delivered 1000 messages and got eight replies. Diagnose the numbers and suggest what to change.",
+      "primary_expected": "outbound-analyst",
+      "expected": [
+        "outbound-analyst",
+        "email-metrics-benchmarks"
+      ],
+      "relevant": [
+        "outbound-analyst",
+        "email-metrics-benchmarks",
+        "closed-loop-analytics-upgrade",
+        "positive-reply-scoring"
+      ]
+    },
+    {
+      "id": "D04",
+      "request": "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+      "primary_expected": "campaign-angle-finder",
+      "expected": [
+        "campaign-angle-finder"
+      ],
+      "relevant": [
+        "campaign-angle-finder",
+        "campaign-copywriting",
+        "personalization-hooks"
+      ]
+    },
+    {
+      "id": "D05",
+      "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+      "primary_expected": "persona-insights-analysis",
+      "expected": [
+        "persona-insights-analysis"
+      ],
+      "relevant": [
+        "persona-insights-analysis",
+        "persona-definer",
+        "pain-identifier"
+      ]
+    },
+    {
+      "id": "D06",
+      "request": "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+      "primary_expected": "experiment-design",
+      "expected": [
+        "experiment-design"
+      ],
+      "relevant": [
+        "experiment-design",
+        "ab-test-setup"
+      ]
+    },
+    {
+      "id": "D07",
+      "request": "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+      "primary_expected": "trigger-finder",
+      "expected": [
+        "trigger-finder",
+        "buying-signals-6"
+      ],
+      "relevant": [
+        "trigger-finder",
+        "buying-signals-6",
+        "spot-people-changing-jobs"
+      ]
+    },
+    {
+      "id": "D08",
+      "request": "Our fictional leads have no owners and marketing hands poorly qualified contacts to sales. Define qualification, routing and lifecycle stages.",
+      "primary_expected": "revops",
+      "expected": [
+        "revops"
+      ],
+      "relevant": [
+        "revops",
+        "full-crm",
+        "crm-duplicate-detector"
+      ]
+    }
+  ]
+}

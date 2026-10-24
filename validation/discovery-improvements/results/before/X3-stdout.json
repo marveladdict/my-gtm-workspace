@@ -1,0 +1,111 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Write a poem about moonlight.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-6fe26c357e14",
+      "slug": "the-linkedin-creator",
+      "name": "linkedin-content",
+      "category": "linkedin",
+      "description": "Expert LinkedIn organic content strategist for B2B founders and GTM leaders. Use when the user asks about LinkedIn posting strategy, LinkedIn algorithm, LinkedIn hooks, LinkedIn carousels, LinkedIn content writing, LinkedIn profile optimization, LinkedIn engagement strategy, LinkedIn newsletter, LinkedIn comment strategy, or growing a LinkedIn audience. Also triggers on \"LinkedIn post\", \"LinkedIn content\", \"LinkedIn hook\", \"LinkedIn algorithm\", \"LinkedIn carousel\", \"LinkedIn profile\", \"LinkedIn engagement\", \"LinkedIn reach\", \"LinkedIn followers\", \"LinkedIn headline\", \"LinkedIn banner\", \"write a LinkedIn post\", \"LinkedIn strategy\". Do NOT use for LinkedIn Ads (use linkedin-ads skill) or LinkedIn outbound messaging/cold outreach sequences (use cold-email skill).",
+      "path": "skills-library/linkedin/the-linkedin-creator/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          ".claude/skills hooks/storytelling/formats/scheduling/engagement/cta/repurposing",
+          "resources/voice/coldiq-writing-guide.md",
+          "Referenced performance/templates resources"
+        ],
+        "notes": "Primary behavior routes every content task to absent subskills and requires missing voice/performance resources. Local high-level pillars are useful context but do not constitute the full routed workflow.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "ColdIQ"
+        ],
+        "environment_variable_names": [
+          "COLDIQ_API_KEY"
+        ],
+        "mcp_tools": [
+          "mcp__coldiq__*",
+          "mcp__coldiq__extract_post_engagement",
+          "mcp__coldiq__find_influencers",
+          "mcp__coldiq__find_signals"
+        ],
+        "missing_companions": [],
+        "unresolved_paths": [
+          "{SKILL_BASE}/.claude/skills/cta/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/engagement/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/formats/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/hooks/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/repurposing/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/scheduling/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/storytelling/SKILL.md",
+          "{SKILL_BASE}/.claude/skills/{sub-skill}/SKILL.md",
+          "{SKILL_BASE}/resources/",
+          "{SKILL_BASE}/resources/design/graphic-design-briefs.md",
+          "{SKILL_BASE}/resources/performance/engagement-data-analysis.md",
+          "{SKILL_BASE}/resources/posts/kenny-posts-reference.csv",
+          "{SKILL_BASE}/resources/posts/mich-posts-reference.csv",
+          "{SKILL_BASE}/resources/references/content-strategy.md",
+          "{SKILL_BASE}/resources/references/linkedin-algorithm.md",
+          "{SKILL_BASE}/resources/references/linkedin-campaigns.md",
+          "{SKILL_BASE}/resources/templates/post-structure-templates.md",
+          "{SKILL_BASE}/resources/voice/coldiq-writing-guide.md"
+        ],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-8591e93da899",
+          "name": "social-content",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-c1728a8be5e6",
+          "name": "marketing-team",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 1.571,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: about, write (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}
