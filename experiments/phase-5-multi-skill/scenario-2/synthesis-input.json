@@ -1,0 +1,78 @@
+{
+  "brief_sha256": "3ac96c54e76de5f6a51084e29c82efb3ac91833a28cc02850fdf9215d65fb76d",
+  "operator": "Codex",
+  "contributions": [
+    {
+      "producer": "icp",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "63d1b8a421a16e7eca991a92dd06ab6e917d2a81938b0cfe2da60e6dbc5b208a",
+      "source_excerpt": "H1 deadline-linked verification vacancies",
+      "consumer_excerpt": "H1 deadline-linked verification vacancies",
+      "data_used": "Employer H1 and disqualifiers",
+      "transformation": "Priority/hold/exclude framework across three accounts.",
+      "omissions": "No real company list.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "8018023e6a1b1143c971a128c0b2237d16045e02f3afc22816dcc3b5f36bf676",
+      "source_excerpt": "Director of Software Verification",
+      "consumer_excerpt": "Director of Software Verification",
+      "data_used": "Technical champion, TA gate and sponsor",
+      "transformation": "Define qualification and meeting packet.",
+      "omissions": "No invented TA names or authority.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "b6941d1b3fd75300b9813648049fa4642c8108e3c5b7400402a1903a8b68d73a",
+      "source_excerpt": "assess a candidate against an agreed IEC 62304 verification rubric",
+      "consumer_excerpt": "assess a candidate against an agreed IEC 62304 verification rubric",
+      "data_used": "Outcome ladder, fee model and exclusions",
+      "transformation": "Build draft and qualification around bounded service.",
+      "omissions": "Customer proof/candidate supply not invented.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    },
+    {
+      "producer": "triggers",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/triggers/output.md",
+      "source_sha256": "ff4b361d6581594900ce56866364c7390d1d66c2b2f0fcd8b7698b031e4ee325",
+      "source_excerpt": "T1 stale specialist vacancy + milestone",
+      "consumer_excerpt": "T1 stale specialist vacancy + milestone",
+      "data_used": "Demand-specific signal conjunction",
+      "transformation": "Prioritize QuartzLeaf and hold CobaltFinch.",
+      "omissions": "No generic hiring promoted to demand.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "operator": "Codex",
+  "brief": {
+    "fictional": true,
+    "company": "VectorBridge Validation",
+    "product": "Specialized contract recruitment for IEC 62304 software verification engineers at US medical-device manufacturers. Delivers a role calibration and evidence-backed candidate shortlist, not outsourced regulatory signoff.",
+    "pricing": "Six-week sourcing pilot: $9,000 fixed fee plus $6,000 only on an accepted placement; $15,000 potential assignment total. Candidate compensation excluded.",
+    "existing_customers": "None; no placements, fill-rate, candidate inventory or client testimonials claimed.",
+    "target_market": "US medical-device manufacturers, 150-600 employees, active software verification hiring and a stated validation milestone. Buyers are employer companies, not job seekers.",
+    "constraints": [
+      "Two concurrent sourcing pilots; founder-led acquisition; English; domestic roles.",
+      "No BayOne data, personnel, clients, rates, accounts or operations. All names, prices and evidence invented here.",
+      "No candidate contact, scraping, private account access or outreach sends.",
+      "No guarantee of hire, regulatory approval, device certification or milestone completion."
+    ],
+    "current_users": "[ASSUMPTION] Director of Software Verification owns role requirements, Talent Acquisition Manager coordinates, VP Engineering/finance sponsor spend.",
+    "current_triggers": "No active tracking; strategic demand signals requested.",
+    "evidence": [
+      {
+        "id": "S2-E1",
+        "kind": "invented account dossier",
+        "fact": "QuartzLeaf Devices, 320 US employees; two IEC 62304 verification contractor vacancies open 45 days; fictional Director of Software Verification Nila Chen; validation milestone eight weeks away, funding unknown."
+      },
+      {
+        "id": "S2-E2",
+        "kind": "invented account dossier",
+        "fact": "CobaltFinch Medical, 210 US employees; fictional VP Engineering Elias Reed; verification lead joined 2026-10-01; no public job opening or external-recruiter budget supplied."
+      },
+      {
+        "id": "S2-E3",
+        "kind": "invented account dossier",
+        "fact": "MorrowPulse Instruments, 520 US employees; four generic software vacancies; no verification specificity or milestone supplied. Do not infer medical verification demand solely from headcount."
+      }
+    ],
+    "channels": "Proposed founder email, then a discovery meeting only if invited; no actual operations.",
+    "service_scope": "Role calibration, agreed skills rubric, consent-aware candidate assessment and weekly shortlist review. Excludes payroll/employment, visa advice and regulatory certification.",
+    "unknowns": [
+      "Actual demand size",
+      "Approved vendor/agency rules and budget",
+      "Available candidates and compensation",
+      "Buyer authority and milestone certainty",
+      "Customer proof and placement outcomes"
+    ],
+    "objective": "Develop a client-acquisition strategy for fictional VectorBridge Validation: define ICP, decision-maker personas, service packaging with scope exclusions, and relevant demand triggers; prioritize employer accounts, draft initial emails and define qualification/meeting handoff."
+  },
+  "brief_sha256": "3ac96c54e76de5f6a51084e29c82efb3ac91833a28cc02850fdf9215d65fb76d",
+  "step": "persona",
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "63d1b8a421a16e7eca991a92dd06ab6e917d2a81938b0cfe2da60e6dbc5b208a",
+      "source_excerpt": "H1 deadline-linked verification vacancies",
+      "consumer_excerpt": "H1 deadline-linked verification vacancies",
+      "data_used": "H1 role, deadline and employer filters",
+      "transformation": "Translate company segment into engineering buyer and talent gatekeeper.",
+      "omissions": "H3/H4 not promoted; unverified stack excluded.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    }
+  ],
+  "instruction_scope": "Read full original and follow its local text method. Supplied evidence is synthetic; no customer validation or external action."
+}

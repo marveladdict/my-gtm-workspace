@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operator": "Codex",
+  "status": "PASS",
+  "scope": "completed_fictional_text_deliverable",
+  "external_actions": [],
+  "imported_code_executed": false,
+  "applications": [
+    {
+      "step": "icp",
+      "record": "applications/icp/record.json"
+    },
+    {
+      "step": "persona",
+      "record": "applications/persona/record.json"
+    },
+    {
+      "step": "offer",
+      "record": "applications/offer/record.json"
+    },
+    {
+      "step": "triggers",
+      "record": "applications/triggers/record.json"
+    }
+  ],
+  "synthesis_input": {
+    "path": "synthesis-input.json",
+    "sha256": "0a25830a250cebeaa212ffe2f0fb12797eeb159792895d8687580d7370f1361b"
+  },
+  "final_deliverable": {
+    "path": "strategy.md",
+    "sha256": "0aa23f4d920b719c87922ce8cf4dcba18b3bfb10debf0ce19ff451a7bd58e42d"
+  },
+  "semantic_evaluation": "same-model only; evaluation.md; not independent or market validation"
+}

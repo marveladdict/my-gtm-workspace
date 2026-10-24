@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "scripts/hub.py",
+    "workflow-plan",
+    "Plan LinkedIn messages and cold-call scripts for a fictional industrial calibration service.",
+    "--brief",
+    "experiments/phase-5-multi-skill/validation/robustness/third-request/brief.json",
+    "--design",
+    "experiments/phase-5-multi-skill/validation/robustness/third-request/design.json",
+    "--json"
+  ],
+  "exit_code": 0
+}

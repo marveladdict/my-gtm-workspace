@@ -1,0 +1,18 @@
+{
+  "steps": [
+    {
+      "id": "verify",
+      "skill": "ms-verify-email",
+      "depends_on": [],
+      "reason": "Provider-based email verification explicitly requested."
+    },
+    {
+      "id": "sync",
+      "skill": "full-crm",
+      "depends_on": [
+        "verify"
+      ],
+      "reason": "CRM synchronization is requested but service/tool dependencies are unavailable."
+    }
+  ]
+}

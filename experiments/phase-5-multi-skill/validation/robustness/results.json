@@ -1,0 +1,42 @@
+[
+  {
+    "case": "third-request",
+    "expected": "review_required",
+    "actual": "review_required",
+    "skills": [
+      "linkedin-sequence",
+      "cold-call-scripts"
+    ],
+    "execution_statuses": [
+      "not_executed",
+      "not_executed"
+    ],
+    "assessment": "PASS: expected planning boundary, not a skill application or external run."
+  },
+  {
+    "case": "missing-information",
+    "expected": "needs_information",
+    "actual": "needs_information",
+    "skills": [
+      "icp-definer"
+    ],
+    "execution_statuses": [
+      "not_executed"
+    ],
+    "assessment": "PASS: expected planning boundary, not a skill application or external run."
+  },
+  {
+    "case": "unavailable-service",
+    "expected": "blocked",
+    "actual": "blocked",
+    "skills": [
+      "ms-verify-email",
+      "full-crm"
+    ],
+    "execution_statuses": [
+      "not_executed",
+      "not_executed"
+    ],
+    "assessment": "PASS: expected planning boundary, not a skill application or external run."
+  }
+]

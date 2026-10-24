@@ -46,6 +46,8 @@ The CLI recommends references, explains dependency gaps and current instruction-
 
 Discovery now uses specific GTM task facets and current local-usability reviews. See the [Phase 4.5 implementation and measured results](validation/discovery-improvements/report.md), including the frozen 32-request benchmark and remaining limitations.
 
+Phase 5 adds [Codex-operated multi-skill workflows](experiments/phase-5-multi-skill/README.md): two completed fictional strategies, actual artifact handoffs and hash-bound evidence. `workflow-plan` uses existing discovery and a Codex-supplied dependency design; `workflow-check` validates saved evidence. Python does not apply the skills or operate external services.
+
 ## Start here
 
 1. Browse the [searchable skill index](catalog/index.md).

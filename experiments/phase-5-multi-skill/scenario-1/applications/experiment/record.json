@@ -1,0 +1,102 @@
+{
+  "skill_id": "skill-764451ec2f90",
+  "path": "skills-library/optimization/experiment-design/SKILL.md",
+  "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+  "reason": "Isolate a single opener change after separating healthy synthetic baseline metrics from live results.",
+  "step": "experiment",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+    "reviewer": "Codex in this conversation",
+    "reviewed_on": "2026-10-24",
+    "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read original in tool output, read saved input/upstream artifacts, reasoned and authored this output. Python only saves, hashes and checks evidence. No autonomous/model API executor.",
+  "input": {
+    "path": "applications/experiment/input.json",
+    "sha256": "5d3485951d35da132746a7f735e1635da7b7beca4fe834579db37040c0f6a5fc"
+  },
+  "output": {
+    "path": "applications/experiment/output.md",
+    "sha256": "6981f62c17c73c0347d1fb946c4b418973660ecb8129f840e1ffcd213c0f39bb"
+  },
+  "method_requirements_followed": [
+    {
+      "requirement": "Single-variable hypothesis and baseline sanity",
+      "output_excerpt": "96/2400 = 4% overall reply rate"
+    },
+    {
+      "requirement": "Minimum sample and fixed copy",
+      "output_excerpt": "Plan 2,000 sends per arm"
+    },
+    {
+      "requirement": "Predeclared simultaneous cohorts and full observation",
+      "output_excerpt": "do not measure before November 27"
+    },
+    {
+      "requirement": "Confidence-weighted decision with null results",
+      "output_excerpt": "Current result, winner, confidence and decision: all null."
+    },
+    {
+      "requirement": "Original schema and permitted output path",
+      "output_excerpt": "companion experiment.yaml follows the original plan schema"
+    }
+  ],
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "experiment",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "a89812040ba9ffceb495ecfa90c7df453b7b9a08ac0444f9b561fad8f99846b8",
+      "source_excerpt": "H1 release ownership transition",
+      "consumer_excerpt": "H1 release ownership transition",
+      "data_used": "H1 eligibility and exclusions",
+      "transformation": "Hold this segment fixed for a copy-only opener comparison.",
+      "omissions": "H2 migration cohort omitted from experiment.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    },
+    {
+      "producer": "angles",
+      "consumer": "experiment",
+      "source_artifact": "applications/angles/output.md",
+      "source_sha256": "b3137a05a6467505bd4bf146e0f77350fb99f5537b0a8c91b3cb3565e019636a",
+      "source_excerpt": "Your release quality hire faces an ownership gap whenever exceptions outlive their approval trail.",
+      "consumer_excerpt": "Your release quality hire faces an ownership gap whenever exceptions outlive their approval trail.",
+      "data_used": "Angle1 ownership tension and exact constrained hook",
+      "transformation": "Use angle1 as treatment opener versus a neutral ownership observation.",
+      "omissions": "Other angles not mixed into the two-arm copy-only design.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "The angle1 opener is consumed verbatim; H1 held fixed and other angle cohorts excluded.",
+    "Arithmetic baseline4%/1% passes only on synthetic fixture; sample heuristic explicitly not powered. Message denominators include follow-ups, contact-level metrics are reported separately.",
+    "No launch/measurement performed; complete local planning deliverable, with external follow-on BLOCKED."
+  ],
+  "evaluation_method": "same-model qualitative review after writing output; not independent",
+  "status": "PASS",
+  "additional_artifacts": [
+    {
+      "path": "applications/experiment/experiment.yaml",
+      "sha256": "35925deae8c1d2ae6f4696a16f3c5fb2be4ae3a34b0658246fe220039eb23e7d"
+    }
+  ]
+}

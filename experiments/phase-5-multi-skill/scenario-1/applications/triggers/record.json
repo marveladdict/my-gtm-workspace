@@ -1,0 +1,91 @@
+{
+  "skill_id": "skill-ed13cb5dccc2",
+  "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "reason": "Use strategic timing cards to link release ownership changes to selected roles.",
+  "step": "triggers",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+    "reviewer": "Codex in this conversation",
+    "reviewed_on": "2026-10-24",
+    "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read original in tool output, read saved input/upstream artifacts, reasoned and authored this output. Python only saves, hashes and checks evidence. No autonomous/model API executor.",
+  "input": {
+    "path": "applications/triggers/input.json",
+    "sha256": "7b69633a69da0597ebe1dbf3424323fd98cd4720bb81bc43b1e151fe34cc036e"
+  },
+  "output": {
+    "path": "applications/triggers/output.md",
+    "sha256": "b54d9c217304ccf4690c881e32481d74a918f1ee6ce384fd08512e944c09e7f3"
+  },
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode with ICP-specific framing",
+      "output_excerpt": "Mode A, strategic."
+    },
+    {
+      "requirement": "Five complete trigger cards: signal, why-now, window, role, angle, platform and detection",
+      "output_excerpt": "| T5 multi-product integration"
+    },
+    {
+      "requirement": "Priority top three and sequencing",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Separate source feature claims and hypothetical urgency",
+      "output_excerpt": "No account, detector, alert, website tracker or integration was accessed or configured."
+    }
+  ],
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "a89812040ba9ffceb495ecfa90c7df453b7b9a08ac0444f9b561fad8f99846b8",
+      "source_excerpt": "H1 release ownership transition",
+      "consumer_excerpt": "H1 release ownership transition",
+      "data_used": "H1/H2 company filters and triggers",
+      "transformation": "Use ICP filters to choose relevant strategic trigger cards.",
+      "omissions": "Low-ranking H3/H4 omitted.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "dc22b37b84d7f141fd59fbfb67ab3593809fe92e1c1f6d9307d4d7be215cd7f8",
+      "source_excerpt": "Director of Engineering",
+      "consumer_excerpt": "Director of Engineering",
+      "data_used": "Director champion and VP sponsor with approval KPIs",
+      "transformation": "Map each signal to a named role type and review pain.",
+      "omissions": "Release manager not promoted to economic buyer.",
+      "uncertainties": [
+        "Actual TAM/contact counts",
+        "Willingness to pay and budget authority",
+        "Integration/security fit",
+        "Live contact deliverability",
+        "Independent proof of customer outcomes"
+      ]
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Five cards link company and persona outputs, rather than using generic funding signals.",
+    "E2/E3 combine into an ownership angle; E4 has weaker evidence. Timing assumptions and unverified platform claims explicit."
+  ],
+  "evaluation_method": "same-model qualitative review after writing output; not independent",
+  "status": "PASS"
+}

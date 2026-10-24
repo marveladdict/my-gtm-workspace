@@ -1383,7 +1383,7 @@
         89,
         99
       ],
-      "notes": "Full standalone ICP instructions specify intake, 3–5 hypotheses, four 1–5 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+      "notes": "Full standalone ICP instructions specify intake, 3\u20135 hypotheses, four 1\u20135 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
       "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
       "skill_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
       "instruction_application": {
@@ -1393,10 +1393,10 @@
         "safety": "reviewed_text_only",
         "scope": "fictional_text_only",
         "rights": "no_express_private_use_restriction_identified",
-        "authorization": "Owner's current urgent request explicitly asks Codex to apply the original imported icp-definer locally to a new fictional brief, with no third-party modifications, tools, services or real customer data.",
-        "reviewer": "Codex current conversation; independent read-only review cross-check",
-        "reviewed_on": "2026-10-22",
-        "review_document": "docs/phase-4-icp-skill-review.md"
+        "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+        "reviewer": "Codex in this conversation",
+        "reviewed_on": "2026-10-24",
+        "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
       }
     },
     {
@@ -1441,7 +1441,16 @@
       "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
       "skill_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
       "instruction_application": {
-        "decision": "review_required"
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+        "reviewer": "Codex in this conversation",
+        "reviewed_on": "2026-10-24",
+        "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
       }
     },
     {
@@ -1482,7 +1491,16 @@
       "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
       "skill_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
       "instruction_application": {
-        "decision": "review_required"
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+        "reviewer": "Codex in this conversation",
+        "reviewed_on": "2026-10-24",
+        "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
       }
     },
     {
@@ -2170,7 +2188,16 @@
       "path": "skills-library/optimization/experiment-design/SKILL.md",
       "skill_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
       "instruction_application": {
-        "decision": "review_required"
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+        "reviewer": "Codex in this conversation",
+        "reviewed_on": "2026-10-24",
+        "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
       }
     },
     {
@@ -2283,7 +2310,16 @@
       "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
       "skill_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
       "instruction_application": {
-        "decision": "review_required"
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+        "reviewer": "Codex in this conversation",
+        "reviewed_on": "2026-10-24",
+        "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
       }
     },
     {
@@ -3153,7 +3189,16 @@
       "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
       "skill_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
       "instruction_application": {
-        "decision": "review_required"
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+        "reviewer": "Codex in this conversation",
+        "reviewed_on": "2026-10-24",
+        "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
       }
     },
     {
@@ -3713,7 +3758,7 @@
         143,
         145
       ],
-      "notes": "The inline idea menu, selection procedure, resource filters, and output format support a complete scoped 3–5 idea recommendation. The full 139-idea descriptions and guerrilla deep dive are absent; do not claim those unavailable resources were consulted.",
+      "notes": "The inline idea menu, selection procedure, resource filters, and output format support a complete scoped 3\u20135 idea recommendation. The full 139-idea descriptions and guerrilla deep dive are absent; do not claim those unavailable resources were consulted.",
       "path": "skills-library/strategy-monetization/marketing-ideas/SKILL.md",
       "skill_sha256": "d5ea46d2d2eb2fb039494e8b545550a6bd5b5b9aedc5e65a228ac514deb018ff",
       "instruction_application": {

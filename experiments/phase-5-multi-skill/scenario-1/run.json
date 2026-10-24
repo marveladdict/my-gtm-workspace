@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "operator": "Codex",
+  "status": "PASS",
+  "scope": "completed_fictional_text_deliverable",
+  "external_actions": [],
+  "imported_code_executed": false,
+  "applications": [
+    {
+      "step": "icp",
+      "record": "applications/icp/record.json"
+    },
+    {
+      "step": "persona",
+      "record": "applications/persona/record.json"
+    },
+    {
+      "step": "triggers",
+      "record": "applications/triggers/record.json"
+    },
+    {
+      "step": "angles",
+      "record": "applications/angles/record.json"
+    },
+    {
+      "step": "experiment",
+      "record": "applications/experiment/record.json"
+    }
+  ],
+  "synthesis_input": {
+    "path": "synthesis-input.json",
+    "sha256": "4929cd4a3734f62c30c15706ad4c9f711099b9b8e65806059d72dcafa3d35795"
+  },
+  "final_deliverable": {
+    "path": "strategy.md",
+    "sha256": "adfd0c9211c773a0940d227d1aac78a19d7499dad75f3f09da699679b9e872e8"
+  },
+  "semantic_evaluation": "same-model only; evaluation.md; not independent or market validation"
+}

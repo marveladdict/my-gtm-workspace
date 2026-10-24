@@ -1,0 +1,29 @@
+experiment:
+  name: releaselatch-ownership-opener
+  hypothesis: Ownership tension increases positive replies toward 1.5 percent for the fixed H1 audience.
+  type: copy-only
+  variable: First opener sentence only
+  constants:
+    - H1 company fit and ownership-specific role evidence
+    - One person per company, account-level randomization
+    - Subject and all remaining email copy
+    - 24000 USD annual offer and synthetic-demo CTA
+    - Sender allocation, cohort dates and day4 follow-up
+success_criteria:
+  positive_reply_rate_target: 0.015
+  baseline: 0.01
+  minimum_sends_per_arm: 2000
+  measurement_date: '2026-11-27'
+arms:
+  control:
+    smartlead_campaign_id: null
+    description: Neutral ownership-role observation
+  variant:
+    smartlead_campaign_id: null
+    description: Angle1 ownership-tension opener
+results:
+  control_positive_reply_rate: null
+  variant_positive_reply_rate: null
+  winner: null
+  confidence: null
+  decision: null

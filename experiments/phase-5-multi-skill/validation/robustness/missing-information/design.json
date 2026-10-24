@@ -1,0 +1,15 @@
+{
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "pricing",
+        "target_market"
+      ],
+      "reason": "Company-fit method needs an actual product and constraints."
+    }
+  ]
+}

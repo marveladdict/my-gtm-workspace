@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "kind": "multi_skill_plan",
+  "objective": "Verify email addresses with a provider and sync the contacts into HubSpot for a fictional campaign.",
+  "operator": "Codex",
+  "notice": "Python discovers, checks dependencies and validates saved evidence. Codex must separately read each complete original and author its output. No model, imported code, service, send or CRM operation is dispatched.",
+  "discovery": [
+    {
+      "query": "Verify email addresses with a provider and sync the contacts into HubSpot for a fictional campaign.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Verify email addresses with a provider and sync the contacts into HubSpot for a fictional campaign.",
+          "primary_intent": "outbound",
+          "capabilities": {
+            "verification": [
+              "verify email",
+              "verify",
+              "email"
+            ],
+            "sequence": [
+              "campaign"
+            ],
+            "crm": [
+              "hubspot",
+              "sync",
+              "contacts"
+            ]
+          },
+          "task_facets": {
+            "email-verification": [
+              "verify",
+              "email"
+            ],
+            "crm-sync": [
+              "sync",
+              "contacts"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-d06cd7adea6a",
+            "slug": "ms-verify-email",
+            "name": "ms-verify-email",
+            "category": "deliverability",
+            "description": "Verify existing email lists with MillionVerifier, identify mail providers and security gateways through DNS, and use LeadMagic only for risky results. Run a 20-email pilot with dollar costs and a full-run estimate before requesting approval.",
+            "path": "skills-library/deliverability/ms-verify-email/SKILL.md",
+            "quality": "missing_dependencies",
+            "resource_type": "skill_instructions",
+            "compatibility": "external_runtime_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "missing_resources",
+              "reasoning_scope": "partial",
+              "required_resources": [
+                "scripts/mv_dns.py",
+                "references/limit-execution.md",
+                "scripts/limit_runtime.py",
+                "requests and dig",
+                "MillionVerifier/LeadMagic accounts"
+              ],
+              "notes": "Specified verification pipeline requires absent helpers/runtime contract, DNS tools, and paid validation services. Static interpretation cannot establish mailbox validity or observed costs.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 10,
+                "text": "## Input and authorization"
+              },
+              {
+                "line": 12,
+                "text": "Infer the current file and email column from the conversation. Use the first 20 nonblank email rows in original order (or all if fewer), preserving original row IDs and duplicates. Report how blank inputs are treated. Do not select only easy addresses. Deduplicate provider requests by normalized address and DNS queries by domain, then map results to every original row."
+              },
+              {
+                "line": 22,
+                "text": "The helper `scripts/mv_dns.py --input <csv> --email-column <column> --out <run-dir> --limit 20` performs this stage and stage 2, saving raw responses and checkpoints. It needs Python `requests` and `dig`. API keys stay in memory; the helper does not log request URLs. Inspect cached results before reuse; require matching email, live response, freshness appropriate to the task, and valid provenance. Reuse the same-session pilot when scaling instead of paying again. The helper's `--approved-full` f"
+              },
+              {
+                "line": 55,
+                "text": "Preserve provider order/model, evidence checks, schemas, cost targets, required first-20 preview and existing authorization rules. Speed changes authorize no new services, speculative fallback, repeated purchases, higher spend or outreach. Reuse pilot/completed results. Persist request intents, accepted IDs and effective-input/config fingerprints with one supervisor lock and atomic export writer. Reconcile uncertain submissions. Preserve source IDs, duplicates, errors and pending rows. Export ev"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [
+                "Deepline",
+                "MillionVerifier",
+                "LeadMagic"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [
+                "references/limit-execution.md",
+                "scripts/limit_runtime.py",
+                "scripts/mv_dns.py"
+              ],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [
+                {
+                  "line": 12,
+                  "text": "Infer the current file and email column from the conversation. Use the first 20 nonblank email rows in original order (or all if fewer), preserving original row IDs and duplicates. Report how blank inputs are treated. Do not select only easy addresses. Deduplicate provider requests by normalized address and DNS queries by domain, then map results to every original row."
+                },
+                {
+                  "line": 22,
+                  "text": "The helper `scripts/mv_dns.py --input <csv> --email-column <column> --out <run-dir> --limit 20` performs this stage and stage 2, saving raw responses and checkpoints. It needs Python `requests` and `dig`. API keys stay in memory; the helper does not log request URLs. Inspect cached results before reuse; require matching email, live response, freshness appropriate to the task, and valid provenance. Reuse the same-session pilot when scaling instead of paying again. The helper's `--approved-full` f"
+                },
+                {
+                  "line": 26,
+                  "text": "Stop on authentication, credit exhaustion, or recurring transport errors. Preserve successful results; do not blindly repeat uncertain paid requests. If a timeout has no usage/billing evidence, report that cost as unknown and retry only within the user's scope and budget."
+                },
+                {
+                  "line": 30,
+                  "text": "Query public MX records once per unique email domain with bounded concurrency/timeouts. Keep priorities, hostnames, query time and DNS status. Cache within the run. Direct `dig` lookups have no added per-query API fee under ordinary local DNS use; hardware, internet and electricity are excluded from that statement. Paid DNS services require a separate disclosed cost."
+                },
+                {
+                  "line": 82,
+                  "text": "Report outcome counts, stage-level costs, average dollar cost per row, observed fallback rate, remaining/full dollar estimates, reused-vs-new requests, and whether the amounts are measured, policy-calculated, or estimated. Unless existing explicit full-run authorization already covers this input, workflow and spend, stop and ask:"
+                }
+              ],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-7d61bf781dd2",
+                "name": "email-deliverability-audit",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-e546f8a2f5c4",
+                "name": "ms-cold-email-domain-health-check",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-f4251cc2ef4b",
+                "name": "ms-email-waterfall",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 137.198,
+            "matched_capabilities": [
+              "verification"
+            ],
+            "why": [
+              "Task-specific method: email-verification; evidence: verify, email (+140 points).",
+              "Metadata evidence: email, verify (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+              "Current-hash usability review: missing_resources (-8); scope partial. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-be513055f70c",
+            "slug": "full-crm",
+            "name": "FULL CRM",
+            "category": "sdr-tools",
+            "description": "Use when the user wants to push enriched contacts into their CRM. Acts as a CRM-agnostic sync assistant: detects the user's connected CRM (HubSpot, Salesforce, Attio, Pipedrive, or any CRM with an MCP), proposes field mapping, handles duplicate detection, and pushes enriched data with user confirmation. Triggers on: \"push to CRM\", \"sync contacts\", \"update my CRM\", \"add these to HubSpot\", \"push to Salesforce\", or any request to send enriched contacts to a CRM system.",
+            "path": "skills-library/sdr-tools/full-crm/SKILL.md",
+            "quality": "external_reference_only",
+            "resource_type": "external_reference_pointer",
+            "compatibility": "insufficient_information",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "installation_pointer",
+              "reasoning_scope": "none",
+              "required_resources": [
+                "External FullEnrich CRM skill/tool definitions",
+                "FullEnrich MCP and connected CRM account"
+              ],
+              "notes": "This is a descriptive MCP installation pointer, not a complete local synchronization protocol.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ",
+                "FullEnrich",
+                "HubSpot",
+                "Salesforce"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "claimed_in_file_not_verified",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-3f781f0b8003",
+                "name": "pipeline-analysis",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-69c1dfff9966",
+                "name": "crm-duplicate-detector",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-aafb5334ea89",
+                "name": "revops",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-fe3ca6706680",
+                "name": "AI Sales Pipeline",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 116.408,
+            "matched_capabilities": [
+              "crm"
+            ],
+            "why": [
+              "Task-specific method: crm-sync; evidence: sync, contacts (+118 points).",
+              "Metadata evidence: contacts, hubspot, sync (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -5: external_reference_only; no execution approval implied.",
+              "Current-hash usability review: installation_pointer (-10); scope none. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-aafb5334ea89",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-69c1dfff9966",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-f4251cc2ef4b",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    }
+  ],
+  "external_actions": [],
+  "steps": [
+    {
+      "id": "verify",
+      "skill": "ms-verify-email",
+      "depends_on": [],
+      "reason": "Provider-based email verification explicitly requested.",
+      "skill_id": "skill-d06cd7adea6a",
+      "path": "skills-library/deliverability/ms-verify-email/SKILL.md",
+      "source_sha256": "8abd52f23261c1530a96251857e401e7302990a7c47140eec071be9079fc6a6f",
+      "review": {
+        "skill_id": "skill-d06cd7adea6a",
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "scripts/mv_dns.py",
+          "references/limit-execution.md",
+          "scripts/limit_runtime.py",
+          "requests and dig",
+          "MillionVerifier/LeadMagic accounts"
+        ],
+        "optional_external": false,
+        "evidence_lines": [
+          20,
+          22,
+          30,
+          42,
+          51,
+          59,
+          69,
+          71
+        ],
+        "notes": "Specified verification pipeline requires absent helpers/runtime contract, DNS tools, and paid validation services. Static interpretation cannot establish mailbox validity or observed costs.",
+        "path": "skills-library/deliverability/ms-verify-email/SKILL.md",
+        "skill_sha256": "8abd52f23261c1530a96251857e401e7302990a7c47140eec071be9079fc6a6f",
+        "instruction_application": {
+          "decision": "review_required"
+        }
+      },
+      "readiness": "BLOCKED",
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "sync",
+      "skill": "full-crm",
+      "depends_on": [
+        "verify"
+      ],
+      "reason": "CRM synchronization is requested but service/tool dependencies are unavailable.",
+      "skill_id": "skill-be513055f70c",
+      "path": "skills-library/sdr-tools/full-crm/SKILL.md",
+      "source_sha256": "758b9c845ab8080925ed863f111de93f2ccc16b6c24c22ed8ec3d4644b106643",
+      "review": {
+        "skill_id": "skill-be513055f70c",
+        "classification": "installation_pointer",
+        "reasoning_scope": "none",
+        "required_resources": [
+          "External FullEnrich CRM skill/tool definitions",
+          "FullEnrich MCP and connected CRM account"
+        ],
+        "optional_external": false,
+        "evidence_lines": [
+          3,
+          21,
+          24
+        ],
+        "notes": "This is a descriptive MCP installation pointer, not a complete local synchronization protocol.",
+        "path": "skills-library/sdr-tools/full-crm/SKILL.md",
+        "skill_sha256": "758b9c845ab8080925ed863f111de93f2ccc16b6c24c22ed8ec3d4644b106643",
+        "instruction_application": {
+          "decision": "review_required"
+        }
+      },
+      "readiness": "BLOCKED",
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    }
+  ],
+  "missing_information": [],
+  "status": "blocked"
+}

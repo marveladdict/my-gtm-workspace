@@ -1,0 +1,73 @@
+{
+  "skill_id": "skill-12d1c653c545",
+  "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+  "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+  "reason": "Distinguish verification owner, sponsor and talent gatekeeper before packaging.",
+  "step": "persona",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner Phase 5 request and AGENTS.md standing local Markdown authorization; only the two new fictional cases. No imported code, installation, service or external business action.",
+    "reviewer": "Codex in this conversation",
+    "reviewed_on": "2026-10-24",
+    "review_document": "experiments/phase-5-multi-skill/validation/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read original in tool output, read saved input/upstream artifacts, reasoned and authored this output. Python only saves, hashes and checks evidence. No autonomous/model API executor.",
+  "input": {
+    "path": "applications/persona/input.json",
+    "sha256": "009e464d0c9fa76f93113a6a5c7bf5949052a33ced7206437db1a08e5680483e"
+  },
+  "output": {
+    "path": "applications/persona/output.md",
+    "sha256": "8018023e6a1b1143c971a128c0b2237d16045e02f3afc22816dcc3b5f36bf676"
+  },
+  "method_requirements_followed": [
+    {
+      "requirement": "Price/seniority and complete role hypotheses",
+      "output_excerpt": "## Three hypotheses"
+    },
+    {
+      "requirement": "Four-factor score and top two full persona cards",
+      "output_excerpt": "Score 18/20: Pain 5, Power 4, Reach 4, Timing 5"
+    },
+    {
+      "requirement": "Role-specific proof and list filters",
+      "output_excerpt": "Proof needed:"
+    },
+    {
+      "requirement": "Do not invent list-size validation",
+      "output_excerpt": "500\u20135,000-contact"
+    }
+  ],
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "63d1b8a421a16e7eca991a92dd06ab6e917d2a81938b0cfe2da60e6dbc5b208a",
+      "source_excerpt": "H1 deadline-linked verification vacancies",
+      "consumer_excerpt": "H1 deadline-linked verification vacancies",
+      "data_used": "H1 role, deadline and employer filters",
+      "transformation": "Translate company segment into engineering buyer and talent gatekeeper.",
+      "omissions": "H3/H4 not promoted; unverified stack excluded.",
+      "uncertainties": [
+        "Actual demand size",
+        "Approved vendor/agency rules and budget",
+        "Available candidates and compensation",
+        "Buyer authority and milestone certainty",
+        "Customer proof and placement outcomes"
+      ]
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Three specific role hypotheses; top-two cards include personal pains, KPIs, reporting chain, role, timing, channel and filters.",
+    "All authority/score assumptions labeled. Actual reachability/list size remains unknown; no contacts retrieved."
+  ],
+  "evaluation_method": "same-model qualitative review after writing output; not independent",
+  "status": "PASS"
+}
