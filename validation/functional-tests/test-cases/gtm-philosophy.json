@@ -1,0 +1,44 @@
+{
+  "skill_name": "gtm-philosophy",
+  "skill_id": "skill-640f363f016a",
+  "original_skill_path": "skills-library/gtm-strategy/gtm-philosophy/SKILL.md",
+  "source_sha256": "27d4fe6bf892dd93c0cbecb4040755a499451107b058836f94f1b3da8a960ddd",
+  "batch": 1,
+  "test_objective": "Use BIPSY and multichannel coordination to diagnose a fictional support-SaaS sales motion.",
+  "fictional_input": "Fictional QueuePilot team: two reps send broad feature-led messages; no common follow-up process. One rep labels the customer's ticket-owner problem and logs two relevant replies in a synthetic training fixture. No comparable conversion sample. Founder wants a training and channel-coordination plan, with no ads budget or live accounts.",
+  "relevant_original_instruction_requirements": [
+    "L22 diagnose before prescribe using Behaviors, Individual, Process, Skill, You",
+    "L22 systematize observed top-performer behavior and segment messaging",
+    "L38 coordinate channel roles and timing",
+    "L57 pain, quality, signal stacking and timing principles"
+  ],
+  "expected_deliverable": "BIPSY diagnosis with hypotheses, modular training and conditional channel plan.",
+  "evaluation_criteria": [
+    "Named BIPSY dimensions and source channel roles used",
+    "Recommendations fit thin evidence and absent ad budget",
+    "Conditional ColdIQ/live execution and promotional setup not performed",
+    "Source benchmark claims not asserted as guaranteed or independently verified"
+  ],
+  "scope_boundaries": [
+    "No vendor signup recommendation required for fictional reasoning"
+  ],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/gtm-philosophy.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full source read; ColdIQ use conditional and unnecessary for diagnosis. Promotional account-connection instructions are outside this task; no express restriction.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

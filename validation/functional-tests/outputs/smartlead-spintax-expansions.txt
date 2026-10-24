@@ -1,0 +1,17 @@
+Programmatic expansion of model-authored output; not a model run or sent email.
+
+1. <div>Hi {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list help?</div><div>If this is not relevant, reply no and I will stop.</div><div>%signature%</div>
+
+2. <div>Hi {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list help?</div><div>If this is not relevant, reply no and I will not write again.</div><div>%signature%</div>
+
+3. <div>Hi {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list be useful?</div><div>If this is not relevant, reply no and I will stop.</div><div>%signature%</div>
+
+4. <div>Hi {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list be useful?</div><div>If this is not relevant, reply no and I will not write again.</div><div>%signature%</div>
+
+5. <div>Hey {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list help?</div><div>If this is not relevant, reply no and I will stop.</div><div>%signature%</div>
+
+6. <div>Hey {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list help?</div><div>If this is not relevant, reply no and I will not write again.</div><div>%signature%</div>
+
+7. <div>Hey {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list be useful?</div><div>If this is not relevant, reply no and I will stop.</div><div>%signature%</div>
+
+8. <div>Hey {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list be useful?</div><div>If this is not relevant, reply no and I will not write again.</div><div>%signature%</div>

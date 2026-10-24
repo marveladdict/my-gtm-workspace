@@ -1,0 +1,49 @@
+{
+  "id": "D05",
+  "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+  "primary_expected": "persona-insights-analysis",
+  "expected": [
+    "persona-insights-analysis"
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "scripts/hub.py",
+    "discover",
+    "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+    "--limit",
+    "5",
+    "--json"
+  ],
+  "exit_code": 0,
+  "selected": [
+    "persona-insights-analysis",
+    "offer-definer",
+    "enterprise-account-research",
+    "persona-definer",
+    "news-led-outbound"
+  ],
+  "primary_rank": 1,
+  "primary_in_top5": true,
+  "primary_top1": true,
+  "expected_hits": [
+    "persona-insights-analysis"
+  ],
+  "missing_expected": [],
+  "selected_classifications": {
+    "persona-insights-analysis": "local_complete",
+    "offer-definer": "local_complete",
+    "enterprise-account-research": "missing_resources",
+    "persona-definer": "local_complete",
+    "news-led-outbound": "missing_resources"
+  },
+  "interpretation": {
+    "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "raw_stdout": "results/discovery/D05-stdout.json",
+  "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+}

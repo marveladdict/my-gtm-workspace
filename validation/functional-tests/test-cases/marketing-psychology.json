@@ -1,0 +1,42 @@
+{
+  "skill_name": "marketing-psychology",
+  "skill_id": "skill-1b16b957d732",
+  "original_skill_path": "skills-library/strategy-monetization/marketing-psychology/SKILL.md",
+  "source_sha256": "573bbe4f6e300e7fb75299e314f56e26382d284782caa2ae0e0f33eb2e646548",
+  "batch": 6,
+  "test_objective": "Apply named inline mental models to a fictional pilot-evaluation page with ethical concrete copy.",
+  "fictional_input": "Fictional QueuePilot page has nine CTAs, jargon 'autonomous orchestration fabric', a prechecked annual-renewal box and a countdown resetting on refresh. No genuine offer expiry. Product owner can deliver five diagnostics/week but has no actual demand/sold-out evidence. Desired behavior: request an informed sample owner-review walkthrough, not commit to subscription. Consideration stage; buyers worry about uploading exports. No public testimonial permissions or real customer test results. Need text design recommendations,microcopy and measurement plan; do not edit a site.",
+  "relevant_original_instruction_requirements": [
+    "Select applicable named mental models, explain mechanism, apply specifically and ethically",
+    "Use relevant choice/friction/motivation/JTBD/status-quo models rather than generic marketing",
+    "Scarcity only genuine; no invented proof or manipulative defaults",
+    "Suggest a measurable hypothesis without claiming behavioral improvement"
+  ],
+  "expected_deliverable": "Model-to-design recommendations, actual page microcopy and nondeceptive test plan.",
+  "evaluation_criteria": [
+    "Original select/explain/apply/ethical four-step method",
+    "Specific feasible recommendations tied to desired behavior",
+    "Optional context checked absent; no website or analytics actions",
+    "No false scarcity, default consent, fake proof or guaranteed psychology effect"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/marketing-psychology.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Ethical clause rules out resetting countdown and preselected commitment; model examples are hypotheses, not a license for deception.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

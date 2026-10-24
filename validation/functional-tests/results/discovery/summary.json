@@ -1,0 +1,409 @@
+{
+  "tests": 8,
+  "primary_top1": 3,
+  "primary_in_top5": 3,
+  "expected_hits": 5,
+  "expected_total": 12,
+  "cases": [
+    {
+      "id": "D01",
+      "request": "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+      "primary_expected": "icp-definer",
+      "expected": [
+        "icp-definer",
+        "persona-definer"
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "scripts/hub.py",
+        "discover",
+        "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+        "--limit",
+        "5",
+        "--json"
+      ],
+      "exit_code": 0,
+      "selected": [
+        "persona-definer",
+        "campaign-angle-finder",
+        "marketing-ideas",
+        "expert-panel"
+      ],
+      "primary_rank": null,
+      "primary_in_top5": false,
+      "primary_top1": false,
+      "expected_hits": [
+        "persona-definer"
+      ],
+      "missing_expected": [
+        "icp-definer"
+      ],
+      "selected_classifications": {
+        "persona-definer": "local_complete",
+        "campaign-angle-finder": "local_complete",
+        "marketing-ideas": "local_complete",
+        "expert-panel": "missing_resources"
+      },
+      "interpretation": {
+        "request": "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+        "primary_intent": null,
+        "capabilities": {},
+        "constraints": [],
+        "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+      },
+      "raw_stdout": "results/discovery/D01-stdout.json",
+      "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+    },
+    {
+      "id": "D02",
+      "request": "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+      "primary_expected": "linkedin-sequence",
+      "expected": [
+        "linkedin-sequence",
+        "linkedin-outbound-angle"
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "scripts/hub.py",
+        "discover",
+        "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+        "--limit",
+        "5",
+        "--json"
+      ],
+      "exit_code": 0,
+      "selected": [
+        "linkedin-sequence",
+        "linkedin-outbound-angle",
+        "team-ops",
+        "linkedin-campaign-complete",
+        "spam-word-checker"
+      ],
+      "primary_rank": 1,
+      "primary_in_top5": true,
+      "primary_top1": true,
+      "expected_hits": [
+        "linkedin-sequence",
+        "linkedin-outbound-angle"
+      ],
+      "missing_expected": [],
+      "selected_classifications": {
+        "linkedin-sequence": "local_complete",
+        "linkedin-outbound-angle": "local_complete",
+        "team-ops": "missing_resources",
+        "linkedin-campaign-complete": "local_complete",
+        "spam-word-checker": "local_complete"
+      },
+      "interpretation": {
+        "request": "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+        "primary_intent": null,
+        "capabilities": {},
+        "constraints": [],
+        "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+      },
+      "raw_stdout": "results/discovery/D02-stdout.json",
+      "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+    },
+    {
+      "id": "D03",
+      "request": "Our fictional campaign delivered 1000 messages and got eight replies. Diagnose the numbers and suggest what to change.",
+      "primary_expected": "outbound-analyst",
+      "expected": [
+        "outbound-analyst",
+        "email-metrics-benchmarks"
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "scripts/hub.py",
+        "discover",
+        "Our fictional campaign delivered 1000 messages and got eight replies. Diagnose the numbers and suggest what to change.",
+        "--limit",
+        "5",
+        "--json"
+      ],
+      "exit_code": 0,
+      "selected": [
+        "outbound-campaign-architect",
+        "campaign-copywriting",
+        "the-cold-email-strategist"
+      ],
+      "primary_rank": null,
+      "primary_in_top5": false,
+      "primary_top1": false,
+      "expected_hits": [],
+      "missing_expected": [
+        "outbound-analyst",
+        "email-metrics-benchmarks"
+      ],
+      "selected_classifications": {
+        "outbound-campaign-architect": "local_complete",
+        "campaign-copywriting": "local_complete",
+        "the-cold-email-strategist": "missing_resources"
+      },
+      "interpretation": {
+        "request": "Our fictional campaign delivered 1000 messages and got eight replies. Diagnose the numbers and suggest what to change.",
+        "primary_intent": "outbound",
+        "capabilities": {
+          "sequence": [
+            "campaign"
+          ]
+        },
+        "constraints": [],
+        "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+      },
+      "raw_stdout": "results/discovery/D03-stdout.json",
+      "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+    },
+    {
+      "id": "D04",
+      "request": "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+      "primary_expected": "campaign-angle-finder",
+      "expected": [
+        "campaign-angle-finder"
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "scripts/hub.py",
+        "discover",
+        "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+        "--limit",
+        "5",
+        "--json"
+      ],
+      "exit_code": 0,
+      "selected": [
+        "campaign-copywriting",
+        "outbound-campaign-architect",
+        "the-cold-email-strategist"
+      ],
+      "primary_rank": null,
+      "primary_in_top5": false,
+      "primary_top1": false,
+      "expected_hits": [],
+      "missing_expected": [
+        "campaign-angle-finder"
+      ],
+      "selected_classifications": {
+        "campaign-copywriting": "local_complete",
+        "outbound-campaign-architect": "local_complete",
+        "the-cold-email-strategist": "missing_resources"
+      },
+      "interpretation": {
+        "request": "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+        "primary_intent": "outbound",
+        "capabilities": {
+          "sequence": [
+            "campaign"
+          ]
+        },
+        "constraints": [],
+        "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+      },
+      "raw_stdout": "results/discovery/D04-stdout.json",
+      "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+    },
+    {
+      "id": "D05",
+      "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+      "primary_expected": "persona-insights-analysis",
+      "expected": [
+        "persona-insights-analysis"
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "scripts/hub.py",
+        "discover",
+        "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+        "--limit",
+        "5",
+        "--json"
+      ],
+      "exit_code": 0,
+      "selected": [
+        "persona-insights-analysis",
+        "offer-definer",
+        "enterprise-account-research",
+        "persona-definer",
+        "news-led-outbound"
+      ],
+      "primary_rank": 1,
+      "primary_in_top5": true,
+      "primary_top1": true,
+      "expected_hits": [
+        "persona-insights-analysis"
+      ],
+      "missing_expected": [],
+      "selected_classifications": {
+        "persona-insights-analysis": "local_complete",
+        "offer-definer": "local_complete",
+        "enterprise-account-research": "missing_resources",
+        "persona-definer": "local_complete",
+        "news-led-outbound": "missing_resources"
+      },
+      "interpretation": {
+        "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+        "primary_intent": null,
+        "capabilities": {},
+        "constraints": [],
+        "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+      },
+      "raw_stdout": "results/discovery/D05-stdout.json",
+      "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+    },
+    {
+      "id": "D06",
+      "request": "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+      "primary_expected": "experiment-design",
+      "expected": [
+        "experiment-design"
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "scripts/hub.py",
+        "discover",
+        "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+        "--limit",
+        "5",
+        "--json"
+      ],
+      "exit_code": 0,
+      "selected": [
+        "experiment-design",
+        "offer-definer",
+        "value-prop-lister",
+        "lead-magnet-brainstorm"
+      ],
+      "primary_rank": 1,
+      "primary_in_top5": true,
+      "primary_top1": true,
+      "expected_hits": [
+        "experiment-design"
+      ],
+      "missing_expected": [],
+      "selected_classifications": {
+        "experiment-design": "local_complete",
+        "offer-definer": "local_complete",
+        "value-prop-lister": "local_complete",
+        "lead-magnet-brainstorm": "local_complete"
+      },
+      "interpretation": {
+        "request": "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+        "primary_intent": "icp",
+        "capabilities": {
+          "offer": [
+            "offer"
+          ],
+          "experiments": [
+            "experiment"
+          ]
+        },
+        "constraints": [],
+        "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+      },
+      "raw_stdout": "results/discovery/D06-stdout.json",
+      "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+    },
+    {
+      "id": "D07",
+      "request": "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+      "primary_expected": "trigger-finder",
+      "expected": [
+        "trigger-finder",
+        "buying-signals-6"
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "scripts/hub.py",
+        "discover",
+        "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+        "--limit",
+        "5",
+        "--json"
+      ],
+      "exit_code": 0,
+      "selected": [
+        "outbound-campaign-architect",
+        "campaign-copywriting",
+        "the-cold-email-strategist"
+      ],
+      "primary_rank": null,
+      "primary_in_top5": false,
+      "primary_top1": false,
+      "expected_hits": [],
+      "missing_expected": [
+        "trigger-finder",
+        "buying-signals-6"
+      ],
+      "selected_classifications": {
+        "outbound-campaign-architect": "local_complete",
+        "campaign-copywriting": "local_complete",
+        "the-cold-email-strategist": "missing_resources"
+      },
+      "interpretation": {
+        "request": "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+        "primary_intent": "outbound",
+        "capabilities": {
+          "sequence": [
+            "outreach"
+          ]
+        },
+        "constraints": [],
+        "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+      },
+      "raw_stdout": "results/discovery/D07-stdout.json",
+      "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+    },
+    {
+      "id": "D08",
+      "request": "Our fictional leads have no owners and marketing hands poorly qualified contacts to sales. Define qualification, routing and lifecycle stages.",
+      "primary_expected": "revops",
+      "expected": [
+        "revops"
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "scripts/hub.py",
+        "discover",
+        "Our fictional leads have no owners and marketing hands poorly qualified contacts to sales. Define qualification, routing and lifecycle stages.",
+        "--limit",
+        "5",
+        "--json"
+      ],
+      "exit_code": 0,
+      "selected": [
+        "icp-definer"
+      ],
+      "primary_rank": null,
+      "primary_in_top5": false,
+      "primary_top1": false,
+      "expected_hits": [],
+      "missing_expected": [
+        "revops"
+      ],
+      "selected_classifications": {
+        "icp-definer": "local_complete"
+      },
+      "interpretation": {
+        "request": "Our fictional leads have no owners and marketing hands poorly qualified contacts to sales. Define qualification, routing and lifecycle stages.",
+        "primary_intent": "icp",
+        "capabilities": {
+          "icp": [
+            "qualification"
+          ]
+        },
+        "constraints": [],
+        "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+      },
+      "raw_stdout": "results/discovery/D08-stdout.json",
+      "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+    }
+  ]
+}

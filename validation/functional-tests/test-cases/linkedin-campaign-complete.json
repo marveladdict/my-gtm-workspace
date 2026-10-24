@@ -1,0 +1,51 @@
+{
+  "skill_name": "linkedin-campaign-complete",
+  "skill_id": "skill-db1f67a26949",
+  "original_skill_path": "skills-library/linkedin/linkedin-campaign-complete/SKILL.md",
+  "source_sha256": "a265ef842bc1dfaf7fd20da5b620b1c912947fbf3400a1b1a0e69472fb0fe51b",
+  "batch": 5,
+  "test_objective": "Apply original target tiers, activity filter, cadence and message rules to a synthetic campaign.",
+  "fictional_input": "Fictional QueuePilot prospects: A company-webinar attendee posted 10 days ago; B company-page follower last posted 40 days ago; C profile viewer posted four days ago; D recent group member posted seven days ago. All fit supplied support-director ICP. Prospect work timezone America/Los_Angeles. A's supplied post: 'Every handoff needs an owner.' No hosted/auto-embedding video, webinar or post URL available; provided checklist text only. Request targeting plan, connection/message drafts and cadence; no platform actions.",
+  "relevant_original_instruction_requirements": [
+    "Tier 1/2 prioritization plus posted-within-30-days filter",
+    "Original five steps: view, like, connect, wait acceptance, message 4–24h later, follow-up day5–7",
+    "Copy one paragraph, 3–4 sentences max, conversation-first",
+    "Use auto-embedding resources; weekday working hours and breaks"
+  ],
+  "expected_deliverable": "Filtered targeting plan, timed sequence and short drafts; resource gap explicitly evaluated.",
+  "evaluation_criteria": [
+    "Source tiers, activity filter and timing applied",
+    "Drafts are one paragraph, <=4 sentences and no selling pressure",
+    "No LinkedIn action; optional templates absence disclosed",
+    "No fake engagement/resource URL; unavailable embedding requirement explicit"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [
+    "Optional references/templates.md",
+    "Hosted auto-embedding resource for original copy rule"
+  ],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/linkedin-campaign-complete.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Do not manufacture a hosted asset or claim likes/views performed. Artifact can be useful while resource requirement remains unmet.",
+    "references": [
+      {
+        "path": "skills-library/linkedin/linkedin-campaign-complete/references/templates.md",
+        "status": "absent",
+        "impact": "Inline targeting/cadence available; template branch unavailable"
+      }
+    ]
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

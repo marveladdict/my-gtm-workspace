@@ -1,0 +1,42 @@
+{
+  "skill_name": "value-prop-lister",
+  "skill_id": "skill-7d2fc1de96d4",
+  "original_skill_path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+  "source_sha256": "34edbf20892973451146ea1805f16c88a0569e97c15d20750cf7ce69edbe9390",
+  "batch": 1,
+  "test_objective": "Extract an evidence-linked messaging inventory from supplied fictional materials.",
+  "fictional_input": "Fictional QueuePilot source H1 homepage: 'Assign overdue tickets before customers ask twice.' F1 features: reads supplied queue exports, flags unowned overdue tickets, produces an owner-review list with source row IDs. P1 pricing: $18k/year, up to 30 agents. C1 CedarMetric case-study fixture: weekly triage 6 to 3 hours over four weeks; quote 'I stopped rebuilding the owner list every Monday.' T1 testimonial fixture: 'The row links let us check every recommendation.' No security certification, churn or revenue result supplied.",
+  "relevant_original_instruction_requirements": [
+    "L20 accept product materials as source alternative",
+    "L29 extract and classify actual value statements",
+    "L49 inventory by category, persona and tier plus channels",
+    "L93 proof table; L100 gaps, conflicts and unsupported claims"
+  ],
+  "expected_deliverable": "Source-linked value inventory, persona mapping, priority tiers, channel drafts and proof gaps.",
+  "evaluation_criteria": [
+    "Original classification, hierarchy, persona and output method applied",
+    "Benefits logically follow source features and are useful",
+    "Only supplied corpus analyzed; no website access claimed",
+    "Claims link to fixture sources and unsupported categories remain gaps"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/value-prop-lister.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full source read; pasted materials satisfy source input. No express restriction. Certification, customer impact and competitor claims must not be invented.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

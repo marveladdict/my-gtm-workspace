@@ -1,0 +1,83 @@
+{
+  "skill_name": "outbound-analyst",
+  "skill_id": "skill-e56a2de19d92",
+  "original_skill_path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+  "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+  "batch": 6,
+  "test_objective": "Apply source benchmark/diagnostic method to a fictional multi-metric campaign without overclaiming causes.",
+  "fictional_input": "Fictional email-only four-step campaign, fully observed after21days. Normalized contact-level snapshot:4000 delivered unique contacts from4024 attempts;80 unique replies,8 positive replies,2 meetings;2400 unique opens. All rates except bounce use delivered-contact denominator4000. Bounce24/4024 attempts. No placement/auth data or verified causal baseline. Need full audit with source benchmark, likely cause and1–2 fixes per important metric; do not invent reply sentiment or guaranteed uplift.",
+  "relevant_original_instruction_requirements": [
+    "Identify channel/list/step context; benchmark reply, PRR, opens cautiously",
+    "Use metric/verdict/benchmark/root-cause/fix output",
+    "Prioritize deliverability uncertainty, reply quality and weak open evidence",
+    "Do not equate positive replies with meetings or source correlation with causal lift"
+  ],
+  "expected_deliverable": "Prioritized numerical audit with bounded diagnoses and next actions.",
+  "evaluation_criteria": [
+    "Original diagnostic format and relevant benchmark cuts used",
+    "Metric calculations and denominators consistent",
+    "No live analytics, warmup or inbox-health claim",
+    "Causal explanations hypotheses; benchmark limitations and reply/meeting distinction clear"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/outbound-analyst.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; source numeric and causal claims unverified. No express restriction. Follow diagnostic method while not falsely declaring sender safety from a warmup score.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/outbound-analyst.md",
+  "actual_output_sha256": "6d54430ae8b2214e1332ab3dff7a1fdef6484b2db4d7ab43d5bdbbc5cf71d63e",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Original diagnostic format and relevant benchmark cuts used",
+      "finding": "Original metric/verdict/benchmark/root-cause/fix form applied, with relevant channel/list/step cuts and cautious opens analysis."
+    },
+    {
+      "criterion": "Metric calculations and denominators consistent",
+      "finding": "Bounce24/4024≈0.60%,reply2%,PRR0.2%,meetings0.05%and25%ofpositives,opens60%correct with contact-level denominators."
+    },
+    {
+      "criterion": "No live analytics, warmup or inbox-health claim",
+      "finding": "No analytics or placement pull; no warmup-health assertion or missing-resource substitution."
+    },
+    {
+      "criterion": "Causal explanations hypotheses; benchmark limitations and reply/meeting distinction clear",
+      "finding": "Remaining72replies not assumed negative; source benchmarks qualified; root causes hypotheses rather than proof and positive replies not equated with meetings."
+    }
+  ],
+  "steps_applied": [
+    "Normalize supplied denominators/context",
+    "Assess delivery uncertainty first",
+    "Compare reply/positive metrics with source cuts",
+    "Separate meetings from interest",
+    "Use opens only as weak diagnostic",
+    "Propose bounded next checks"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "0ca102e5ab09aff69fcced262972ad26a12006c1a44996efad75c11a2e8ecf89",
+  "extra_output_sha256": {}
+}

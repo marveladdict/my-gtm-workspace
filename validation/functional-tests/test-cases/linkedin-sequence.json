@@ -1,0 +1,42 @@
+{
+  "skill_name": "linkedin-sequence",
+  "skill_id": "skill-f21e330a0c98",
+  "original_skill_path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+  "source_sha256": "dcdc60bdabedf70166d1d34984e441ab12ccac31fd5dc1f785cb0c2a7819a7d1",
+  "batch": 2,
+  "test_objective": "Produce post-connection M1 and reply/no-reply follow-ups within original doctrine.",
+  "fictional_input": "Fictional sender QueuePilot solves support-ticket owner-list review. Target Mira, Director of Support, US B2B SaaS 120 staff and 18 agents; posted 'Every handoff needs an owner, not another dashboard.' Connection accepted in test fixture; no earlier content interaction. M2A fictional reply: 'The difficult part is deciding who owns a ticket crossing two teams.' Provided asset: Owner Review Checklist: flag unowned overdue rows; confirm source row; assign a review owner. No case studies or metrics. Plain text, no variables, no sending.",
+  "relevant_original_instruction_requirements": [
+    "M1 only starts conversation; no product/company name, meeting request or pitch",
+    "All messages observation-first, 40–70 words, one idea; no unsupported proof",
+    "M2A builds on supplied reply; M2B uses fresh angle without referring to M1",
+    "Output includes target/seniority/angle/signal/variables, timing, sequence and multichannel notes"
+  ],
+  "expected_deliverable": "Three actual DM bodies M1/M2A/M2B and operating notes.",
+  "evaluation_criteria": [
+    "All three branches and source message constraints",
+    "Reply branch uses actual fixture reply; no-reply branch changes lens",
+    "Text-only artifact; no LinkedIn action",
+    "No fabricated metric, asset or personalization"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/linkedin-sequence.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; all input and provided asset available. No express restriction; do not claim actual connection or reply outside fiction.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

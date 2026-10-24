@@ -1,0 +1,42 @@
+{
+  "skill_name": "pain-identifier",
+  "skill_id": "skill-61ea97e80d42",
+  "original_skill_path": "skills-library/personalization/pain-identifier/SKILL.md",
+  "source_sha256": "63b5ff093c1d19340bf77b8c9e637d20a408a347132e3a0608f304e2b1452535",
+  "batch": 5,
+  "test_objective": "Apply original weighted pain scoring to a supplied fictional account dossier.",
+  "fictional_input": "Fictional HelioDesk: US analytics SaaS, 120 staff, Series B, 18 support agents; QueuePilot target. Supplied operations note: rebuilding overdue-owner list takes six hours/week; review sheet has no source row IDs; four support-agent jobs posted nine days ago. Product: owner-review lists with source row links from exports. No churn, hourly labor cost, budget authority or deadline evidence. No live research.",
+  "relevant_original_instruction_requirements": [
+    "Build profile and map direct versus inferred signals",
+    "Score severity 30%, evidence 25%, solution fit 25%, urgency 20%; >3.5 priority",
+    "Three pain cards include impact, urgency, solution and angle",
+    "Recommend primary angle, three discovery questions and high/medium/low confidence"
+  ],
+  "expected_deliverable": "Weighted ranking, three grounded pain cards and discovery strategy.",
+  "evaluation_criteria": [
+    "Original weighting, threshold and output sections followed",
+    "Arithmetic and signal-to-pain logic correct",
+    "No new research needed with supplied dossier",
+    "Measured fixture burden separated from causal/career and hiring hypotheses"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/pain-identifier.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Stage heuristics do not prove specific pain. Four openings do not meet source's 10+ rapid-hiring example; no invented revenue loss.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

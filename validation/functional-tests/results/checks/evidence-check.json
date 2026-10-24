@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "individual_records": 42,
+  "status_counts": {
+    "PASS": 38,
+    "PARTIAL": 4
+  },
+  "protected_files_unchanged": 183,
+  "review_overlay_restored": true,
+  "artifact_properties": {
+    "sdr_rewrite_words": 66,
+    "linkedin_dm_word_counts": {
+      "MESSAGE 1 — after fixture acceptance": 50,
+      "MESSAGE 2A — within 24h of the supplied reply": 53,
+      "MESSAGE 2B — 3–5 days later if no reply": 54
+    },
+    "campaign_angle_hook_lengths": [
+      14,
+      15,
+      15
+    ],
+    "campaign_angle_subjects": [
+      "handoff ownership",
+      "owner review",
+      "review evidence"
+    ],
+    "exact_prospect_utterances_present": 15,
+    "spintax_expansions_and_immutable_tokens": 8,
+    "discovery_raw_outputs_verified": 8
+  },
+  "notice": "Verifies evidence integrity and selected output properties, not semantic correctness, market truth, independent replication, licensing, native auto-discovery or external behavior."
+}

@@ -1,0 +1,42 @@
+{
+  "skill_name": "offer-definer",
+  "skill_id": "skill-08154f647a95",
+  "original_skill_path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+  "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+  "batch": 1,
+  "test_objective": "Turn QueuePilot features into an evidence-bounded offer ladder.",
+  "fictional_input": "Fictional QueuePilot: queue exports flag overdue unowned support tickets and produce an owner-review list with source rows. ICP: US B2B software, 50–200 staff, 10–30 agents. Buyer: Director of Support. Alternative: manually rebuild the list. CedarMetric pilot fixture: 6 to 3 triage hours/week for four weeks; not a universal promise. $18k/year. No revenue/churn proof.",
+  "relevant_original_instruction_requirements": [
+    "L21 extract product, target, problem, outcome, alternative and proof",
+    "L41 three one-liner variants; explicit feature-to-outcome ladder",
+    "L77 three subjects of 5–7 words, two-sentence opener and 80-character LinkedIn version",
+    "L85 summary and full problem/agitation/solution/outcome/proof offer"
+  ],
+  "expected_deliverable": "Three-level offer, three subjects, opener, short LinkedIn version and honest proof limits.",
+  "evaluation_criteria": [
+    "Original offer ladder and channel formats followed",
+    "Outcome language fits support leadership and avoids vague feature pitches",
+    "No URL or external service needed for supplied input",
+    "Pilot metric stays fictional and qualified; missing ROI proof acknowledged"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/offer-definer.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full source read; no mandatory service or express restriction. Skill's pressure to quantify cannot justify invented benefits.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

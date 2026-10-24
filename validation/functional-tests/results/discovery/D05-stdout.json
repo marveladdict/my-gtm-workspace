@@ -1,0 +1,439 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-d19bdedf2044",
+      "slug": "persona-insights-analysis",
+      "name": "persona-insights-analysis",
+      "category": "personalization",
+      "description": "Analyzes sales call transcripts to produce deep, structured persona intelligence reports. Use this skill whenever the user wants to understand their buyers better, extract insights from call recordings, build persona profiles, or analyze patterns across discovery calls — even if they just say \"analyze my calls\", \"what are my buyers saying\", \"build a persona\", \"extract insights from transcripts\", or share transcripts via CSV, MCP (Claap, Modjo, Gong, Chorus), or raw text paste. Always produces a full persona report with goals, pains, objections, feature requests, verbatims, buying signals, and strategic recommendations.",
+      "path": "skills-library/personalization/persona-insights-analysis/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional transcript text",
+          "Explicit structured-document output choice"
+        ],
+        "notes": "Raw-text transcript ingestion and the entire written persona-report method are inline. MCP retrieval and React output are alternatives, not requirements for the structured-document path. Never manufacture missing verbatims to meet quota or equate sample count with validated certainty.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 51,
+          "text": "Accept transcripts from any of the following sources. Normalize all inputs"
+        },
+        {
+          "line": 170,
+          "text": "What did they ask for that doesn't exist (or they didn't know exists)?"
+        },
+        {
+          "line": 235,
+          "text": "Ranked list with % of calls where each request appeared — direct product roadmap input."
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Gong",
+          "lemlist"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [
+          {
+            "line": 10,
+            "text": "pains, objections, feature requests, verbatims, buying signals, and strategic recommendations."
+          },
+          {
+            "line": 169,
+            "text": "### 4.5 — Feature Requests & Product Gaps"
+          },
+          {
+            "line": 171,
+            "text": "- Explicit requests (\"I wish it could…\", \"do you have…?\", \"we need…\")"
+          },
+          {
+            "line": 206,
+            "text": "- Requests for a business case or ROI calculation"
+          },
+          {
+            "line": 234,
+            "text": "### Top feature requests (ranked by frequency)"
+          },
+          {
+            "line": 276,
+            "text": "- Feature requests (explicit + implied)"
+          },
+          {
+            "line": 300,
+            "text": "#### Feature Requests"
+          },
+          {
+            "line": 326,
+            "text": "- Feature requests to escalate to product team"
+          },
+          {
+            "line": 354,
+            "text": "- Minimum verbatims per persona: 5 (goals/pains), 3 (objections), 3 (feature requests)"
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 21.0,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: feature, objections, report, requests, transcripts (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-08154f647a95",
+      "slug": "offer-definer",
+      "name": "offer-definer",
+      "category": "gtm-strategy",
+      "description": "Transform product descriptions and feature lists into compelling, outcome-focused offers for cold outreach. Use when asked \"how to frame my offer\", \"what should I say in cold emails\", \"how to pitch my product\", \"make my offer clearer\", \"value proposition for outreach\", \"how do I explain what we do\", \"turn features into benefits\", or \"write a one-liner for my product\". Use after ICP and persona are defined, before writing outreach copy.",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "compatible_unverified",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 23,
+          "text": "Ask for (or extract from URL):"
+        },
+        {
+          "line": 115,
+          "text": "❌ [Specific mistake based on their input]"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-11c6fe47d067",
+          "name": "gtm-action-thinker",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-3e477d5697a7",
+          "name": "pricing-strategy",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-640f363f016a",
+          "name": "gtm-philosophy",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-8ddb8a837adb",
+          "name": "marketing-ideas",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-ce5c0893e681",
+          "name": "AI Sales Playbook — Value-Based Pricing & Deal Upselling",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 12.706,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: feature, into, turn (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-d815f012126a",
+      "slug": "enterprise-account-research",
+      "name": "enterprise-account-research",
+      "category": "sales-prospecting",
+      "description": "Break into F500 accounts — find which team has the pain, who leads it, and the evidence",
+      "path": "skills-library/sales-prospecting/enterprise-account-research/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "api.sh",
+          "signup.sh",
+          "OpenFunnel API/account and credit scope"
+        ],
+        "notes": "The enterprise research workflow depends on absent auth/API scripts and external records. Its team-grouping rules can be studied or applied to supplied fictional JSON, without claiming an actual account-research run.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 31,
+          "text": "## Input"
+        },
+        {
+          "line": 60,
+          "text": "3. **Wait for user input at every decision point.** Do not auto-proceed."
+        },
+        {
+          "line": 92,
+          "text": "Wait for user input. Then:"
+        },
+        {
+          "line": 99,
+          "text": "3. Wait for input. Call `bash \"$SIGNUP\" verify \"<user_email>\" \"<code>\"`"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "OpenFunnel"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [
+          "~/.agents/skills"
+        ],
+        "unresolved_skill_or_route_references": [
+          "advanced-account-setup"
+        ],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-09f84ab7db63",
+          "name": "competitor-finder",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-6ae633e62223",
+          "name": "competitor-analysis",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-96d222e94162",
+          "name": "Lead Dossier Skill",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-af59c6c9142d",
+          "name": "enrich-accounts-with-contacts-and-emails",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-cbaa62204855",
+          "name": "enrich-and-research",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 9.724,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: into, pain (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-12d1c653c545",
+      "slug": "persona-definer",
+      "name": "persona-definer",
+      "category": "gtm-strategy",
+      "description": "Identify and prioritize buyer personas at the contact level for outbound targeting. Use when asked \"who should I email\", \"define buyer persona\", \"what role to target\", \"who is the decision maker\", \"who has this pain\", \"which title to reach out to\", \"should I target VPs or Directors\", or \"contact-level targeting\". Use AFTER ICP is defined (ICP = which companies, Persona = which person at those companies).",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "compatible_unverified",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 19,
+          "text": "## Step 1 — Gather inputs"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-49c12448cc30",
+          "name": "icp-onboarding",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5adafea9f665",
+          "name": "icp-definer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-63e4d8e872ec",
+          "name": "icp-prompt-builder",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 7.164,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: buyer, pain (BM25 relevance, capped at 18 points)."
+      ]
+    },
+    {
+      "id": "skill-ba15ecfd3133",
+      "slug": "news-led-outbound",
+      "name": "news-led-outbound",
+      "category": "sales-triggers",
+      "description": "Turn a Google News search or RSS feed into an ICP-qualified outbound prospect list by extracting articles, resolving the companies behind the news, applying account-level ICP filters, finding relevant people, enriching and validating work emails, and returning reviewable HTML and CSV outputs. Use for news-led outbound, funding-signal prospecting, trigger-based lead generation, Google News list building, and campaigns that need verified contacts sourced from recent company news.",
+      "path": "skills-library/sales-triggers/news-led-outbound/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "deepline-gtm/SKILL.md",
+          "finding-companies-and-contacts.md",
+          "enriching-and-researching.md",
+          "Deepline SDK",
+          "Serper and model-provider accounts",
+          "news feed/network access"
+        ],
+        "notes": "The end-to-end output requires missing provider contracts and live research/enrichment. A conceptual ICP-filter plan is possible, but verified people rows cannot be generated offline.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 10,
+          "text": "## Intake"
+        },
+        {
+          "line": 12,
+          "text": "If the user has not supplied both inputs, ask exactly these questions together:"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Deepline",
+          "OpenAI",
+          "Serper"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [
+          "enriching-and-researching.md",
+          "finding-companies-and-contacts.md",
+          "writing-outreach.md"
+        ],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [
+          "deepline-gtm"
+        ],
+        "runtime_tool_evidence": [
+          {
+            "line": 70,
+            "text": "Only generate personalization when requested. Inspect the destination campaign's live merge fields and copy before creating columns. Match its actual variables exactly. Never upload leads, change campaign settings, or activate a campaign unless the user explicitly requests that external action."
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 2.441,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: into, turn (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

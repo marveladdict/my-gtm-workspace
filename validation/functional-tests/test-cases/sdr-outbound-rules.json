@@ -1,0 +1,42 @@
+{
+  "skill_name": "sdr-outbound-rules",
+  "skill_id": "skill-036098fe26fc",
+  "original_skill_path": "skills-library/sdr-tools/sdr-outbound-rules/SKILL.md",
+  "source_sha256": "9bf1e53a2151d28ec6039afbd90b8221a66dae642b03359c6d49cd590c063baf",
+  "batch": 2,
+  "test_objective": "Review and rewrite a supplied fictional outbound email under original SDR rules.",
+  "fictional_input": "Fictional recipient Mira at HelioDesk, Support Director. Synthetic hiring signal: four support-agent roles. QueuePilot produces source-linked overdue-owner lists. Authorized fictional proof: CedarMetric pilot triage 6 to 3 hours/week over four weeks. Bad draft: 'Hi Mira! Amazing growth! QueuePilot is a revolutionary AI solution. Book a demo, read our blog, and send your full ticket export now. Guaranteed churn reduction.' Need one 60–90-word email, no bullets, one scheduling-oriented CTA, calm cold-outbound tone. No live sending.",
+  "relevant_original_instruction_requirements": [
+    "Core writing rules: 60–90 words, no bullets, one CTA",
+    "Use supplied name/company/role/challenge/goal/trigger/familiarity accurately",
+    "Select from eight named frameworks and explain tone",
+    "Review checklist: personalization, specific proof, length, CTA and no buzzwords/fake enthusiasm"
+  ],
+  "expected_deliverable": "Critique, chosen framework, compliant rewrite and completed checklist.",
+  "evaluation_criteria": [
+    "Original framework menu, rules and checklist applied",
+    "One useful coherent rewritten message",
+    "No enrichment/sending or private-export request",
+    "Proof explicitly synthetic; unsupported guarantee removed"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/sdr-outbound-rules.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; supplied facts avoid provider dependency. Fictional proof cannot be presented as real customer evidence. No express restriction.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

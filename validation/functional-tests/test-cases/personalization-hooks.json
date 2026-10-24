@@ -1,0 +1,42 @@
+{
+  "skill_name": "personalization-hooks",
+  "skill_id": "skill-617dd9832808",
+  "original_skill_path": "skills-library/personalization/personalization-hooks/SKILL.md",
+  "source_sha256": "e8818d2618f0023ccf926ef880df38b36a839fa966cf98f0687b45325390468c",
+  "batch": 4,
+  "test_objective": "Produce Strong and Lite hooks using original selection matrix.",
+  "fictional_input": "Fictional LedgerLoom provides source-linked invoice exception reviews. Enterprise case $120k/year, Controller Ren's supplied post: 'An exception without a source row is another reconciliation task.' SMB volume case $12k/year, Finance Operations Lead at NovaWorks; supplied theme: preparing annual close; no quotable post. No customer outcomes or alternative reports.",
+  "relevant_original_instruction_requirements": [
+    "Strong Hook uses exact content quote",
+    "Lite Hook uses supplied theme without quotation or invented activity",
+    "Apply deal/context selection matrix and connect hook to relevance",
+    "Do not repeat illustrative performance metrics as customer proof"
+  ],
+  "expected_deliverable": "Two hook-plus-relevance drafts and selection rationale.",
+  "evaluation_criteria": [
+    "Strong/Lite patterns and selection matrix faithfully used",
+    "Hooks connect to source-linked review capability",
+    "No sourcing or sending",
+    "Quote exact; Lite source limits and missing proof explicit"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/personalization-hooks.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no mandatory resource/service. No express restriction. Financial company data is fictional; no real customer data accessed.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

@@ -1,0 +1,42 @@
+{
+  "skill_name": "persona-definer",
+  "skill_id": "skill-12d1c653c545",
+  "original_skill_path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+  "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+  "batch": 1,
+  "test_objective": "Prioritize the contact roles for QueuePilot's supplied company ICP.",
+  "fictional_input": "Fictional QueuePilot costs $18k/year. ICP: US B2B software firms, 50–200 staff and 10–30 support agents, with growing ticket backlog. Support leads use queue exports; Director of Support signs the CedarMetric pilot in this fixture. No verified broader buyer-authority or contact-count data.",
+  "relevant_original_instruction_requirements": [
+    "L19 intake covers product, price, user/signatory and company ICP",
+    "L35 develop 2–4 exact-role hypotheses",
+    "L50 score pain, power, reach and timing; develop top two",
+    "L63 full cards cover KPIs, reporting, decision role, hooks, evidence and channel; L100 narrowness test"
+  ],
+  "expected_deliverable": "Three persona hypotheses, scoring, top-two cards and contact-volume uncertainty.",
+  "evaluation_criteria": [
+    "Original role-hypothesis/scoring/card structure followed",
+    "Roles and messaging fit support-ticket product",
+    "No live contacts, calls or tools used",
+    "Price/authority heuristics labeled assumptions; proof remains fixture-only"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/persona-definer.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full source read; no mandatory tools or express restriction. Price-to-seniority rule is a hypothesis, not verified purchasing authority.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

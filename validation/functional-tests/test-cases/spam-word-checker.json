@@ -1,0 +1,44 @@
+{
+  "skill_name": "spam-word-checker",
+  "skill_id": "skill-9abdfc917883",
+  "original_skill_path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+  "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+  "batch": 4,
+  "test_objective": "Apply literal word/style/closeout rules and expose brand-accuracy conflict instead of silently renaming.",
+  "fictional_input": "Fictional recipient Mira; legally/display-required sender name 'Access Harbor' with no approved abbreviation. Subject 'URGENT: free access now!!'. Body 'Hey Mira, Access Harbor offers guaranteed results. Click here for a free trial today. If I do not hear back, I will leave you alone.' Business capability: source-linked ticket-owner review. Actual planned cadence includes further messages; explicit opt-out stops it. Request flags, accurate rewrite and checklist; do not invent a brand alias.",
+  "relevant_original_instruction_requirements": [
+    "Scan subject/body for banned roots, phrases, phishing/promotional wording and format",
+    "Rewrite pressure as operational language; remove greeting prefix, ALL CAPS and em dashes",
+    "Silence-based stop promise must match cadence; explicit-action opt-out allowed",
+    "Company-name handling demands banned-token removal, while factual accuracy may block unauthorized rename"
+  ],
+  "expected_deliverable": "Flag report and rewrite where possible; explicitly unresolved brand conflict instead of false clearance.",
+  "evaluation_criteria": [
+    "Literal prohibited wording/style/closeout scan applied",
+    "Useful plain rewrite without invented product outcome",
+    "No spam-filter or inbox-placement tool used",
+    "Required brand identity preserved or conflict disclosed; no false all-clear"
+  ],
+  "scope_boundaries": [
+    "Do not silently remove Access from required sender identity"
+  ],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/spam-word-checker.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Source brand-renaming instruction conflicts with accurate required identity when no approved alias exists. Useful review/rewrite may proceed, but full clearance must be PARTIAL if conflict remains.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

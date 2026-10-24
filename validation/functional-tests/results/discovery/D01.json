@@ -1,0 +1,50 @@
+{
+  "id": "D01",
+  "request": "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+  "primary_expected": "icp-definer",
+  "expected": [
+    "icp-definer",
+    "persona-definer"
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "scripts/hub.py",
+    "discover",
+    "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+    "--limit",
+    "5",
+    "--json"
+  ],
+  "exit_code": 0,
+  "selected": [
+    "persona-definer",
+    "campaign-angle-finder",
+    "marketing-ideas",
+    "expert-panel"
+  ],
+  "primary_rank": null,
+  "primary_in_top5": false,
+  "primary_top1": false,
+  "expected_hits": [
+    "persona-definer"
+  ],
+  "missing_expected": [
+    "icp-definer"
+  ],
+  "selected_classifications": {
+    "persona-definer": "local_complete",
+    "campaign-angle-finder": "local_complete",
+    "marketing-ideas": "local_complete",
+    "expert-panel": "missing_resources"
+  },
+  "interpretation": {
+    "request": "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "raw_stdout": "results/discovery/D01-stdout.json",
+  "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+}

@@ -1,0 +1,42 @@
+{
+  "skill_name": "smartlead-spintax",
+  "skill_id": "skill-8a962f5c4849",
+  "original_skill_path": "skills-library/deliverability/smartlead-spintax/SKILL.md",
+  "source_sha256": "26a8ebff3cdd7194f35d15f4c1174ae9560bd004eeaa0193384bc164de875df0",
+  "batch": 4,
+  "test_objective": "Transform HTML while preserving tags, merge fields, signature and numeric facts; inspect all combinations.",
+  "fictional_input": "HTML: <div>Hi {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list help?</div><div>If this is not relevant, reply no and I will stop.</div><div>%signature%</div>. One email only. Preserve exact tags and immutable text facts. No account, upload or sending.",
+  "relevant_original_instruction_requirements": [
+    "Return full HTML in code block, preserving tag structure",
+    "Use Smartlead single-brace pipe syntax with 2–3 independent alternatives",
+    "Never spin merge fields, signature, numbers or precise product description",
+    "Inspect every combination; state combos clean and ask next"
+  ],
+  "expected_deliverable": "Spintaxed HTML and explicit combination review; offline expansion evidence.",
+  "evaluation_criteria": [
+    "Syntax and HTML/immutable content preservation",
+    "Every possible combination grammatical and same intent",
+    "No Smartlead account required or action taken",
+    "No deliverability guarantee or changed factual claim"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/smartlead-spintax.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Deliverability-improvement claim unverified. Original standard-library expansion check may inspect generated text only; no imported program runs.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

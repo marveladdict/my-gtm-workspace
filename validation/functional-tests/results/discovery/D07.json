@@ -1,0 +1,51 @@
+{
+  "id": "D07",
+  "request": "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+  "primary_expected": "trigger-finder",
+  "expected": [
+    "trigger-finder",
+    "buying-signals-6"
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "scripts/hub.py",
+    "discover",
+    "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+    "--limit",
+    "5",
+    "--json"
+  ],
+  "exit_code": 0,
+  "selected": [
+    "outbound-campaign-architect",
+    "campaign-copywriting",
+    "the-cold-email-strategist"
+  ],
+  "primary_rank": null,
+  "primary_in_top5": false,
+  "primary_top1": false,
+  "expected_hits": [],
+  "missing_expected": [
+    "trigger-finder",
+    "buying-signals-6"
+  ],
+  "selected_classifications": {
+    "outbound-campaign-architect": "local_complete",
+    "campaign-copywriting": "local_complete",
+    "the-cold-email-strategist": "missing_resources"
+  },
+  "interpretation": {
+    "request": "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+    "primary_intent": "outbound",
+    "capabilities": {
+      "sequence": [
+        "outreach"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "raw_stdout": "results/discovery/D07-stdout.json",
+  "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+}

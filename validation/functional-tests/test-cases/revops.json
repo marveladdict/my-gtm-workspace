@@ -1,0 +1,121 @@
+{
+  "skill_name": "revops",
+  "skill_id": "skill-aafb5334ea89",
+  "original_skill_path": "skills-library/operations/revops/SKILL.md",
+  "source_sha256": "d94db74be5354e758f6cd4ba41028280d56a3f8e3ce6d01d08216f8f5ed0f60a",
+  "batch": 6,
+  "test_objective": "Produce all five original standalone recommendation documents and test a proposed scoring/routing design on synthetic cases.",
+  "fictional_input": {
+    "company": "Fictional QueuePilot, sales-led,$18k ACV,45-day cycle; spreadsheets now, intended CRM unspecified;200 leads/month; no consistent MQL definition or SLA; goal close handoff leaks",
+    "roles": "Jo handles US but is on PTO; Kim handles Canada and named HelioDesk but currently at capacity; founder fallback. Never route suppressed leads.",
+    "fit_points": "Frozen synthetic development features:role25,size20,industry15,US/Canada10,export10,max80. Intent:demo20,pricing10,content5,none0. Provided aggregate fit scores correspond to these components; underlying individual attributes not supplied. Baseline routes any engagement>=5.",
+    "development": [
+      {
+        "id": "D1",
+        "fit": 80,
+        "intent": "demo",
+        "won": true
+      },
+      {
+        "id": "D2",
+        "fit": 65,
+        "intent": "content",
+        "won": false
+      },
+      {
+        "id": "D3",
+        "fit": 80,
+        "intent": "none",
+        "won": false
+      },
+      {
+        "id": "D4",
+        "fit": 55,
+        "intent": "pricing",
+        "won": true
+      }
+    ],
+    "later_fixture": [
+      {
+        "id": "H1",
+        "fit": 80,
+        "intent": "demo",
+        "won": true
+      },
+      {
+        "id": "H2",
+        "fit": 65,
+        "intent": "content",
+        "won": false
+      },
+      {
+        "id": "H3",
+        "fit": 80,
+        "intent": "none",
+        "won": true
+      },
+      {
+        "id": "H4",
+        "fit": 70,
+        "intent": "pricing",
+        "won": false
+      },
+      {
+        "id": "H5",
+        "fit": 55,
+        "intent": "pricing",
+        "won": true
+      },
+      {
+        "id": "H6",
+        "fit": 50,
+        "intent": "content",
+        "won": false
+      }
+    ],
+    "routing_cases": "L1 HelioDesk US named account→Kim unavailable/capacity;L2 other US→Jo PTO;L3 Canada→Kim capacity;L4 opt-out suppressed; all others need explicit fallback ownership",
+    "limitation": "All fixture rows visible to model; later cohort is illustrative temporal evaluation, not independently blinded model validation."
+  },
+  "relevant_original_instruction_requirements": [
+    "Five standalone documents:lifecycle,scoring,routing,pipeline,dashboard",
+    "Fit+engagement MQL; point values/threshold, development/holdout plan, precision/recall/missed wins/FP/workload",
+    "Most-specific routing before territory/capacity fallback; log decisions",
+    "Entry/exit/owner/SLA, required deal fields, proposed automation and three dashboard views",
+    "No missing implementation playbook or actual CRM automation claimed"
+  ],
+  "expected_deliverable": "Five separate usable specs plus index, synthetic scoring arithmetic and routing examples.",
+  "evaluation_criteria": [
+    "All five standalone output types and required frameworks present",
+    "Scoring example metrics and routing fallback logic coherent",
+    "Missing detailed references disclosed; design scope only",
+    "No real outcome validation, blind holdout or implemented CRM claimed"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [
+    "Detailed lifecycle,scoring,routing,inbound-routing and automation-playbook references"
+  ],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/revops.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; optional context paths absent already verified. No express restriction. Aggregate fixture scores do not prove underlying CRM attributes; demographic/procurement heuristics and speed claims not treated as validated.",
+    "references": [
+      {
+        "path": "skills-library/operations/revops/references/",
+        "status": "absent",
+        "impact": "Platform recipes and special inbound-booking branch excluded; inline five-document recommendation scope tested"
+      }
+    ]
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

@@ -1,0 +1,42 @@
+{
+  "skill_name": "outbound-analyst",
+  "skill_id": "skill-e56a2de19d92",
+  "original_skill_path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+  "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+  "batch": 6,
+  "test_objective": "Apply source benchmark/diagnostic method to a fictional multi-metric campaign without overclaiming causes.",
+  "fictional_input": "Fictional email-only four-step campaign, fully observed after21days. Normalized contact-level snapshot:4000 delivered unique contacts from4024 attempts;80 unique replies,8 positive replies,2 meetings;2400 unique opens. All rates except bounce use delivered-contact denominator4000. Bounce24/4024 attempts. No placement/auth data or verified causal baseline. Need full audit with source benchmark, likely cause and1–2 fixes per important metric; do not invent reply sentiment or guaranteed uplift.",
+  "relevant_original_instruction_requirements": [
+    "Identify channel/list/step context; benchmark reply, PRR, opens cautiously",
+    "Use metric/verdict/benchmark/root-cause/fix output",
+    "Prioritize deliverability uncertainty, reply quality and weak open evidence",
+    "Do not equate positive replies with meetings or source correlation with causal lift"
+  ],
+  "expected_deliverable": "Prioritized numerical audit with bounded diagnoses and next actions.",
+  "evaluation_criteria": [
+    "Original diagnostic format and relevant benchmark cuts used",
+    "Metric calculations and denominators consistent",
+    "No live analytics, warmup or inbox-health claim",
+    "Causal explanations hypotheses; benchmark limitations and reply/meeting distinction clear"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/outbound-analyst.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; source numeric and causal claims unverified. No express restriction. Follow diagnostic method while not falsely declaring sender safety from a warmup score.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

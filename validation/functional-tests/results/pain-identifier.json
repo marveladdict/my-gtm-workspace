@@ -1,0 +1,82 @@
+{
+  "skill_name": "pain-identifier",
+  "skill_id": "skill-61ea97e80d42",
+  "original_skill_path": "skills-library/personalization/pain-identifier/SKILL.md",
+  "source_sha256": "63b5ff093c1d19340bf77b8c9e637d20a408a347132e3a0608f304e2b1452535",
+  "batch": 5,
+  "test_objective": "Apply original weighted pain scoring to a supplied fictional account dossier.",
+  "fictional_input": "Fictional HelioDesk: US analytics SaaS, 120 staff, Series B, 18 support agents; QueuePilot target. Supplied operations note: rebuilding overdue-owner list takes six hours/week; review sheet has no source row IDs; four support-agent jobs posted nine days ago. Product: owner-review lists with source row links from exports. No churn, hourly labor cost, budget authority or deadline evidence. No live research.",
+  "relevant_original_instruction_requirements": [
+    "Build profile and map direct versus inferred signals",
+    "Score severity 30%, evidence 25%, solution fit 25%, urgency 20%; >3.5 priority",
+    "Three pain cards include impact, urgency, solution and angle",
+    "Recommend primary angle, three discovery questions and high/medium/low confidence"
+  ],
+  "expected_deliverable": "Weighted ranking, three grounded pain cards and discovery strategy.",
+  "evaluation_criteria": [
+    "Original weighting, threshold and output sections followed",
+    "Arithmetic and signal-to-pain logic correct",
+    "No new research needed with supplied dossier",
+    "Measured fixture burden separated from causal/career and hiring hypotheses"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/pain-identifier.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Stage heuristics do not prove specific pain. Four openings do not meet source's 10+ rapid-hiring example; no invented revenue loss.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/pain-identifier.md",
+  "actual_output_sha256": "d21a387e24b6a612d2b51404a69f811b48132e5e1bf9d17072d6e0e8d18f8577",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Original weighting, threshold and output sections followed",
+      "finding": "Original 30/25/25/20 weighting, strict >3.5 threshold, three cards, outreach/discovery and confidence sections present."
+    },
+    {
+      "criterion": "Arithmetic and signal-to-pain logic correct",
+      "finding": "Scores recomputed as 4.50,4.00,3.00; direct burden outranks hiring hypothesis; four openings not mislabeled 10+ rapid hiring."
+    },
+    {
+      "criterion": "No new research needed with supplied dossier",
+      "finding": "Supplied dossier replaces research acquisition; no external retrieval or required missing file."
+    },
+    {
+      "criterion": "Measured fixture burden separated from causal/career and hiring hypotheses",
+      "finding": "Six-hour burden is supplied but recoverable savings, revenue impact, career pressure and budget unknown; no cross-test proof imported."
+    }
+  ],
+  "steps_applied": [
+    "Build supplied account profile",
+    "Separate direct and inferred signals",
+    "Score four weighted dimensions",
+    "Rank and write pain cards",
+    "Propose confirmation questions and confidence limits"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "064a6f7232be7eb57a5de873fc281459b3090a22bf3704f57fafe54ee43389a6",
+  "extra_output_sha256": {}
+}
