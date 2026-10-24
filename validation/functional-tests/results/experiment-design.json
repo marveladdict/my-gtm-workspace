@@ -1,0 +1,100 @@
+{
+  "skill_name": "experiment-design",
+  "skill_id": "skill-764451ec2f90",
+  "original_skill_path": "skills-library/optimization/experiment-design/SKILL.md",
+  "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+  "batch": 6,
+  "test_objective": "Produce a source-schema single-variable experiment plan with explicit healthy baseline and null results.",
+  "fictional_input": "Fictional QueuePilot baseline:3000 delivered contacts,90 replies,30 positive replies;15 bounces/3015 attempts;three-week completed campaign. Plan copy-only test: change first opener sentence from a role-neutral ownership question to an ownership-boundary observation; same subject,rest of copy,offer,ICP,list eligibility,sender cohorts,timing.4000 synthetic eligible contacts,2000/arm. Proposed first-message window2026-11-02 through11-06, latest cohort evaluation no earlier than2026-11-27. Goal positive replies1%→1.5%. No actual launch or power-analysis tool; current campaign IDs unknown.",
+  "relevant_original_instruction_requirements": [
+    "Hypothesis,single variable,constants and >=1% overall reply baseline after200+ sends",
+    "Source sample-size table/2000 default qualified as heuristic",
+    "Predetermine target/baseline/minimum/date; simultaneous balanced arms; full21-day observation",
+    "Emit valid YAML using source field names with results null; no adopted winner before data",
+    "Explain later confidence/replication decision without treating heuristic as statistical proof"
+  ],
+  "expected_deliverable": "Actual YAML plan plus interpretation and scope limits.",
+  "evaluation_criteria": [
+    "Original eight-step planning method and schema fields applied",
+    "Baseline,arm sizes and measurement chronology consistent",
+    "No launch or absent calculation reference claimed",
+    "Results remain null; power and effect hypotheses not fabricated"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [
+    "Optional sample-size-calculator.md and worked examples"
+  ],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/experiment-design.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Source's illustrative results scalar-plus-indentation is not valid YAML; preserve intended mapping in generated output without editing source. Save only authorized validation path.",
+    "references": [
+      {
+        "path": "skills-library/optimization/experiment-design/references/sample-size-calculator.md",
+        "status": "absent",
+        "impact": "Exact power analysis unavailable; table labeled heuristic"
+      }
+    ]
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/experiment-design.md",
+  "actual_output_sha256": "7aa1b85d829fb549e88c90f965fd9a03ebd2b54f0bf2a6f718f3a6dafd4b5286",
+  "extra_output_artifacts": [
+    "outputs/experiment-design.yaml"
+  ],
+  "evaluation_findings": [
+    {
+      "criterion": "Original eight-step planning method and schema fields applied",
+      "finding": "Original hypothesis,variable/constants,baseline gate,sample heuristic,precommitted criteria,simultaneous arms,mature measurement and decision framework included; actual YAML source fields and null results saved."
+    },
+    {
+      "criterion": "Baseline,arm sizes and measurement chronology consistent",
+      "finding": "Baselineoverall3%/PRR1%,2000perarm and lastcohort2026-11-06+21days=2026-11-27consistent."
+    },
+    {
+      "criterion": "No launch or absent calculation reference claimed",
+      "finding": "No launch,campaign IDs,home write or absent power-reference use; plan-only scope."
+    },
+    {
+      "criterion": "Results remain null; power and effect hypotheses not fabricated",
+      "finding": "Power table labeled heuristic; all result fields null; no confidence,winner or causal lift invented. Generated YAML uses proper results mapping without editing malformed source example."
+    }
+  ],
+  "steps_applied": [
+    "Check healthy supplied baseline",
+    "State copy-only hypothesis and one opener variable",
+    "Lock constants and propose balanced arms",
+    "Use qualified2000default",
+    "Predetermine target/date/guardrails",
+    "Write actual YAML with null results",
+    "Define later measurement/replication logic"
+  ],
+  "skipped_or_unfulfilled_requirements": [
+    "Exact power analysis unavailable with missing reference",
+    "Launch and day21evaluation require future data and separate actions"
+  ],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "df5cd975853c73ffa0ffaad9938e21e2eb20de7fc90f71aaa17bf4baff5b574a",
+  "extra_output_sha256": {
+    "outputs/experiment-design.yaml": "e456334fb40a0789a3eb5b77568f6acac4f368d5169f7a2dfad8945418ac8241"
+  }
+}

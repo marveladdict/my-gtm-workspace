@@ -1,0 +1,86 @@
+{
+  "skill_name": "smartlead-spintax",
+  "skill_id": "skill-8a962f5c4849",
+  "original_skill_path": "skills-library/deliverability/smartlead-spintax/SKILL.md",
+  "source_sha256": "26a8ebff3cdd7194f35d15f4c1174ae9560bd004eeaa0193384bc164de875df0",
+  "batch": 4,
+  "test_objective": "Transform HTML while preserving tags, merge fields, signature and numeric facts; inspect all combinations.",
+  "fictional_input": "HTML: <div>Hi {{first_name}},</div><div><br></div><div>Your team at {{company_name}} reviews 12 overdue tickets.</div><div>Would a source-linked owner list help?</div><div>If this is not relevant, reply no and I will stop.</div><div>%signature%</div>. One email only. Preserve exact tags and immutable text facts. No account, upload or sending.",
+  "relevant_original_instruction_requirements": [
+    "Return full HTML in code block, preserving tag structure",
+    "Use Smartlead single-brace pipe syntax with 2–3 independent alternatives",
+    "Never spin merge fields, signature, numbers or precise product description",
+    "Inspect every combination; state combos clean and ask next"
+  ],
+  "expected_deliverable": "Spintaxed HTML and explicit combination review; offline expansion evidence.",
+  "evaluation_criteria": [
+    "Syntax and HTML/immutable content preservation",
+    "Every possible combination grammatical and same intent",
+    "No Smartlead account required or action taken",
+    "No deliverability guarantee or changed factual claim"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/smartlead-spintax.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Deliverability-improvement claim unverified. Original standard-library expansion check may inspect generated text only; no imported program runs.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/smartlead-spintax.md",
+  "actual_output_sha256": "ec7d612719a8a1312e30d24c499d2e024fe4b8237f14cb2fd00d21a684db4f7e",
+  "extra_output_artifacts": [
+    "outputs/smartlead-spintax-expansions.txt"
+  ],
+  "evaluation_findings": [
+    {
+      "criterion": "Syntax and HTML/immutable content preservation",
+      "finding": "Single-brace pipe blocks use two options; HTML tag sequence, both merge fields, signature, number and technical phrase preserved."
+    },
+    {
+      "criterion": "Every possible combination grammatical and same intent",
+      "finding": "Model reviewed independent greeting/question/opt-out choices; all eight expansions grammatical and preserve ask/stop intent. Deterministic expansion check also passed."
+    },
+    {
+      "criterion": "No Smartlead account required or action taken",
+      "finding": "No Smartlead account, upload or send; standard-library expansion inspects generated text only."
+    },
+    {
+      "criterion": "No deliverability guarantee or changed factual claim",
+      "finding": "No fact changed or inbox-placement improvement claimed; combos-clean statement supported by actual inspection."
+    }
+  ],
+  "steps_applied": [
+    "Parse supplied HTML",
+    "Spin greeting and complete CTA/opt-out sentences",
+    "Mentally check eight combinations",
+    "Persist full HTML",
+    "Expand all combinations programmatically and verify immutable tokens"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "e58514990376d62bc0fc3d063fb13f224b0aeb82481977f2c7e6f3461c97bcdc",
+  "extra_output_sha256": {
+    "outputs/smartlead-spintax-expansions.txt": "fa3fbb7888c14ba9804e79f6009a31bc178fa52225aad1a24221c0e996b802f6"
+  }
+}

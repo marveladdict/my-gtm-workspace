@@ -1,0 +1,76 @@
+{
+  "skill_name": "persona-insights-analysis",
+  "skill_id": "skill-d19bdedf2044",
+  "original_skill_path": "skills-library/personalization/persona-insights-analysis/SKILL.md",
+  "source_sha256": "668e5a39488751b980eb3021c30f937400686887f28a55b69b89c69a7da86a69",
+  "batch": 5,
+  "test_objective": "Build the source's full written persona report from three fictional raw transcripts.",
+  "fictional_input": {
+    "format": "Structured document, not default dashboard",
+    "target_persona": "Support Directors",
+    "product": "QueuePilot source-linked ticket-owner reviews; $18k/year",
+    "calls": [
+      {
+        "id": "T1",
+        "date": "2026-10-01",
+        "duration": "unknown",
+        "company": "CedarMetric",
+        "size": 80,
+        "prospect": "Mira, Director of Support",
+        "transcript": "Mira: I need every overdue ticket to have a named owner.\nMira: I rebuild the owner list every Monday.\nMira: I cannot approve this without a source-row audit trail.\nAlex (rep): We show the source row.\nMira: Can you include the source row ID in each recommendation?\nMira: The weekly review is when we decide whether a pilot continues."
+      },
+      {
+        "id": "T2",
+        "date": "2026-10-02",
+        "duration": "unknown",
+        "company": "Bramble",
+        "size": 120,
+        "prospect": "Ivo, Director of Support",
+        "transcript": "Ivo: My target is to stop passing tickets between queues.\nIvo: The handoff owner is missing from our sheet.\nIvo: We need security review before uploading an export.\nAlex (rep): Let's book a demo.\nIvo: Can you support a redacted export?\nIvo: TicketGrid shows totals but not the owner trail."
+      },
+      {
+        "id": "T3",
+        "date": "2026-10-03",
+        "duration": "unknown",
+        "company": "Lumina",
+        "size": 150,
+        "prospect": "Ren, Director of Support",
+        "transcript": "Ren: We need review evidence before next month's service meeting.\nRen: Nobody can explain why that ticket was assigned.\nRen: $18,000 needs approval from our finance lead.\nAlex (rep): Which approval criteria will your finance lead need?\nRen: Can you let a reviewer mark a recommendation as checked?\nRen: The spreadsheet works for notes but rows drift."
+      }
+    ]
+  },
+  "relevant_original_instruction_requirements": [
+    "Normalize raw turns, metadata, speakers and one specified persona",
+    "Cover all ten insight dimensions; preserve exact quotes/attribution",
+    "At least five goals/pains, three objections and three feature-request quotes for persona",
+    "Full written report, frequency tables, competitor/ICP/messaging analysis, verbatim index and 3–5 immediate actions",
+    "Confidence at top and per-persona limits; no sample-size-only statistical certainty"
+  ],
+  "expected_deliverable": "Complete structured persona intelligence report with exact quote bank and call-level frequencies.",
+  "evaluation_criteria": [
+    "All prescribed written sections and quote minima met",
+    "Frequency denominators, handling ratings and recommendations coherent",
+    "Raw-text route and written output avoid MCP/React dependency",
+    "No cleaned/fabricated quotes, assumed feature existence or statistical validation"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/persona-insights-analysis.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read. Three calls yield source's medium band but do not establish population reliability. No express restriction. All business data synthetic; one persona only, no invented cross-persona comparison.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

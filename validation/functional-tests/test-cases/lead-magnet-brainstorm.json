@@ -1,0 +1,42 @@
+{
+  "skill_name": "lead-magnet-brainstorm",
+  "skill_id": "skill-14067046b43f",
+  "original_skill_path": "skills-library/offer/lead-magnet-brainstorm/SKILL.md",
+  "source_sha256": "a5a4871dfc34465acb92f2638c3bad4935ce3da1ed2924bae99fb5c28bad6c09",
+  "batch": 2,
+  "test_objective": "Generate and score deliverable offers using original archetypes and four-part rubric.",
+  "fictional_input": "Fictional QueuePilot sells traceable support-ticket owner lists. Customer pain: manual owner-list rebuilding. Team can give away a 20-minute export diagnostic, a checklist, a fictional worked sample, an owner-mapping worksheet, or a review agenda. Capacity five diagnostics/week; reusable text assets up to two hours each to create. No permission to share customer data, no network for introductions, no functioning free account product and no independently verified benchmarks. All four intake answers provided up front; do not promise legal or financial advice.",
+  "relevant_original_instruction_requirements": [
+    "Intake: business, prior pain, deliverable capacity and restrictions",
+    "Choose library archetypes and score cheap/value/competence/uniqueness 1–5",
+    "Propose 5–10 ideas with CTA, needed resources and score; threshold >=15",
+    "Recommend top 2–3; save brainstorm without claiming chosen offer/profile update"
+  ],
+  "expected_deliverable": "Five scored concrete offers and top-three recommendations with capacity limits.",
+  "evaluation_criteria": [
+    "Five ideas, four-dimensional scores, CTA/resources and recommendations",
+    "Delivery estimates fit given capacity and recipient friction",
+    "No unavailable benchmark, introduction or free account promised",
+    "Scores are subjective assumptions; no claimed outcome uplift"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/lead-magnet-brainstorm.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; inline library complete. Saving redirected to authorized validation directory; no home/profile write. No express restriction.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

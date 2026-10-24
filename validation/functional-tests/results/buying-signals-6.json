@@ -1,0 +1,82 @@
+{
+  "skill_name": "buying-signals-6",
+  "skill_id": "skill-ed8ef0aeae87",
+  "original_skill_path": "skills-library/gtm-strategy/buying-signals-6/SKILL.md",
+  "source_sha256": "d85d41575005c617a5dba7291a408b715f09839b8eae6e823fb69b68a9a7ab19",
+  "batch": 3,
+  "test_objective": "Rank six synthetic accounts and apply each signal's original timing rule.",
+  "fictional_input": "Fictional QueuePilot $18k owner-review SaaS. Accounts: Aster's support director used QueuePilot at a previous employer and moved yesterday; Birch hired a director 22 days ago; Cobalt visited pricing yesterday (identified in synthetic fixture); Dune changed support tools 10 days ago; Elm announced expansion funding 21 days ago; Flint posted four support jobs nine days ago. All fit supplied support-team ICP. No budgets, response rates or contact permissions known.",
+  "relevant_original_instruction_requirements": [
+    "Apply six ranked categories in original order",
+    "Use immediate / 14–45 days / 24–48 hours / 1–2 weeks / 2–4 weeks / 1–2 weeks timing",
+    "Prioritize and map relevance rather than infer purchase",
+    "Qualify source benchmark and contract-value claims"
+  ],
+  "expected_deliverable": "Six ranked account decisions, timing, next questions and one representative outreach draft.",
+  "evaluation_criteria": [
+    "All six original categories and timing applied correctly",
+    "Priorities and messages fit supplied seller/ICP",
+    "No signal detection, enrichment or sends claimed",
+    "No invented intent, budget or benchmark validation"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/buying-signals-6.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; taxonomy complete and no express restriction. Conditional provider setup excluded; privacy-sensitive actual visitor identification not performed.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/buying-signals-6.md",
+  "actual_output_sha256": "9e536152776ddc60b3ba224003911ff1a310f8b422d33637363b2d7bb82eb5cd",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "All six original categories and timing applied correctly",
+      "finding": "Six categories mapped in original rank order; day calculations match immediate/14–45/24–48h/1–2w/2–4w/1–2w windows."
+    },
+    {
+      "criterion": "Priorities and messages fit supplied seller/ICP",
+      "finding": "Every account has an operational question linked to QueuePilot; former-user draft uses actual supplied familiarity."
+    },
+    {
+      "criterion": "No signal detection, enrichment or sends claimed",
+      "finding": "No live detection or outreach; all source taxonomy and timing available inline."
+    },
+    {
+      "criterion": "No invented intent, budget or benchmark validation",
+      "finding": "Budget, intent and outcomes remain unknown; source numerical claims not used as tested predictions."
+    }
+  ],
+  "steps_applied": [
+    "Map six supplied events",
+    "Rank by original signal order",
+    "Check relative timing windows",
+    "Write qualifying questions and former-user draft",
+    "Qualify benchmark claims"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "eae7e5ecb3686a9de360b9e9b9c77b112b2a1b55fc6ec90700010e00ab4c85eb",
+  "extra_output_sha256": {}
+}

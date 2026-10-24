@@ -1,0 +1,82 @@
+{
+  "skill_name": "trigger-finder",
+  "skill_id": "skill-ed13cb5dccc2",
+  "original_skill_path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "batch": 4,
+  "test_objective": "Apply strategic mode with five detailed trigger cards and one tactical interpretation.",
+  "fictional_input": "Fictional QueuePilot targets US B2B SaaS Support Directors, 80–150 staff, needing traceable overdue-owner review. No triggers currently tracked. Request strategic playbook plus a tactical brief for LyraSoft hiring four support agents nine days ago. All account facts synthetic. No current lemlist access or feature verification.",
+  "relevant_original_instruction_requirements": [
+    "Choose modes explicitly; strategic framing and 5–7 full cards",
+    "Cards cover signal, ICP business logic, urgency, persona, angle, lemlist availability and detection",
+    "Top-three priority stack and signal-combination sequencing",
+    "Tactical signal brief includes why now, urgency, recipient, avoid, angle and proposed detection setup"
+  ],
+  "expected_deliverable": "Five-card strategic playbook, priority/sequence and tactical hiring brief.",
+  "evaluation_criteria": [
+    "Both original mode structures fully represented",
+    "Why-now reasoning and timing specific to support ownership",
+    "No detection/setup actions; source feature claims qualified",
+    "Urgency and budget remain hypotheses; no live capability claimed"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/trigger-finder.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read. Source lemlist library treated as unverified reference rather than current feature guarantee; no express restriction.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/trigger-finder.md",
+  "actual_output_sha256": "2e0d5424112240441a343070d457dd9de749c180244808fb0866a03d763083c0",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Both original mode structures fully represented",
+      "finding": "Five full strategic cards, top-three stack, sequence guidance and all tactical brief fields produced."
+    },
+    {
+      "criterion": "Why-now reasoning and timing specific to support ownership",
+      "finding": "Each why-now links to ownership review; time windows are actionable planning assumptions rather than asserted mandates."
+    },
+    {
+      "criterion": "No detection/setup actions; source feature claims qualified",
+      "finding": "Source lemlist feature listings qualified as unverified; no detection or setup performed."
+    },
+    {
+      "criterion": "Urgency and budget remain hypotheses; no live capability claimed",
+      "finding": "Budget, current platform capability and buying intent remain unknown; only supplied LyraSoft hiring event treated as fixture fact."
+    }
+  ],
+  "steps_applied": [
+    "Identify strategic and tactical subrequests",
+    "Choose five product-relevant triggers",
+    "Develop all required card fields",
+    "Rank and combine signals",
+    "Apply tactical hiring interpretation"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "5c829dc8abaf9fc9341938bc2c56b1a7ef864a77edb8ed8aad1de2821d54094f",
+  "extra_output_sha256": {}
+}

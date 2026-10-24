@@ -1,0 +1,302 @@
+{
+  "counts": {
+    "PASS": 38,
+    "PARTIAL": 4
+  },
+  "records": [
+    {
+      "skill_name": "icp-definer",
+      "batch": 1,
+      "status": "PASS",
+      "record_path": "results/icp-definer.json",
+      "output_path": "validation/functional-tests/outputs/icp-definer.md"
+    },
+    {
+      "skill_name": "persona-definer",
+      "batch": 1,
+      "status": "PASS",
+      "record_path": "results/persona-definer.json",
+      "output_path": "validation/functional-tests/outputs/persona-definer.md"
+    },
+    {
+      "skill_name": "value-prop-lister",
+      "batch": 1,
+      "status": "PASS",
+      "record_path": "results/value-prop-lister.json",
+      "output_path": "validation/functional-tests/outputs/value-prop-lister.md"
+    },
+    {
+      "skill_name": "offer-definer",
+      "batch": 1,
+      "status": "PASS",
+      "record_path": "results/offer-definer.json",
+      "output_path": "validation/functional-tests/outputs/offer-definer.md"
+    },
+    {
+      "skill_name": "gtm-action-thinker",
+      "batch": 1,
+      "status": "PASS",
+      "record_path": "results/gtm-action-thinker.json",
+      "output_path": "validation/functional-tests/outputs/gtm-action-thinker.md"
+    },
+    {
+      "skill_name": "gtm-philosophy",
+      "batch": 1,
+      "status": "PASS",
+      "record_path": "results/gtm-philosophy.json",
+      "output_path": "validation/functional-tests/outputs/gtm-philosophy.md"
+    },
+    {
+      "skill_name": "outreach-4-categories",
+      "batch": 1,
+      "status": "PARTIAL",
+      "record_path": "results/outreach-4-categories.json",
+      "output_path": "validation/functional-tests/outputs/outreach-4-categories.md"
+    },
+    {
+      "skill_name": "campaign-angle-finder",
+      "batch": 2,
+      "status": "PASS",
+      "record_path": "results/campaign-angle-finder.json",
+      "output_path": "validation/functional-tests/outputs/campaign-angle-finder.md"
+    },
+    {
+      "skill_name": "outbound-campaign-architect",
+      "batch": 2,
+      "status": "PASS",
+      "record_path": "results/outbound-campaign-architect.json",
+      "output_path": "validation/functional-tests/outputs/outbound-campaign-architect.md"
+    },
+    {
+      "skill_name": "campaign-copywriting",
+      "batch": 2,
+      "status": "PARTIAL",
+      "record_path": "results/campaign-copywriting.json",
+      "output_path": "validation/functional-tests/outputs/campaign-copywriting.md"
+    },
+    {
+      "skill_name": "linkedin-outbound-angle",
+      "batch": 2,
+      "status": "PASS",
+      "record_path": "results/linkedin-outbound-angle.json",
+      "output_path": "validation/functional-tests/outputs/linkedin-outbound-angle.md"
+    },
+    {
+      "skill_name": "linkedin-sequence",
+      "batch": 2,
+      "status": "PASS",
+      "record_path": "results/linkedin-sequence.json",
+      "output_path": "validation/functional-tests/outputs/linkedin-sequence.md"
+    },
+    {
+      "skill_name": "lead-magnet-brainstorm",
+      "batch": 2,
+      "status": "PASS",
+      "record_path": "results/lead-magnet-brainstorm.json",
+      "output_path": "validation/functional-tests/outputs/lead-magnet-brainstorm.md"
+    },
+    {
+      "skill_name": "sdr-outbound-rules",
+      "batch": 2,
+      "status": "PASS",
+      "record_path": "results/sdr-outbound-rules.json",
+      "output_path": "validation/functional-tests/outputs/sdr-outbound-rules.md"
+    },
+    {
+      "skill_name": "buying-signals-6",
+      "batch": 3,
+      "status": "PASS",
+      "record_path": "results/buying-signals-6.json",
+      "output_path": "validation/functional-tests/outputs/buying-signals-6.md"
+    },
+    {
+      "skill_name": "gtm-plays-11",
+      "batch": 3,
+      "status": "PASS",
+      "record_path": "results/gtm-plays-11.json",
+      "output_path": "validation/functional-tests/outputs/gtm-plays-11.md"
+    },
+    {
+      "skill_name": "bridgebound-firmographic-15",
+      "batch": 3,
+      "status": "PASS",
+      "record_path": "results/bridgebound-firmographic-15.json",
+      "output_path": "validation/functional-tests/outputs/bridgebound-firmographic-15.md"
+    },
+    {
+      "skill_name": "bridgebound-in-market-20",
+      "batch": 3,
+      "status": "PASS",
+      "record_path": "results/bridgebound-in-market-20.json",
+      "output_path": "validation/functional-tests/outputs/bridgebound-in-market-20.md"
+    },
+    {
+      "skill_name": "bridgebound-relationship-39",
+      "batch": 3,
+      "status": "PASS",
+      "record_path": "results/bridgebound-relationship-39.json",
+      "output_path": "validation/functional-tests/outputs/bridgebound-relationship-39.md"
+    },
+    {
+      "skill_name": "bridgebound-symptoms-11",
+      "batch": 3,
+      "status": "PASS",
+      "record_path": "results/bridgebound-symptoms-11.json",
+      "output_path": "validation/functional-tests/outputs/bridgebound-symptoms-11.md"
+    },
+    {
+      "skill_name": "inbound-triggers-30",
+      "batch": 3,
+      "status": "PASS",
+      "record_path": "results/inbound-triggers-30.json",
+      "output_path": "validation/functional-tests/outputs/inbound-triggers-30.md"
+    },
+    {
+      "skill_name": "outbound-triggers-6",
+      "batch": 4,
+      "status": "PASS",
+      "record_path": "results/outbound-triggers-6.json",
+      "output_path": "validation/functional-tests/outputs/outbound-triggers-6.md"
+    },
+    {
+      "skill_name": "trigger-finder",
+      "batch": 4,
+      "status": "PASS",
+      "record_path": "results/trigger-finder.json",
+      "output_path": "validation/functional-tests/outputs/trigger-finder.md"
+    },
+    {
+      "skill_name": "personalization-6-buckets",
+      "batch": 4,
+      "status": "PASS",
+      "record_path": "results/personalization-6-buckets.json",
+      "output_path": "validation/functional-tests/outputs/personalization-6-buckets.md"
+    },
+    {
+      "skill_name": "personalization-hooks",
+      "batch": 4,
+      "status": "PASS",
+      "record_path": "results/personalization-hooks.json",
+      "output_path": "validation/functional-tests/outputs/personalization-hooks.md"
+    },
+    {
+      "skill_name": "cold-call-scripts",
+      "batch": 4,
+      "status": "PASS",
+      "record_path": "results/cold-call-scripts.json",
+      "output_path": "validation/functional-tests/outputs/cold-call-scripts.md"
+    },
+    {
+      "skill_name": "smartlead-spintax",
+      "batch": 4,
+      "status": "PASS",
+      "record_path": "results/smartlead-spintax.json",
+      "output_path": "validation/functional-tests/outputs/smartlead-spintax.md"
+    },
+    {
+      "skill_name": "spam-word-checker",
+      "batch": 4,
+      "status": "PARTIAL",
+      "record_path": "results/spam-word-checker.json",
+      "output_path": "validation/functional-tests/outputs/spam-word-checker.md"
+    },
+    {
+      "skill_name": "deep-company-analyser",
+      "batch": 5,
+      "status": "PASS",
+      "record_path": "results/deep-company-analyser.json",
+      "output_path": "validation/functional-tests/outputs/deep-company-analyser.md"
+    },
+    {
+      "skill_name": "persona-insights-analysis",
+      "batch": 5,
+      "status": "PASS",
+      "record_path": "results/persona-insights-analysis.json",
+      "output_path": "validation/functional-tests/outputs/persona-insights-analysis.md"
+    },
+    {
+      "skill_name": "pain-identifier",
+      "batch": 5,
+      "status": "PASS",
+      "record_path": "results/pain-identifier.json",
+      "output_path": "validation/functional-tests/outputs/pain-identifier.md"
+    },
+    {
+      "skill_name": "lead-sources-guide",
+      "batch": 5,
+      "status": "PASS",
+      "record_path": "results/lead-sources-guide.json",
+      "output_path": "validation/functional-tests/outputs/lead-sources-guide.md"
+    },
+    {
+      "skill_name": "linkedin-campaign-complete",
+      "batch": 5,
+      "status": "PARTIAL",
+      "record_path": "results/linkedin-campaign-complete.json",
+      "output_path": "validation/functional-tests/outputs/linkedin-campaign-complete.md"
+    },
+    {
+      "skill_name": "linkedin-limits-warmup",
+      "batch": 5,
+      "status": "PASS",
+      "record_path": "results/linkedin-limits-warmup.json",
+      "output_path": "validation/functional-tests/outputs/linkedin-limits-warmup.md"
+    },
+    {
+      "skill_name": "marketing-ideas",
+      "batch": 5,
+      "status": "PASS",
+      "record_path": "results/marketing-ideas.json",
+      "output_path": "validation/functional-tests/outputs/marketing-ideas.md"
+    },
+    {
+      "skill_name": "closed-loop-analytics-upgrade",
+      "batch": 6,
+      "status": "PASS",
+      "record_path": "results/closed-loop-analytics-upgrade.json",
+      "output_path": "validation/functional-tests/outputs/closed-loop-analytics-upgrade.md"
+    },
+    {
+      "skill_name": "deliverability-incident-response",
+      "batch": 6,
+      "status": "PASS",
+      "record_path": "results/deliverability-incident-response.json",
+      "output_path": "validation/functional-tests/outputs/deliverability-incident-response.md"
+    },
+    {
+      "skill_name": "outbound-analyst",
+      "batch": 6,
+      "status": "PASS",
+      "record_path": "results/outbound-analyst.json",
+      "output_path": "validation/functional-tests/outputs/outbound-analyst.md"
+    },
+    {
+      "skill_name": "revops",
+      "batch": 6,
+      "status": "PASS",
+      "record_path": "results/revops.json",
+      "output_path": "validation/functional-tests/outputs/revops.md"
+    },
+    {
+      "skill_name": "experiment-design",
+      "batch": 6,
+      "status": "PASS",
+      "record_path": "results/experiment-design.json",
+      "output_path": "validation/functional-tests/outputs/experiment-design.md"
+    },
+    {
+      "skill_name": "email-metrics-benchmarks",
+      "batch": 6,
+      "status": "PASS",
+      "record_path": "results/email-metrics-benchmarks.json",
+      "output_path": "validation/functional-tests/outputs/email-metrics-benchmarks.md"
+    },
+    {
+      "skill_name": "marketing-psychology",
+      "batch": 6,
+      "status": "PASS",
+      "record_path": "results/marketing-psychology.json",
+      "output_path": "validation/functional-tests/outputs/marketing-psychology.md"
+    }
+  ]
+}

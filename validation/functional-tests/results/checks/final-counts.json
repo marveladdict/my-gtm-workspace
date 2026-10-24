@@ -1,0 +1,11 @@
+{
+  "scope": "42 model-executed fictional functional cases; discovery separate",
+  "counts": {
+    "PASS": 38,
+    "PARTIAL": 4,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT TESTED": 0
+  },
+  "batch_count": 6
+}

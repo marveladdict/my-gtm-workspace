@@ -1,0 +1,50 @@
+{
+  "skill_name": "gtm-plays-11",
+  "skill_id": "skill-debdb7e4afef",
+  "original_skill_path": "skills-library/gtm-strategy/gtm-plays-11/SKILL.md",
+  "source_sha256": "5573c8cd7c50c23f13dd3d5aac09273446e34acd4f33a7e06de81e257613b493",
+  "batch": 3,
+  "test_objective": "Choose original numbered plays for supplied events and draft one local play.",
+  "fictional_input": "Fictional QueuePilot. Haze hired support lead Lena 21 days ago; Ibis's ownership-review coordinator departed 10 days ago; Juniper posted a review two days ago saying 'Our ticket handoffs lose the owner'; Kite has no listed support-ops title but no evidence that nobody owns the function. All synthetic. No customer outcomes or alternatives report. Request ranked plays, timing and a Juniper draft, not contact sourcing.",
+  "relevant_original_instruction_requirements": [
+    "Use inline eleven-play matrix and actual numbered play details",
+    "Distinguish new hires, departures, bad reviews and absent role",
+    "Apply 2–4 week / 1–2 week / within-days timing",
+    "Do not claim optional reference templates were read"
+  ],
+  "expected_deliverable": "Event-to-play map, ranked recommendations and evidence-linked draft.",
+  "evaluation_criteria": [
+    "Original play IDs and timing used",
+    "Distinguishes missing role evidence from assumed operating gap",
+    "Local advice completed without optional templates or provider calls",
+    "No fabricated case study, research report or lost-owner prevalence"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [
+    "Optional references/templates.md"
+  ],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/gtm-plays-11.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read. Optional template absent; inline play choice/angle method complete. No express restriction; related-skill recommendations do not mandate unrelated execution.",
+    "references": [
+      {
+        "path": "skills-library/gtm-strategy/gtm-plays-11/references/templates.md",
+        "status": "absent",
+        "impact": "Optional template expansion unavailable; inline play selection tested"
+      }
+    ]
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

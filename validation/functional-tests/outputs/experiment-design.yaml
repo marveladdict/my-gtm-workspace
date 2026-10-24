@@ -1,0 +1,34 @@
+experiment:
+  name: queuepilot-owner-boundary-opener
+  hypothesis: A declarative ownership-boundary opener increases positive reply rate from 0.01 to 0.015 versus a role-neutral question; untested hypothesis.
+  type: copy-only
+  variable: First opener sentence only
+  constants:
+    - Subject line and remainder of body
+    - Offer and follow-up sequence
+    - ICP and list eligibility
+    - Balanced sender and infrastructure cohorts
+    - Simultaneous first-message window 2026-11-02 through 2026-11-06
+    - Identical timing and observation rules
+success_criteria:
+  positive_reply_rate_target: 0.015
+  baseline: 0.01
+  minimum_sends_per_arm: 2000
+  measurement_date: '2026-11-27'
+  rate_units: Fractions of delivered contacts
+  failure_at_or_below: 0.01
+  inconclusive_between: [0.01, 0.015]
+  safeguards: Comparable mature control, no material bounce or complaint deterioration, and uncertainty review before any adoption
+arms:
+  control:
+    smartlead_campaign_id: null
+    description: Role-neutral ownership question as opener; 2000 synthetic eligible contacts
+  variant:
+    smartlead_campaign_id: null
+    description: Declarative ownership-boundary observation as opener; 2000 synthetic eligible contacts
+results:
+  control_positive_reply_rate: null
+  variant_positive_reply_rate: null
+  winner: null
+  confidence: null
+  decision: null

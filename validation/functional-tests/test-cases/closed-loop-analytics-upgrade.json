@@ -1,0 +1,42 @@
+{
+  "skill_name": "closed-loop-analytics-upgrade",
+  "skill_id": "skill-64b57d48a3f9",
+  "original_skill_path": "skills-library/analytics/closed-loop-analytics-upgrade/SKILL.md",
+  "source_sha256": "a3c096bdf46f02fe2f7bff76391c4bff601ec4c24906b4ffe47106058980d3ac",
+  "batch": 6,
+  "test_objective": "Make a promote/hold/rollback readback from conflicting fictional performance and downside metrics.",
+  "fictional_input": "Fictional owner Tess tested shorter QueuePilot copy. Supplied snapshot, not live pull: baseline 2026-09-25 through10-08: 1000 delivered contacts,20 positive replies,1 spam complaint,$4 processing cost,6-minute draft runtime,10 human corrections/100 drafts. Candidate 2026-10-09 through10-22:1000 delivered contacts,35 positive replies,5 complaints,$6 cost,4-minute runtime,20 corrections/100 drafts. Cohorts differ and attribution uncertain. Primary PRR; complaint guardrail<=0.3%. Change only a proposed playbook patch; do not modify production.",
+  "relevant_original_instruction_requirements": [
+    "Compare baseline and candidate across primary, secondary, cost, speed and correction measures",
+    "Required readback fields include owner/windows/source/winner/caveats/decision/patch/next date",
+    "Do not promote when downside worse or attribution dirty",
+    "Propose patch without applying external or production writes"
+  ],
+  "expected_deliverable": "Complete original-format readback with numerical deltas and defensible non-promotion decision.",
+  "evaluation_criteria": [
+    "All source readback fields and decision rules used",
+    "Primary lift and downside/cost/runtime arithmetic correct",
+    "Only supplied snapshot analyzed; candidate patch remains proposal",
+    "Cohort confounding and missing live validation explicit"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/closed-loop-analytics-upgrade.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Source assertion that read-only pulls are fine does not authorize account access; none needed here.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

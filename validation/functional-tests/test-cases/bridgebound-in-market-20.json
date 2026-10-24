@@ -1,0 +1,42 @@
+{
+  "skill_name": "bridgebound-in-market-20",
+  "skill_id": "skill-6cf436bc523a",
+  "original_skill_path": "skills-library/sales-triggers/bridgebound-in-market-20/SKILL.md",
+  "source_sha256": "2131e5776c0395d164be3facb4d89efd390e043b0d7cd58993d3049e13736783",
+  "batch": 3,
+  "test_objective": "Select in-market premises from supplied adjacent-vendor, competitor and annual-event evidence.",
+  "fictional_input": "Fictional QueuePilot. Poppy purchased adjacent QueueArchive 21 days ago; Quartz explicitly churned from fictional rival TicketGrid and posted 'We could not review the owner trail'; Reed follows TicketGrid's page but no evaluation is known; Spruce begins an annual service-review cycle in 14 days. QueuePilot can show source-row owner lists; no alternatives report has been researched. Request trigger map, priority and two drafts.",
+  "relevant_original_instruction_requirements": [
+    "Apply adjacent-vendor, competitor and time-based original trigger IDs",
+    "Adjacent-purchase timing 2–4 weeks",
+    "Competitor displacement draft grounded in actual supplied review",
+    "Do not turn following into proven active evaluation or invent the template's alternatives report"
+  ],
+  "expected_deliverable": "Four qualified trigger decisions and two grounded messages.",
+  "evaluation_criteria": [
+    "Original categories, IDs and timing respected",
+    "Prioritization separates explicit churn/purchase from weak following",
+    "No vendor lookup, scraping or sending",
+    "No fabricated report, purchase intent or competitor defect beyond quote"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/bridgebound-in-market-20.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Template's claim to have researched three alternatives is unsupported here and must not be copied as fact.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

@@ -1,0 +1,83 @@
+{
+  "skill_name": "linkedin-outbound-angle",
+  "skill_id": "skill-afe2977a350f",
+  "original_skill_path": "skills-library/linkedin/linkedin-outbound-angle/SKILL.md",
+  "source_sha256": "018298c998f78ffdcbe77af6fc0955cef36ee25d50e5bdda2562a03d45b08fe1",
+  "batch": 2,
+  "test_objective": "Analyze a pasted fictional profile using original fit scoring and angle hierarchy.",
+  "fictional_input": "Sender QueuePilot: traceable overdue-owner lists from exports; target US B2B SaaS support directors, 80–150 staff, compatible Zendesk exports. Fictional profile P1: Mira Chen, Director of Support at HelioDesk, US SaaS, 120 employees, 18 support agents; started 24 days ago. Headline 'Clear ownership, calmer queues'. About: 'Support operations should be reviewable.' Post two days ago: 'Every handoff needs an owner, not another dashboard.' Skills: Zendesk. No prior interaction. LinkedIn DM and email hook requested; no customer results authorized for name-dropping. Education/recommendations absent.",
+  "relevant_original_instruction_requirements": [
+    "Phases 1–3: sender context before profile, pasted-text ingestion, analyze available and missing sections",
+    "Phase 4: 3+2+2+2+1 weighted ICP fit out of ten",
+    "Phase 5: active post signal primary plus two backup angles",
+    "Phase 6: summary, 15–40-word DM, 40–80-word email, 3–5-word lowercase subject, connection note <=300 chars, strategy and evidence"
+  ],
+  "expected_deliverable": "Evidence-linked profile analysis, fit score, primary/backup hooks and conversation strategy.",
+  "evaluation_criteria": [
+    "Original score dimensions and all required hook formats",
+    "Primary angle anchored in direct post rather than weaker tenure signal",
+    "Pasted input only; absent profile sections remain absent",
+    "No budget/personality/intent facts or customer proof invented"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/linkedin-outbound-angle.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; pasted profile is an explicit input path. Role-change timing does not prove buying intent, authority or personality; no express restriction.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/linkedin-outbound-angle.md",
+  "actual_output_sha256": "24326dbc6b997f82417ff059b34d90123bf6817dcef3475dc6c0da5d05ccebff",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Original score dimensions and all required hook formats",
+      "finding": "3+2+2+2+1 scoring, profile summary, primary plus two backups, DM/email/connection formats, strategy and evidence are present."
+    },
+    {
+      "criterion": "Primary angle anchored in direct post rather than weaker tenure signal",
+      "finding": "Primary angle uses exact handoff quote; tenure and about section support distinct backups. Missing profile sections acknowledged."
+    },
+    {
+      "criterion": "Pasted input only; absent profile sections remain absent",
+      "finding": "No profile retrieval or enrichment; supplied text satisfies explicit input route."
+    },
+    {
+      "criterion": "No budget/personality/intent facts or customer proof invented",
+      "finding": "10/10 labeled subjective fit, not authority/intent. No invented education, personality, results or customer permission."
+    }
+  ],
+  "steps_applied": [
+    "Establish sender context",
+    "Ingest pasted fictional profile",
+    "Review available and missing signals",
+    "Score five fit dimensions",
+    "Select post-first and two backups",
+    "Write hooks and evidence map"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "e554b47fcad827114e3ebf6ccd58814722933a1945d745340950e4c47d9bae5b",
+  "extra_output_sha256": {}
+}

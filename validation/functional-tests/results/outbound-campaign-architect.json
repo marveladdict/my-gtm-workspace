@@ -1,0 +1,83 @@
+{
+  "skill_name": "outbound-campaign-architect",
+  "skill_id": "skill-97bcd9638db9",
+  "original_skill_path": "skills-library/sales-prospecting/outbound-campaign-architect/SKILL.md",
+  "source_sha256": "e3725f9397a6a96017652b03f1c47b75147530d455e8c614765bfc019c523198",
+  "batch": 2,
+  "test_objective": "Apply original channel-order, step-count and conditional architecture rules.",
+  "fictional_input": "Fictional QueuePilot, $18k/year. ICP: Support Directors, US B2B SaaS, 80–150 staff. Offer: traceable overdue-owner review. 120 synthetic contacts split across new-director and team-growth contexts. Channels available for proposed plan: LinkedIn and email, no calls. Audience age/style unknown. Goal: qualified pilot conversations. No live access or sending.",
+  "relevant_original_instruction_requirements": [
+    "Step 1: consume ICP, offer, channels, list size, context and audience profile",
+    "Rule 1 LinkedIn first; Rule 3 three multichannel steps; no calls without suitable scope",
+    "Rule 5 accepted/no-reply, invite-timeout and stop branches",
+    "Output: purpose, timing, conditional steps, benchmark qualification, reasoning and mistakes"
+  ],
+  "expected_deliverable": "Three-step LinkedIn-first visual architecture with conditional email fallback.",
+  "evaluation_criteria": [
+    "Original decision rules and complete architecture fields",
+    "Branches consistent with channel warmth, timing and no calls",
+    "Planning only; no account capability claimed",
+    "Source benchmarks labeled unverified descriptive figures, not predictions"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/outbound-campaign-architect.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; all rules inline. No express restriction. Demographic assumptions and causal interpretation of observational benchmarks must not be asserted.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/outbound-campaign-architect.md",
+  "actual_output_sha256": "5b9bc26a8fc2bdeb81dc899147fcf5c9fd05449901cf55ffb35646d55a60d992",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Original decision rules and complete architecture fields",
+      "finding": "LinkedIn-first, three touches per branch, no calls or voice notes, list-size decision and all output fields applied."
+    },
+    {
+      "criterion": "Branches consistent with channel warmth, timing and no calls",
+      "finding": "Accepted branch uses DM then email; unaccepted branch waits seven days then uses email fallback. Reply/opt-out stop all channels; no duplicated branches."
+    },
+    {
+      "criterion": "Planning only; no account capability claimed",
+      "finding": "Plan only; availability is a fixture planning condition, not a claim of actual service connection."
+    },
+    {
+      "criterion": "Source benchmarks labeled unverified descriptive figures, not predictions",
+      "finding": "Different source benchmark cuts are neither combined nor presented as a reliable expected result."
+    }
+  ],
+  "steps_applied": [
+    "Consume six inputs",
+    "Apply channel/order/count/list rules",
+    "Construct accepted and timeout branches",
+    "Add stop rules and qualified benchmark reasoning"
+  ],
+  "skipped_or_unfulfilled_requirements": [
+    "Actual architecture approval and copywriting are later steps, not assumed"
+  ],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "f872ece32cc78bc833143c1009e8d6c1218db72ccdc149c12ff1d0418ad765d8",
+  "extra_output_sha256": {}
+}

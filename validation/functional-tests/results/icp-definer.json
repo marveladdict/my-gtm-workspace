@@ -1,0 +1,84 @@
+{
+  "skill_name": "icp-definer",
+  "skill_id": "skill-5adafea9f665",
+  "original_skill_path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+  "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+  "batch": 1,
+  "test_objective": "Choose narrow initial company segments for fictional QueuePilot.",
+  "fictional_input": "QueuePilot routes overdue support tickets to owners from supplied Zendesk exports. Annual price $18,000. Target US B2B software companies, 50–200 staff, 10–30 support agents. Fictional pilot customers CedarMetric (80 staff; 12 agents) and OrbitLedger (140; 22 agents). CedarMetric fixture: triage 6 to 3 hours/week over a four-week pilot; no market/list counts supplied.",
+  "relevant_original_instruction_requirements": [
+    "L19 intake: product, customers, price, constraints",
+    "L31 generate 3–5 hypotheses with firmographic, stack, trigger and buyer details",
+    "L46 four 1–5 scores and top-two full cards",
+    "L89 narrow broad profiles; L99 assess list-building specificity without inventing counts"
+  ],
+  "expected_deliverable": "Ranked hypotheses, two complete ICP cards, narrowing and unverified-reachability caveat.",
+  "evaluation_criteria": [
+    "Prescribed hypothesis/scoring/card method and required fields",
+    "Coherent product-to-pain mapping and useful filters",
+    "Local dependencies and limits respected",
+    "Fictional facts and assumptions distinguished; no invented market proof"
+  ],
+  "scope_boundaries": [
+    "No list building or external research; specificity heuristic only"
+  ],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/icp-definer.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full source read; no express private-use restriction identified. Brand examples are not API requirements. Subjective scores and inferred stack/authority must be assumptions; no live list claim.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/icp-definer.md",
+  "actual_output_sha256": "33dfb53ebd76d237de2e9bbb5da8ead1dfead19857118042b2861838a046def0",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Prescribed hypothesis/scoring/card method and required fields",
+      "finding": "Three narrow hypotheses scored on all four 1–5 dimensions; totals 18,17,13 are correct; two full cards include requested fields and narrowing."
+    },
+    {
+      "criterion": "Coherent product-to-pain mapping and useful filters",
+      "finding": "Export-to-owner-list mapping fits all three segments; filters have vertical, size, role and trigger rather than broad SaaS targeting."
+    },
+    {
+      "criterion": "Local dependencies and limits respected",
+      "finding": "No live list retrieval; the 500–5,000 heuristic remains explicitly unverified. No required companion missing."
+    },
+    {
+      "criterion": "Fictional facts and assumptions distinguished; no invented market proof",
+      "finding": "All subjective scores, stack and authority judgments labeled assumptions; CedarMetric result identified as fictional fixture, OrbitLedger impact left unknown."
+    }
+  ],
+  "steps_applied": [
+    "Consume supplied intake",
+    "Generate three segment hypotheses",
+    "Score four dimensions and rank",
+    "Develop top two cards",
+    "Assess specificity with count limitation"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "2b3662e965998c87e2e22a4224092b9207380f3dd188e1c4d67d96caf867c7c6",
+  "extra_output_sha256": {}
+}

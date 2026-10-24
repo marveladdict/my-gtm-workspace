@@ -1,0 +1,42 @@
+{
+  "skill_name": "personalization-6-buckets",
+  "skill_id": "skill-43c94893feae",
+  "original_skill_path": "skills-library/personalization/personalization-6-buckets/SKILL.md",
+  "source_sha256": "7f4265157fd682629df59569c08ad585824344b154f5003f8d6384b6a6a61738",
+  "batch": 4,
+  "test_objective": "Classify six evidence items and choose a relevant hook and honest fallback.",
+  "fictional_input": "Fictional Mira profile: authored post 'Every handoff needs an owner'; liked a queue-review article; headline 'Reviewable support operations'; hobby hiking; two years as Support Operations Manager before Director; company HelioDesk hiring four agents. Product QueuePilot owner-review lists. Thin-profile second prospect: only Director of Support at US SaaS, 120 staff, Zendesk supplied. No other evidence.",
+  "relevant_original_instruction_requirements": [
+    "Use six original buckets and prioritize self-authored content",
+    "Distinguish engagement from authorship and hobby from professional background",
+    "Use five core-static fallback dimensions where evidence sparse",
+    "Draft relevance without implying unprovided personal or company facts"
+  ],
+  "expected_deliverable": "Evidence/bucket table, ranked selection, evidence-linked opening and fallback.",
+  "evaluation_criteria": [
+    "All six source buckets correctly mapped",
+    "Chosen hook relevant to seller rather than gratuitous hobby rapport",
+    "No enrichment, searching or source retrieval",
+    "No invented post, endorsement or thin-profile event"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/personalization-6-buckets.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; all needed taxonomy inline. No express restriction. Hobby/school data not used to infer sensitive traits or false familiarity.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

@@ -1,0 +1,42 @@
+{
+  "skill_name": "email-metrics-benchmarks",
+  "skill_id": "skill-57cadf8fc40a",
+  "original_skill_path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+  "source_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+  "batch": 6,
+  "test_objective": "Apply source diagnostic thresholds and prioritization to a fictional weak campaign.",
+  "fictional_input": "Fictional QueuePilot campaign:1000 delivered unique contacts from1030 attempts;8 replies,250 opens,20 clicks,1 meeting,30 bounces,2 spam complaints,6 unsubscribes. Rates of replies/opens/clicks/spam/unsubscribe use delivered1000; bounce uses attempted1030; meeting conversion uses8replies. Manager-level target. No source of verified causal attribution, inbox placement or usable numeric customer proof. Request metrics/threshold table, diagnostic order and copy-structure QA; no send or verification service.",
+  "relevant_original_instruction_requirements": [
+    "Apply reply/open/click, deliverability and meeting-conversion tables",
+    "Low opens<30%, replies<2%,meetings<20%ofreplies prompt distinct fixes",
+    "BTL<=90words and3–4sentences; trigger+assumption+proof+question structure",
+    "Do not manufacture numeric social proof or claim signal-rate benchmarks validated"
+  ],
+  "expected_deliverable": "Calculated metric audit, source-rule diagnostics and feasible structure recommendation.",
+  "evaluation_criteria": [
+    "Relevant original thresholds and framework used",
+    "Denominators and ordered diagnostic actions correct",
+    "No live verification, sending or placement test",
+    "Weak tracking signals and missing proof honestly qualified"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/email-metrics-benchmarks.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Source benchmark tables disagree on cold-reply baselines; report both contexts rather than promising a specific lift.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

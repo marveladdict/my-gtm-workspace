@@ -1,0 +1,54 @@
+{
+  "id": "D06",
+  "request": "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+  "primary_expected": "experiment-design",
+  "expected": [
+    "experiment-design"
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "scripts/hub.py",
+    "discover",
+    "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+    "--limit",
+    "5",
+    "--json"
+  ],
+  "exit_code": 0,
+  "selected": [
+    "experiment-design",
+    "offer-definer",
+    "value-prop-lister",
+    "lead-magnet-brainstorm"
+  ],
+  "primary_rank": 1,
+  "primary_in_top5": true,
+  "primary_top1": true,
+  "expected_hits": [
+    "experiment-design"
+  ],
+  "missing_expected": [],
+  "selected_classifications": {
+    "experiment-design": "local_complete",
+    "offer-definer": "local_complete",
+    "value-prop-lister": "local_complete",
+    "lead-magnet-brainstorm": "local_complete"
+  },
+  "interpretation": {
+    "request": "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+    "primary_intent": "icp",
+    "capabilities": {
+      "offer": [
+        "offer"
+      ],
+      "experiments": [
+        "experiment"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "raw_stdout": "results/discovery/D06-stdout.json",
+  "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+}

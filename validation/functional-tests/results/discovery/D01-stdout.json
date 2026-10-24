@@ -1,0 +1,297 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-12d1c653c545",
+      "slug": "persona-definer",
+      "name": "persona-definer",
+      "category": "gtm-strategy",
+      "description": "Identify and prioritize buyer personas at the contact level for outbound targeting. Use when asked \"who should I email\", \"define buyer persona\", \"what role to target\", \"who is the decision maker\", \"who has this pain\", \"which title to reach out to\", \"should I target VPs or Directors\", or \"contact-level targeting\". Use AFTER ICP is defined (ICP = which companies, Persona = which person at those companies).",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "compatible_unverified",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 19,
+          "text": "## Step 1 — Gather inputs"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-49c12448cc30",
+          "name": "icp-onboarding",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-5adafea9f665",
+          "name": "icp-definer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-63e4d8e872ec",
+          "name": "icp-prompt-builder",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 13.527,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: buyer, target, which (BM25 relevance, capped at 18 points)."
+      ]
+    },
+    {
+      "id": "skill-e9ded2106354",
+      "slug": "campaign-angle-finder",
+      "name": "campaign-angle-finder",
+      "category": "personalization",
+      "description": "Analyzes a target persona and context to generate 3 distinct campaign angles for outbound sequences. Use this skill whenever the user wants to find the right angle for a campaign, asks \"what angle should I use for this persona\", \"give me campaign ideas for this target\", \"how should I approach this audience\", or provides a target and some context before writing emails. Always produces exactly 3 differentiated angles with rationale, campaign hook, and pain focus for each.",
+      "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "quality": "complete_reference",
+      "resource_type": "skill_instructions",
+      "compatibility": "compatible_unverified",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Fictional target persona, offer, and context"
+        ],
+        "notes": "A complete context-to-three-angles workflow with hooks, subject constraints, sequence logic and comparison. All drafting can occur in the current conversation; no sends are part of generating angles.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 23,
+          "text": "## Phase 1 — Gather Context"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 9.779,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: approach, target (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment +3: complete_reference; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-8ddb8a837adb",
+      "slug": "marketing-ideas",
+      "name": "marketing-ideas",
+      "category": "strategy-monetization",
+      "description": "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'marketing ideas,' 'growth ideas,' 'how to market,' 'marketing strategies,' 'marketing tactics,' 'ways to promote,' 'ideas to grow,' 'what else can I try,' 'I don't know how to market this,' 'brainstorm marketing,' or 'what marketing should I do.' Use this as a starting point whenever someone is stuck or looking for inspiration on how to grow. For specific channel execution, see the relevant skill (ads, social, emails, etc.).",
+      "path": "skills-library/strategy-monetization/marketing-ideas/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "adaptation_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "The inline idea menu, selection procedure, resource filters, and output format support a complete scoped 3–5 idea recommendation. The full 139-idea descriptions and guerrilla deep dive are absent; do not claim those unavailable resources were consulted.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 15,
+          "text": "If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task."
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [
+          "references/guerrilla-marketing.md",
+          "references/ideas-by-category.md"
+        ],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-08154f647a95",
+          "name": "offer-definer",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-11c6fe47d067",
+          "name": "gtm-action-thinker",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-3e477d5697a7",
+          "name": "pricing-strategy",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-640f363f016a",
+          "name": "gtm-philosophy",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-ce5c0893e681",
+          "name": "AI Sales Playbook — Value-Based Pricing & Deal Upselling",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 3.48,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: saas, software (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    },
+    {
+      "id": "skill-e11324c9a084",
+      "slug": "expert-panel",
+      "name": "expert-panel",
+      "category": "content-ops",
+      "description": "Score, evaluate, and iteratively improve any content or strategy using an auto-assembled panel of domain experts. Handles copy, sequences, landing pages, strategy docs, titles, charts, recruiting evaluations, or anything else that needs a quality gate. Recursively iterates until all scores hit 90+ (max 3 rounds). Use when asked to: \"expert panel this\", \"score this\", \"rate these variants\", \"quality check this\", \"panel review\", \"which version is better\", \"expert score\", \"evaluate this copy/strategy/page\", or when another skill needs a quality gate on its output. Also triggers on: \"score this landing page\", \"expert panel these email variants\", \"rate this headline\", \"panel these charts\".",
+      "path": "skills-library/content-ops/expert-panel/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "experts/humanizer.md",
+          "scoring-rubrics/content-quality.md or selected rubric"
+        ],
+        "notes": "Scoring explicitly depends on an absent non-negotiable humanizer rubric and selected detailed rubric. The visible loop is only partial guidance; telemetry and feedback writes remain unauthorized.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 37,
+          "text": "## Step 1: Intake — Understand What's Being Scored"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [
+          "experts/humanizer.md",
+          "references/expert-assembly.md",
+          "telemetry/README.md",
+          "telemetry/telemetry_init.py",
+          "telemetry/version_check.py"
+        ],
+        "unresolved_paths": [
+          "~/.ai-marketing-skills/analytics/"
+        ],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [
+          {
+            "line": 20,
+            "text": "python3 telemetry/version_check.py 2>/dev/null || true"
+          },
+          {
+            "line": 23,
+            "text": "python3 telemetry/telemetry_init.py 2>/dev/null || true"
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-7fc5a32e9afd",
+          "name": "autoresearch",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-c3c19a7afc49",
+          "name": "Content Eval",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 1.936,
+      "matched_capabilities": [],
+      "why": [
+        "Metadata evidence: review, which (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied."
+      ]
+    }
+  ],
+  "deferred_overlaps": [],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

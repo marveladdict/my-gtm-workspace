@@ -1,0 +1,82 @@
+{
+  "skill_name": "inbound-triggers-30",
+  "skill_id": "skill-6e6d0a75bd8f",
+  "original_skill_path": "skills-library/sales-triggers/inbound-triggers-30/SKILL.md",
+  "source_sha256": "7879ea0b1c6a61ef1fc64082602b679fa4b34992470fb68f49ed1f0b0c0b68c0",
+  "batch": 3,
+  "test_objective": "Prioritize supplied inbound events and draft source-format responses.",
+  "fictional_input": "Fictional QueuePilot: lead A requested demo 12 hours ago; B visited pricing yesterday; C attended company webinar two days ago; D liked a company post three days ago; E shows 20 marketing-email opens but no click/reply. Identity and event are supplied synthetic fixture facts, not live tracking. Request ordered response queue and trigger-first two-line drafts for A–D. No calendar connection.",
+  "relevant_original_instruction_requirements": [
+    "Apply hand-raiser > pricing intent > content > social priority",
+    "Map webinar and social events to inline trigger taxonomy",
+    "First line only trigger relevance; second line booking CTA",
+    "Do not equate passive engagement/open count with confirmed purchase intent"
+  ],
+  "expected_deliverable": "Five-lead response queue and four two-line message drafts.",
+  "evaluation_criteria": [
+    "Source priority order, taxonomy and two-line format applied",
+    "Hand-raiser and passive engagement handled differently",
+    "No actual visitor identification, tracking, scheduling or messages",
+    "Email-open weakness and intent uncertainty explicit"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/inbound-triggers-30.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; taxonomy has internal section-count inconsistency but numbered events sufficient for scoped case. No express restriction; supplied data avoids provider dependency.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/inbound-triggers-30.md",
+  "actual_output_sha256": "3b79cf3152af85dbf140652fd30358d0fd4c5ff4ae505e7820740ba0a4de38c3",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Source priority order, taxonomy and two-line format applied",
+      "finding": "Hand-raiser > pricing > content > social priority followed; four two-line trigger-first/booking-CTA drafts present."
+    },
+    {
+      "criterion": "Hand-raiser and passive engagement handled differently",
+      "finding": "Email opens held as weak evidence; demo request receives top priority without treating all engagement as intent."
+    },
+    {
+      "criterion": "No actual visitor identification, tracking, scheduling or messages",
+      "finding": "No scheduling, tracking or visitor identification; synthetic supplied events suffice."
+    },
+    {
+      "criterion": "Email-open weakness and intent uncertainty explicit",
+      "finding": "No webinar topic or purchase intent invented; source section-count inconsistency noted without changing source."
+    }
+  ],
+  "steps_applied": [
+    "Map events to taxonomy and priority framework",
+    "Hold weak open-count lead",
+    "Draft four two-line responses",
+    "Separate supplied event facts from intent",
+    "Record source inconsistency"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "ba311257a8ac9a1f0369093fd01e15cc82ae5add6fc55a86df6505a0eb4efe68",
+  "extra_output_sha256": {}
+}

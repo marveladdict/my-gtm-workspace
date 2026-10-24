@@ -1,0 +1,11 @@
+# Copy-only experiment plan — fictional QueuePilot
+
+Baseline sanity: 90/3000=3% overall replies after 3,000 delivered contacts and three weeks, exceeding source's >=1% after200 gate. Positive baseline30/3000=1%; bounce15/3015≈0.50%. This is supplied synthetic evidence, not an infrastructure audit or guarantee of health.
+
+Hypothesis [ASSUMPTION]: a declarative ownership-boundary opener increases positive reply rate from1% to1.5% compared with a role-neutral question, because it makes the review problem easier to recognize. Type: copy-only. Variable: first sentence only. Subject, remaining body, offer, eligibility, sender cohorts, timing, infrastructure and follow-ups remain fixed; if any changes, stop or reclassify.
+
+The actual machine-readable artifact is `experiment-design.yaml`. Two arms of2,000 synthetic contacts use the source's conservative default and its heuristic1%→1.5% table. That is not verified power or a significance guarantee; exact calculation reference is absent. Account-level allocation prevents contacts from the same company contaminating both arms [ASSUMPTION: proposed design]. Balance sender cohorts and start both arms in the same November2–6 window if later authorized.
+
+Predetermine: success requires candidate PRR>=1.5%, a comparable mature control and no material guardrail deterioration; <=1% is failure; between1% and1.5% is inconclusive. Do not declare a winner from threshold crossing alone. Observe each lead through its full sequence and21-day window; last first-message date2026-11-06 makes earliest readback2026-11-27. Report actual delivered counts, all replies, positive classification, bounces and exclusions per arm.
+
+For later results: isolated variable plus sufficient, comparable evidence permits stronger copy-specific learning, not ICP conclusions. Source's >=20% adoption and10–20% replication rules are decision heuristics; statistical uncertainty, downside and replication still matter. Combined-test wins would need isolated follow-ups. At present all results, confidence and decisions remain null. No campaigns, IDs, sending or follow-up task created. Save path redirected from home into the authorized validation tree; source schema's malformed illustrative results indentation corrected only in generated YAML.

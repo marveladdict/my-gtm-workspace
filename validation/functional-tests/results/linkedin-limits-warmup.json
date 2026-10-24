@@ -1,0 +1,82 @@
+{
+  "skill_name": "linkedin-limits-warmup",
+  "skill_id": "skill-658e78fdd2b1",
+  "original_skill_path": "skills-library/linkedin/linkedin-limits-warmup/SKILL.md",
+  "source_sha256": "bd612fa17a823b54cf108e181e3b97fbf071688e1249dcd4b551bb49da64d32e",
+  "batch": 5,
+  "test_objective": "Draft a source-consistent dormant-account warmup and response to warning indicators.",
+  "fictional_input": "Fictional dormant non-premium account: inactive six months, 240 pending connections, 20% acceptance, 8% response, no restriction or warning observed. Proposed local schedule only, weekdays 9am–6pm America/Los_Angeles. No actual LinkedIn access or automation. Request three-week schedule, interaction totals, monthly connection budget and pause conditions; do not guarantee safety or current platform limits.",
+  "relevant_original_instruction_requirements": [
+    "Days1–10 manual <=60 interactions/day; days11–20 gradual <=80 with 5–10 invites; days21+ gradual change",
+    "Track all interaction types and pending/acceptance/response indicators",
+    "Avoid sudden spikes, weekends and early automation",
+    "Recovery branch applies only if actual restriction; source limits are unverified"
+  ],
+  "expected_deliverable": "Three-week manual schedule and numerical budget with warning-based conservative adjustments.",
+  "evaluation_criteria": [
+    "Original phases/caps and indicator bands used",
+    "Daily/monthly arithmetic and conservative warning response coherent",
+    "No automation, account reads or restriction recovery executed",
+    "Source limits not presented as verified current allowances or guaranteed safety"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/linkedin-limits-warmup.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. User's no-action test and absent platform evidence override any suggestion to introduce automation automatically.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/linkedin-limits-warmup.md",
+  "actual_output_sha256": "4488f239a3097de1defa77f0f38a9b9c9165d2428b47f9baf9096cc583e21896",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Original phases/caps and indicator bands used",
+      "finding": "Calendar-day phases, manual-only early activity, 60/80 caps, weekdays and all interaction types represented; acceptance/response warning bands correctly applied."
+    },
+    {
+      "criterion": "Daily/monthly arithmetic and conservative warning response coherent",
+      "finding": "Daily components sum correctly; seven invite days×5=35, pending worst case275; monthly5×22=110 below source400, without treating allowance as verified."
+    },
+    {
+      "criterion": "No automation, account reads or restriction recovery executed",
+      "finding": "No account reads, monitoring, scheduling or automation; actual restriction branch not invoked."
+    },
+    {
+      "criterion": "Source limits not presented as verified current allowances or guaranteed safety",
+      "finding": "Source limits flagged potentially stale and non-guaranteeing; no inferred account safety or current platform permission."
+    }
+  ],
+  "steps_applied": [
+    "Classify supplied account indicators",
+    "Map three-week calendar to original phases",
+    "Budget manual interactions and invites",
+    "Check pending/monthly totals",
+    "Define conditional pause/recovery without executing"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "9ec2703f28e9fedfe8de4090d417cae43fb7b95a7ef8e50b890ac3067abb7002",
+  "extra_output_sha256": {}
+}

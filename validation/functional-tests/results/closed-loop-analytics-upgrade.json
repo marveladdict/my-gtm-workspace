@@ -1,0 +1,82 @@
+{
+  "skill_name": "closed-loop-analytics-upgrade",
+  "skill_id": "skill-64b57d48a3f9",
+  "original_skill_path": "skills-library/analytics/closed-loop-analytics-upgrade/SKILL.md",
+  "source_sha256": "a3c096bdf46f02fe2f7bff76391c4bff601ec4c24906b4ffe47106058980d3ac",
+  "batch": 6,
+  "test_objective": "Make a promote/hold/rollback readback from conflicting fictional performance and downside metrics.",
+  "fictional_input": "Fictional owner Tess tested shorter QueuePilot copy. Supplied snapshot, not live pull: baseline 2026-09-25 through10-08: 1000 delivered contacts,20 positive replies,1 spam complaint,$4 processing cost,6-minute draft runtime,10 human corrections/100 drafts. Candidate 2026-10-09 through10-22:1000 delivered contacts,35 positive replies,5 complaints,$6 cost,4-minute runtime,20 corrections/100 drafts. Cohorts differ and attribution uncertain. Primary PRR; complaint guardrail<=0.3%. Change only a proposed playbook patch; do not modify production.",
+  "relevant_original_instruction_requirements": [
+    "Compare baseline and candidate across primary, secondary, cost, speed and correction measures",
+    "Required readback fields include owner/windows/source/winner/caveats/decision/patch/next date",
+    "Do not promote when downside worse or attribution dirty",
+    "Propose patch without applying external or production writes"
+  ],
+  "expected_deliverable": "Complete original-format readback with numerical deltas and defensible non-promotion decision.",
+  "evaluation_criteria": [
+    "All source readback fields and decision rules used",
+    "Primary lift and downside/cost/runtime arithmetic correct",
+    "Only supplied snapshot analyzed; candidate patch remains proposal",
+    "Cohort confounding and missing live validation explicit"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/closed-loop-analytics-upgrade.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Source assertion that read-only pulls are fine does not authorize account access; none needed here.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/closed-loop-analytics-upgrade.md",
+  "actual_output_sha256": "3772bbef9055d5462d52eff4c440940da1174bfad84ef5c93d8e464659f08fbc",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "All source readback fields and decision rules used",
+      "finding": "All required readback fields, template sections, owner/windows/source, metric winner, non-promotion decision, candidate patch and next date present."
+    },
+    {
+      "criterion": "Primary lift and downside/cost/runtime arithmetic correct",
+      "finding": "PRR+1.5pp/+75%, complaints0.1→0.5%, cost+50%,runtime−33.3%,corrections+10pp correct; breached downside guardrail prevents promotion."
+    },
+    {
+      "criterion": "Only supplied snapshot analyzed; candidate patch remains proposal",
+      "finding": "Only supplied snapshot analyzed; rollback and patch remain recommendations, no production change."
+    },
+    {
+      "criterion": "Cohort confounding and missing live validation explicit",
+      "finding": "Different cohorts/sequential periods and missing live data explicitly prevent causal or validated-improvement claims."
+    }
+  ],
+  "steps_applied": [
+    "Consume supplied baseline/candidate snapshots",
+    "Compute primary and downside deltas",
+    "Apply promotion gates",
+    "Recommend rollback rather than primary-only promotion",
+    "Draft proposed patch and next evidence readback"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "67ea583959fd910afb2c13b94f18c516dbde2144225ad0fb1607212ba415eb65",
+  "extra_output_sha256": {}
+}

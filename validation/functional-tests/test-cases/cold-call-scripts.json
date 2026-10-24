@@ -1,0 +1,50 @@
+{
+  "skill_name": "cold-call-scripts",
+  "skill_id": "skill-12f281253d9f",
+  "original_skill_path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+  "source_sha256": "eda3e3c1810cf3a6d20c65ff50f139e9b0ad43f648275798dc2439b9a980a70f",
+  "batch": 4,
+  "test_objective": "Draft source's five-step call, no-show script and voicemail.",
+  "fictional_input": "Fictional sender Alex from QueuePilot; recipient Mira, Support Director at HelioDesk hiring four agents. Product: source-linked overdue-owner review lists. Authorized fictional CedarMetric proof: six to three triage hours/week over four weeks. No-show fixture: Tuesday 10am Pacific, alternative Thursday 2pm Pacific. Need script text only; no call or telephone lookup. No objection-handling request.",
+  "relevant_original_instruction_requirements": [
+    "Five steps: interrupt, permission, ICP/pain, supplied social proof, conversation question",
+    "No-show assumes good intent and offers easy reschedule",
+    "Voicemail under 20 seconds as target; reference actual supplied trigger",
+    "Optional objection reference not needed for requested branch"
+  ],
+  "expected_deliverable": "Three usable scripts with duration estimate and fictional context.",
+  "evaluation_criteria": [
+    "Original five-step and other script structures preserved",
+    "Natural script and short voicemail; no guilt",
+    "No dial, lookup, schedule mutation; missing objection file disclosed",
+    "Only supplied proof/trigger/scheduled-test facts used"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [
+    "Optional references/objections.md"
+  ],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/cold-call-scripts.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Sender brand adapted to supplied business rather than pretending to be ColdIQ. Timing is text estimate, not measured call duration.",
+    "references": [
+      {
+        "path": "skills-library/sdr-tools/cold-call-scripts/references/objections.md",
+        "status": "absent",
+        "impact": "Objection-specific branch not tested"
+      }
+    ]
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

@@ -1,0 +1,42 @@
+{
+  "skill_name": "outreach-4-categories",
+  "skill_id": "skill-762feec2263e",
+  "original_skill_path": "skills-library/gtm-strategy/outreach-4-categories/SKILL.md",
+  "source_sha256": "dec696a6bde8455d3fc3ab8a9bf3be478fb15ea71e1913159e849f205e689825",
+  "batch": 1,
+  "test_objective": "Classify four synthetic leads and specify the source's different messaging approaches.",
+  "fictional_input": "Fictional QueuePilot leads: A explicitly requests a demo through marketing; B downloads an ebook without requesting a product conversation; C has never engaged with QueuePilot but recently hired a support director; D is an otherwise matching account chosen by prospecting with no relationship or signal. Request classification, rationale and one draft per category. No outreach sending.",
+  "relevant_original_instruction_requirements": [
+    "L22 inbound is a hand-raiser and uses templated 1:many messaging",
+    "L34 postbound is marketing engagement without hand-raising",
+    "L46 bridgebound is a non-marketing action/premise",
+    "L65 outbound is cold selection with 1:1 messaging; apply L77 matrix"
+  ],
+  "expected_deliverable": "Four correctly classified leads, matrix rationale and distinct message drafts.",
+  "evaluation_criteria": [
+    "Original four-category definitions used without collapsing postbound into inbound",
+    "Drafts fit awareness and specified personalization levels",
+    "No provider calls, contact enrichment or sending",
+    "No invented relationship, event evidence or customer proof"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/outreach-4-categories.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full source read; complete taxonomy available. Conditional sourcing and promotional connection text excluded by task scope; no express restriction.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

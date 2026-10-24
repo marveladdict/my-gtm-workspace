@@ -1,0 +1,41 @@
+{
+  "skill_name": "bridgebound-relationship-39",
+  "skill_id": "skill-df5021054b56",
+  "original_skill_path": "skills-library/sales-triggers/bridgebound-relationship-39/SKILL.md",
+  "source_sha256": "8f7775e9bfdf88122de1fdc6f3c9050358c591d1dd175b233f1c5c374a5fb3a6",
+  "batch": 3,
+  "test_objective": "Plan warm paths using actual supplied relationship types without manufacturing endorsement.",
+  "fictional_input": "Fictional QueuePilot: happy fictional customer Alina at Aster has not consented to an introduction; prospect Tern shares mutual connection Oren with founder, no introduction yet; founder met Vale support lead at a fictional conference; Wren commented on a QueuePilot employee's post. No other relationships or results. Request taxonomy IDs, sequence and draft language; no messages to others.",
+  "relevant_original_instruction_requirements": [
+    "Apply original 39-trigger relationship groups and numbered IDs",
+    "Differentiate referral request, mutual connection, event contact and employee engagement",
+    "Use relationship to choose angle/sequence without claiming consent or introduction"
+  ],
+  "expected_deliverable": "Four relationship-path cards, priority and referral/direct draft text.",
+  "evaluation_criteria": [
+    "Exact source relationship IDs correctly mapped",
+    "Warmth and next steps fit actual supplied relationship evidence",
+    "No introduction requested or message sent by tool",
+    "No invented endorsement, mutual familiarity or customer outcome"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/bridgebound-relationship-39.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no tools required for relationship planning. No express restriction; a shared connection is not consent or endorsement.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

@@ -1,0 +1,51 @@
+{
+  "skill_name": "experiment-design",
+  "skill_id": "skill-764451ec2f90",
+  "original_skill_path": "skills-library/optimization/experiment-design/SKILL.md",
+  "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+  "batch": 6,
+  "test_objective": "Produce a source-schema single-variable experiment plan with explicit healthy baseline and null results.",
+  "fictional_input": "Fictional QueuePilot baseline:3000 delivered contacts,90 replies,30 positive replies;15 bounces/3015 attempts;three-week completed campaign. Plan copy-only test: change first opener sentence from a role-neutral ownership question to an ownership-boundary observation; same subject,rest of copy,offer,ICP,list eligibility,sender cohorts,timing.4000 synthetic eligible contacts,2000/arm. Proposed first-message window2026-11-02 through11-06, latest cohort evaluation no earlier than2026-11-27. Goal positive replies1%→1.5%. No actual launch or power-analysis tool; current campaign IDs unknown.",
+  "relevant_original_instruction_requirements": [
+    "Hypothesis,single variable,constants and >=1% overall reply baseline after200+ sends",
+    "Source sample-size table/2000 default qualified as heuristic",
+    "Predetermine target/baseline/minimum/date; simultaneous balanced arms; full21-day observation",
+    "Emit valid YAML using source field names with results null; no adopted winner before data",
+    "Explain later confidence/replication decision without treating heuristic as statistical proof"
+  ],
+  "expected_deliverable": "Actual YAML plan plus interpretation and scope limits.",
+  "evaluation_criteria": [
+    "Original eight-step planning method and schema fields applied",
+    "Baseline,arm sizes and measurement chronology consistent",
+    "No launch or absent calculation reference claimed",
+    "Results remain null; power and effect hypotheses not fabricated"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [
+    "Optional sample-size-calculator.md and worked examples"
+  ],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/experiment-design.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Source's illustrative results scalar-plus-indentation is not valid YAML; preserve intended mapping in generated output without editing source. Save only authorized validation path.",
+    "references": [
+      {
+        "path": "skills-library/optimization/experiment-design/references/sample-size-calculator.md",
+        "status": "absent",
+        "impact": "Exact power analysis unavailable; table labeled heuristic"
+      }
+    ]
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

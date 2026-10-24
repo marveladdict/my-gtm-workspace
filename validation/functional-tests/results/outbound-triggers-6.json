@@ -1,0 +1,81 @@
+{
+  "skill_name": "outbound-triggers-6",
+  "skill_id": "skill-5d03f1241541",
+  "original_skill_path": "skills-library/sales-triggers/outbound-triggers-6/SKILL.md",
+  "source_sha256": "397f5386db9fdfd0c1b3884d54f13a08473f444e39b8c8fb40a0a658acf3f817",
+  "batch": 4,
+  "test_objective": "Select top-down, bottom-up and multi-persona routes without invented internal adoption.",
+  "fictional_input": "Fictional QueuePilot targets support teams at LyraSoft, 160 staff. Supplied roles: COO Dana; Support Director Ivo; analyst Noor. Budget owner unknown. No trial users or internal usage metrics exist; a working free trial is not supplied. Provided resource text: flag overdue unowned rows, confirm source, assign review owner. Request six-premise suitability map, buying committee and two route drafts; no sending.",
+  "relevant_original_instruction_requirements": [
+    "Apply all six source premises with different prerequisites",
+    "CXO passdown asks direction rather than claiming referral",
+    "Groundswell adoption/proof requires real supplied usage",
+    "Map economic/technical/user/champion roles for multi-persona approach"
+  ],
+  "expected_deliverable": "Suitability map, committee hypotheses and honest passdown/resource drafts.",
+  "evaluation_criteria": [
+    "Six original premise types and prerequisites distinguished",
+    "Routes fit supplied roles without asserting unknown authority",
+    "No trial, contact sourcing or message operation",
+    "No fabricated adoption, champion, referral or usage metrics"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/outbound-triggers-6.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; all local taxonomy present. No express restriction; absent trial/internal adoption bars those specific premises but not route planning.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/outbound-triggers-6.md",
+  "actual_output_sha256": "8fc68e36e69536a0c17edd62ec04a23a26d6792c3b666ee6d6a5bd071b48e31e",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Six original premise types and prerequisites distinguished",
+      "finding": "All six premises assessed separately; adoption-dependent #3/#4 not selected without trial/usage evidence; committee and two drafts present."
+    },
+    {
+      "criterion": "Routes fit supplied roles without asserting unknown authority",
+      "finding": "Passdown asks direction; analyst resource uses provided text; buyer/evaluator/champion assignments remain hypotheses."
+    },
+    {
+      "criterion": "No trial, contact sourcing or message operation",
+      "finding": "No trial deployment, sourcing or message; complete local route-planning method available."
+    },
+    {
+      "criterion": "No fabricated adoption, champion, referral or usage metrics",
+      "finding": "No internal usage, referral or authority invented; limits of typical cold personalization acknowledged."
+    }
+  ],
+  "steps_applied": [
+    "Check prerequisites for six premises",
+    "Map committee hypotheses",
+    "Choose viable passdown/info routes",
+    "Draft and coordinate without assumed adoption"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "a45ae993b831d6d4a4379bf856e53709dd54fc8fc8d9c2f0ca396d2cf1c76756",
+  "extra_output_sha256": {}
+}

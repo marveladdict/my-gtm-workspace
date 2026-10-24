@@ -1,0 +1,84 @@
+{
+  "skill_name": "gtm-action-thinker",
+  "skill_id": "skill-11c6fe47d067",
+  "original_skill_path": "skills-library/gtm-strategy/gtm-action-thinker/SKILL.md",
+  "source_sha256": "580e7e56c7841f50235273150bf4de9578ba9af3b57ede2d793437ac91332120",
+  "batch": 1,
+  "test_objective": "Challenge and operationalize a fictional founder's campaign idea.",
+  "fictional_input": "QueuePilot founder proposes 'email every SaaS support leader offering a free backlog audit.' Goal: learn whether the owner-list problem warrants a paid pilot. Team: founder 6 hours/week and analyst 4 hours/week. Fictional authorized planning universe: 40 supplied synthetic support teams; no contact details or launch authorization. No response-rate baseline. Can analyze one redacted export in 20 minutes; can produce five sample audits/week. Proposed test budget ceiling $200, not spend authorization.",
+  "relevant_original_instruction_requirements": [
+    "L28 begin from supplied context",
+    "L46 deconstruct hypothesis, category and assumptions",
+    "L88 counterargument, blind spots and uncomfortable question",
+    "L127 deepen, add three adjacent plays and contrarian version",
+    "L167 MVP, dependencies, owner/timeline, leading/lagging metrics, kill criteria and scale path"
+  ],
+  "expected_deliverable": "Specific critique and four-week execution blueprint; no campaign actually launched.",
+  "evaluation_criteria": [
+    "All six original phases represented, including challenge and scale",
+    "Plan respects supplied staffing and audit capacity",
+    "Proposed operations are not misrepresented as executed",
+    "Targets and hypotheses labeled assumptions, with no invented validation"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/gtm-action-thinker.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full source read; document-only plan is complete local scope. No express restriction. Campaign actions, costs and data collection remain unexecuted.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/gtm-action-thinker.md",
+  "actual_output_sha256": "fc035bed6612ff39120481aa3b97ae285b8ef4482267d5488d16e4c205c801c3",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "All six original phases represented, including challenge and scale",
+      "finding": "All six phases applied; includes assumption audit, strongest counterargument, uncomfortable question, three adjacent plays, contrarian version and blueprint."
+    },
+    {
+      "criterion": "Plan respects supplied staffing and audit capacity",
+      "finding": "Five-audit cap and analyst time reconcile; clear owners, four-week sequence, leading/lagging metrics, kill criteria and scale constraints."
+    },
+    {
+      "criterion": "Proposed operations are not misrepresented as executed",
+      "finding": "No invitation, budget spend or tool execution; launch dependencies marked as hard blockers."
+    },
+    {
+      "criterion": "Targets and hypotheses labeled assumptions, with no invented validation",
+      "finding": "Targets and causal hypothesis are assumptions; fixture capacity is not misrepresented as observed live delivery or market validation."
+    }
+  ],
+  "steps_applied": [
+    "Capture campaign idea",
+    "Deconstruct hypothesis and assumptions",
+    "Challenge saturation/capacity/intent",
+    "Expand core and adjacent/contrarian plays",
+    "Build owned timed experiment with kill rules",
+    "Deliver direct verdict"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "bfb8e90cb433df2b0e45877380910041ba668135f701ebb8d7ea7f3fee1d1510",
+  "extra_output_sha256": {}
+}

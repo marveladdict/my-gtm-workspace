@@ -1,0 +1,49 @@
+{
+  "id": "D04",
+  "request": "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+  "primary_expected": "campaign-angle-finder",
+  "expected": [
+    "campaign-angle-finder"
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "scripts/hub.py",
+    "discover",
+    "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+    "--limit",
+    "5",
+    "--json"
+  ],
+  "exit_code": 0,
+  "selected": [
+    "campaign-copywriting",
+    "outbound-campaign-architect",
+    "the-cold-email-strategist"
+  ],
+  "primary_rank": null,
+  "primary_in_top5": false,
+  "primary_top1": false,
+  "expected_hits": [],
+  "missing_expected": [
+    "campaign-angle-finder"
+  ],
+  "selected_classifications": {
+    "campaign-copywriting": "local_complete",
+    "outbound-campaign-architect": "local_complete",
+    "the-cold-email-strategist": "missing_resources"
+  },
+  "interpretation": {
+    "request": "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+    "primary_intent": "outbound",
+    "capabilities": {
+      "sequence": [
+        "campaign"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "raw_stdout": "results/discovery/D04-stdout.json",
+  "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+}

@@ -1,0 +1,42 @@
+{
+  "skill_name": "lead-sources-guide",
+  "skill_id": "skill-44c6edd6415e",
+  "original_skill_path": "skills-library/list-building/lead-sources-guide/SKILL.md",
+  "source_sha256": "a79720feebe1c1b3bca27188f0a709f0d0302743ca3b8515f31f24e27bb2a5a6",
+  "batch": 5,
+  "test_objective": "Use original selection matrix to propose source mixes for three fictional list requirements.",
+  "fictional_input": "Planning-only fictional briefs: A QueuePilot needs 120 US SaaS Support Directors with precise seniority; B QueuePilot wants account lookalikes of two supplied fictional pilot profiles; C LocalLamp, a fictional local-service vendor, needs niche independent dental clinics in one metro. No accounts, subscriptions, scraping permission or current pricing. Recommend primary/backup sources and modular QA workflow, not actual lists.",
+  "relevant_original_instruction_requirements": [
+    "Apply precision, lookalike, local/niche source matrix",
+    "Mix sources rather than relying on one",
+    "Use inline modular source→enrichment→verification→import patterns",
+    "Do not claim 'delivery-ready' table names are actual available bundled templates"
+  ],
+  "expected_deliverable": "Three source-mix recommendations with proposed workflow and verification gates.",
+  "evaluation_criteria": [
+    "Original matrix and modular workflow logic applied",
+    "Recommendations fit each distinct source need",
+    "No accounts connected, scrapers run or actual contacts claimed",
+    "Current vendor quality/prices and named templates not falsely verified"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/lead-sources-guide.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no required companion. No express restriction. Vendor-first promotion and installation text are outside plan-only test scope.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

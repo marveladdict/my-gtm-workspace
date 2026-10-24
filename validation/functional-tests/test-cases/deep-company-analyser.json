@@ -1,0 +1,42 @@
+{
+  "skill_name": "deep-company-analyser",
+  "skill_id": "skill-0b23254fa029",
+  "original_skill_path": "skills-library/personalization/deep-company-analyser/SKILL.md",
+  "source_sha256": "fe20da4baccfeab64767242e01ad4b6b953668c97ab3eda8f42d169b3aae011f",
+  "batch": 5,
+  "test_objective": "Extract customer intelligence from a small labeled fictional corpus without inventing market research.",
+  "fictional_input": "All supplied excerpts fictional. H1 QueuePilot homepage: 'Ownership reviews without manual work.' C1 CedarMetric, 80 staff, 12 agents: four-week pilot triage 6 to 3 hours/week; 'I stopped rebuilding the owner list every Monday'; started after support director hire; previously spreadsheet. C2 Bramble, 120 staff, 18 agents: four-week pilot 4 to 3 hours/week; 'The shared sheet kept losing our owner changes'; chose source-row review; previously shared sheet. R1 independent fictional review: 'The row links let us check every recommendation'; no metric. R2 independent fictional review: 'We still clean the export by hand'; no metric. Four customer documents, no known overlap. No career-impact statement, competitor vendor or revenue proof. Analyze supplied text only.",
+  "relevant_original_instruction_requirements": [
+    "Use source-quality hierarchy and before/trigger/choice/after/quote extraction",
+    "Rank pains with source/frequency and missing personal impact",
+    "Report metrics, success patterns, language library, positioning/weaknesses, alternatives, inaction and outbound activation",
+    "Do not manufacture 5–10 cases or quote-backed career impacts"
+  ],
+  "expected_deliverable": "Full structured intelligence report with denominators, source quotes and explicit thin-corpus limits.",
+  "evaluation_criteria": [
+    "Original report sections and extraction method present",
+    "Calculated fixture metrics and frequencies coherent",
+    "Supplied corpus only; source-fetch step not claimed",
+    "Quotes exact and missing causal/competitive/career evidence visible"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/deep-company-analyser.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read, including stray final d (not substantive). No express restriction. URL acquisition replaced by supplied labeled corpus within audited text scope; no claims about unseen pages.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

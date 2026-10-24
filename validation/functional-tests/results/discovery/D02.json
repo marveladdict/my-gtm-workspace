@@ -1,0 +1,51 @@
+{
+  "id": "D02",
+  "request": "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+  "primary_expected": "linkedin-sequence",
+  "expected": [
+    "linkedin-sequence",
+    "linkedin-outbound-angle"
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "scripts/hub.py",
+    "discover",
+    "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+    "--limit",
+    "5",
+    "--json"
+  ],
+  "exit_code": 0,
+  "selected": [
+    "linkedin-sequence",
+    "linkedin-outbound-angle",
+    "team-ops",
+    "linkedin-campaign-complete",
+    "spam-word-checker"
+  ],
+  "primary_rank": 1,
+  "primary_in_top5": true,
+  "primary_top1": true,
+  "expected_hits": [
+    "linkedin-sequence",
+    "linkedin-outbound-angle"
+  ],
+  "missing_expected": [],
+  "selected_classifications": {
+    "linkedin-sequence": "local_complete",
+    "linkedin-outbound-angle": "local_complete",
+    "team-ops": "missing_resources",
+    "linkedin-campaign-complete": "local_complete",
+    "spam-word-checker": "local_complete"
+  },
+  "interpretation": {
+    "request": "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+    "primary_intent": null,
+    "capabilities": {},
+    "constraints": [],
+    "method": "Deterministic phrase-to-intent rules with catalog evidence; no model or semantic embeddings."
+  },
+  "raw_stdout": "results/discovery/D02-stdout.json",
+  "execution_kind": "programmatic_actual_discovery_cli_not_skill_execution"
+}

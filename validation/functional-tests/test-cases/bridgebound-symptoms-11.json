@@ -1,0 +1,41 @@
+{
+  "skill_name": "bridgebound-symptoms-11",
+  "skill_id": "skill-8236bea77b4a",
+  "original_skill_path": "skills-library/sales-triggers/bridgebound-symptoms-11/SKILL.md",
+  "source_sha256": "902ce64ff4aebff04a8bfcbb70f7146c8d3f18d3da0889c83ef1272ab1a672f5",
+  "batch": 3,
+  "test_objective": "Separate outputs, midputs and inputs using synthetic support-operation symptoms.",
+  "fictional_input": "Fictional QueuePilot prospect Yarrow: NRR changed from 95% to 90% over a year; weekly owner-list rebuilding is manual; source row IDs absent from its review sheet. Zinnia only follows a support-industry influencer. No causal diagnosis, revenue size or peer customer proof supplied. Request taxonomy mapping, causal hypotheses and one cautious symptom-based draft.",
+  "relevant_original_instruction_requirements": [
+    "Distinguish overt negatives versus lacking positives",
+    "Use output/midput/input levels and influencer trigger separately",
+    "Apply symptom→possible cause→solution→question pattern without inventing similar-company proof"
+  ],
+  "expected_deliverable": "Evidence-to-trigger map, qualified causal chain and draft.",
+  "evaluation_criteria": [
+    "Original symptom levels and trigger IDs distinguish observations",
+    "No causal leap from operational symptom to NRR decline",
+    "No new prospect research or influencer scraping",
+    "Numbers supplied, hypotheses labeled, missing peer proof retained"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/bridgebound-symptoms-11.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; complete taxonomy. Source's common-cause language is a hypothesis, not permission to invent causal research. No express restriction.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

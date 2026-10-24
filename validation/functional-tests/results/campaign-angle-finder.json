@@ -1,0 +1,81 @@
+{
+  "skill_name": "campaign-angle-finder",
+  "skill_id": "skill-e9ded2106354",
+  "original_skill_path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+  "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+  "batch": 2,
+  "test_objective": "Generate exactly three distinct angles for a fictional support-director campaign.",
+  "fictional_input": "QueuePilot turns queue exports into traceable overdue-owner lists. Target: Directors of Support at US B2B SaaS, 80–150 staff, 15–25 agents. Synthetic segment signals: hiring four agents; manual owner handoffs; quarterly service-review preparation. No customer outcome proof. Provided asset text, Owner Review Checklist: flag unowned overdue rows; confirm source row; assign a review owner. Planning only.",
+  "relevant_original_instruction_requirements": [
+    "Phases 1–2: use supplied context and deconstruct pressures, status quo, triggers and emotional hypotheses",
+    "Phase 3: exactly three nonoverlapping angles, 10–20-word declarative product-free hooks and lowercase two-word subjects",
+    "Each angle: tension, rationale, pain, sequence logic, best use and avoid",
+    "Phase 4: signal-led recommendation, split, reply/sentiment measures and 50+ sends heuristic"
+  ],
+  "expected_deliverable": "Three complete angle cards and comparison/test recommendation.",
+  "evaluation_criteria": [
+    "Exact angle count, fields and hook/subject constraints",
+    "Three different pains and useful sequence progression",
+    "No external tool or invented asset needed",
+    "Signals supplied; proof and projected results not fabricated"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/campaign-angle-finder.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no mandatory references or services. Three-message progression avoids unnecessary coercive breakup example; all causal claims remain hypotheses.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/campaign-angle-finder.md",
+  "actual_output_sha256": "e834998e3d78bfb2275979847fbb352f3028220a10d58367fa29992436256411",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Exact angle count, fields and hook/subject constraints",
+      "finding": "Exactly three cards; hooks contain 14,15,15 words, are declarative and product-free; subjects each have two lowercase words; all card fields and comparison included."
+    },
+    {
+      "criterion": "Three different pains and useful sequence progression",
+      "finding": "Staffing/assignment, repeated reconstruction and review evidence are distinct tensions; three-email progressions fit supplied context."
+    },
+    {
+      "criterion": "No external tool or invented asset needed",
+      "finding": "Uses only supplied signals and checklist; no research or sending."
+    },
+    {
+      "criterion": "Signals supplied; proof and projected results not fabricated",
+      "finding": "No performance claims invented; segment comparison confounding and 50-send heuristic limitations explicitly stated."
+    }
+  ],
+  "steps_applied": [
+    "Deconstruct persona pressures and uncertainty",
+    "Create three different tensions",
+    "Write constrained hooks/subjects and sequence logic",
+    "Recommend signal-first segment and comparison design"
+  ],
+  "skipped_or_unfulfilled_requirements": [],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "668b2fb506134fa975c00d3938d062b6464411ab64cacee6f38b537afbc4b728",
+  "extra_output_sha256": {}
+}

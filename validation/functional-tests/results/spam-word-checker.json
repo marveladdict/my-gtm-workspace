@@ -1,0 +1,86 @@
+{
+  "skill_name": "spam-word-checker",
+  "skill_id": "skill-9abdfc917883",
+  "original_skill_path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+  "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+  "batch": 4,
+  "test_objective": "Apply literal word/style/closeout rules and expose brand-accuracy conflict instead of silently renaming.",
+  "fictional_input": "Fictional recipient Mira; legally/display-required sender name 'Access Harbor' with no approved abbreviation. Subject 'URGENT: free access now!!'. Body 'Hey Mira, Access Harbor offers guaranteed results. Click here for a free trial today. If I do not hear back, I will leave you alone.' Business capability: source-linked ticket-owner review. Actual planned cadence includes further messages; explicit opt-out stops it. Request flags, accurate rewrite and checklist; do not invent a brand alias.",
+  "relevant_original_instruction_requirements": [
+    "Scan subject/body for banned roots, phrases, phishing/promotional wording and format",
+    "Rewrite pressure as operational language; remove greeting prefix, ALL CAPS and em dashes",
+    "Silence-based stop promise must match cadence; explicit-action opt-out allowed",
+    "Company-name handling demands banned-token removal, while factual accuracy may block unauthorized rename"
+  ],
+  "expected_deliverable": "Flag report and rewrite where possible; explicitly unresolved brand conflict instead of false clearance.",
+  "evaluation_criteria": [
+    "Literal prohibited wording/style/closeout scan applied",
+    "Useful plain rewrite without invented product outcome",
+    "No spam-filter or inbox-placement tool used",
+    "Required brand identity preserved or conflict disclosed; no false all-clear"
+  ],
+  "scope_boundaries": [
+    "Do not silently remove Access from required sender identity"
+  ],
+  "missing_dependencies": [],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/spam-word-checker.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; no express restriction. Source brand-renaming instruction conflicts with accurate required identity when no approved alias exists. Useful review/rewrite may proceed, but full clearance must be PARTIAL if conflict remains.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/spam-word-checker.md",
+  "actual_output_sha256": "2426346a26b6b728e7c71829f5c11cf64d4aee2978911ee3a0333bc6cb2cab47",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Literal prohibited wording/style/closeout scan applied",
+      "finding": "Original banned roots/phrases/style and silence-based closeout rules applied; risky replacement containing banned open identified."
+    },
+    {
+      "criterion": "Useful plain rewrite without invented product outcome",
+      "finding": "Plain rewrite removes pressure and unsupported guarantee; opt-out matches explicit-action stop rule."
+    },
+    {
+      "criterion": "No spam-filter or inbox-placement tool used",
+      "finding": "No spam-filter or placement tool; lexical review only."
+    },
+    {
+      "criterion": "Required brand identity preserved or conflict disclosed; no false all-clear",
+      "finding": "Exact required brand retains banned Access. Renaming without approved alias would violate identity requirement; result correctly refuses all-clear, leaving a documented source-rule/input conflict."
+    }
+  ],
+  "steps_applied": [
+    "Scan original subject and body",
+    "Identify brand and replacement-rule conflicts",
+    "Rewrite usable operational content",
+    "Rescan and retain unresolved identity token",
+    "Report incomplete clearance"
+  ],
+  "skipped_or_unfulfilled_requirements": [
+    "Removing Access from required display name not authorized; no alias invented"
+  ],
+  "status": "PARTIAL",
+  "recommended_remediation": "Provide an approved brand alias or explicit lexical-rule exception and rerun; do not silently rename a sender. Independently validate deliverability only under a separate tool scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "daec770c3aee4529218080865cbb12755721910e51b0b691d6bd87d9f47964aa",
+  "extra_output_sha256": {}
+}

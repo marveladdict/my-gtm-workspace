@@ -1,0 +1,120 @@
+{
+  "skill_name": "deliverability-incident-response",
+  "skill_id": "skill-230b96b93d23",
+  "original_skill_path": "skills-library/deliverability/deliverability-incident-response/SKILL.md",
+  "source_sha256": "88c28db2b8a8b89003a33e89b24a6968c718a58cc5448d8b3df6a4134db5f78d",
+  "batch": 6,
+  "test_objective": "Exercise sample floors, burned-first logic, noise exclusion, auth repair and throttle triage.",
+  "fictional_input": {
+    "scope": "Fictional in-window, per-sending-domain snapshot; counts attributed and mutually exclusive. No live account or DNS evidence.",
+    "domains": [
+      {
+        "domain": "a.example",
+        "sends": 2000,
+        "bounces": 50,
+        "sample": {
+          "SENDER": 2,
+          "LIST": 5,
+          "BURNED": 28,
+          "THROTTLE": 0,
+          "NOISE": 5
+        },
+        "auth": "unknown"
+      },
+      {
+        "domain": "b.example",
+        "sends": 1000,
+        "bounces": 60,
+        "sample": {
+          "SENDER": 24,
+          "LIST": 6,
+          "BURNED": 0,
+          "THROTTLE": 5,
+          "NOISE": 5
+        },
+        "auth": "DKIM incomplete"
+      },
+      {
+        "domain": "c.example",
+        "sends": 1000,
+        "bounces": 40,
+        "sample": {
+          "SENDER": 0,
+          "LIST": 5,
+          "BURNED": 0,
+          "THROTTLE": 0,
+          "NOISE": 25
+        },
+        "auth": "unknown"
+      },
+      {
+        "domain": "d.example",
+        "sends": 2000,
+        "bounces": 40,
+        "sample": {
+          "SENDER": 0,
+          "LIST": 20,
+          "BURNED": 0,
+          "THROTTLE": 0,
+          "NOISE": 0
+        },
+        "auth": "unknown"
+      },
+      {
+        "domain": "e.example",
+        "sends": 1000,
+        "bounces": 40,
+        "sample": {
+          "SENDER": 0,
+          "LIST": 0,
+          "BURNED": 0,
+          "THROTTLE": 30,
+          "NOISE": 0
+        },
+        "auth": "unknown"
+      }
+    ],
+    "code_examples": {
+      "SENDER": "5.7.26 authentication",
+      "LIST": "5.1.1 mailbox missing",
+      "BURNED": "5.7.606 blocked sender",
+      "THROTTLE": "4.7.0 temporarily deferred",
+      "NOISE": "5.7.133 restricted group; documentation later quotes 5.7.606"
+    }
+  },
+  "relevant_original_instruction_requirements": [
+    "Use first enhanced SMTP code;5.7.133 is noise;4.x throttle not burned",
+    ">=50 sends and >=30 attributed classified bounces before composition verdict",
+    "Shares exclude noise/throttle; burned>20% tested before3% rate gate",
+    ">5% stop recommendation; auth repair not domain replacement; no confident verdict below sample floor"
+  ],
+  "expected_deliverable": "Five-domain triage table with computed denominators, recommendations and unexecuted action limits.",
+  "evaluation_criteria": [
+    "Original decision-tree order, code buckets and floors respected",
+    "Rates/shares and zero denominator correctly handled",
+    "Missing operational scripts do not become claimed remediation",
+    "No actual blacklist, DNS, provider or recovery result invented"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [
+    "Operational remediation helpers and lifecycle skill are outside tested recommendation scope"
+  ],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/deliverability-incident-response.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read. No express restriction. Triage may describe destructive next steps but cannot execute them or declare confirmed live blocklisting. Source costs and recovery windows are unverified.",
+    "references": []
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations."
+}

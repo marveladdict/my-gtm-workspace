@@ -1,0 +1,178 @@
+{
+  "skill_name": "revops",
+  "skill_id": "skill-aafb5334ea89",
+  "original_skill_path": "skills-library/operations/revops/SKILL.md",
+  "source_sha256": "d94db74be5354e758f6cd4ba41028280d56a3f8e3ce6d01d08216f8f5ed0f60a",
+  "batch": 6,
+  "test_objective": "Produce all five original standalone recommendation documents and test a proposed scoring/routing design on synthetic cases.",
+  "fictional_input": {
+    "company": "Fictional QueuePilot, sales-led,$18k ACV,45-day cycle; spreadsheets now, intended CRM unspecified;200 leads/month; no consistent MQL definition or SLA; goal close handoff leaks",
+    "roles": "Jo handles US but is on PTO; Kim handles Canada and named HelioDesk but currently at capacity; founder fallback. Never route suppressed leads.",
+    "fit_points": "Frozen synthetic development features:role25,size20,industry15,US/Canada10,export10,max80. Intent:demo20,pricing10,content5,none0. Provided aggregate fit scores correspond to these components; underlying individual attributes not supplied. Baseline routes any engagement>=5.",
+    "development": [
+      {
+        "id": "D1",
+        "fit": 80,
+        "intent": "demo",
+        "won": true
+      },
+      {
+        "id": "D2",
+        "fit": 65,
+        "intent": "content",
+        "won": false
+      },
+      {
+        "id": "D3",
+        "fit": 80,
+        "intent": "none",
+        "won": false
+      },
+      {
+        "id": "D4",
+        "fit": 55,
+        "intent": "pricing",
+        "won": true
+      }
+    ],
+    "later_fixture": [
+      {
+        "id": "H1",
+        "fit": 80,
+        "intent": "demo",
+        "won": true
+      },
+      {
+        "id": "H2",
+        "fit": 65,
+        "intent": "content",
+        "won": false
+      },
+      {
+        "id": "H3",
+        "fit": 80,
+        "intent": "none",
+        "won": true
+      },
+      {
+        "id": "H4",
+        "fit": 70,
+        "intent": "pricing",
+        "won": false
+      },
+      {
+        "id": "H5",
+        "fit": 55,
+        "intent": "pricing",
+        "won": true
+      },
+      {
+        "id": "H6",
+        "fit": 50,
+        "intent": "content",
+        "won": false
+      }
+    ],
+    "routing_cases": "L1 HelioDesk US named account→Kim unavailable/capacity;L2 other US→Jo PTO;L3 Canada→Kim capacity;L4 opt-out suppressed; all others need explicit fallback ownership",
+    "limitation": "All fixture rows visible to model; later cohort is illustrative temporal evaluation, not independently blinded model validation."
+  },
+  "relevant_original_instruction_requirements": [
+    "Five standalone documents:lifecycle,scoring,routing,pipeline,dashboard",
+    "Fit+engagement MQL; point values/threshold, development/holdout plan, precision/recall/missed wins/FP/workload",
+    "Most-specific routing before territory/capacity fallback; log decisions",
+    "Entry/exit/owner/SLA, required deal fields, proposed automation and three dashboard views",
+    "No missing implementation playbook or actual CRM automation claimed"
+  ],
+  "expected_deliverable": "Five separate usable specs plus index, synthetic scoring arithmetic and routing examples.",
+  "evaluation_criteria": [
+    "All five standalone output types and required frameworks present",
+    "Scoring example metrics and routing fallback logic coherent",
+    "Missing detailed references disclosed; design scope only",
+    "No real outcome validation, blind holdout or implemented CRM claimed"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [
+    "Detailed lifecycle,scoring,routing,inbound-routing and automation-playbook references"
+  ],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/revops.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; optional context paths absent already verified. No express restriction. Aggregate fixture scores do not prove underlying CRM attributes; demographic/procurement heuristics and speed claims not treated as validated.",
+    "references": [
+      {
+        "path": "skills-library/operations/revops/references/",
+        "status": "absent",
+        "impact": "Platform recipes and special inbound-booking branch excluded; inline five-document recommendation scope tested"
+      }
+    ]
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/revops.md",
+  "actual_output_sha256": "f301eb0ec38baaaab11276e3fc1db0250e5835ef07a3dfa536b6f41055c53f3b",
+  "extra_output_artifacts": [
+    "outputs/revops/lifecycle.md",
+    "outputs/revops/scoring.md",
+    "outputs/revops/routing.md",
+    "outputs/revops/pipeline.md",
+    "outputs/revops/dashboard.md"
+  ],
+  "evaluation_findings": [
+    {
+      "criterion": "All five standalone output types and required frameworks present",
+      "finding": "Five actual standalone specs plus index cover lifecycle/SLA,outbound stages,fit+engagement scoring,routing,pipeline gates and three dashboard views."
+    },
+    {
+      "criterion": "Scoring example metrics and routing fallback logic coherent",
+      "finding": "Frozen illustrative rule gates both fit and intent; later-cohort baselineTP2/FP3/FN1 and proposedTP2/FP1/FN1 recomputed correctly; named-account/PTO/capacity/suppression cases route conditionally to fallback."
+    },
+    {
+      "criterion": "Missing detailed references disclosed; design scope only",
+      "finding": "Detailed reference gaps and special inbound branch excluded; no platform code, connection or implemented automation claimed."
+    },
+    {
+      "criterion": "No real outcome validation, blind holdout or implemented CRM claimed",
+      "finding": "All rows visible, so no blind-holdout or predictive-validation claim; aggregates not reverse-engineered into invented attributes; targets and terminal-label interpretation explicit."
+    }
+  ],
+  "steps_applied": [
+    "Consume sales-led intake",
+    "Define stages before automation",
+    "Set proposed fit/intent rule from development examples",
+    "Apply unchanged rule to illustrative later cohort",
+    "Compute precision/recall/missed wins/FP/workload",
+    "Design most-specific routing with unavailable-owner fallback",
+    "Write five standalone operational specs"
+  ],
+  "skipped_or_unfulfilled_requirements": [
+    "Missing implementation recipes and special form-submit/booking playbook",
+    "Actual CRM deployment and independent temporal validation"
+  ],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "66202105959d5cdc304e07766247430e8672aba00860ea144457da823e540690",
+  "extra_output_sha256": {
+    "outputs/revops/lifecycle.md": "c47530b1a5d0ef498fc192672cd09c98896c80b5a8cf059dea27606b40c11aca",
+    "outputs/revops/scoring.md": "a27ecac85d02636b740c020aa024ab1832a09e976c5e3215de8eec7510ba1582",
+    "outputs/revops/routing.md": "99e374c45d3e59cab2ca1e51f684972490e93ad89e40291bcb47a73252cd50db",
+    "outputs/revops/pipeline.md": "9a7c6d5ab5b114d08ba5713c9701c8ef0ea07f40e5d7067b29f20a2f915baf5c",
+    "outputs/revops/dashboard.md": "4d6622dfec16b5482e3bb34cc46a0a764fab16f237066fd02ac20e3f87fee5ba"
+  }
+}

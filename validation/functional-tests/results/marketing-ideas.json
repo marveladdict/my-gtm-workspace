@@ -1,0 +1,98 @@
+{
+  "skill_name": "marketing-ideas",
+  "skill_id": "skill-8ddb8a837adb",
+  "original_skill_path": "skills-library/strategy-monetization/marketing-ideas/SKILL.md",
+  "source_sha256": "d5ea46d2d2eb2fb039494e8b545550a6bd5b5b9aedc5e65a228ac514deb018ff",
+  "batch": 5,
+  "test_objective": "Recommend four feasible ideas from inline category/stage/budget guidance.",
+  "fictional_input": "Fictional QueuePilot early-stage SaaS; Support Directors at 50–200-staff US software firms. Founder six hours/week, $200 total proposed monthly marketing budget, no customers with public reference permission. Goal: learn messaging and get qualified conversations, no launch actions. Prior broad feature posts got no useful feedback in synthetic fixture. Favor two-week learning plan; no product-marketing context files exist in repository.",
+  "relevant_original_instruction_requirements": [
+    "Check optional product-marketing context paths",
+    "Suggest 3–5 ideas using stage, budget, resources and timeline",
+    "Each: name, fit, 2–3 starting steps, expected success and resources",
+    "No claim to consult missing full 139-idea descriptions or guerrilla case library"
+  ],
+  "expected_deliverable": "Four feasible original recommendations with implementation steps and learning measures.",
+  "evaluation_criteria": [
+    "Original inline selection filters and per-idea format applied",
+    "Total work fits six hours/week and $200 ceiling",
+    "No installation, posting, sending or missing-library substitution",
+    "Expected outcomes labeled goals; no proven-growth or customer-proof claims"
+  ],
+  "scope_boundaries": [],
+  "missing_dependencies": [
+    "Optional references/ideas-by-category.md",
+    "Optional references/guerrilla-marketing.md"
+  ],
+  "instruction_use_review": {
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner request: functional validation of 42 skills, plus AGENTS.md standing Markdown-use scope; approval limited to this fictional test.",
+      "reviewer": "Codex in current conversation",
+      "reviewed_on": "2026-10-23",
+      "review_document": "validation/functional-tests/test-cases/marketing-ideas.json"
+    },
+    "provenance": "Unresolved source/license evidence retained from catalog; no license or redistribution grant inferred.",
+    "safety_findings": "Full original read; all three context paths checked absent. No express restriction. Only inline menu/selection/format applied; not the unavailable complete library.",
+    "references": [
+      {
+        "path": "skills-library/strategy-monetization/marketing-ideas/references/ideas-by-category.md",
+        "status": "absent",
+        "impact": "Full 139-idea descriptions unavailable"
+      },
+      {
+        "path": "skills-library/strategy-monetization/marketing-ideas/references/guerrilla-marketing.md",
+        "status": "absent",
+        "impact": "Deep-dive branch excluded"
+      }
+    ]
+  },
+  "exact_execution_method": "Codex reads complete original SKILL.md in tool output, then reasons through its method and authors the deliverable directly. Python/apply_patch only persist model-authored text and evidence; no program generates GTM recommendations.",
+  "execution_attempted": true,
+  "execution_kind": "model_executed_original_markdown",
+  "evaluation_kind": "same_model_qualitative_review",
+  "actual_output_artifact_path": "validation/functional-tests/outputs/marketing-ideas.md",
+  "actual_output_sha256": "0d0f67c817480ebe14de4d6ddc1d3325ee698803e9c7bd7c0adf544550a204c4",
+  "extra_output_artifacts": [],
+  "evaluation_findings": [
+    {
+      "criterion": "Original inline selection filters and per-idea format applied",
+      "finding": "Four ideas from inline early-stage/low-budget categories; each has fit, three steps, expected learning outcome and resource estimate."
+    },
+    {
+      "criterion": "Total work fits six hours/week and $200 ceiling",
+      "finding": "Week-one and week-two totals each6h; proposed spend$0 with$200 reserved. Prior generic-post failure informs specific examples and conversations."
+    },
+    {
+      "criterion": "No installation, posting, sending or missing-library substitution",
+      "finding": "Optional context paths checked absent; missing detailed and guerrilla libraries not used; no actions performed."
+    },
+    {
+      "criterion": "Expected outcomes labeled goals; no proven-growth or customer-proof claims",
+      "finding": "Goals explicitly assumptions; proposed assets not represented as proven campaigns or public customer cases."
+    }
+  ],
+  "steps_applied": [
+    "Check three optional context paths",
+    "Use supplied stage/budget/team/prior results",
+    "Select four feasible inline-category ideas",
+    "Specify starting steps and learning measures",
+    "Allocate two weeks without executing campaigns"
+  ],
+  "skipped_or_unfulfilled_requirements": [
+    "Missing full139-idea descriptions and guerrilla deep dive; not part of scoped recommendation"
+  ],
+  "status": "PASS",
+  "recommended_remediation": "None for tested local scope.",
+  "limitations": [
+    "One fictional case; same-model evaluation, not independent replication or market validation.",
+    "External research, platform behavior, sending, deployment and commercial performance were not tested."
+  ],
+  "test_case_sha256": "5836b8460064dc4c61318b348e4710d3e547d0c78d8e0eff933ada7cdd4c7f87",
+  "extra_output_sha256": {}
+}
