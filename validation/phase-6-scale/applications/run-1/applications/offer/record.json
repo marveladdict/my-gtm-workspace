@@ -1,0 +1,89 @@
+{
+  "skill_id": "skill-08154f647a95",
+  "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+  "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+  "reason": "Translate the selected audience and personal pain into bounded outcome-led packaging.",
+  "step": "offer",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-1 / QuayLedger only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-1/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/offer/input.json",
+    "sha256": "924b1c7787da63d0df43485cf066e0ada202b24ad3b528b3695f78b36066ebd9"
+  },
+  "output": {
+    "path": "applications/offer/output.md",
+    "sha256": "037f45a5817f694cf7b992a6c1cbae5b19f141616da15aea639c29541abaef10"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "offer",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "00a7ec033dc9f678b051b332dd496b4f26d3731c4c41de04aa4a8aac16b3eaeb",
+      "source_excerpt": "H1 multi-site wholesale expansion",
+      "consumer_excerpt": "H1 multi-site wholesale expansion",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "CAD pricing acceptance",
+        "French-language support needs",
+        "Canadian data residency requirements",
+        "ERP compatibility"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "offer",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "4b6a38d471e1a6784e27705b6a50b63a9425f797c68d51cc388857d9b16f58c6",
+      "source_excerpt": "Inventory Control Director: ownership before escalation",
+      "consumer_excerpt": "Inventory Control Director: ownership before escalation",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "CAD pricing acceptance",
+        "French-language support needs",
+        "Canadian data residency requirements",
+        "ERP compatibility"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Core extraction and outcome ladder",
+      "output_excerpt": "Feature → Capability → Benefit → Outcome:"
+    },
+    {
+      "requirement": "Three levels and explicit proposition breakdown",
+      "output_excerpt": "## Offer hierarchy"
+    },
+    {
+      "requirement": "Three subjects, two-sentence opener and short LinkedIn draft",
+      "output_excerpt": "## Channel-specific drafts"
+    },
+    {
+      "requirement": "Quality review and proof gaps",
+      "output_excerpt": "## Common mistakes and quality review"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Expansion offer preserves CAD annual/setup distinction.",
+    "Subject lengths [7, 6, 6]; LinkedIn 52 characters. Outcomes are review targets,not proof; no fabricated customer results."
+  ]
+}

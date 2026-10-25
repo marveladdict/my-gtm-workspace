@@ -1,0 +1,43 @@
+{
+  "run": "run-4",
+  "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+  "status": "PASS",
+  "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+  "scores": {
+    "objective_relevance": {
+      "score": 4,
+      "explanation": "Industrial targeting,maintenance roles,feasibility offer and engineering timing align with objective."
+    },
+    "original_method_fidelity": {
+      "score": 3,
+      "explanation": "Four original methods applied; source contact-volume heuristic,vendor features and field feasibility cannot be verified offline."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "Second-shift context survives all edges and final strategy; two-line scope is retained."
+    },
+    "logical_consistency": {
+      "score": 3,
+      "explanation": "Study is distinguished from installation and control; how the EUR60k subscription relates to study pricing remains unresolved."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "Calibration,certification,safety,causation and workforce review are explicit gaps."
+    },
+    "fictional_commercial_plausibility": {
+      "score": 3,
+      "explanation": "Inspection triage is a plausible hypothesis; unknown hardware feasibility makes the commercial case weakly evidenced."
+    },
+    "practical_usefulness": {
+      "score": 3,
+      "explanation": "Provides qualification and reviewer-coverage measures; no performance specification or engineering design."
+    },
+    "no_invented_external_evidence": {
+      "score": 4,
+      "explanation": "Four stops never become a causal heat-fault or downtime-saving claim."
+    }
+  },
+  "total": 28,
+  "maximum": 32,
+  "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+}

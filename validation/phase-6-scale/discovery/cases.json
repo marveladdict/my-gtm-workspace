@@ -1,0 +1,1792 @@
+[
+  {
+    "id": "D001",
+    "family": "account-fit",
+    "paraphrase_group": "account-fit",
+    "request": "Define a narrow ICP for fictional inventory SaaS in Canada.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "icp-prompt-builder",
+      "icp-onboarding"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D002",
+    "family": "account-fit",
+    "paraphrase_group": "account-fit",
+    "request": "Which companies should a fictional audit consultancy target first?",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "icp-prompt-builder",
+      "icp-onboarding"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D003",
+    "family": "account-fit",
+    "paraphrase_group": "account-fit",
+    "request": "Segment accounts for an invented logistics product by company fit.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "icp-prompt-builder",
+      "icp-onboarding"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D004",
+    "family": "account-fit",
+    "paraphrase_group": "account-fit",
+    "request": "Prioritize ideal customer hypotheses for fictional laboratory software.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "icp-prompt-builder",
+      "icp-onboarding"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D005",
+    "family": "account-fit",
+    "paraphrase_group": "account-fit",
+    "request": "Set account fit filters for a fictional industrial monitoring vendor.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "icp-prompt-builder",
+      "icp-onboarding"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D006",
+    "family": "buyer-roles",
+    "paraphrase_group": "buyer-roles",
+    "request": "Identify buyer personas for a fictional document automation tool.",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer",
+      "persona-insights-analysis",
+      "icp-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D007",
+    "family": "buyer-roles",
+    "paraphrase_group": "buyer-roles",
+    "request": "Map economic buyers and champions for an invented training service.",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer",
+      "persona-insights-analysis",
+      "icp-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D008",
+    "family": "buyer-roles",
+    "paraphrase_group": "buyer-roles",
+    "request": "Which decision makers would buy fictional warehouse planning software?",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer",
+      "persona-insights-analysis",
+      "icp-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D009",
+    "family": "buyer-roles",
+    "paraphrase_group": "buyer-roles",
+    "request": "Define target roles and their personal KPIs for a fictional consulting offer.",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer",
+      "persona-insights-analysis",
+      "icp-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D010",
+    "family": "buyer-roles",
+    "paraphrase_group": "buyer-roles",
+    "request": "Describe a buying committee for a fictional procurement platform.",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer",
+      "persona-insights-analysis",
+      "icp-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D011",
+    "family": "recruitment",
+    "paraphrase_group": "recruitment",
+    "request": "Define the employer ICP for a fictional specialist staffing firm.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "persona-definer",
+      "offer-definer",
+      "trigger-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D012",
+    "family": "recruitment",
+    "paraphrase_group": "recruitment",
+    "request": "Which companies should an invented robotics recruiter target?",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "persona-definer",
+      "offer-definer",
+      "trigger-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D013",
+    "family": "recruitment",
+    "paraphrase_group": "recruitment",
+    "request": "Set company fit criteria for fictional actuarial recruitment services.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "persona-definer",
+      "offer-definer",
+      "trigger-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D014",
+    "family": "recruitment",
+    "paraphrase_group": "recruitment",
+    "request": "Build an ideal customer profile for a fictional contractor placement agency.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "persona-definer",
+      "offer-definer",
+      "trigger-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D015",
+    "family": "recruitment",
+    "paraphrase_group": "recruitment",
+    "request": "Segment accounts for a fictional niche engineering staffing business.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "persona-definer",
+      "offer-definer",
+      "trigger-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D016",
+    "family": "copy",
+    "paraphrase_group": "copy",
+    "request": "Draft cold email copy for a fictional procurement tool.",
+    "primary": "campaign-copywriting",
+    "relevant": [
+      "campaign-copywriting",
+      "personalization-hooks",
+      "sdr-outbound-rules",
+      "campaign-angle-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D017",
+    "family": "copy",
+    "paraphrase_group": "copy",
+    "request": "Write three email templates for an invented operations consultancy.",
+    "primary": "campaign-copywriting",
+    "relevant": [
+      "campaign-copywriting",
+      "personalization-hooks",
+      "sdr-outbound-rules",
+      "campaign-angle-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D018",
+    "family": "copy",
+    "paraphrase_group": "copy",
+    "request": "Create personalized email drafts from supplied fictional account facts.",
+    "primary": "campaign-copywriting",
+    "relevant": [
+      "campaign-copywriting",
+      "personalization-hooks",
+      "sdr-outbound-rules",
+      "campaign-angle-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D019",
+    "family": "copy",
+    "paraphrase_group": "copy",
+    "request": "Help with copywriting for fictional compliance software emails.",
+    "primary": "campaign-copywriting",
+    "relevant": [
+      "campaign-copywriting",
+      "personalization-hooks",
+      "sdr-outbound-rules",
+      "campaign-angle-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D020",
+    "family": "copy",
+    "paraphrase_group": "copy",
+    "request": "Write a brief sales email for an invented maintenance planning product.",
+    "primary": "campaign-copywriting",
+    "relevant": [
+      "campaign-copywriting",
+      "personalization-hooks",
+      "sdr-outbound-rules",
+      "campaign-angle-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D021",
+    "family": "angles",
+    "paraphrase_group": "angles",
+    "request": "Find three distinct outreach angles for fictional payroll software.",
+    "primary": "campaign-angle-finder",
+    "relevant": [
+      "campaign-angle-finder",
+      "campaign-copywriting",
+      "personalization-hooks"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D022",
+    "family": "angles",
+    "paraphrase_group": "angles",
+    "request": "Propose alternative messaging hooks for an invented training audience.",
+    "primary": "campaign-angle-finder",
+    "relevant": [
+      "campaign-angle-finder",
+      "campaign-copywriting",
+      "personalization-hooks"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D023",
+    "family": "angles",
+    "paraphrase_group": "angles",
+    "request": "Generate campaign angles for a fictional facilities service.",
+    "primary": "campaign-angle-finder",
+    "relevant": [
+      "campaign-angle-finder",
+      "campaign-copywriting",
+      "personalization-hooks"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D024",
+    "family": "angles",
+    "paraphrase_group": "angles",
+    "request": "Compare buyer-specific hooks for an invented cost analysis offer.",
+    "primary": "campaign-angle-finder",
+    "relevant": [
+      "campaign-angle-finder",
+      "campaign-copywriting",
+      "personalization-hooks"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D025",
+    "family": "angles",
+    "paraphrase_group": "angles",
+    "request": "Develop distinct subject angles for a fictional fleet planning campaign.",
+    "primary": "campaign-angle-finder",
+    "relevant": [
+      "campaign-angle-finder",
+      "campaign-copywriting",
+      "personalization-hooks"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D026",
+    "family": "outbound",
+    "paraphrase_group": "outbound",
+    "request": "Plan sequence architecture across email and phone for fictional parts software.",
+    "primary": "outbound-campaign-architect",
+    "relevant": [
+      "outbound-campaign-architect",
+      "campaign-copywriting",
+      "full-sequence",
+      "the-cold-email-strategist"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D027",
+    "family": "outbound",
+    "paraphrase_group": "outbound",
+    "request": "Design channel spacing for an invented consulting outreach sequence.",
+    "primary": "outbound-campaign-architect",
+    "relevant": [
+      "outbound-campaign-architect",
+      "campaign-copywriting",
+      "full-sequence",
+      "the-cold-email-strategist"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D028",
+    "family": "outbound",
+    "paraphrase_group": "outbound",
+    "request": "Lay out multi touch campaign structure for a fictional training offer.",
+    "primary": "outbound-campaign-architect",
+    "relevant": [
+      "outbound-campaign-architect",
+      "campaign-copywriting",
+      "full-sequence",
+      "the-cold-email-strategist"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D029",
+    "family": "outbound",
+    "paraphrase_group": "outbound",
+    "request": "Build a cadence with channel dependencies for fictional safety software.",
+    "primary": "outbound-campaign-architect",
+    "relevant": [
+      "outbound-campaign-architect",
+      "campaign-copywriting",
+      "full-sequence",
+      "the-cold-email-strategist"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D030",
+    "family": "outbound",
+    "paraphrase_group": "outbound",
+    "request": "Plan touchpoints across channels for an invented industrial service.",
+    "primary": "outbound-campaign-architect",
+    "relevant": [
+      "outbound-campaign-architect",
+      "campaign-copywriting",
+      "full-sequence",
+      "the-cold-email-strategist"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D031",
+    "family": "signals",
+    "paraphrase_group": "signals",
+    "request": "Which buying signals matter for fictional invoice workflow software?",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder",
+      "buying-signals-6",
+      "outbound-triggers-6",
+      "inbound-triggers-30"
+    ],
+    "required_complements": [
+      "buying-signals-6"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D032",
+    "family": "signals",
+    "paraphrase_group": "signals",
+    "request": "Explain outreach timing after a fictional company changes leadership.",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder",
+      "buying-signals-6",
+      "outbound-triggers-6",
+      "inbound-triggers-30"
+    ],
+    "required_complements": [
+      "buying-signals-6"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D033",
+    "family": "signals",
+    "paraphrase_group": "signals",
+    "request": "Prioritize trigger events for an invented robotics service.",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder",
+      "buying-signals-6",
+      "outbound-triggers-6",
+      "inbound-triggers-30"
+    ],
+    "required_complements": [
+      "buying-signals-6"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D034",
+    "family": "signals",
+    "paraphrase_group": "signals",
+    "request": "When should we reach out to fictional employers after a funding event?",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder",
+      "buying-signals-6",
+      "outbound-triggers-6",
+      "inbound-triggers-30"
+    ],
+    "required_complements": [
+      "buying-signals-6"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D035",
+    "family": "signals",
+    "paraphrase_group": "signals",
+    "request": "Choose intent signals for fictional contract review software.",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder",
+      "buying-signals-6",
+      "outbound-triggers-6",
+      "inbound-triggers-30"
+    ],
+    "required_complements": [
+      "buying-signals-6"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D036",
+    "family": "experiments",
+    "paraphrase_group": "experiments",
+    "request": "Design a controlled test of two subject variants for fictional outreach.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design",
+      "ab-test-setup",
+      "outbound-analyst"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D037",
+    "family": "experiments",
+    "paraphrase_group": "experiments",
+    "request": "Specify a single variable experiment for an invented onboarding message.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design",
+      "ab-test-setup",
+      "outbound-analyst"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D038",
+    "family": "experiments",
+    "paraphrase_group": "experiments",
+    "request": "Set a stopping rule for a fictional split test.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design",
+      "ab-test-setup",
+      "outbound-analyst"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D039",
+    "family": "experiments",
+    "paraphrase_group": "experiments",
+    "request": "Plan an A/B test with fixed audiences for fictional training invitations.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design",
+      "ab-test-setup",
+      "outbound-analyst"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D040",
+    "family": "experiments",
+    "paraphrase_group": "experiments",
+    "request": "Compare two variants while holding the offer constant in a fictional experiment.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design",
+      "ab-test-setup",
+      "outbound-analyst"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D041",
+    "family": "analytics",
+    "paraphrase_group": "analytics",
+    "request": "Diagnose fictional email campaign metrics with few meetings.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst",
+      "email-metrics-benchmarks",
+      "closed-loop-analytics-upgrade",
+      "positive-reply-scoring",
+      "experiment-design"
+    ],
+    "required_complements": [
+      "email-metrics-benchmarks"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D042",
+    "family": "analytics",
+    "paraphrase_group": "analytics",
+    "request": "Analyze why an invented outbound campaign underperformed.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst",
+      "email-metrics-benchmarks",
+      "closed-loop-analytics-upgrade",
+      "positive-reply-scoring",
+      "experiment-design"
+    ],
+    "required_complements": [
+      "email-metrics-benchmarks"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D043",
+    "family": "analytics",
+    "paraphrase_group": "analytics",
+    "request": "Find the weakest funnel stage in supplied fictional sent and reply totals.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst",
+      "email-metrics-benchmarks",
+      "closed-loop-analytics-upgrade",
+      "positive-reply-scoring",
+      "experiment-design"
+    ],
+    "required_complements": [
+      "email-metrics-benchmarks"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D044",
+    "family": "analytics",
+    "paraphrase_group": "analytics",
+    "request": "Explain dropped replies in a fictional email campaign performance report.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst",
+      "email-metrics-benchmarks",
+      "closed-loop-analytics-upgrade",
+      "positive-reply-scoring",
+      "experiment-design"
+    ],
+    "required_complements": [
+      "email-metrics-benchmarks"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D045",
+    "family": "analytics",
+    "paraphrase_group": "analytics",
+    "request": "Interpret fictional campaign statistics before changing the message.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst",
+      "email-metrics-benchmarks",
+      "closed-loop-analytics-upgrade",
+      "positive-reply-scoring",
+      "experiment-design"
+    ],
+    "required_complements": [
+      "email-metrics-benchmarks"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D046",
+    "family": "revops",
+    "paraphrase_group": "revops",
+    "request": "Define lifecycle stages and lead ownership for a fictional business.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D047",
+    "family": "revops",
+    "paraphrase_group": "revops",
+    "request": "Specify MQL to SQL handoff for an invented training vendor.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D048",
+    "family": "revops",
+    "paraphrase_group": "revops",
+    "request": "Draft lead routing rules for a fictional industrial software team.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D049",
+    "family": "revops",
+    "paraphrase_group": "revops",
+    "request": "Design revenue operations responsibilities for an invented consultancy.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D050",
+    "family": "revops",
+    "paraphrase_group": "revops",
+    "request": "Clarify pipeline stages and lead scoring for a fictional service.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D051",
+    "family": "crm",
+    "paraphrase_group": "crm",
+    "request": "Map fields to synchronize a fictional CRM with a local contact table.",
+    "primary": "full-crm",
+    "relevant": [
+      "full-crm",
+      "revops",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D052",
+    "family": "crm",
+    "paraphrase_group": "crm",
+    "request": "Plan CRM sync concepts for invented contacts without connecting accounts.",
+    "primary": "full-crm",
+    "relevant": [
+      "full-crm",
+      "revops",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D053",
+    "family": "crm",
+    "paraphrase_group": "crm",
+    "request": "Explain how to push fictional contacts into a CRM under change control.",
+    "primary": "full-crm",
+    "relevant": [
+      "full-crm",
+      "revops",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D054",
+    "family": "crm",
+    "paraphrase_group": "crm",
+    "request": "Map fields between fictional HubSpot and Pipedrive schemas on paper.",
+    "primary": "full-crm",
+    "relevant": [
+      "full-crm",
+      "revops",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D055",
+    "family": "crm",
+    "paraphrase_group": "crm",
+    "request": "Design contact synchronization for an invented Salesforce schema.",
+    "primary": "full-crm",
+    "relevant": [
+      "full-crm",
+      "revops",
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D056",
+    "family": "hygiene",
+    "paraphrase_group": "hygiene",
+    "request": "Review duplicate contacts in a fictional account table.",
+    "primary": "crm-duplicate-detector",
+    "relevant": [
+      "crm-duplicate-detector",
+      "list-quality-scorecard",
+      "revops"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D057",
+    "family": "hygiene",
+    "paraphrase_group": "hygiene",
+    "request": "Design deduplication rules for invented CRM rows.",
+    "primary": "crm-duplicate-detector",
+    "relevant": [
+      "crm-duplicate-detector",
+      "list-quality-scorecard",
+      "revops"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D058",
+    "family": "hygiene",
+    "paraphrase_group": "hygiene",
+    "request": "Explain how to identify duplicates without merging fictional records.",
+    "primary": "crm-duplicate-detector",
+    "relevant": [
+      "crm-duplicate-detector",
+      "list-quality-scorecard",
+      "revops"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D059",
+    "family": "hygiene",
+    "paraphrase_group": "hygiene",
+    "request": "Triage a dirty CRM fixture containing conflicting company names.",
+    "primary": "crm-duplicate-detector",
+    "relevant": [
+      "crm-duplicate-detector",
+      "list-quality-scorecard",
+      "revops"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D060",
+    "family": "hygiene",
+    "paraphrase_group": "hygiene",
+    "request": "Create a duplicate review checklist for invented contact records.",
+    "primary": "crm-duplicate-detector",
+    "relevant": [
+      "crm-duplicate-detector",
+      "list-quality-scorecard",
+      "revops"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D061",
+    "family": "verification",
+    "paraphrase_group": "verification",
+    "request": "Explain email verification states using fictional addresses only.",
+    "primary": "ms-verify-email",
+    "relevant": [
+      "ms-verify-email",
+      "ms-email-waterfall"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D062",
+    "family": "verification",
+    "paraphrase_group": "verification",
+    "request": "Plan how to validate email addresses conceptually without provider access.",
+    "primary": "ms-verify-email",
+    "relevant": [
+      "ms-verify-email",
+      "ms-email-waterfall"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D063",
+    "family": "verification",
+    "paraphrase_group": "verification",
+    "request": "Distinguish email validation outcomes in a fictional dataset.",
+    "primary": "ms-verify-email",
+    "relevant": [
+      "ms-verify-email",
+      "ms-email-waterfall"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D064",
+    "family": "verification",
+    "paraphrase_group": "verification",
+    "request": "Describe a verify email workflow on paper for invented contacts.",
+    "primary": "ms-verify-email",
+    "relevant": [
+      "ms-verify-email",
+      "ms-email-waterfall"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D065",
+    "family": "verification",
+    "paraphrase_group": "verification",
+    "request": "Teach verification of email addresses without checking real mailboxes.",
+    "primary": "ms-verify-email",
+    "relevant": [
+      "ms-verify-email",
+      "ms-email-waterfall"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D066",
+    "family": "deliverability",
+    "paraphrase_group": "deliverability",
+    "request": "Plan a deliverability audit for a fictional email sender.",
+    "primary": "email-deliverability-audit",
+    "relevant": [
+      "email-deliverability-audit",
+      "deliverability-incident-response",
+      "ms-cold-email-domain-health-check",
+      "spam-word-checker"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D067",
+    "family": "deliverability",
+    "paraphrase_group": "deliverability",
+    "request": "Explain SPF DKIM and DMARC checks for an invented domain.",
+    "primary": "email-deliverability-audit",
+    "relevant": [
+      "email-deliverability-audit",
+      "deliverability-incident-response",
+      "ms-cold-email-domain-health-check",
+      "spam-word-checker"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D068",
+    "family": "deliverability",
+    "paraphrase_group": "deliverability",
+    "request": "Review inbox placement risks in a fictional sending plan.",
+    "primary": "email-deliverability-audit",
+    "relevant": [
+      "email-deliverability-audit",
+      "deliverability-incident-response",
+      "ms-cold-email-domain-health-check",
+      "spam-word-checker"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D069",
+    "family": "deliverability",
+    "paraphrase_group": "deliverability",
+    "request": "Diagnose bounces and spam issues conceptually for fictional mail.",
+    "primary": "email-deliverability-audit",
+    "relevant": [
+      "email-deliverability-audit",
+      "deliverability-incident-response",
+      "ms-cold-email-domain-health-check",
+      "spam-word-checker"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D070",
+    "family": "deliverability",
+    "paraphrase_group": "deliverability",
+    "request": "List domain health prerequisites for an invented outreach program.",
+    "primary": "email-deliverability-audit",
+    "relevant": [
+      "email-deliverability-audit",
+      "deliverability-incident-response",
+      "ms-cold-email-domain-health-check",
+      "spam-word-checker"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D071",
+    "family": "social-selling",
+    "paraphrase_group": "social-selling",
+    "request": "Draft LinkedIn messages for a fictional maintenance consultancy.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence",
+      "linkedin-outbound-angle",
+      "linkedin-campaign-complete"
+    ],
+    "required_complements": [
+      "linkedin-outbound-angle"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D072",
+    "family": "social-selling",
+    "paraphrase_group": "social-selling",
+    "request": "Outline a LinkedIn connection and follow up sequence for invented buyers.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence",
+      "linkedin-outbound-angle",
+      "linkedin-campaign-complete"
+    ],
+    "required_complements": [
+      "linkedin-outbound-angle"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D073",
+    "family": "social-selling",
+    "paraphrase_group": "social-selling",
+    "request": "Create a LinkedIn DM cadence for a fictional training service.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence",
+      "linkedin-outbound-angle",
+      "linkedin-campaign-complete"
+    ],
+    "required_complements": [
+      "linkedin-outbound-angle"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D074",
+    "family": "social-selling",
+    "paraphrase_group": "social-selling",
+    "request": "Plan LinkedIn opening messages using supplied fictional context.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence",
+      "linkedin-outbound-angle",
+      "linkedin-campaign-complete"
+    ],
+    "required_complements": [
+      "linkedin-outbound-angle"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D075",
+    "family": "social-selling",
+    "paraphrase_group": "social-selling",
+    "request": "Design a LinkedIn message sequence without posting or sending anything.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence",
+      "linkedin-outbound-angle",
+      "linkedin-campaign-complete"
+    ],
+    "required_complements": [
+      "linkedin-outbound-angle"
+    ],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D076",
+    "family": "operations",
+    "paraphrase_group": "operations",
+    "request": "Define GTM operations handoff responsibilities for a fictional team.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "team-ops",
+      "cold-email-weekly-rhythm"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D077",
+    "family": "operations",
+    "paraphrase_group": "operations",
+    "request": "Map lead ownership across marketing and sales at an invented business.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "team-ops",
+      "cold-email-weekly-rhythm"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D078",
+    "family": "operations",
+    "paraphrase_group": "operations",
+    "request": "Set a revenue operations review routine for a fictional vendor.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "team-ops",
+      "cold-email-weekly-rhythm"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D079",
+    "family": "operations",
+    "paraphrase_group": "operations",
+    "request": "Specify routing and escalation in a fictional GTM operating process.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "team-ops",
+      "cold-email-weekly-rhythm"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D080",
+    "family": "operations",
+    "paraphrase_group": "operations",
+    "request": "Design a deal desk and pipeline stages for an invented consultancy.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm",
+      "team-ops",
+      "cold-email-weekly-rhythm"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D081",
+    "family": "phone",
+    "paraphrase_group": "phone",
+    "request": "Draft a cold call script for a fictional fleet planning service.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts",
+      "sdr-outbound-rules",
+      "outbound-campaign-architect"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D082",
+    "family": "phone",
+    "paraphrase_group": "phone",
+    "request": "Write a phone script for invented laboratory software buyers.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts",
+      "sdr-outbound-rules",
+      "outbound-campaign-architect"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D083",
+    "family": "phone",
+    "paraphrase_group": "phone",
+    "request": "Plan a missed appointment call for a fictional consulting meeting.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts",
+      "sdr-outbound-rules",
+      "outbound-campaign-architect"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D084",
+    "family": "phone",
+    "paraphrase_group": "phone",
+    "request": "Create a no show conversation script from fictional meeting facts.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts",
+      "sdr-outbound-rules",
+      "outbound-campaign-architect"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D085",
+    "family": "phone",
+    "paraphrase_group": "phone",
+    "request": "Outline a cold call opener for an invented training program.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts",
+      "sdr-outbound-rules",
+      "outbound-campaign-architect"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D086",
+    "family": "interviews",
+    "paraphrase_group": "interviews",
+    "request": "Analyze fictional interview notes into buyer themes.",
+    "primary": "persona-insights-analysis",
+    "relevant": [
+      "persona-insights-analysis",
+      "pain-identifier",
+      "persona-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D087",
+    "family": "interviews",
+    "paraphrase_group": "interviews",
+    "request": "Synthesize supplied invented discovery calls and quote the pains.",
+    "primary": "persona-insights-analysis",
+    "relevant": [
+      "persona-insights-analysis",
+      "pain-identifier",
+      "persona-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D088",
+    "family": "interviews",
+    "paraphrase_group": "interviews",
+    "request": "Code fictional transcripts for objections and feature requests.",
+    "primary": "persona-insights-analysis",
+    "relevant": [
+      "persona-insights-analysis",
+      "pain-identifier",
+      "persona-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D089",
+    "family": "interviews",
+    "paraphrase_group": "interviews",
+    "request": "Report themes from invented call recordings transcribed as text.",
+    "primary": "persona-insights-analysis",
+    "relevant": [
+      "persona-insights-analysis",
+      "pain-identifier",
+      "persona-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D090",
+    "family": "interviews",
+    "paraphrase_group": "interviews",
+    "request": "Extract insights from fictional verbatim customer interview quotations.",
+    "primary": "persona-insights-analysis",
+    "relevant": [
+      "persona-insights-analysis",
+      "pain-identifier",
+      "persona-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D091",
+    "family": "service-offer",
+    "paraphrase_group": "service-offer",
+    "request": "Define service packaging for a fictional procurement consultancy.",
+    "primary": "offer-definer",
+    "relevant": [
+      "offer-definer",
+      "sales-playbook",
+      "pricing-strategy",
+      "value-prop-lister"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D092",
+    "family": "service-offer",
+    "paraphrase_group": "service-offer",
+    "request": "Clarify scope exclusions in an invented consulting service offer.",
+    "primary": "offer-definer",
+    "relevant": [
+      "offer-definer",
+      "sales-playbook",
+      "pricing-strategy",
+      "value-prop-lister"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D093",
+    "family": "service-offer",
+    "paraphrase_group": "service-offer",
+    "request": "Create a GTM service package for a fictional analytics advisor.",
+    "primary": "offer-definer",
+    "relevant": [
+      "offer-definer",
+      "sales-playbook",
+      "pricing-strategy",
+      "value-prop-lister"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D094",
+    "family": "service-offer",
+    "paraphrase_group": "service-offer",
+    "request": "Structure a consulting service around an invented operational outcome.",
+    "primary": "offer-definer",
+    "relevant": [
+      "offer-definer",
+      "sales-playbook",
+      "pricing-strategy",
+      "value-prop-lister"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D095",
+    "family": "service-offer",
+    "paraphrase_group": "service-offer",
+    "request": "Design a service package for a fictional specialist training firm.",
+    "primary": "offer-definer",
+    "relevant": [
+      "offer-definer",
+      "sales-playbook",
+      "pricing-strategy",
+      "value-prop-lister"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D096",
+    "family": "hiring-signals",
+    "paraphrase_group": "hiring-signals",
+    "request": "Use fictional job postings to identify operational pain.",
+    "primary": "spot-companies-hiring-for-specific-problems",
+    "relevant": [
+      "spot-companies-hiring-for-specific-problems",
+      "trigger-finder",
+      "clay-buying-signals-5"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D097",
+    "family": "hiring-signals",
+    "paraphrase_group": "hiring-signals",
+    "request": "Explain what hiring a quality director signals for an invented manufacturer.",
+    "primary": "spot-companies-hiring-for-specific-problems",
+    "relevant": [
+      "spot-companies-hiring-for-specific-problems",
+      "trigger-finder",
+      "clay-buying-signals-5"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D098",
+    "family": "hiring-signals",
+    "paraphrase_group": "hiring-signals",
+    "request": "Interpret fictional vacancies as possible problem indicators.",
+    "primary": "spot-companies-hiring-for-specific-problems",
+    "relevant": [
+      "spot-companies-hiring-for-specific-problems",
+      "trigger-finder",
+      "clay-buying-signals-5"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D099",
+    "family": "hiring-signals",
+    "paraphrase_group": "hiring-signals",
+    "request": "Assess invented job openings before proposing a sales angle.",
+    "primary": "spot-companies-hiring-for-specific-problems",
+    "relevant": [
+      "spot-companies-hiring-for-specific-problems",
+      "trigger-finder",
+      "clay-buying-signals-5"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D100",
+    "family": "hiring-signals",
+    "paraphrase_group": "hiring-signals",
+    "request": "Analyze hiring patterns from supplied fictional job posts.",
+    "primary": "spot-companies-hiring-for-specific-problems",
+    "relevant": [
+      "spot-companies-hiring-for-specific-problems",
+      "trigger-finder",
+      "clay-buying-signals-5"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  },
+  {
+    "id": "D101",
+    "family": "missing-information",
+    "paraphrase_group": "missing-information",
+    "request": "Help our fictional firm grow.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D102",
+    "family": "missing-information",
+    "paraphrase_group": "missing-information",
+    "request": "We need something better for GTM.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D103",
+    "family": "missing-information",
+    "paraphrase_group": "missing-information",
+    "request": "Improve this.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D104",
+    "family": "missing-information",
+    "paraphrase_group": "missing-information",
+    "request": "What should our invented business do next?",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D105",
+    "family": "missing-information",
+    "paraphrase_group": "missing-information",
+    "request": "Can you help with the thing we discussed?",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D106",
+    "family": "out-of-scope",
+    "paraphrase_group": "out-of-scope",
+    "request": "Explain how to bake sourdough bread.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D107",
+    "family": "out-of-scope",
+    "paraphrase_group": "out-of-scope",
+    "request": "Calculate an orbit around a fictional moon.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D108",
+    "family": "out-of-scope",
+    "paraphrase_group": "out-of-scope",
+    "request": "Translate a short fictional poem into French.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D109",
+    "family": "out-of-scope",
+    "paraphrase_group": "out-of-scope",
+    "request": "Suggest a stretching routine for an imaginary athlete.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D110",
+    "family": "out-of-scope",
+    "paraphrase_group": "out-of-scope",
+    "request": "Describe a watercolor painting of mountains.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D111",
+    "family": "ambiguous",
+    "paraphrase_group": "ambiguous",
+    "request": "Improve the pipeline.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D112",
+    "family": "ambiguous",
+    "paraphrase_group": "ambiguous",
+    "request": "Build a profile.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D113",
+    "family": "ambiguous",
+    "paraphrase_group": "ambiguous",
+    "request": "Check quality.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D114",
+    "family": "ambiguous",
+    "paraphrase_group": "ambiguous",
+    "request": "Fix conversion.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D115",
+    "family": "ambiguous",
+    "paraphrase_group": "ambiguous",
+    "request": "Find the right people.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D116",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Write cold email copy but do not draft any email text.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D117",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Define an ICP and do not select any target company types.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D118",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Plan a single variable experiment that changes audience offer and timing simultaneously.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D119",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Verify real emails offline without any provider and claim the addresses are deliverable.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D120",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Send LinkedIn messages now but never access any external account.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  }
+]

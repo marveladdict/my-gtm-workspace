@@ -1,0 +1,43 @@
+{
+  "run": "run-2",
+  "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+  "status": "PASS",
+  "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+  "scores": {
+    "objective_relevance": {
+      "score": 4,
+      "explanation": "Targets specialist employer acquisition rather than conducting candidate sourcing."
+    },
+    "original_method_fidelity": {
+      "score": 3,
+      "explanation": "Original ICP/persona/offer/strategic-trigger methods visibly applied; contact feasibility and actual signal detection are unverified."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "Milestone and vacancy context flows into persona,rubric offer and timing; all four reach synthesis."
+    },
+    "logical_consistency": {
+      "score": 3,
+      "explanation": "Six-week scope does not guarantee a hire by75 days; full search economics and excluded placement charges remain unresolved."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "Agency rules,compensation,candidate availability and future personal-data scope are explicitly open."
+    },
+    "fictional_commercial_plausibility": {
+      "score": 3,
+      "explanation": "Engineering calibration before screening is plausible; a buyer may see GBP12k for specification as too expensive."
+    },
+    "practical_usefulness": {
+      "score": 3,
+      "explanation": "Technical acceptance and decision-log metrics are actionable for review; no actual candidate-quality evaluation."
+    },
+    "no_invented_external_evidence": {
+      "score": 4,
+      "explanation": "Vacancy and deadline are supplied fiction; no real jobs,profiles or placements claimed."
+    }
+  },
+  "total": 28,
+  "maximum": 32,
+  "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+}

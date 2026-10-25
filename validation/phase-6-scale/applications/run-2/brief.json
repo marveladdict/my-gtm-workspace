@@ -1,0 +1,40 @@
+{
+  "fictional": true,
+  "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+  "company": "ForgeSpan Search",
+  "business_type": "Specialist recruitment services",
+  "objective": "Develop a fictional GTM strategy for ForgeSpan Search: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+  "product": "A recruitment service assessing industrial controls engineers against an employer-approved commissioning rubric.",
+  "pricing": "GBP 12,000 fixed six-week search; compensation and placement charges excluded.",
+  "constraints": "UK industrial integrators, 60–220 employees, commissioning a new production line within 90 days; exclude temporary general labour.",
+  "role_hypotheses": {
+    "champion": "Engineering Director",
+    "economic_buyer": "Managing Director",
+    "influencer": "Talent Acquisition Lead"
+  },
+  "features": "Role calibration, anonymized synthetic assessment rubric and weekly shortlist decision log; no candidate sourcing in this exercise.",
+  "pilot_scope": "One-role six-week search specification using fictional candidate profiles only.",
+  "synthetic_facts": [
+    {
+      "id": "F1",
+      "text": "A fictional integrator has an unfilled controls role for 40 days.",
+      "status": "FICTIONAL_SUPPLIED"
+    },
+    {
+      "id": "F2",
+      "text": "A synthetic commissioning schedule has a milestone in 75 days.",
+      "status": "FICTIONAL_SUPPLIED"
+    }
+  ],
+  "existing_customers": [],
+  "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+  "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+  "unknowns": [
+    "Employer agency policy",
+    "Candidate availability",
+    "Compensation band",
+    "Permission for future real candidate handling"
+  ],
+  "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+  "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+}

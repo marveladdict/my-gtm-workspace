@@ -1,0 +1,68 @@
+{
+  "brief_sha256": "de492aa50b9a9a845cda16b8d8fa6486841638ab75776cfe04488998220f02c1",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "ClearTrellis Treasury",
+    "business_type": "Fintech software",
+    "objective": "Develop a fictional GTM strategy for ClearTrellis Treasury: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "Software organizing treasury reconciliation exceptions and recording reviewer sign-off for nonbank business finance teams.",
+    "pricing": "USD 72,000 per year, with no funds movement or custody.",
+    "constraints": "US B2B subscription companies, 250–900 employees, three or more legal entities; exclude banks and consumer lending.",
+    "role_hypotheses": {
+      "champion": "Treasury Director",
+      "economic_buyer": "CFO",
+      "influencer": "Controller"
+    },
+    "features": "Read-only synthetic ledger reconciliation, exception aging and approval evidence; no financial advice or payment initiation.",
+    "pilot_scope": "Six-week synthetic close simulation across three invented entities.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional group creates a fourth legal entity.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic month-end fixture has 18 unmatched entries.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "Security diligence",
+      "Accounting system compatibility",
+      "Record retention",
+      "Budget authority",
+      "Actual close duration"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "1f362995e99e799a587ace485739e8a247956bc9e023652bc73ec0023b39a036",
+      "source_excerpt": "H1 entity expansion reconciliation",
+      "consumer_excerpt": "H1 entity expansion reconciliation",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn company fit into role-specific pain, authority and KPI hypotheses.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "icp": "# ClearTrellis Treasury — original ICP method application\n\nFICTIONAL. Intake: reconciliation-exception and sign-off software; USD72,000/year; no customers, funds movement or custody. US subscription businesses,250–900 staff,3+ legal entities; banks and consumer lenders excluded. F1 creates a fictional fourth entity; F2 contains18 unmatched synthetic entries. All inferred filters, stacks, roles and scores below are [ASSUMPTION].\n\n## Three hypotheses and scoring\n\nSubjective pain/budget/reach/timing,1–5 each.\n\n| Hypothesis and operational filters | Pain | Budget | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| H1 entity expansion reconciliation: US private subscription firms,350–650 staff,adding entity4; accounting exports plus spreadsheet approvals; Treasury Director, unresolved-entry aging | 5 | 4 | 3 | 5 | 17 |\n| H2 controller review standardization: US growth firms,650–900 staff,5+ entities; accounting platform and separate evidence store; Controller, sign-off completeness | 4 | 4 | 3 | 3 | 14 |\n| H3 stable three-entity close: US private firms,250–350 staff,no expansion; spreadsheets; CFO, close-review turnaround | 2 | 3 | 3 | 2 | 10 |\n\n## Top-two full cards\n\n**H1 entity expansion reconciliation —17/20 (5/4/3/5).** Firmographics: US private B2B subscription businesses,350–650 staff,transitioning from three to four legal entities. Stack: exportable accounting ledgers plus manual reviewer sign-off; vendor unknown. Trigger: fourth-entity setup changes reconciliation responsibilities. Buyer: Treasury Director; KPI aged unmatched items with a reviewer. Personal pain: explaining exceptions without an agreed owner; business pain: fragmented close review. Feature: read-only reconciliation queue and approval evidence. Angle: assign the fourth entity's exceptions before its first close. Proof hook: synthetic three-entity review trace, not shorter close claims. Filters: Treasury Director/Head of Treasury,350–650 employees,private growth,multi-entity accounting,treasury-operations hiring. Exclude regulated banking and payment execution.\n\n**H2 controller review standardization —14/20 (4/4/3/3).** Firmographics: US subscription companies,650–900 employees,5+ entities,growth-stage with a scheduled review-process redesign. Stack: accounting system and separate evidence repository [ASSUMPTION]. Trigger: reviewer reassignment exposes inconsistent sign-off. Buyer: Controller; KPI exceptions with complete review lineage. Pain: substantiating decisions across entities; feature: approval evidence and aging summaries. Angle: make sign-off traceable across five entities. Proof: a synthetic missing-reviewer audit, never an audit opinion. Filters: Controller/Corporate Controller,650–900 staff,growth stage,evidence repository,accounting-operations vacancies. CFO budget and procurement approval unknown.\n\n## Narrowing and specificity\n\nH1 has the clearest operational change; H2 remains secondary. Source500–5,000-contact list feasibility was not measured. Avoid broadening into banks merely to enlarge a list; expand treasury-title variants first. Security diligence, accounting compatibility, retention, authority and real close duration remain unknown.18 synthetic unmatched entries show no prevalence or financial materiality. No live ledger was accessed.\n\nHandoff anchor: H1 entity expansion reconciliation\n"
+  },
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

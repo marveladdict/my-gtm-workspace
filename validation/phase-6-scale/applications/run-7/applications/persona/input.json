@@ -1,0 +1,68 @@
+{
+  "brief_sha256": "49d2d043cb01439ee65d90927e71cc6a1b8b817ff08d5d94f6a613f83f3d9b85",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "BastionFern Security",
+    "business_type": "B2B cybersecurity services",
+    "objective": "Develop a fictional GTM strategy for BastionFern Security: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "A service designing evidence ownership for vendor-security questionnaire responses.",
+    "pricing": "USD 40,000 eight-week advisory engagement; no penetration testing.",
+    "constraints": "US B2B SaaS firms, 100–350 employees, entering enterprise procurement; exclude incident response and government classified work.",
+    "role_hypotheses": {
+      "champion": "Security Director",
+      "economic_buyer": "CISO",
+      "influencer": "Sales Engineering Director"
+    },
+    "features": "Questionnaire evidence index, reviewer responsibilities and expiry policy; no certification, audit opinion or security guarantee.",
+    "pilot_scope": "Eight-week tabletop using entirely fictional questionnaires.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional software firm enters its first enterprise procurement review.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic questionnaire has 14 answers with expired evidence links.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "Actual control maturity",
+      "Legal representations",
+      "Buyer response SLA",
+      "Evidence permissions",
+      "Procurement urgency"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "bc6532bffa40c824c4fbb817eb1d41caa7ca5449954bf1ddf133793f3236e8b5",
+      "source_excerpt": "H1 first-enterprise questionnaire readiness",
+      "consumer_excerpt": "H1 first-enterprise questionnaire readiness",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn company fit into role-specific pain, authority and KPI hypotheses.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Actual control maturity",
+        "Legal representations",
+        "Buyer response SLA",
+        "Evidence permissions",
+        "Procurement urgency"
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "icp": "# BastionFern Security — original ICP method application\n\nFICTIONAL. Intake: questionnaire evidence-ownership advisory, USD40,000/eight weeks. No customers. US B2B SaaS,100–350 staff,entering enterprise procurement; incident response and classified work excluded. F1 is a first fictional procurement review; F2 has14 synthetic expired evidence links. All filters, tools, roles and scores inferred below are [ASSUMPTION].\n\n## Three hypotheses and scoring\n\nFour subjective1–5 dimensions, not measured conversion propensity.\n\n| Hypothesis and operational filters | Pain | Budget | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| H1 first-enterprise questionnaire readiness: US growth SaaS,120–220 staff,first enterprise review; document repository and spreadsheet answers; Security Director, evidence currency | 5 | 3 | 3 | 5 | 16 |\n| H2 repeated procurement bottleneck: US growth SaaS,220–350 staff,multiple enterprise reviews; evidence portal plus inconsistent ownership; CISO, response-review aging | 4 | 4 | 3 | 4 | 15 |\n| H3 startup policy drafting: US private SaaS,100–120 staff,no active review; loose documents; founder, policy coverage | 2 | 2 | 3 | 1 | 8 |\n\n## Top-two full cards\n\n**H1 first-enterprise questionnaire readiness —16/20 (5/3/3/5).** Firmographics: US B2B SaaS,120–220 staff,growth-stage,first enterprise procurement questionnaire. Stack: document repository and answer spreadsheet; product vendors unknown. Trigger: first review reveals missing answer owners. Buyer: Security Director; KPI answers with current evidence and a named approver. Personal pain: being pressured to approve unsupported statements; business pain: unclear response accountability. Feature: evidence index,reviewer assignment and expiry policy. Angle: establish who can substantiate each answer before approval. Proof hook: fictional evidence-ownership coverage,not assurance of controls. Filters: Security Director/Head of Security,120–220 staff,growth stage,document repository,security-assurance hiring. Exclude active breach response.\n\n**H2 repeated procurement bottleneck —15/20 (4/4/3/4).** Firmographics: US B2B SaaS,220–350 employees,growth-stage with parallel questionnaires. Stack: evidence portal with manual review routing [ASSUMPTION]. Trigger: overlapping due dates exceed reviewer capacity. Buyer: CISO; KPI response backlog with explicit evidence decisions. Pain: balancing revenue pressure and defensible claims; feature: ownership and expiry rules. Angle: separate answer reuse from evidence approval. Proof: tabletop review lineage across two fictional questionnaires,no certification. Filters: CISO/VP Security,220–350 staff,enterprise expansion,evidence portal,assurance-role hiring. Reject representations about actual control maturity without evidence.\n\n## Narrowing and specificity\n\nH1 prioritized over broad security demand; H2 merits separate capacity questions.500–5,000-contact source heuristic is unverified offline. If too narrow, expand security-lead title variants, not into incident response. Control maturity,legal statements,buyer SLA,evidence permissions and procurement timing remain unknown. Fourteen expired fictional links do not establish a real security defect or missed sale.\n\nHandoff anchor: H1 first-enterprise questionnaire readiness\n"
+  },
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

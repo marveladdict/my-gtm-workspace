@@ -1,0 +1,83 @@
+{
+  "brief_sha256": "49d2d043cb01439ee65d90927e71cc6a1b8b817ff08d5d94f6a613f83f3d9b85",
+  "contributions": [
+    {
+      "producer": "icp",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "bc6532bffa40c824c4fbb817eb1d41caa7ca5449954bf1ddf133793f3236e8b5",
+      "source_excerpt": "H1 first-enterprise questionnaire readiness",
+      "consumer_excerpt": "H1 first-enterprise questionnaire readiness",
+      "data_used": "Actual icp output supplied in full as synthesis input.",
+      "transformation": "Combine the selected account/role/offer/timing hypotheses into an actionable fictional review plan.",
+      "omissions": "No external execution, verified contacts, customer proof or measured effectiveness.",
+      "uncertainties": [
+        "Actual control maturity",
+        "Legal representations",
+        "Buyer response SLA",
+        "Evidence permissions",
+        "Procurement urgency"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "760e738ea231552b86b0d8cfd27c0dcab1ec07dc9fcea4de0c28dce8d21356b2",
+      "source_excerpt": "Security Director: substantiate before approving an answer",
+      "consumer_excerpt": "Security Director: substantiate before approving an answer",
+      "data_used": "Actual persona output supplied in full as synthesis input.",
+      "transformation": "Combine the selected account/role/offer/timing hypotheses into an actionable fictional review plan.",
+      "omissions": "No external execution, verified contacts, customer proof or measured effectiveness.",
+      "uncertainties": [
+        "Actual control maturity",
+        "Legal representations",
+        "Buyer response SLA",
+        "Evidence permissions",
+        "Procurement urgency"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "7c3e260af0637bef1692318cecf6bdf7c0265516cfd2e3baba5844f9872ff41c",
+      "source_excerpt": "eight-week questionnaire evidence ownership tabletop",
+      "consumer_excerpt": "eight-week questionnaire evidence ownership tabletop",
+      "data_used": "Actual offer output supplied in full as synthesis input.",
+      "transformation": "Combine the selected account/role/offer/timing hypotheses into an actionable fictional review plan.",
+      "omissions": "No external execution, verified contacts, customer proof or measured effectiveness.",
+      "uncertainties": [
+        "Actual control maturity",
+        "Legal representations",
+        "Buyer response SLA",
+        "Evidence permissions",
+        "Procurement urgency"
+      ]
+    },
+    {
+      "producer": "triggers",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/triggers/output.md",
+      "source_sha256": "0772d8e7db2f2d1be85d1c4545672ccfc726786d2ddbd1e1b03a0ccf8a2a0983",
+      "source_excerpt": "questionnaire intake with enough time for evidence review",
+      "consumer_excerpt": "questionnaire intake with enough time for evidence review",
+      "data_used": "Actual triggers output supplied in full as synthesis input.",
+      "transformation": "Combine the selected account/role/offer/timing hypotheses into an actionable fictional review plan.",
+      "omissions": "No external execution, verified contacts, customer proof or measured effectiveness.",
+      "uncertainties": [
+        "Actual control maturity",
+        "Legal representations",
+        "Buyer response SLA",
+        "Evidence permissions",
+        "Procurement urgency"
+      ]
+    }
+  ],
+  "outputs": {
+    "icp": "# BastionFern Security — original ICP method application\n\nFICTIONAL. Intake: questionnaire evidence-ownership advisory, USD40,000/eight weeks. No customers. US B2B SaaS,100–350 staff,entering enterprise procurement; incident response and classified work excluded. F1 is a first fictional procurement review; F2 has14 synthetic expired evidence links. All filters, tools, roles and scores inferred below are [ASSUMPTION].\n\n## Three hypotheses and scoring\n\nFour subjective1–5 dimensions, not measured conversion propensity.\n\n| Hypothesis and operational filters | Pain | Budget | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| H1 first-enterprise questionnaire readiness: US growth SaaS,120–220 staff,first enterprise review; document repository and spreadsheet answers; Security Director, evidence currency | 5 | 3 | 3 | 5 | 16 |\n| H2 repeated procurement bottleneck: US growth SaaS,220–350 staff,multiple enterprise reviews; evidence portal plus inconsistent ownership; CISO, response-review aging | 4 | 4 | 3 | 4 | 15 |\n| H3 startup policy drafting: US private SaaS,100–120 staff,no active review; loose documents; founder, policy coverage | 2 | 2 | 3 | 1 | 8 |\n\n## Top-two full cards\n\n**H1 first-enterprise questionnaire readiness —16/20 (5/3/3/5).** Firmographics: US B2B SaaS,120–220 staff,growth-stage,first enterprise procurement questionnaire. Stack: document repository and answer spreadsheet; product vendors unknown. Trigger: first review reveals missing answer owners. Buyer: Security Director; KPI answers with current evidence and a named approver. Personal pain: being pressured to approve unsupported statements; business pain: unclear response accountability. Feature: evidence index,reviewer assignment and expiry policy. Angle: establish who can substantiate each answer before approval. Proof hook: fictional evidence-ownership coverage,not assurance of controls. Filters: Security Director/Head of Security,120–220 staff,growth stage,document repository,security-assurance hiring. Exclude active breach response.\n\n**H2 repeated procurement bottleneck —15/20 (4/4/3/4).** Firmographics: US B2B SaaS,220–350 employees,growth-stage with parallel questionnaires. Stack: evidence portal with manual review routing [ASSUMPTION]. Trigger: overlapping due dates exceed reviewer capacity. Buyer: CISO; KPI response backlog with explicit evidence decisions. Pain: balancing revenue pressure and defensible claims; feature: ownership and expiry rules. Angle: separate answer reuse from evidence approval. Proof: tabletop review lineage across two fictional questionnaires,no certification. Filters: CISO/VP Security,220–350 staff,enterprise expansion,evidence portal,assurance-role hiring. Reject representations about actual control maturity without evidence.\n\n## Narrowing and specificity\n\nH1 prioritized over broad security demand; H2 merits separate capacity questions.500–5,000-contact source heuristic is unverified offline. If too narrow, expand security-lead title variants, not into incident response. Control maturity,legal statements,buyer SLA,evidence permissions and procurement timing remain unknown. Fourteen expired fictional links do not establish a real security defect or missed sale.\n\nHandoff anchor: H1 first-enterprise questionnaire readiness\n",
+    "persona": "# BastionFern Security — original persona method application\n\nFICTIONAL. Consumes H1 first-enterprise questionnaire readiness. USD40,000 is an eight-week project,not annual spend; source director-level heuristic is directional. Users review questionnaire evidence; signer unknown. All role details,scores and channels are [ASSUMPTION].\n\n## Three role hypotheses\n\n| Role / seniority / team / reports to / decision role / channel | Pain | Power | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Security Director; director,3–8 assurance staff,CISO; champion; email | 5 | 3 | 3 | 5 | 16 |\n| CISO; executive,3–6 security leads,CEO; proposed economic buyer; email/invited call | 4 | 5 | 2 | 4 | 15 |\n| Sales Engineering Director; director,5–12 engineers,Sales VP; commercial influencer; email | 4 | 2 | 3 | 4 | 13 |\n\nThird role: Sales Engineering Director dislikes waiting for answer approval,is measured on reviewed responses meeting an agreed date,and may pressure security to reuse stale evidence. The process should give visibility without permitting unsupported claims.\n\n## Top-two persona cards\n\n**Security Director —16/20 (5/3/3/5).** Titles:Security Director,Director of Security Assurance. Director of3–8; reports toCISO [ASSUMPTION; smaller firms may have no CISO]. Pains: pressure to approve unsupported answers,career exposure from inaccurate representations,repeatedly chasing evidence owners. KPIs: current evidence coverage and review aging. Champion; signing authority unknown. Trigger:first enterprise review. Hook: establish who can substantiate an answer before it is approved. Proof sought:a fictional evidence-to-answer trace; no certification or actual-control assessment. Channel/timing:concise email draft after questionnaire scope is known,then invited tabletop. Filters:US SaaS,120–220 staff,growth-stage,first enterprise review,assurance-lead titles.\n\n**CISO —15/20 (4/5/2/4).** Titles:CISO,Head of Security. Executive or senior security head with3–6 leads; reports toCEO orCTO. Pains: revenue pressure versus defensible statements,unknown evidence freshness,repeat escalations. KPIs: answer approval accountability and evidence validity. Proposed economic buyer; legal and procurement review remain. Trigger:enterprise procurement commitment. Hook: make evidence approval explicit before commercial deadlines compress it. Proof:a tabletop showing expiry and named approvers,not a security guarantee. Channel:brief formal email draft before a review commitment; invited session including legal. Filters:same H1 company constraints,CISO/head titles,enterprise mandate. If noCISO exists,identify the actual budget owner rather than inventing one.\n\n## Narrowness and uncertainty\n\n500–5,000-contact reach unverified. Expand title variants and record missing functions,not fictional incumbents. Control maturity,legal representations,SLA,evidence permissions and urgency remain unknown. Security-interest signals never establish a real vulnerability.\n\nHandoff anchor: Security Director: substantiate before approving an answer\n",
+    "offer": "# Offer Definition: BastionFern Security\n\nFICTIONAL. Uses H1 first-enterprise questionnaire readiness and Security Director: substantiate before approving an answer. USD40,000/eight weeks is the supplied advisory fee. Process outcomes are proposed [ASSUMPTION] targets; no audit opinion,certification or control-effectiveness claim.\n\n## Core offer summary and ladder\n\nOne-sentence offer: Assign evidence and approval owners in an eight-week questionnaire tabletop.\nAudience: US growth SaaS,120–220 staff,first enterprise review; Security Director champion,CISO or actual budget owner unknown.\nProblem: answer approval gets ahead of current supporting evidence. Alternative: a reused spreadsheet and ad hoc document links. Inaction cost unknown;14 expired fictional links do not quantify lost deals or security risk.\nFeature → Capability → Benefit → Outcome: evidence index,expiry policy and reviewer responsibilities → map a fictional answer to current evidence and an approver → make unsupported statements visible [target] → decide what can be approved,held or rewritten before a response is issued [target].\nProof point: absent; a tabletop can demonstrate traceability only.\n\n## Offer hierarchy\n\nLevel 1 — three one-liners:\n- Outcome + speed: Map answer approval in an eight-week tabletop.\n- Effort saved: Review one evidence index without chasing repeated link requests.\n- Transformation: Move from stale answer reuse to explicit evidence decisions.\n\nLevel 2 — value proposition: We help SaaS security teams approaching enterprise procurement clarify questionnaire evidence ownership through an expiry-aware tabletop,so reviewers can distinguish supported answers from statements that need work.\nWho: H1 growth SaaS. What: current-evidence and approval coverage. How: fictional questionnaire,index and expiry policy. Why: defensible response governance. Proposed acceptance: all accepted fixture answers have an owner and support/hold state; target100%,not a security guarantee.\n\nLevel 3 — full offer: Problem: “Who can substantiate this answer?” [invented phrasing]. Agitation:14 expired links in F2; actual impact unknown. Solution: eight-week advisory tabletop. Outcome: named review responsibilities,expiry decisions and escalation rules. Proof: none. Scope excludes penetration testing,incident response,certification,legal representations,access to real evidence,and submission of questionnaire answers.\n\n## Channel-specific drafts\n\nSubject 1: Substantiate questionnaire answers before approving them\nSubject 2: Give security evidence a review owner\nSubject 3: Replace stale links with explicit decisions\n\nEmail opener: A first enterprise questionnaire can expose uncertainty about who approves evidence. An eight-week tabletop could help your team define support and hold decisions.\n\nLinkedIn: Who can substantiate each answer before it is approved?\n\n## Common mistakes and quality review\n\nDo not claim the service fixes controls or guarantees procurement success. Do not turn a source's vendor feature claim into verified availability. Specific ownership targets are reviewable; control maturity,legal statements,SLA,evidence permission and timing remain unknown. No external security action or message.\n\nHandoff anchor: eight-week questionnaire evidence ownership tabletop\n",
+    "triggers": "# BastionFern Security — original strategic trigger playbook\n\nFICTIONAL, strategic mode. Uses H1 first-enterprise questionnaire readiness; Security Director: substantiate before approving an answer; eight-week questionnaire evidence ownership tabletop. No current triggers. A procurement review creates a decision about evidence ownership,not proof of a security weakness or permission to access controls. All windows and rankings are [ASSUMPTION].\n\n## Five trigger cards\n\n| Trigger / signal | Why it matters and angle | Window / who | Available in lemlist / external detection |\n| --- | --- | --- | --- |\n| T1 first enterprise questionnaire; F1 supplied fiction | New response commitments expose approval ownership; define substantiation before answering | At intake,ideally8+ weeks before a promised response; Security Director | No,private procurement request; future authorized supplied scope,not real questionnaires now |\n| T2 stale evidence links; F2=14 synthetic links | Direct tabletop fit; distinguish hold/rewrite/approve rather than inventing support | Next evidence review,not a breach response; Security Director | No,private evidence store; future fictional or approved aggregate intake |\n| T3 new security-assurance leader; hypothetical fiction | New mandate may reset answer approval roles | First30 days [hypothesis]; Head of Security | Source-described Yes,job change/new hire,unverified; future authorized announcement review |\n| T4 enterprise sales expansion announcement; hypothetical fiction | More procurement exposure may increase review demand,but no specific need confirmed | Within30 days [hypothesis]; Sales Engineering Director | Source-described Yes,custom public signals,unverified; future supplied announcement review |\n| T5 compliance/assurance role vacancy; hypothetical fiction | May indicate evidence-review capacity gaps,or normal replacement | Within14 days of confirmed posting; CISO or actual security budget owner | Source-described Yes,role hiring,unverified; future authorized supplied vacancy review |\n\n## Priority stack\n\n1. T1: explicit decision context,provided the response horizon can accommodate the scope.\n2. T2: directly relevant evidence-governance problem within the fictional fixture.\n3. T3: possible accountable sponsor; actual remit and budget still unknown.\n\n## Sequencing and evidence policy\n\nUse T1+T2 only for the same scoped questionnaire. Draft an ownership question,then invite security/legal and the actual budget owner to a tabletop review. If a real response is due in ten days,the eight-week offer is a poor fit; do not manufacture urgency or promise a faster result. No certification,testing or questionnaire submission.\n\nFuture records need questionnaire fixture ID,receipt and due dates,source permission,evidence expiry,approver and corroboration. Reconfirm before every review. Vendor fields are unverified mappings from the original; no setup. No real security evidence,company or service accessed. Control maturity,legal statements,SLA,permissions and true urgency remain unknown.\n\nHandoff anchor: questionnaire intake with enough time for evidence review\n"
+  }
+}

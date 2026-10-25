@@ -1,0 +1,105 @@
+{
+  "skill_id": "skill-ed13cb5dccc2",
+  "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "reason": "Prioritize event-based timing against the actual selected audience, role and offer.",
+  "step": "triggers",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-6 / ClinicHarbor Admin only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-6/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/triggers/input.json",
+    "sha256": "443989eac42cbc79370d0617fdad579967a9596fcaf86d5411b432d9045736a0"
+  },
+  "output": {
+    "path": "applications/triggers/output.md",
+    "sha256": "323ffeaba74c23055d6882136d86b82dec3446ba783a0673b83e80ec04d30c32"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "1ff6e00837494a507fc7e2ae1dc92f136b02876f44851769d5e423cb78606e73",
+      "source_excerpt": "H1 multi-site referral ownership",
+      "consumer_excerpt": "H1 multi-site referral ownership",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Privacy agreement requirements",
+        "EHR compatibility",
+        "Clinical escalation boundaries",
+        "Staff adoption",
+        "Actual queue delay"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "509fbcb4089569d7e9fdfc8d266a18f9b2aff4fad24c5bcc951c16e7ba7d4401",
+      "source_excerpt": "Referral Operations Director: ownership before new-site routing",
+      "consumer_excerpt": "Referral Operations Director: ownership before new-site routing",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Privacy agreement requirements",
+        "EHR compatibility",
+        "Clinical escalation boundaries",
+        "Staff adoption",
+        "Actual queue delay"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "triggers",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "f9b5ef6edc4e3528d3f9c5bec45bf4424193086569df4a9b6f0cb2dac0e950a9",
+      "source_excerpt": "four-week synthetic administrative ownership sandbox",
+      "consumer_excerpt": "four-week synthetic administrative ownership sandbox",
+      "data_used": "Actual offer output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Privacy agreement requirements",
+        "EHR compatibility",
+        "Clinical escalation boundaries",
+        "Staff adoption",
+        "Actual queue delay"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode,context and five complete trigger cards",
+      "output_excerpt": "## Five trigger cards"
+    },
+    {
+      "requirement": "Top-three priorities with reasons",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Sequencing,evidence freshness and repeatability boundaries",
+      "output_excerpt": "## Sequencing and evidence policy"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Administrative event separated from privacy authority and clinical outcomes.",
+    "All three actual upstream anchors reused. Vendor mappings attributed and unverified; time windows are assumptions. No monitoring or setup executed."
+  ]
+}

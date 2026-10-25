@@ -1,0 +1,102 @@
+{
+  "skill_id": "skill-ed13cb5dccc2",
+  "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "reason": "Prioritize event-based timing against the actual selected audience, role and offer.",
+  "step": "triggers",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-3 / MarginWeave Advisory only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-3/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/triggers/input.json",
+    "sha256": "55087295a3d33249dd98be29cfd18389ee260ec769a3838f1c843fc8dc868d39"
+  },
+  "output": {
+    "path": "applications/triggers/output.md",
+    "sha256": "4f5b14d205d4203ecdeabf51636646d303a6bfd8e0a9f37239c8062c825caab1"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "edc60bd298edd86a827795aaa4ae00f64753653df045d30e900e3ac5d30f7ff4",
+      "source_excerpt": "H1 multi-office scope variation",
+      "consumer_excerpt": "H1 multi-office scope variation",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "True margin impact",
+        "Contract variation rights",
+        "Partner sponsorship",
+        "Current approval practices"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "b1b2f81b9caeb80c4d93c911d887654e5cdd5edb26b7d586eb45b81d55253f2f",
+      "source_excerpt": "Delivery Director: decide scope before work expands",
+      "consumer_excerpt": "Delivery Director: decide scope before work expands",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "True margin impact",
+        "Contract variation rights",
+        "Partner sponsorship",
+        "Current approval practices"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "triggers",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "f91b326dbb72e694bd87e8f39723d6085e0b04bf8c93f478174e9fae552bcdce",
+      "source_excerpt": "six-week scope-change decision process",
+      "consumer_excerpt": "six-week scope-change decision process",
+      "data_used": "Actual offer output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "True margin impact",
+        "Contract variation rights",
+        "Partner sponsorship",
+        "Current approval practices"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode,context and five complete trigger cards",
+      "output_excerpt": "## Five trigger cards"
+    },
+    {
+      "requirement": "Top-three priorities with reasons",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Sequencing,evidence freshness and repeatability boundaries",
+      "output_excerpt": "## Sequencing and evidence policy"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Office transition linked to commercial decisions; no inferred revenue loss.",
+    "All three actual upstream anchors reused. Vendor mappings attributed and unverified; time windows are assumptions. No monitoring or setup executed."
+  ]
+}

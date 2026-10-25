@@ -1,0 +1,91 @@
+{
+  "skill_id": "skill-08154f647a95",
+  "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+  "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+  "reason": "Translate the selected audience and personal pain into bounded outcome-led packaging.",
+  "step": "offer",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/offer/input.json",
+    "sha256": "db2dab7393e6306ddd5eea0888857185495e2106081a65f0f050da88bca40949"
+  },
+  "output": {
+    "path": "applications/offer/output.md",
+    "sha256": "a76ffc431f0c79802c50010bbb32efc6e55f38020a4fcb5920ed7fd926a57c35"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "offer",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "e9053f49f75a112dbae70483930cad361af99dc0a094960b87797dfe2dee331b",
+      "source_excerpt": "H1 second-shift packaging inspection",
+      "consumer_excerpt": "H1 second-shift packaging inspection",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Sensor calibration",
+        "Hardware certification",
+        "Safety review",
+        "Downtime causes",
+        "Works council requirements"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "offer",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "8fbe1617bf5048a7880f689fa13ed9a18252e0ac4e634b7fd5b7ab9f6bb9f0bf",
+      "source_excerpt": "Maintenance Director: explain the next inspection decision",
+      "consumer_excerpt": "Maintenance Director: explain the next inspection decision",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Sensor calibration",
+        "Hardware certification",
+        "Safety review",
+        "Downtime causes",
+        "Works council requirements"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Core extraction and outcome ladder",
+      "output_excerpt": "Feature → Capability → Benefit → Outcome:"
+    },
+    {
+      "requirement": "Three levels and explicit proposition breakdown",
+      "output_excerpt": "## Offer hierarchy"
+    },
+    {
+      "requirement": "Three subjects, two-sentence opener and short LinkedIn draft",
+      "output_excerpt": "## Channel-specific drafts"
+    },
+    {
+      "requirement": "Quality review and proof gaps",
+      "output_excerpt": "## Common mistakes and quality review"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Two-line feasibility decision offered; no shutdown control or uptime promise.",
+    "Subject lengths [6, 6, 6]; LinkedIn 59 characters. Outcomes are review targets,not proof; no fabricated customer results."
+  ]
+}

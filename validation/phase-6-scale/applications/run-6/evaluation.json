@@ -1,0 +1,43 @@
+{
+  "run": "run-6",
+  "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+  "status": "PASS",
+  "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+  "scores": {
+    "objective_relevance": {
+      "score": 4,
+      "explanation": "Healthcare administration objective is served without drifting into clinical claims."
+    },
+    "original_method_fidelity": {
+      "score": 3,
+      "explanation": "All four original text methods applied; contact feasibility and service availability remain outside evidence."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "Site expansion,administrative role and synthetic-token scope transfer accurately into timing and synthesis."
+    },
+    "logical_consistency": {
+      "score": 4,
+      "explanation": "Privacy gate,token scope and clinical exclusions remain consistent across artifacts."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "Privacy agreement,EHR compatibility,clinical escalation,adoption and delay are all explicit unknowns."
+    },
+    "fictional_commercial_plausibility": {
+      "score": 3,
+      "explanation": "Routing ownership is plausible under fiction; actual procurement and adoption could invalidate it."
+    },
+    "practical_usefulness": {
+      "score": 3,
+      "explanation": "Provides a four-week review and hold conditions; lacks user testing and system feasibility evidence."
+    },
+    "no_invented_external_evidence": {
+      "score": 4,
+      "explanation": "9/25 tokens do not become patient delays or a healthcare outcome."
+    }
+  },
+  "total": 29,
+  "maximum": 32,
+  "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+}

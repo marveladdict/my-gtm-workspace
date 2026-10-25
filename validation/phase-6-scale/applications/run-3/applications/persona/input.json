@@ -1,0 +1,66 @@
+{
+  "brief_sha256": "700854515df226cd2aa7cd2b6f96770d733d82b6a1305df737549a331eac930c",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "MarginWeave Advisory",
+    "business_type": "B2B consulting",
+    "objective": "Develop a fictional GTM strategy for MarginWeave Advisory: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "A consulting service mapping scope-change decisions for engineering consultancies to reduce unpriced work.",
+    "pricing": "USD 24,000 for a six-week diagnostic and decision-process specification.",
+    "constraints": "US engineering consultancies, 40–150 employees, 10–30 concurrent fixed-fee projects; exclude sole practitioners and public tenders.",
+    "role_hypotheses": {
+      "champion": "Delivery Director",
+      "economic_buyer": "Managing Partner",
+      "influencer": "Finance Director"
+    },
+    "features": "Scope-change register, approval matrix and project review playbook; no legal or accounting advice.",
+    "pilot_scope": "Six-week process design with one synthetic project cohort.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional practice added a second delivery office.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic project review shows eight unpriced scope changes out of twenty.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "True margin impact",
+      "Contract variation rights",
+      "Partner sponsorship",
+      "Current approval practices"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "edc60bd298edd86a827795aaa4ae00f64753653df045d30e900e3ac5d30f7ff4",
+      "source_excerpt": "H1 multi-office scope variation",
+      "consumer_excerpt": "H1 multi-office scope variation",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn company fit into role-specific pain, authority and KPI hypotheses.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "True margin impact",
+        "Contract variation rights",
+        "Partner sponsorship",
+        "Current approval practices"
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "icp": "# MarginWeave Advisory — original ICP method application\n\nFICTIONAL. Intake: scope-change decision consulting, USD24,000/six weeks, no customers. US engineering consultancies,40–150 employees,10–30 fixed-fee projects; exclude sole practitioners and public tenders. F1 supplies an invented second office; F2 supplies8/20 unpriced changes in a synthetic review. All inferred filters, stack, roles and scores are [ASSUMPTION], not market findings.\n\n## Three hypotheses and scoring\n\nSubjective pain/budget/reach/timing, each1–5.\n\n| Hypothesis and operational filters | Pain | Budget | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| H1 multi-office scope variation: US private consultancies,60–120 staff,15–25 fixed-fee projects; project tracker plus change spreadsheet; Delivery Director, unapproved change aging | 5 | 3 | 3 | 5 | 16 |\n| H2 partner-led portfolio reset: US partnerships,100–150 staff,20–30 projects; project accounting plus email approvals; Managing Partner, fee recovery visibility | 4 | 4 | 3 | 3 | 14 |\n| H3 single-office stable delivery: US private firms,40–60 staff,10–15 projects; simple project tracker; Finance Director, billing completeness | 2 | 3 | 3 | 2 | 10 |\n\n## Top-two full cards\n\n**H1 multi-office scope variation —16/20 (5/3/3/5).** Firmographics: US private engineering consultancies,60–120 staff,15–25 projects and a second delivery office. Stack: project tracker and separate change log; vendor unspecified. Trigger: new office introduces approval inconsistency. Buyer: Delivery Director; KPI pending changes with a named commercial decision. Personal pain: defending delivery overruns without approval evidence; business pain: unpriced additional work. Feature: scope-change register and decision matrix. Angle: make the next scope change an explicit decision. Proof hook: completeness of decisions in a synthetic project cohort; margin benefit unknown. Filters: Delivery Director/Head of Delivery,60–120 staff, private partnership, project-tracking workflow, new office/project-management hiring. Exclusions follow intake.\n\n**H2 partner-led portfolio reset —14/20 (4/4/3/3).** Firmographics: US engineering partnerships,100–150 employees,20–30 fixed-fee projects, planning a portfolio review. Stack: project accounting and email approvals [ASSUMPTION]. Trigger: scheduled partner review exposes inconsistent change decisions. Buyer: Managing Partner; KPI projects with visible unpriced commitments. Pain: difficult fee conversations and unclear delegated authority. Feature: approval matrix plus project review playbook. Angle: see which additional work needs a partner decision. Proof: future synthetic decision-trace review, no recovered revenue. Filters: Managing Partner/Practice Lead,100–150 staff, partnership stage, fixed-fee portfolio, finance-operations hiring. Reject requests for legal interpretation or accounting assurance.\n\n## Narrowing and specificity\n\nH1 combines office transition, fixed-fee portfolio and accountable role; retain H2 for later. Source500–5,000-contact feasibility is unknown offline. If too narrow, widen delivery-title variants before relaxing fixed-fee exposure. F2's40% is arithmetic within an invented fixture, not an industry loss rate. True margin effect, contractual variation rights, sponsorship and actual approval routines require future evidence.\n\nHandoff anchor: H1 multi-office scope variation\n"
+  },
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

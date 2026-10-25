@@ -1,0 +1,20 @@
+{
+  "evaluated": 120,
+  "ranked_cases": 100,
+  "expected_abstentions": 20,
+  "top_one_hits": 99,
+  "top_five_hits": 99,
+  "appropriate_abstentions": 15,
+  "complement_hits": 15,
+  "complement_required": 15,
+  "irrelevant_recommendations": 12,
+  "recommendations": 176,
+  "cli_errors": 0,
+  "fixtures_sha256": "5be3277d1b8f6df53fd2fddf0d3fa6f3160bf8ce3893857ab63e07b2407f057c",
+  "interpretation": "Strict frozen expected-subject relevance; related alternatives outside the declared set count irrelevant. Ambiguity/conflict expects clarification, proxied as zero recommendations.",
+  "top_one_accuracy": 0.99,
+  "top_five_recall": 0.99,
+  "complement_recall": 1.0,
+  "abstention_rate": 0.75,
+  "irrelevant_recommendation_rate": 0.06818181818181818
+}

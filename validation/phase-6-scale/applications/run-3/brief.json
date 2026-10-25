@@ -1,0 +1,40 @@
+{
+  "fictional": true,
+  "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+  "company": "MarginWeave Advisory",
+  "business_type": "B2B consulting",
+  "objective": "Develop a fictional GTM strategy for MarginWeave Advisory: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+  "product": "A consulting service mapping scope-change decisions for engineering consultancies to reduce unpriced work.",
+  "pricing": "USD 24,000 for a six-week diagnostic and decision-process specification.",
+  "constraints": "US engineering consultancies, 40–150 employees, 10–30 concurrent fixed-fee projects; exclude sole practitioners and public tenders.",
+  "role_hypotheses": {
+    "champion": "Delivery Director",
+    "economic_buyer": "Managing Partner",
+    "influencer": "Finance Director"
+  },
+  "features": "Scope-change register, approval matrix and project review playbook; no legal or accounting advice.",
+  "pilot_scope": "Six-week process design with one synthetic project cohort.",
+  "synthetic_facts": [
+    {
+      "id": "F1",
+      "text": "A fictional practice added a second delivery office.",
+      "status": "FICTIONAL_SUPPLIED"
+    },
+    {
+      "id": "F2",
+      "text": "A synthetic project review shows eight unpriced scope changes out of twenty.",
+      "status": "FICTIONAL_SUPPLIED"
+    }
+  ],
+  "existing_customers": [],
+  "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+  "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+  "unknowns": [
+    "True margin impact",
+    "Contract variation rights",
+    "Partner sponsorship",
+    "Current approval practices"
+  ],
+  "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+  "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+}

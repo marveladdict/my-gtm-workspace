@@ -1,0 +1,102 @@
+{
+  "skill_id": "skill-ed13cb5dccc2",
+  "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "reason": "Prioritize event-based timing against the actual selected audience, role and offer.",
+  "step": "triggers",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-1 / QuayLedger only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-1/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/triggers/input.json",
+    "sha256": "531cb9236d8b5bca7488468149ed4efa01503493dc49f1e1c880c195c3094d69"
+  },
+  "output": {
+    "path": "applications/triggers/output.md",
+    "sha256": "dfd35a7f0b5064b6f0e219e87ca8acee9b27a809bec609c156e41f45572a12df"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "00a7ec033dc9f678b051b332dd496b4f26d3731c4c41de04aa4a8aac16b3eaeb",
+      "source_excerpt": "H1 multi-site wholesale expansion",
+      "consumer_excerpt": "H1 multi-site wholesale expansion",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "CAD pricing acceptance",
+        "French-language support needs",
+        "Canadian data residency requirements",
+        "ERP compatibility"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "4b6a38d471e1a6784e27705b6a50b63a9425f797c68d51cc388857d9b16f58c6",
+      "source_excerpt": "Inventory Control Director: ownership before escalation",
+      "consumer_excerpt": "Inventory Control Director: ownership before escalation",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "CAD pricing acceptance",
+        "French-language support needs",
+        "Canadian data residency requirements",
+        "ERP compatibility"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "triggers",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "037f45a5817f694cf7b992a6c1cbae5b19f141616da15aea639c29541abaef10",
+      "source_excerpt": "30-day synthetic inventory ownership sandbox",
+      "consumer_excerpt": "30-day synthetic inventory ownership sandbox",
+      "data_used": "Actual offer output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "CAD pricing acceptance",
+        "French-language support needs",
+        "Canadian data residency requirements",
+        "ERP compatibility"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode,context and five complete trigger cards",
+      "output_excerpt": "## Five trigger cards"
+    },
+    {
+      "requirement": "Top-three priorities with reasons",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Sequencing,evidence freshness and repeatability boundaries",
+      "output_excerpt": "## Sequencing and evidence policy"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Private queue needs permitted aggregate intake; expansion alone is not intent.",
+    "All three actual upstream anchors reused. Vendor mappings attributed and unverified; time windows are assumptions. No monitoring or setup executed."
+  ]
+}

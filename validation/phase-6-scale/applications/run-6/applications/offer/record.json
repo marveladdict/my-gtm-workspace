@@ -1,0 +1,91 @@
+{
+  "skill_id": "skill-08154f647a95",
+  "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+  "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+  "reason": "Translate the selected audience and personal pain into bounded outcome-led packaging.",
+  "step": "offer",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-6 / ClinicHarbor Admin only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-6/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/offer/input.json",
+    "sha256": "4468f42f15c7ea71099bd7ed586a7915933492374e1c4cd5ac9cc29876eea744"
+  },
+  "output": {
+    "path": "applications/offer/output.md",
+    "sha256": "f9b5ef6edc4e3528d3f9c5bec45bf4424193086569df4a9b6f0cb2dac0e950a9"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "offer",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "1ff6e00837494a507fc7e2ae1dc92f136b02876f44851769d5e423cb78606e73",
+      "source_excerpt": "H1 multi-site referral ownership",
+      "consumer_excerpt": "H1 multi-site referral ownership",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Privacy agreement requirements",
+        "EHR compatibility",
+        "Clinical escalation boundaries",
+        "Staff adoption",
+        "Actual queue delay"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "offer",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "509fbcb4089569d7e9fdfc8d266a18f9b2aff4fad24c5bcc951c16e7ba7d4401",
+      "source_excerpt": "Referral Operations Director: ownership before new-site routing",
+      "consumer_excerpt": "Referral Operations Director: ownership before new-site routing",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Privacy agreement requirements",
+        "EHR compatibility",
+        "Clinical escalation boundaries",
+        "Staff adoption",
+        "Actual queue delay"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Core extraction and outcome ladder",
+      "output_excerpt": "Feature → Capability → Benefit → Outcome:"
+    },
+    {
+      "requirement": "Three levels and explicit proposition breakdown",
+      "output_excerpt": "## Offer hierarchy"
+    },
+    {
+      "requirement": "Three subjects, two-sentence opener and short LinkedIn draft",
+      "output_excerpt": "## Channel-specific drafts"
+    },
+    {
+      "requirement": "Quality review and proof gaps",
+      "output_excerpt": "## Common mistakes and quality review"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Administrative tokens kept distinct from patients and clinical outcomes.",
+    "Subject lengths [6, 6, 6]; LinkedIn 60 characters. Outcomes are review targets,not proof; no fabricated customer results."
+  ]
+}

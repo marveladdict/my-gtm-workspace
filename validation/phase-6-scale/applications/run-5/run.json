@@ -1,0 +1,32 @@
+{
+  "operator": "Codex",
+  "status": "PASS",
+  "external_actions": [],
+  "imported_code_executed": false,
+  "applications": [
+    {
+      "step": "icp",
+      "record": "applications/icp/record.json"
+    },
+    {
+      "step": "persona",
+      "record": "applications/persona/record.json"
+    },
+    {
+      "step": "offer",
+      "record": "applications/offer/record.json"
+    },
+    {
+      "step": "triggers",
+      "record": "applications/triggers/record.json"
+    }
+  ],
+  "final_deliverable": {
+    "path": "strategy.md",
+    "sha256": "11dde7f929a87ba688ed451be461d69260b9837fd6d10cc54930b5acf1a45310"
+  },
+  "synthesis_input": {
+    "path": "synthesis-input.json",
+    "sha256": "6c66c109abca3bb61fbc01b1cc4e6b99c7563a996bc0a35d96730f116ad7e5e1"
+  }
+}

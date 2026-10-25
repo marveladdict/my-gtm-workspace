@@ -1,0 +1,5 @@
+{
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/workspace/my-gtm-workspace/validation/functional-tests/check_evidence.py\", line 137, in <module>\n    main()\n  File \"/workspace/my-gtm-workspace/validation/functional-tests/check_evidence.py\", line 69, in main\n    assert sha(ROOT / rel) == digest, rel\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: AGENTS.md\n"
+}

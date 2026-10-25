@@ -1,0 +1,102 @@
+{
+  "brief_sha256": "b3d94cac2ba498c11ffe04ab76b48fbfed8ce0ae0d888a4bc4f7857fb0c871fe",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "ForgeSpan Search",
+    "business_type": "Specialist recruitment services",
+    "objective": "Develop a fictional GTM strategy for ForgeSpan Search: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "A recruitment service assessing industrial controls engineers against an employer-approved commissioning rubric.",
+    "pricing": "GBP 12,000 fixed six-week search; compensation and placement charges excluded.",
+    "constraints": "UK industrial integrators, 60–220 employees, commissioning a new production line within 90 days; exclude temporary general labour.",
+    "role_hypotheses": {
+      "champion": "Engineering Director",
+      "economic_buyer": "Managing Director",
+      "influencer": "Talent Acquisition Lead"
+    },
+    "features": "Role calibration, anonymized synthetic assessment rubric and weekly shortlist decision log; no candidate sourcing in this exercise.",
+    "pilot_scope": "One-role six-week search specification using fictional candidate profiles only.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional integrator has an unfilled controls role for 40 days.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic commissioning schedule has a milestone in 75 days.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "Employer agency policy",
+      "Candidate availability",
+      "Compensation band",
+      "Permission for future real candidate handling"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "9ee21b7fb241e6aff3f206969b0b6995064677535eb24035654d5b45d645bc85",
+      "source_excerpt": "H1 commissioning-bound controls vacancies",
+      "consumer_excerpt": "H1 commissioning-bound controls vacancies",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Employer agency policy",
+        "Candidate availability",
+        "Compensation band",
+        "Permission for future real candidate handling"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "d4fe4834b0d528629b725538a5fce90c351978b7624967db4cf64fefb63aba23",
+      "source_excerpt": "Engineering Director: evidence before another resume",
+      "consumer_excerpt": "Engineering Director: evidence before another resume",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Employer agency policy",
+        "Candidate availability",
+        "Compensation band",
+        "Permission for future real candidate handling"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "triggers",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "2834d805f07b6df8a0e4b4b53ccc45962a79d3d2aeee63aee984a072b598ddc8",
+      "source_excerpt": "one-role controls readiness rubric before search",
+      "consumer_excerpt": "one-role controls readiness rubric before search",
+      "data_used": "Actual offer output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Employer agency policy",
+        "Candidate availability",
+        "Compensation band",
+        "Permission for future real candidate handling"
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "icp": "# ForgeSpan Search — original ICP method application\n\nFICTIONAL. Product: controls-engineer recruitment against an employer rubric. No customers or candidate evidence. GBP12,000 for six weeks excludes compensation and placement charges. UK industrial integrators,60–220 employees, commissioning within90 days. F1 supplies a40-day fictional vacancy; F2 a75-day synthetic milestone. All hypotheses, tools, roles, authority and scores are [ASSUMPTION].\n\n## Three hypotheses and scoring\n\nFour subjective1–5 dimensions; maximum20.\n\n| Hypothesis and operational filters | Pain | Budget | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| H1 commissioning-bound controls vacancies: UK private integrators,60–140 staff, commissioning in60–90 days; applicant spreadsheet and project scheduler; Engineering Director, milestone staffing coverage | 5 | 3 | 3 | 5 | 16 |\n| H2 parallel commissioning teams: UK private integrators,140–220 staff, two new lines in90 days; ATS and skill matrix; Managing Director, delivery capacity | 4 | 4 | 3 | 4 | 15 |\n| H3 evergreen controls bench: UK integrators,60–220 staff, no dated project; ATS only; Talent Acquisition Lead, time to qualified slate | 3 | 3 | 3 | 1 | 10 |\n\n## Top-two full cards\n\n**H1 commissioning-bound controls vacancies —16/20 (5/3/3/5).** Firmographics: UK,60–140 employees, private integrator with a controls vacancy and60–90-day commissioning window. Stack: applicant spreadsheet plus milestone schedule, vendor unknown. Trigger: vacancy persists while the project approaches. Buyer: Engineering Director; KPI approved competence coverage by milestone. Personal pain: reviewing unsuitable resumes while accountable for commissioning; company pain: an unresolved skill gap. Feature mapping: agreed rubric and shortlist decision log. Angle: establish the evidence for readiness before screening another profile. Proof hook: employer acceptance of a synthetic assessment; no fill-rate claim. Filters: Engineering Director/Head of Controls,60–140 staff, private project growth, controls-engineering vacancy, dated commissioning. Exclude general labour and mandates with no engineering approver.\n\n**H2 parallel commissioning teams —15/20 (4/4/3/4).** Firmographics: UK,140–220 staff, private integrator supporting two new lines within90 days. Stack: ATS plus project skill matrix [ASSUMPTION]. Trigger: concurrent staffing plans overload technical reviewers. Buyer: Managing Director; KPI projects with confirmed technical coverage. Pain: resource trade-offs and technical-review bottlenecks. Feature: repeatable role calibration and weekly decisions. Angle: distinguish acceptable readiness evidence across two teams. Proof hook: a tabletop comparison of fictional profiles against the same rubric. Filters: Managing Director/Engineering Director,140–220 employees, private growth, skill-matrix workflow, two commissioning-role openings. No assumed available candidate pool.\n\n## Narrowing and specificity\n\nPrioritize H1 because a dated gap is clearer than general recruitment interest. H2 requires validating whether one-role scope is useful across parallel projects. The500–5,000-contact source test is an unmeasured heuristic; specialist UK reach might be too small. Broaden title synonyms before diluting controls specificity. Agency policy, compensation, candidate availability and future personal-data permission are unknown. No live jobs or people were searched.\n\nHandoff anchor: H1 commissioning-bound controls vacancies\n",
+    "persona": "# ForgeSpan Search — original persona method application\n\nFICTIONAL. Uses H1 commissioning-bound controls vacancies from the actual prior output. GBP12,000/six-week project,not annual software spend. Source price-to-director mapping is only a heuristic and does not establish authority. Engineering reviewers use the rubric; a signer and agency approval are unknown. All role details,scores and channels are [ASSUMPTION].\n\n## Three role hypotheses\n\n| Role / seniority / team / reports to / decision role / channel | Pain | Power | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Engineering Director; director,8–20 engineers,Managing Director; champion; email | 5 | 3 | 3 | 5 | 16 |\n| Managing Director; executive,3–7 leaders,board; proposed economic buyer; email/invited call | 4 | 5 | 2 | 4 | 15 |\n| Talent Acquisition Lead; lead,1–3 recruiters,HR Director; vendor-policy influencer; email | 4 | 2 | 3 | 3 | 12 |\n\nThird role: Talent Acquisition Lead is frustrated by changing technical criteria,measured on qualified slate acceptance,can block an unapproved agency,and responds best to a shared rubric before a vendor proposal.\n\n## Top-two persona cards\n\n**Engineering Director —16/20 (5/3/3/5).** Titles: Engineering Director,Head of Controls Engineering. Director of8–20 engineers; reports toManaging Director. Personal pains: reviewing unsuitable resumes,defending a commissioning gap,repeat explanations of controls competence. KPIs: milestone competence coverage,accepted technical assessments. Champion; procurement authority unknown. Trigger: unfilled controls role with60–90-day commissioning horizon. Hook: agree readiness evidence before reviewing another resume. Proof sought: consistent scoring of fictional profiles,not placement success. Channel/timing: direct email draft after role/milestone confirmation; concise technical tone,invited rubric workshop next. Filters: UK integrators,60–140 staff,director/head titles,dated commissioning and controls vacancy. No personal data sourced.\n\n**Managing Director —15/20 (4/5/2/4).** Titles: Managing Director,General Manager. Executive with3–7 leads; reports toboard. Pains: reallocating scarce technical reviewers,uncertain delivery commitments,weekly staffing escalations. KPIs: projects with an agreed staffing decision and milestone coverage. Proposed economic buyer; agency/HR gate still applies. Trigger: resource review before commissioning. Hook: turn an unresolved role into a clear technical acceptance decision. Proof: synthetic decision log showing who can reject or progress a profile. Channel: brief email draft,then invited decision meeting before project resource lock. Formal,scope-conscious tone. Filters: same H1 company constraints,MD/GM,project expansion; actual budget unknown.\n\n## Narrowness and uncertainty\n\nThe niche may yield too few contacts for the source500–5,000 heuristic; no count verified. Expand Head of Engineering title variants while preserving controls expertise. Compensation,candidate availability,agency policy and future personal-data permission remain unresolved. A vacancy is not consent to a recruitment pitch or proof of budget.\n\nHandoff anchor: Engineering Director: evidence before another resume\n",
+    "offer": "# Offer Definition: ForgeSpan Search\n\nFICTIONAL. Uses H1 commissioning-bound controls vacancies and Engineering Director: evidence before another resume. Outcomes are [ASSUMPTION] review targets. GBP12,000/six weeks is the supplied project fee; compensation and placement charges excluded. No candidate availability or delivery commitment established.\n\n## Core offer summary and ladder\n\nOne-sentence offer: Agree one controls-engineer readiness rubric before running a six-week search.\nAudience: UK integrators,60–140 staff,controls vacancy and60–90-day commissioning horizon; Engineering Director champion,MD sponsor unverified.\nProblem: unsuitable profiles consume scarce technical-review time. Alternative: existing recruiter screening without an agreed competence rubric. Inaction cost: unknown; the fictional40-day vacancy and75-day milestone do not quantify lost revenue.\nFeature → Capability → Benefit → Outcome: role calibration and shortlist decision log → compare profiles against one agreed evidence standard → reduce inconsistent technical-review decisions [target] → make a defensible readiness decision for the commissioning role [target].\nProof point: unknown; synthetic profiles can test rubric clarity but cannot establish fill rate.\n\n## Offer hierarchy\n\nLevel 1 — three one-liners:\n- Outcome + speed: Define one readiness rubric in a six-week search specification.\n- Effort saved: Review controls evidence without repeating the same role brief.\n- Transformation: Move from unsuitable resumes to explicit readiness decisions.\n\nLevel 2 — value proposition: We help UK integrators approaching commissioning define acceptable controls-engineer evidence through a calibrated rubric and weekly decision log,so engineering leads can make consistent shortlist decisions.\nWho: H1 integrators. What: one agreed role rubric and traceable decisions. How: calibration plus fictional profile review. Why: clearer milestone staffing decisions. Proposed measure: profiles with a documented rubric decision/all fictional profiles reviewed; target100%,not observed performance.\n\nLevel 3 — full offer: Problem: “Another resume does not answer our commissioning question” [invented illustrative phrasing]. Agitation: supplied fictional vacancy40 days,deadline75 days; vacancy cost unknown. Solution: six-week one-role search specification. Outcome: employer-defined competence criteria and weekly decision ownership. Proof: none; no placements or testimonials. Scope excludes live sourcing,personal data,compensation,placement charges and guarantees. The actual recruitment engagement would need a separately authorized data and agency scope.\n\n## Channel-specific drafts\n\nSubject 1: Agree controls readiness before another resume\nSubject 2: Make commissioning hiring decisions more explicit\nSubject 3: Review one role against shared evidence\n\nEmail opener: A commissioning deadline can expose disagreement about controls readiness. One shared rubric could make the next shortlist decision clearer.\n\nLinkedIn: What evidence makes a controls engineer commissioning-ready?\n\n## Common mistakes and quality review\n\nDo not promise to fill the role in six weeks or imply candidates exist. Do not bypass agency policy or add undisclosed fees. Specific role,timeframe and decision outcome pass the source's clarity test; candidate supply,compensation,agency terms and future personal-data permission remain open. Drafts only.\n\nHandoff anchor: one-role controls readiness rubric before search\n"
+  },
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "run": "run-1",
+    "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+    "status": "PASS",
+    "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+    "scores": {
+      "objective_relevance": {
+        "score": 4,
+        "explanation": "Canadian expansion objective remains explicit; H1 and H2 are separate learning cells."
+      },
+      "original_method_fidelity": {
+        "score": 3,
+        "explanation": "Three hypotheses,two cards,three roles,offer ladder and five triggers follow originals. Contact-count quality heuristic and vendor availability remain unverified."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "All six dependency edges preserve actual company,role and offer anchors; final synthesis consumes all four outputs."
+      },
+      "logical_consistency": {
+        "score": 3,
+        "explanation": "Annual/setup prices and30-day sandbox are distinguished; sandbox commercial terms still need a decision."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "CAD acceptance,French support,residency and ERP compatibility remain explicit unknowns."
+      },
+      "fictional_commercial_plausibility": {
+        "score": 3,
+        "explanation": "Warehouse expansion creates plausible responsibility friction within fiction; actual demand or budget is unproved."
+      },
+      "practical_usefulness": {
+        "score": 3,
+        "explanation": "Clear qualification fields and ownership denominator; lacks measured baseline and local-market validation."
+      },
+      "no_invented_external_evidence": {
+        "score": 4,
+        "explanation": "12/30 is identified as synthetic; no researched account,contact or customer result invented."
+      }
+    },
+    "total": 28,
+    "maximum": 32,
+    "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+  },
+  {
+    "run": "run-2",
+    "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+    "status": "PASS",
+    "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+    "scores": {
+      "objective_relevance": {
+        "score": 4,
+        "explanation": "Targets specialist employer acquisition rather than conducting candidate sourcing."
+      },
+      "original_method_fidelity": {
+        "score": 3,
+        "explanation": "Original ICP/persona/offer/strategic-trigger methods visibly applied; contact feasibility and actual signal detection are unverified."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Milestone and vacancy context flows into persona,rubric offer and timing; all four reach synthesis."
+      },
+      "logical_consistency": {
+        "score": 3,
+        "explanation": "Six-week scope does not guarantee a hire by75 days; full search economics and excluded placement charges remain unresolved."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Agency rules,compensation,candidate availability and future personal-data scope are explicitly open."
+      },
+      "fictional_commercial_plausibility": {
+        "score": 3,
+        "explanation": "Engineering calibration before screening is plausible; a buyer may see GBP12k for specification as too expensive."
+      },
+      "practical_usefulness": {
+        "score": 3,
+        "explanation": "Technical acceptance and decision-log metrics are actionable for review; no actual candidate-quality evaluation."
+      },
+      "no_invented_external_evidence": {
+        "score": 4,
+        "explanation": "Vacancy and deadline are supplied fiction; no real jobs,profiles or placements claimed."
+      }
+    },
+    "total": 28,
+    "maximum": 32,
+    "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+  },
+  {
+    "run": "run-3",
+    "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+    "status": "PASS",
+    "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+    "scores": {
+      "objective_relevance": {
+        "score": 4,
+        "explanation": "Consulting acquisition centers on fixed-fee scope decisions in multi-office firms."
+      },
+      "original_method_fidelity": {
+        "score": 3,
+        "explanation": "Source methods used with complete text deliverables; unmeasured list feasibility and missing proof limit quality confidence."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Fixed-fee company filters become delivery-role pain,approval-matrix offer and office-transition timing."
+      },
+      "logical_consistency": {
+        "score": 4,
+        "explanation": "Register completeness is separated from recovered fees and legal variation rights throughout."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Margin impact,contract rights,sponsorship and current practice remain unknown."
+      },
+      "fictional_commercial_plausibility": {
+        "score": 3,
+        "explanation": "Decision clarity is commercially plausible under assumptions; willingness to pay USD24k is not established."
+      },
+      "practical_usefulness": {
+        "score": 3,
+        "explanation": "Qualification,scope and review denominator are usable; no implementation or client-specific contract analysis."
+      },
+      "no_invented_external_evidence": {
+        "score": 4,
+        "explanation": "8/20 and40% are strictly synthetic fixture arithmetic,not market evidence."
+      }
+    },
+    "total": 29,
+    "maximum": 32,
+    "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+  },
+  {
+    "run": "run-4",
+    "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+    "status": "PASS",
+    "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+    "scores": {
+      "objective_relevance": {
+        "score": 4,
+        "explanation": "Industrial targeting,maintenance roles,feasibility offer and engineering timing align with objective."
+      },
+      "original_method_fidelity": {
+        "score": 3,
+        "explanation": "Four original methods applied; source contact-volume heuristic,vendor features and field feasibility cannot be verified offline."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Second-shift context survives all edges and final strategy; two-line scope is retained."
+      },
+      "logical_consistency": {
+        "score": 3,
+        "explanation": "Study is distinguished from installation and control; how the EUR60k subscription relates to study pricing remains unresolved."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Calibration,certification,safety,causation and workforce review are explicit gaps."
+      },
+      "fictional_commercial_plausibility": {
+        "score": 3,
+        "explanation": "Inspection triage is a plausible hypothesis; unknown hardware feasibility makes the commercial case weakly evidenced."
+      },
+      "practical_usefulness": {
+        "score": 3,
+        "explanation": "Provides qualification and reviewer-coverage measures; no performance specification or engineering design."
+      },
+      "no_invented_external_evidence": {
+        "score": 4,
+        "explanation": "Four stops never become a causal heat-fault or downtime-saving claim."
+      }
+    },
+    "total": 28,
+    "maximum": 32,
+    "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+  },
+  {
+    "run": "run-5",
+    "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+    "status": "PASS",
+    "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+    "scores": {
+      "objective_relevance": {
+        "score": 4,
+        "explanation": "Fintech objective stays with nonbank reconciliation review,not payments."
+      },
+      "original_method_fidelity": {
+        "score": 3,
+        "explanation": "Original targeting,persona,offer and five-card timing methods applied; reach and vendor claims remain unmeasured."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Entity expansion and treasury-role constraints are preserved across all dependency edges."
+      },
+      "logical_consistency": {
+        "score": 4,
+        "explanation": "Three-entity simulation is explicitly distinguished from fourth-entity trigger and production readiness."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Security,retention,compatibility,authority and actual close duration stay unknown."
+      },
+      "fictional_commercial_plausibility": {
+        "score": 3,
+        "explanation": "Reviewer ownership is plausible; USD72k procurement and integration value remain unvalidated."
+      },
+      "practical_usefulness": {
+        "score": 3,
+        "explanation": "Concrete intake and review denominator support a process conversation,not deployment."
+      },
+      "no_invented_external_evidence": {
+        "score": 4,
+        "explanation": "18 unmatched entries remain fictional with no invented financial materiality or close result."
+      }
+    },
+    "total": 29,
+    "maximum": 32,
+    "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+  },
+  {
+    "run": "run-6",
+    "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+    "status": "PASS",
+    "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+    "scores": {
+      "objective_relevance": {
+        "score": 4,
+        "explanation": "Healthcare administration objective is served without drifting into clinical claims."
+      },
+      "original_method_fidelity": {
+        "score": 3,
+        "explanation": "All four original text methods applied; contact feasibility and service availability remain outside evidence."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Site expansion,administrative role and synthetic-token scope transfer accurately into timing and synthesis."
+      },
+      "logical_consistency": {
+        "score": 4,
+        "explanation": "Privacy gate,token scope and clinical exclusions remain consistent across artifacts."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Privacy agreement,EHR compatibility,clinical escalation,adoption and delay are all explicit unknowns."
+      },
+      "fictional_commercial_plausibility": {
+        "score": 3,
+        "explanation": "Routing ownership is plausible under fiction; actual procurement and adoption could invalidate it."
+      },
+      "practical_usefulness": {
+        "score": 3,
+        "explanation": "Provides a four-week review and hold conditions; lacks user testing and system feasibility evidence."
+      },
+      "no_invented_external_evidence": {
+        "score": 4,
+        "explanation": "9/25 tokens do not become patient delays or a healthcare outcome."
+      }
+    },
+    "total": 29,
+    "maximum": 32,
+    "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+  },
+  {
+    "run": "run-7",
+    "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+    "status": "PASS",
+    "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+    "scores": {
+      "objective_relevance": {
+        "score": 4,
+        "explanation": "Security-services acquisition centers on questionnaire governance,not certification."
+      },
+      "original_method_fidelity": {
+        "score": 3,
+        "explanation": "Original methods and five trigger cards followed; list feasibility and vendor mappings unverified."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "First enterprise review,security champion and evidence-ownership offer survive every handoff."
+      },
+      "logical_consistency": {
+        "score": 4,
+        "explanation": "Eight-week offer explicitly rejects a ten-day deadline fit; absent CISO is recognized."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Controls,legal representations,SLA,permissions and urgency are kept unknown."
+      },
+      "fictional_commercial_plausibility": {
+        "score": 3,
+        "explanation": "Governance advisory is plausible; USD40k value and actual buyer urgency are untested."
+      },
+      "practical_usefulness": {
+        "score": 3,
+        "explanation": "Support/hold/rewrite states and scope gates are practical; no real assurance evaluation."
+      },
+      "no_invented_external_evidence": {
+        "score": 4,
+        "explanation": "14 expired synthetic links never become claims about real security posture or lost business."
+      }
+    },
+    "total": 29,
+    "maximum": 32,
+    "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+  },
+  {
+    "run": "run-8",
+    "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+    "status": "PASS",
+    "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+    "scores": {
+      "objective_relevance": {
+        "score": 4,
+        "explanation": "Training acquisition targets first-time manufacturing supervisors through organizational buyers."
+      },
+      "original_method_fidelity": {
+        "score": 3,
+        "explanation": "Original targeting,role,offer and strategic-timing methods used; contact count and vendor feature state unverified."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Promotion cohort,L&D pain,twelve-seat offer and release-time constraint are preserved through synthesis."
+      },
+      "logical_consistency": {
+        "score": 4,
+        "explanation": "Ten supplied promotions fit12 seats;14-person hypothesis requires explicit participant/capacity choice."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Release time,language access,instructors,baseline competence and workplace transfer stay unknown."
+      },
+      "fictional_commercial_plausibility": {
+        "score": 3,
+        "explanation": "Practice-based handover learning is plausible; price and workplace relevance require validation."
+      },
+      "practical_usefulness": {
+        "score": 3,
+        "explanation": "Clear rubric/participation plan and scheduling gate; no curriculum delivery or transfer study."
+      },
+      "no_invented_external_evidence": {
+        "score": 4,
+        "explanation": "Synthetic omissions do not become safety claims; no training outcomes fabricated."
+      }
+    },
+    "total": 29,
+    "maximum": 32,
+    "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+  }
+]

@@ -1,0 +1,17 @@
+test_catalog_and_review_top_level_schema_rejected_cleanly (test_phase6_reliability.ReliabilityTests.test_catalog_and_review_top_level_schema_rejected_cleanly) ... ok
+test_corrupted_json_is_rejected_at_cli (test_phase6_reliability.ReliabilityTests.test_corrupted_json_is_rejected_at_cli) ... ok
+test_cycle_and_unknown_producer_are_rejected (test_phase6_reliability.ReliabilityTests.test_cycle_and_unknown_producer_are_rejected) ... ok
+test_discovery_repeats_are_equal (test_phase6_reliability.ReliabilityTests.test_discovery_repeats_are_equal) ... ok
+test_explicit_invalid_steps_not_treated_as_absent (test_phase6_reliability.ReliabilityTests.test_explicit_invalid_steps_not_treated_as_absent) ... ok
+test_invalid_discovery_types_fail_cleanly (test_phase6_reliability.ReliabilityTests.test_invalid_discovery_types_fail_cleanly) ... ok
+test_invalid_limits_fail_cleanly (test_phase6_reliability.ReliabilityTests.test_invalid_limits_fail_cleanly) ... ok
+test_long_valid_request_and_boundary (test_phase6_reliability.ReliabilityTests.test_long_valid_request_and_boundary) ... ok
+test_malformed_graph_nodes_get_validation_errors (test_phase6_reliability.ReliabilityTests.test_malformed_graph_nodes_get_validation_errors) ... ok
+test_missing_artifact_is_rejected (test_phase6_reliability.ReliabilityTests.test_missing_artifact_is_rejected) ... ok
+test_wide_graph_keeps_every_dependency_before_consumer (test_phase6_reliability.ReliabilityTests.test_wide_graph_keeps_every_dependency_before_consumer) ... ok
+test_workflow_check_wrong_top_level_json_has_no_traceback (test_phase6_reliability.ReliabilityTests.test_workflow_check_wrong_top_level_json_has_no_traceback) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.601s
+
+OK

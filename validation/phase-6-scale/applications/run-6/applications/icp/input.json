@@ -1,0 +1,47 @@
+{
+  "brief_sha256": "5c0ac1e6ea2d49f4ce2444d85a534ab5cb04845d5f333b1ed091d86610158a9e",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "ClinicHarbor Admin",
+    "business_type": "Healthcare administration software",
+    "objective": "Develop a fictional GTM strategy for ClinicHarbor Admin: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "Administrative software tracking referral-routing ownership without clinical decision-making.",
+    "pricing": "USD 30,000 annual subscription for one administrative team.",
+    "constraints": "US outpatient provider groups, 100–400 staff, 3–8 sites; exclude inpatient clinical systems and single-practitioner offices.",
+    "role_hypotheses": {
+      "champion": "Referral Operations Director",
+      "economic_buyer": "COO",
+      "influencer": "Privacy Officer"
+    },
+    "features": "Synthetic referral status queue, owner assignment and aging summary; no patient data or treatment recommendations.",
+    "pilot_scope": "Four-week sandbox with invented administrative tokens and no patient attributes.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional group opens a fourth site.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic referral queue has 25 tokens, 9 lacking an owner.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "Privacy agreement requirements",
+      "EHR compatibility",
+      "Clinical escalation boundaries",
+      "Staff adoption",
+      "Actual queue delay"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [],
+  "upstream_outputs": {},
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

@@ -1,0 +1,43 @@
+{
+  "run": "run-8",
+  "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+  "status": "PASS",
+  "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+  "scores": {
+    "objective_relevance": {
+      "score": 4,
+      "explanation": "Training acquisition targets first-time manufacturing supervisors through organizational buyers."
+    },
+    "original_method_fidelity": {
+      "score": 3,
+      "explanation": "Original targeting,role,offer and strategic-timing methods used; contact count and vendor feature state unverified."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "Promotion cohort,L&D pain,twelve-seat offer and release-time constraint are preserved through synthesis."
+    },
+    "logical_consistency": {
+      "score": 4,
+      "explanation": "Ten supplied promotions fit12 seats;14-person hypothesis requires explicit participant/capacity choice."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "Release time,language access,instructors,baseline competence and workplace transfer stay unknown."
+    },
+    "fictional_commercial_plausibility": {
+      "score": 3,
+      "explanation": "Practice-based handover learning is plausible; price and workplace relevance require validation."
+    },
+    "practical_usefulness": {
+      "score": 3,
+      "explanation": "Clear rubric/participation plan and scheduling gate; no curriculum delivery or transfer study."
+    },
+    "no_invented_external_evidence": {
+      "score": 4,
+      "explanation": "Synthetic omissions do not become safety claims; no training outcomes fabricated."
+    }
+  },
+  "total": 29,
+  "maximum": 32,
+  "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+}

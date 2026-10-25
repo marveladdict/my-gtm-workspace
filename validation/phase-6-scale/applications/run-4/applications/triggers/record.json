@@ -1,0 +1,105 @@
+{
+  "skill_id": "skill-ed13cb5dccc2",
+  "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "reason": "Prioritize event-based timing against the actual selected audience, role and offer.",
+  "step": "triggers",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/triggers/input.json",
+    "sha256": "6f5d65053de150bc2ac60fd1f99126e2a958d09071cb08c09c4ae998792892f8"
+  },
+  "output": {
+    "path": "applications/triggers/output.md",
+    "sha256": "ec2877fd6402608adb7c119c29329d16d93209512bfce99158a9eab285b1e828"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "e9053f49f75a112dbae70483930cad361af99dc0a094960b87797dfe2dee331b",
+      "source_excerpt": "H1 second-shift packaging inspection",
+      "consumer_excerpt": "H1 second-shift packaging inspection",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Sensor calibration",
+        "Hardware certification",
+        "Safety review",
+        "Downtime causes",
+        "Works council requirements"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "8fbe1617bf5048a7880f689fa13ed9a18252e0ac4e634b7fd5b7ab9f6bb9f0bf",
+      "source_excerpt": "Maintenance Director: explain the next inspection decision",
+      "consumer_excerpt": "Maintenance Director: explain the next inspection decision",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Sensor calibration",
+        "Hardware certification",
+        "Safety review",
+        "Downtime causes",
+        "Works council requirements"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "triggers",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "a76ffc431f0c79802c50010bbb32efc6e55f38020a4fcb5920ed7fd926a57c35",
+      "source_excerpt": "two-line offline inspection feasibility study",
+      "consumer_excerpt": "two-line offline inspection feasibility study",
+      "data_used": "Actual offer output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Sensor calibration",
+        "Hardware certification",
+        "Safety review",
+        "Downtime causes",
+        "Works council requirements"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode,context and five complete trigger cards",
+      "output_excerpt": "## Five trigger cards"
+    },
+    {
+      "requirement": "Top-three priorities with reasons",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Sequencing,evidence freshness and repeatability boundaries",
+      "output_excerpt": "## Sequencing and evidence policy"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Shift change distinguished from equipment cause or safety urgency.",
+    "All three actual upstream anchors reused. Vendor mappings attributed and unverified; time windows are assumptions. No monitoring or setup executed."
+  ]
+}

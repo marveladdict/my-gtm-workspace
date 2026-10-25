@@ -1,0 +1,105 @@
+{
+  "skill_id": "skill-ed13cb5dccc2",
+  "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "reason": "Prioritize event-based timing against the actual selected audience, role and offer.",
+  "step": "triggers",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-7 / BastionFern Security only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-7/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/triggers/input.json",
+    "sha256": "12bb23697824e9e0a2113ebf597287efd330c41f88996b2d12962d33f66e80bf"
+  },
+  "output": {
+    "path": "applications/triggers/output.md",
+    "sha256": "0772d8e7db2f2d1be85d1c4545672ccfc726786d2ddbd1e1b03a0ccf8a2a0983"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "bc6532bffa40c824c4fbb817eb1d41caa7ca5449954bf1ddf133793f3236e8b5",
+      "source_excerpt": "H1 first-enterprise questionnaire readiness",
+      "consumer_excerpt": "H1 first-enterprise questionnaire readiness",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Actual control maturity",
+        "Legal representations",
+        "Buyer response SLA",
+        "Evidence permissions",
+        "Procurement urgency"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "760e738ea231552b86b0d8cfd27c0dcab1ec07dc9fcea4de0c28dce8d21356b2",
+      "source_excerpt": "Security Director: substantiate before approving an answer",
+      "consumer_excerpt": "Security Director: substantiate before approving an answer",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Actual control maturity",
+        "Legal representations",
+        "Buyer response SLA",
+        "Evidence permissions",
+        "Procurement urgency"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "triggers",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "7c3e260af0637bef1692318cecf6bdf7c0265516cfd2e3baba5844f9872ff41c",
+      "source_excerpt": "eight-week questionnaire evidence ownership tabletop",
+      "consumer_excerpt": "eight-week questionnaire evidence ownership tabletop",
+      "data_used": "Actual offer output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Actual control maturity",
+        "Legal representations",
+        "Buyer response SLA",
+        "Evidence permissions",
+        "Procurement urgency"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode,context and five complete trigger cards",
+      "output_excerpt": "## Five trigger cards"
+    },
+    {
+      "requirement": "Top-three priorities with reasons",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Sequencing,evidence freshness and repeatability boundaries",
+      "output_excerpt": "## Sequencing and evidence policy"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Eight-week offer rejected as a fit for hypothetical ten-day response deadline.",
+    "All three actual upstream anchors reused. Vendor mappings attributed and unverified; time windows are assumptions. No monitoring or setup executed."
+  ]
+}

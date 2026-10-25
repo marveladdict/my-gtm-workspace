@@ -1,0 +1,39 @@
+# Frozen design and interpretation
+
+The exact starting main is `b87cc27df64cf33ef54241fb3ababd16abba420c`, tree `d638064d4cb7dc1b715ce12533750743f88cc6b5`. GitHub's connected app supplied the update when the shell proxy failed; all90 changed Git blobs and the complete tree matched before creating `phase-6-offline-scale-validation`. Main was checked again before delivery. No worktree was created.
+
+Baseline checks confirmed158 unchanged imports,42 prior local functional records (38 PASS,4 PARTIAL),Phase5's two completed model workflows and13 handoffs,and140 passing unit tests. Phase5 per-run authorization exists; archived grants authorize historical validation only. The global standing overlay still approves only the pre-existing ICP use. Policies and historical evidence are preserved byte-for-byte.
+
+## Layer A: subject retrieval, not permission or execution
+
+`scripts/freeze.py` authored120 requests in24 families,5 phrasings each.100 request a primary subject;20 require abstention/clarification,including5 contradictory requests. Family labels cover company fit,buyer roles,staffing,copy,angles,outbound architecture,signals,experiments,analytics,RevOps,CRM,hygiene,verification,deliverability,social selling,operations,phone,interviews,service offers,hiring signals,missing information,out-of-scope,ambiguity and conflict.
+
+Expected primaries,allowed relevance sets and required complements were saved before evaluation. The author inspected architecture and matcher rules first; this is an authored regression/challenge set,not an independent natural distribution. Expectation design uses catalog purposes and user intent. Five paraphrases per family share a topic,not necessarily an identical product. This limits the generality of the99% result.
+
+Top-one accuracy and top-five recall use100 supported-primary cases as denominator. Complement recall uses15 required occurrences. Irrelevance counts returned recommendations outside each frozen allowed set; it is not a human judgment of every possible valid alternative. Abstention is proxied by zero recommendations; the CLI has no interactive clarification outcome. Missing input can coexist with useful discovery; these deliberately broad missing-input fixtures contain no stable subject. Contradiction cases expect abstention,not a successful external action.
+
+All120 actual CLI commands,return codes,raw stdout/stderr,latency and ranks are saved in `discovery/initial-raw.json`. Expectations were never edited. A post-fix replay has identical ranks. A separately frozen12-case holdout was not executed until software fixes passed regression tests. Its11 supported primaries all hit; its single unsupported request abstained. Its relevance set deliberately contains only the primary,so its42.1% alternative-outside-set rate is not comparable to the broader main labels. No discovery scoring or synonym rules were changed in this phase.
+
+## Layer B: planning only
+
+`planning/cases.json` freezes30 scenarios before evaluation:14 normal designs,one missing-field case,one no-design case,10 invalid-design/unsupported rejections,and4 scope/resource/authorization blocks. Eight business types appear in normal targeting plans; other objectives include messaging,timing,analytics,operations,phone/social and packaging. Both initial and post-fix evaluations call the actual `workflow-plan` CLI. They check selected IDs,dependency order,expected statuses,clean rejection and nonexecution. Scenario inputs cannot create grants. `needs_information` can take display precedence over `review_required`; the per-step authorization remains required.
+
+## Layer C: real Codex instruction applications
+
+Eight new fictional briefs/designs were frozen,then the complete originals were read:99-line ICP,105-line persona,129-line offer,and143-line strategic-trigger skills. They are relevant to all eight requested strategy objectives. This is four unique methods applied32 times,not32 distinct skills or broad method diversity. All designs decompose the objective with ordinary-language queries to real discovery; saved plans contain the actual raw results and explicit selection reasons.
+
+The current user expressly authorized new Phase6 fictional workflows. Each exact run received a new hash-bound review and active24-hour fictional-text grant in the trusted registry after source review,not from brief flags or prior Phase5 grants. `require_run_capability` checked every stage. `authorization-at-application.json` preserves the reviewed active snapshot as audit data only. All eight grants are now archived,with plan/manifest hashes and historical-validation capability only. Existing historical grants and global standing decisions are unchanged.
+
+Codex authored every substantive output in this conversation. Utilities create no GTM answers: they save/hash actual inputs,copy complete prior outputs into downstream inputs,and check authored excerpts. Inputs were saved before each stage; all four outputs were saved in synthesis input before strategy authoring. Dependencies per run: ICP→persona; ICP/persona→offer; ICP/persona/offer→triggers. Six edges plus four final contributions per run are checked. No source text was copied into native skill installation or republished.
+
+The originals' intake questions were satisfied by supplied fictional briefs and prior outputs. These four methods have no additional mandatory direction-approval gate like campaign-copywriting; that gated method was not applied. Unknown proof stays unknown.500–5,000-contact specificity is addressed as an unmeasured heuristic,not an achieved list size. Trigger vendor fields attribute unverified original claims and future detection options; monitoring/setup never occurred. Completed scope is the original text-strategy deliverable,not validation of market demand or execution of the proposed commercial offer.
+
+The eight-dimension0–4 rubric was frozen before production in `reports/frozen-rubric.json`. Separate post-production scores/explanations are in each `evaluation.json`. These are same-model assessments. Neither excerpt presence nor a high self-review score proves faithful reasoning or market effectiveness.
+
+## Layer D: stress and controlled remediation
+
+Negative tests use isolated temporary fixtures,never live data or operational grants. Existing authorization/tamper tests are rerun and recorded individually alongside12 new reliability tests. Before-remediation output captures10 failing subtests and14 errored subtests across four test methods; eight other new methods passed. Three defect groups were repaired: object-schema handling,falsy invalid steps,and malformed graph nodes. Original failing cases then passed; the full suite passed152 tests. No matcher tuning or architecture redesign occurred.
+
+Warm deterministic benchmarks run10,50,120,500 requests for discovery and planning independently:680 calls per layer. Extended workloads cycle frozen cases with four whitespace variations. They are repeated load inputs,not500 independently labeled evaluation cases. Planning intentionally mixes valid plans,review/resource blockers and invalid designs. Expected rejections count as successful boundary behavior,not software failures. Batch results retain latency arrays,outcome distributions,error counts,repeat signatures and traced Python peak memory.50 identical-input repeats are checked separately. Ten cold CLI invocations measure startup/rendering overhead separately.
+
+`perf_counter`,`statistics`,nearest-rank p95 and`tracemalloc` are standard-library measurements. Total wall time includes bookkeeping; request latencies include result hashing but omit some bookkeeping,so total/n can differ slightly from mean. One sequential Python3.12.14 process is not production throughput,concurrency,saturation or advanced-infrastructure testing.

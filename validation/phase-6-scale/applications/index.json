@@ -1,0 +1,50 @@
+[
+  {
+    "run": "run-1",
+    "company": "QuayLedger",
+    "business_type": "SaaS new-market entry",
+    "objective": "Develop a fictional GTM strategy for QuayLedger: define ICP, buyer personas, outcome-led service packaging and buying signals."
+  },
+  {
+    "run": "run-2",
+    "company": "ForgeSpan Search",
+    "business_type": "Specialist recruitment services",
+    "objective": "Develop a fictional GTM strategy for ForgeSpan Search: define ICP, buyer personas, outcome-led service packaging and buying signals."
+  },
+  {
+    "run": "run-3",
+    "company": "MarginWeave Advisory",
+    "business_type": "B2B consulting",
+    "objective": "Develop a fictional GTM strategy for MarginWeave Advisory: define ICP, buyer personas, outcome-led service packaging and buying signals."
+  },
+  {
+    "run": "run-4",
+    "company": "ThermaRail Instruments",
+    "business_type": "Industrial technology",
+    "objective": "Develop a fictional GTM strategy for ThermaRail Instruments: define ICP, buyer personas, outcome-led service packaging and buying signals."
+  },
+  {
+    "run": "run-5",
+    "company": "ClearTrellis Treasury",
+    "business_type": "Fintech software",
+    "objective": "Develop a fictional GTM strategy for ClearTrellis Treasury: define ICP, buyer personas, outcome-led service packaging and buying signals."
+  },
+  {
+    "run": "run-6",
+    "company": "ClinicHarbor Admin",
+    "business_type": "Healthcare administration software",
+    "objective": "Develop a fictional GTM strategy for ClinicHarbor Admin: define ICP, buyer personas, outcome-led service packaging and buying signals."
+  },
+  {
+    "run": "run-7",
+    "company": "BastionFern Security",
+    "business_type": "B2B cybersecurity services",
+    "objective": "Develop a fictional GTM strategy for BastionFern Security: define ICP, buyer personas, outcome-led service packaging and buying signals."
+  },
+  {
+    "run": "run-8",
+    "company": "CraftOrbit Academy",
+    "business_type": "Professional training",
+    "objective": "Develop a fictional GTM strategy for CraftOrbit Academy: define ICP, buyer personas, outcome-led service packaging and buying signals."
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "queries": [
+    "Define ICP and account fit for fictional CraftOrbit Academy.",
+    "Define buyer personas for fictional CraftOrbit Academy.",
+    "Define an outcome-led service package for fictional CraftOrbit Academy.",
+    "Prioritize buying signals for fictional CraftOrbit Academy."
+  ],
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "pricing",
+        "constraints"
+      ],
+      "reason": "Compare narrow company hypotheses before selecting roles."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "product",
+        "pricing"
+      ],
+      "reason": "Map selected company problems to specific buyer roles and approval chains."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "features",
+        "proof"
+      ],
+      "reason": "Translate the selected audience and personal pain into bounded outcome-led packaging."
+    },
+    {
+      "id": "triggers",
+      "skill": "trigger-finder",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "current_triggers"
+      ],
+      "reason": "Prioritize event-based timing against the actual selected audience, role and offer."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "skill_id": "skill-12d1c653c545",
+  "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+  "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+  "reason": "Map selected company problems to specific buyer roles and approval chains.",
+  "step": "persona",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-6 / ClinicHarbor Admin only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-6/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/persona/input.json",
+    "sha256": "8bf23e31b80bbfda586c25aa6ed2fd8faf01c676ae59b4f462ca396d9ff16bf9"
+  },
+  "output": {
+    "path": "applications/persona/output.md",
+    "sha256": "509fbcb4089569d7e9fdfc8d266a18f9b2aff4fad24c5bcc951c16e7ba7d4401"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "1ff6e00837494a507fc7e2ae1dc92f136b02876f44851769d5e423cb78606e73",
+      "source_excerpt": "H1 multi-site referral ownership",
+      "consumer_excerpt": "H1 multi-site referral ownership",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn company fit into role-specific pain, authority and KPI hypotheses.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Privacy agreement requirements",
+        "EHR compatibility",
+        "Clinical escalation boundaries",
+        "Staff adoption",
+        "Actual queue delay"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Three specific scored role hypotheses",
+      "output_excerpt": "## Three role hypotheses"
+    },
+    {
+      "requirement": "Two full role cards after actual ICP handoff",
+      "output_excerpt": "## Top-two persona cards"
+    },
+    {
+      "requirement": "Narrowness and unknown reach addressed",
+      "output_excerpt": "## Narrowness and uncertainty"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Privacy gate retained and clinical outcomes excluded.",
+    "Exact prior ICP anchor reused; score judgments,team sizes,reporting lines and channels explicitly assumed. No reachable-contact count fabricated."
+  ]
+}

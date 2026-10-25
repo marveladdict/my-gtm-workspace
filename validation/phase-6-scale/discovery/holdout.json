@@ -1,0 +1,120 @@
+[
+  {
+    "id": "H01",
+    "request": "Sketch the buyer roles for a fictional shipyard scheduling tool.",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H02",
+    "request": "Which companies qualify for an invented weather sensor subscription?",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H03",
+    "request": "Draft email copy for a fictional grant administration vendor.",
+    "primary": "campaign-copywriting",
+    "relevant": [
+      "campaign-copywriting"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H04",
+    "request": "Plan a controlled test for fictional seminar subject lines.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H05",
+    "request": "Diagnose email campaign statistics for a fictional translation service.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H06",
+    "request": "Define routing of leads and MQL stages for an invented team.",
+    "primary": "revops",
+    "relevant": [
+      "revops"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H07",
+    "request": "Review duplicates in invented fleet records.",
+    "primary": "crm-duplicate-detector",
+    "relevant": [
+      "crm-duplicate-detector"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H08",
+    "request": "Outline a LinkedIn message sequence for fictional architects.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H09",
+    "request": "Explain buying signals for a fictional calibration vendor.",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H10",
+    "request": "Plan channel spacing in an invented multi touch sequence.",
+    "primary": "outbound-campaign-architect",
+    "relevant": [
+      "outbound-campaign-architect"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H11",
+    "request": "Compose a phone script for a fictional bookkeeping offer.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts"
+    ],
+    "required_complements": [],
+    "expected": "rank"
+  },
+  {
+    "id": "H12",
+    "request": "Explain medieval fictional castle architecture.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain"
+  }
+]

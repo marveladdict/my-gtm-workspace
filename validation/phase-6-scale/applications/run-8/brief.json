@@ -1,0 +1,41 @@
+{
+  "fictional": true,
+  "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+  "company": "CraftOrbit Academy",
+  "business_type": "Professional training",
+  "objective": "Develop a fictional GTM strategy for CraftOrbit Academy: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+  "product": "A cohort workshop teaching first-time manufacturing supervisors structured shift handovers.",
+  "pricing": "EUR 15,000 for a six-week cohort of twelve; no accredited certification.",
+  "constraints": "Irish manufacturers, 120–450 employees, 8–20 first-time shift supervisors; exclude individual consumer courses.",
+  "role_hypotheses": {
+    "champion": "Learning and Development Director",
+    "economic_buyer": "Operations Director",
+    "influencer": "Shift Manager"
+  },
+  "features": "Fictional shift scenarios, role practice and an observation rubric; no claim of improved safety or productivity.",
+  "pilot_scope": "Six-week twelve-person cohort design using synthetic shift logs.",
+  "synthetic_facts": [
+    {
+      "id": "F1",
+      "text": "A fictional factory promotes ten supervisors into new roles.",
+      "status": "FICTIONAL_SUPPLIED"
+    },
+    {
+      "id": "F2",
+      "text": "A synthetic handover exercise has six missing escalation owners.",
+      "status": "FICTIONAL_SUPPLIED"
+    }
+  ],
+  "existing_customers": [],
+  "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+  "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+  "unknowns": [
+    "Shift release time",
+    "Language accessibility",
+    "Instructor capacity",
+    "Baseline competence",
+    "Observed workplace transfer"
+  ],
+  "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+  "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+}

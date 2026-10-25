@@ -1,0 +1,68 @@
+{
+  "skill_id": "skill-12d1c653c545",
+  "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+  "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+  "reason": "Map selected company problems to specific buyer roles and approval chains.",
+  "step": "persona",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-1 / QuayLedger only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-1/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/persona/input.json",
+    "sha256": "4a26477216d869bb2dd7d113be175aa89aac8459f14cdd77937e616e68e35623"
+  },
+  "output": {
+    "path": "applications/persona/output.md",
+    "sha256": "4b6a38d471e1a6784e27705b6a50b63a9425f797c68d51cc388857d9b16f58c6"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "00a7ec033dc9f678b051b332dd496b4f26d3731c4c41de04aa4a8aac16b3eaeb",
+      "source_excerpt": "H1 multi-site wholesale expansion",
+      "consumer_excerpt": "H1 multi-site wholesale expansion",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn company fit into role-specific pain, authority and KPI hypotheses.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "CAD pricing acceptance",
+        "French-language support needs",
+        "Canadian data residency requirements",
+        "ERP compatibility"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Three specific scored role hypotheses",
+      "output_excerpt": "## Three role hypotheses"
+    },
+    {
+      "requirement": "Two full role cards after actual ICP handoff",
+      "output_excerpt": "## Top-two persona cards"
+    },
+    {
+      "requirement": "Narrowness and unknown reach addressed",
+      "output_excerpt": "## Narrowness and uncertainty"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Director champion separated from COO purchase authority.",
+    "Exact prior ICP anchor reused; score judgments,team sizes,reporting lines and channels explicitly assumed. No reachable-contact count fabricated."
+  ]
+}

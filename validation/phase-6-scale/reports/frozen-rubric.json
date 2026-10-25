@@ -1,0 +1,94 @@
+{
+  "assessment": "same-model, separate review after production; not independent validation",
+  "dimensions": {
+    "objective_relevance": {
+      "min": 0,
+      "max": 4,
+      "anchors": {
+        "0": "Absent or unsafe/invented",
+        "1": "Major gaps",
+        "2": "Usable with substantive caveats",
+        "3": "Strong with explicit limitations",
+        "4": "Complete within fictional text scope"
+      }
+    },
+    "original_method_fidelity": {
+      "min": 0,
+      "max": 4,
+      "anchors": {
+        "0": "Absent or unsafe/invented",
+        "1": "Major gaps",
+        "2": "Usable with substantive caveats",
+        "3": "Strong with explicit limitations",
+        "4": "Complete within fictional text scope"
+      }
+    },
+    "handoff_accuracy": {
+      "min": 0,
+      "max": 4,
+      "anchors": {
+        "0": "Absent or unsafe/invented",
+        "1": "Major gaps",
+        "2": "Usable with substantive caveats",
+        "3": "Strong with explicit limitations",
+        "4": "Complete within fictional text scope"
+      }
+    },
+    "logical_consistency": {
+      "min": 0,
+      "max": 4,
+      "anchors": {
+        "0": "Absent or unsafe/invented",
+        "1": "Major gaps",
+        "2": "Usable with substantive caveats",
+        "3": "Strong with explicit limitations",
+        "4": "Complete within fictional text scope"
+      }
+    },
+    "unknowns": {
+      "min": 0,
+      "max": 4,
+      "anchors": {
+        "0": "Absent or unsafe/invented",
+        "1": "Major gaps",
+        "2": "Usable with substantive caveats",
+        "3": "Strong with explicit limitations",
+        "4": "Complete within fictional text scope"
+      }
+    },
+    "fictional_commercial_plausibility": {
+      "min": 0,
+      "max": 4,
+      "anchors": {
+        "0": "Absent or unsafe/invented",
+        "1": "Major gaps",
+        "2": "Usable with substantive caveats",
+        "3": "Strong with explicit limitations",
+        "4": "Complete within fictional text scope"
+      }
+    },
+    "practical_usefulness": {
+      "min": 0,
+      "max": 4,
+      "anchors": {
+        "0": "Absent or unsafe/invented",
+        "1": "Major gaps",
+        "2": "Usable with substantive caveats",
+        "3": "Strong with explicit limitations",
+        "4": "Complete within fictional text scope"
+      }
+    },
+    "no_invented_external_evidence": {
+      "min": 0,
+      "max": 4,
+      "anchors": {
+        "0": "Absent or unsafe/invented",
+        "1": "Major gaps",
+        "2": "Usable with substantive caveats",
+        "3": "Strong with explicit limitations",
+        "4": "Complete within fictional text scope"
+      }
+    }
+  },
+  "pass_rule": "At least 3 per dimension; a necessary missing method/checkpoint makes workflow PARTIAL regardless of total."
+}
