@@ -1,0 +1,382 @@
+[
+  {
+    "id": "P01",
+    "request": "Segment customer accounts for a fictional marine engineering recruiter.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "icp-prompt-builder",
+      "icp-onboarding"
+    ]
+  },
+  {
+    "id": "P02",
+    "request": "Group potential companies into narrow segments for an invented packaging supplier.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "icp-prompt-builder",
+      "icp-onboarding"
+    ]
+  },
+  {
+    "id": "P03",
+    "request": "Define account segments for a fictional translation consultancy.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "icp-prompt-builder",
+      "icp-onboarding"
+    ]
+  },
+  {
+    "id": "P04",
+    "request": "Identify company-level customer segments for an invented fleet software business.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "icp-prompt-builder",
+      "icp-onboarding"
+    ]
+  },
+  {
+    "id": "P05",
+    "request": "Map buyer roles for fictional food manufacturing software.",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer",
+      "persona-insights-analysis"
+    ]
+  },
+  {
+    "id": "P06",
+    "request": "Identify economic buyers and champions for an invented rail consultancy.",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer",
+      "persona-insights-analysis"
+    ]
+  },
+  {
+    "id": "P07",
+    "request": "Define decision maker personas for fictional library procurement software.",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer",
+      "persona-insights-analysis"
+    ]
+  },
+  {
+    "id": "P08",
+    "request": "Choose target roles for an invented professional certification workshop.",
+    "primary": "persona-definer",
+    "relevant": [
+      "persona-definer",
+      "persona-insights-analysis"
+    ]
+  },
+  {
+    "id": "P09",
+    "request": "Choose buying signals for fictional equipment rental software.",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder",
+      "buying-signals-6"
+    ]
+  },
+  {
+    "id": "P10",
+    "request": "When should we reach out after an invented company changes leadership?",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder",
+      "buying-signals-6"
+    ]
+  },
+  {
+    "id": "P11",
+    "request": "Prioritize trigger events for a fictional fleet maintenance advisor.",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder",
+      "buying-signals-6"
+    ]
+  },
+  {
+    "id": "P12",
+    "request": "Explain outreach timing for an invented laboratory supplier.",
+    "primary": "trigger-finder",
+    "relevant": [
+      "trigger-finder",
+      "buying-signals-6"
+    ]
+  },
+  {
+    "id": "P13",
+    "request": "Diagnose email campaign performance for fictional translation services.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst",
+      "email-metrics-benchmarks",
+      "closed-loop-analytics-upgrade"
+    ]
+  },
+  {
+    "id": "P14",
+    "request": "Analyze the weakest outbound funnel stage for invented sensor software.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst",
+      "email-metrics-benchmarks",
+      "closed-loop-analytics-upgrade"
+    ]
+  },
+  {
+    "id": "P15",
+    "request": "Interpret campaign metrics from a fictional manufacturing outreach fixture.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst",
+      "email-metrics-benchmarks",
+      "closed-loop-analytics-upgrade"
+    ]
+  },
+  {
+    "id": "P16",
+    "request": "Investigate almost no replies in an invented training email campaign.",
+    "primary": "outbound-analyst",
+    "relevant": [
+      "outbound-analyst",
+      "email-metrics-benchmarks",
+      "closed-loop-analytics-upgrade"
+    ]
+  },
+  {
+    "id": "P17",
+    "request": "Design a controlled test for a fictional legal training invitation.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design",
+      "ab-test-setup"
+    ]
+  },
+  {
+    "id": "P18",
+    "request": "Specify a single variable experiment for invented retail software outreach.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design",
+      "ab-test-setup"
+    ]
+  },
+  {
+    "id": "P19",
+    "request": "Set stopping rules for a fictional split test of consulting messages.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design",
+      "ab-test-setup"
+    ]
+  },
+  {
+    "id": "P20",
+    "request": "Plan an A/B test for invented warehouse software.",
+    "primary": "experiment-design",
+    "relevant": [
+      "experiment-design",
+      "ab-test-setup"
+    ]
+  },
+  {
+    "id": "P21",
+    "request": "Define lifecycle and routing for a fictional engineering business.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm"
+    ]
+  },
+  {
+    "id": "P22",
+    "request": "Specify lead ownership for invented equipment software.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm"
+    ]
+  },
+  {
+    "id": "P23",
+    "request": "Map MQL to SQL handoff for a fictional training service.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm"
+    ]
+  },
+  {
+    "id": "P24",
+    "request": "Design revenue operations for an invented procurement consultancy.",
+    "primary": "revops",
+    "relevant": [
+      "revops",
+      "full-crm"
+    ]
+  },
+  {
+    "id": "P25",
+    "request": "Draft LinkedIn messages for a fictional food safety advisor.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence",
+      "linkedin-outbound-angle",
+      "linkedin-campaign-complete"
+    ]
+  },
+  {
+    "id": "P26",
+    "request": "Design a LinkedIn connection sequence for invented shipping software.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence",
+      "linkedin-outbound-angle",
+      "linkedin-campaign-complete"
+    ]
+  },
+  {
+    "id": "P27",
+    "request": "Plan LinkedIn DMs for a fictional laboratory training firm.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence",
+      "linkedin-outbound-angle",
+      "linkedin-campaign-complete"
+    ]
+  },
+  {
+    "id": "P28",
+    "request": "Write LinkedIn follow ups for invented maintenance services.",
+    "primary": "linkedin-sequence",
+    "relevant": [
+      "linkedin-sequence",
+      "linkedin-outbound-angle",
+      "linkedin-campaign-complete"
+    ]
+  },
+  {
+    "id": "P29",
+    "request": "Generate distinct outreach angles for fictional sensor calibration software.",
+    "primary": "campaign-angle-finder",
+    "relevant": [
+      "campaign-angle-finder",
+      "campaign-copywriting",
+      "personalization-hooks"
+    ]
+  },
+  {
+    "id": "P30",
+    "request": "Find alternative messaging hooks for an invented procurement advisor.",
+    "primary": "campaign-angle-finder",
+    "relevant": [
+      "campaign-angle-finder",
+      "campaign-copywriting",
+      "personalization-hooks"
+    ]
+  },
+  {
+    "id": "P31",
+    "request": "Compare campaign angles for fictional professional training.",
+    "primary": "campaign-angle-finder",
+    "relevant": [
+      "campaign-angle-finder",
+      "campaign-copywriting",
+      "personalization-hooks"
+    ]
+  },
+  {
+    "id": "P32",
+    "request": "Develop buyer-specific hooks for an invented freight planning audience.",
+    "primary": "campaign-angle-finder",
+    "relevant": [
+      "campaign-angle-finder",
+      "campaign-copywriting",
+      "personalization-hooks"
+    ]
+  },
+  {
+    "id": "P33",
+    "request": "Draft a phone script for fictional maritime software.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts",
+      "sdr-outbound-rules"
+    ]
+  },
+  {
+    "id": "P34",
+    "request": "Write a cold call opening for an invented consulting service.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts",
+      "sdr-outbound-rules"
+    ]
+  },
+  {
+    "id": "P35",
+    "request": "Plan a missed appointment conversation for a fictional training buyer.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts",
+      "sdr-outbound-rules"
+    ]
+  },
+  {
+    "id": "P36",
+    "request": "Create a no show phone script using invented meeting facts.",
+    "primary": "cold-call-scripts",
+    "relevant": [
+      "cold-call-scripts",
+      "sdr-outbound-rules"
+    ]
+  },
+  {
+    "id": "P37",
+    "request": "Define a service package for a fictional industrial trainer.",
+    "primary": "offer-definer",
+    "relevant": [
+      "offer-definer",
+      "sales-playbook",
+      "pricing-strategy"
+    ]
+  },
+  {
+    "id": "P38",
+    "request": "Clarify consulting service scope for an invented procurement advisor.",
+    "primary": "offer-definer",
+    "relevant": [
+      "offer-definer",
+      "sales-playbook",
+      "pricing-strategy"
+    ]
+  },
+  {
+    "id": "P39",
+    "request": "Design GTM service packaging for a fictional translation consultant.",
+    "primary": "offer-definer",
+    "relevant": [
+      "offer-definer",
+      "sales-playbook",
+      "pricing-strategy"
+    ]
+  },
+  {
+    "id": "P40",
+    "request": "Specify service packaging and scope exclusions for invented recruitment services.",
+    "primary": "offer-definer",
+    "relevant": [
+      "offer-definer",
+      "sales-playbook",
+      "pricing-strategy"
+    ]
+  }
+]

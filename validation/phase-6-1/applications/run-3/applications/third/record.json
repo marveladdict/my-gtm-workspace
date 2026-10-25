@@ -1,0 +1,83 @@
+{
+  "skill_id": "skill-12f281253d9f",
+  "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+  "source_sha256": "eda3e3c1810cf3a6d20c65ff50f139e9b0ad43f648275798dc2439b9a980a70f",
+  "reason": "Use actual offer and proof-gap inventory in honest training scripts;block the unavailable social-proof statement.",
+  "step": "third",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-3/CedarArc Controls Search;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-3/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/third/input.json",
+    "sha256": "c30d1663f2f93bbcc10a1f5dc1220146bc32d1dc12ef19691e9a632b1be2a6de"
+  },
+  "output": {
+    "path": "applications/third/output.md",
+    "sha256": "823b5ca0dd761c5b04597bbc5166e98f096a1ff8187abaa7345f2d44579ed498"
+  },
+  "handoffs": [
+    {
+      "producer": "first",
+      "consumer": "third",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "007cbd6f544f091727168d30da1bf060d6835174f96c630ba7d90ac763c262d5",
+      "source_excerpt": "one reviewed controls rubric without placement proof",
+      "consumer_excerpt": "one reviewed controls rubric without placement proof",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    },
+    {
+      "producer": "second",
+      "consumer": "third",
+      "source_artifact": "applications/second/output.md",
+      "source_sha256": "798d708fbda4064c2fdb889764fcf3ca45cea529cd84b4d0f5c0afbd6d8d87f2",
+      "source_excerpt": "no source supports a placement or customer-result claim",
+      "consumer_excerpt": "no source supports a placement or customer-result claim",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "evaluation_method": "same-model,not independent",
+  "status": "PARTIAL",
+  "method_requirements_followed": [
+    {
+      "requirement": "Five-step framework with unavailable proof explicitly blocked",
+      "output_excerpt": "## Five-step training draft"
+    },
+    {
+      "requirement": "No-show and short voicemail branches",
+      "output_excerpt": "## Conditional no-show script"
+    },
+    {
+      "requirement": "No invented social proof",
+      "output_excerpt": "## Voicemail training draft"
+    }
+  ],
+  "incomplete_requirements": [
+    "Original cold-call step4 requires customer social proof;none supplied or verified."
+  ],
+  "evaluation_findings": [
+    "Actual offer and value inventory inform the script;the proof gap is preserved.",
+    "No phone lookup,dialing,message or missed meeting occurred. No complete call-ready claim."
+  ]
+}

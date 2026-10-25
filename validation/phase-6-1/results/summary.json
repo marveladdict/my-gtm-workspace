@@ -1,0 +1,86 @@
+{
+  "before": {
+    "conflicts": {
+      "conflict_cases": 10,
+      "correct_clarifications": 0,
+      "nonconflict_cases": 14,
+      "false_positives": 0
+    },
+    "paraphrases": {
+      "cases": 40,
+      "top_one": 36,
+      "top_five": 36,
+      "irrelevant": 3,
+      "recommendations": 63
+    },
+    "original-conflicts": {
+      "conflict_cases": 5,
+      "correct_clarifications": 0,
+      "nonconflict_cases": 0,
+      "false_positives": 0
+    },
+    "original-D015": {
+      "cases": 1,
+      "top_one": 0,
+      "top_five": 0,
+      "irrelevant": 0,
+      "recommendations": 0
+    }
+  },
+  "after": {
+    "conflicts": {
+      "conflict_cases": 10,
+      "correct_clarifications": 10,
+      "nonconflict_cases": 14,
+      "false_positives": 0
+    },
+    "paraphrases": {
+      "cases": 40,
+      "top_one": 40,
+      "top_five": 40,
+      "irrelevant": 3,
+      "recommendations": 67
+    },
+    "original-conflicts": {
+      "conflict_cases": 5,
+      "correct_clarifications": 5,
+      "nonconflict_cases": 0,
+      "false_positives": 0
+    },
+    "original-D015": {
+      "cases": 1,
+      "top_one": 1,
+      "top_five": 1,
+      "irrelevant": 0,
+      "recommendations": 1
+    }
+  },
+  "final": {
+    "conflicts": {
+      "conflict_cases": 10,
+      "correct_clarifications": 10,
+      "nonconflict_cases": 14,
+      "false_positives": 0
+    },
+    "paraphrases": {
+      "cases": 40,
+      "top_one": 40,
+      "top_five": 40,
+      "irrelevant": 3,
+      "recommendations": 67
+    },
+    "original-conflicts": {
+      "conflict_cases": 5,
+      "correct_clarifications": 5,
+      "nonconflict_cases": 0,
+      "false_positives": 0
+    },
+    "original-D015": {
+      "cases": 1,
+      "top_one": 1,
+      "top_five": 1,
+      "irrelevant": 0,
+      "recommendations": 1
+    }
+  }
+}

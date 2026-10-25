@@ -1,0 +1,5 @@
+# Proposed pipeline — fictional SableDock
+
+Qualified requires source,company,fit evidence,owner and next action;exit only after discovery is scheduled. Discovery requires documented pain,current process and timeline;exit after evaluation is agreed. Evaluation requires decision stakeholders and acceptance criteria;exit after review of technical fit and proposal scope. Proposal requires price,terms and approval chain;exit after stakeholder review. Negotiation requires tracked exceptions and a real close-date rationale. Closed Won requires signed agreement and acceptedCS handoff;Closed Lost requires reason and learning record.
+
+Flag skipped stages and stale next-action dates;do not auto-advance or email proposals. A close-date move requires reason and reviewer. Standard terms follow a reviewed price policy;discounts/custom clauses route to manager,finance/legal as applicable. USD30kACV meets the original's example25kdeal-desk trigger,but is only a proposed threshold here. Nonstandard terms never inherit an automatic authorization. No contract,payment or external account is created.

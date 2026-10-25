@@ -1,0 +1,32 @@
+{
+  "authorization_id": "phase61-run-1",
+  "run_id": "phase61-run-1",
+  "state": "active",
+  "capabilities": [
+    "instruction_application"
+  ],
+  "scope": "fictional_text_only",
+  "expires_at": "2026-10-26T08:18:23.188300+00:00",
+  "run_directory": "validation/phase-6-1/applications/run-1",
+  "objective_sha256": "f20a1494376a6831b9f9a697bdb67bffb9a58d2eaf7470fcfeed8a8235f57c3c",
+  "brief_sha256": "83a6a2a567beba4632f9940c7eab832d955e5ed7ebe6800d0e6b62729ca20348",
+  "design_sha256": "9d7d8fa1ad8004fe39e667a17c0c84d4381f6f02b99d1ff06ccd7f7c92769f06",
+  "review_evidence": {
+    "path": "validation/phase-6-1/applications/run-1/instruction-reviews.json",
+    "sha256": "0d285f66145de2864d4661e88e792cc6680f0aa6db12df465f23b9d54e2baa46"
+  },
+  "skills": [
+    {
+      "skill_id": "skill-d19bdedf2044",
+      "path": "skills-library/personalization/persona-insights-analysis/SKILL.md",
+      "source_sha256": "668e5a39488751b980eb3021c30f937400686887f28a55b69b89c69a7da86a69",
+      "review_sha256": "d1cdead6800c36eebe8cf8c1746dd17852b6fba1e6d64e7904700340ca897481"
+    },
+    {
+      "skill_id": "skill-61ea97e80d42",
+      "path": "skills-library/personalization/pain-identifier/SKILL.md",
+      "source_sha256": "63b5ff093c1d19340bf77b8c9e637d20a408a347132e3a0608f304e2b1452535",
+      "review_sha256": "e3022db4ef0a9f44911a5d89f318a7416b34b761d76b26e44447fc2e3f375785"
+    }
+  ]
+}

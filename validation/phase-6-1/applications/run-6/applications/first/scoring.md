@@ -1,0 +1,5 @@
+# Proposed scoring — fictional SableDock
+
+Development hypothesis,not validated model. Fit maximum60:company-size fit20,industry fit20,buyer-role fit20. Engagement maximum40:explicit demo request25,confirmed problem statement15. MQL requires total>=60 ANDfit>=40 ANDengagement>=15;perfect fit without engagement stays Lead. Unknown fields hold rather than zero-fill. Unsubscribe/spam complaint=hard suppression;competitor/student mismatch=reviewed exclusion with reason. Passive download alone scores0 engagement in this proposal.
+
+Only decision-time features may enter the score. Freeze versionP1 before evaluation;use a later fully observed holdout with won/lost labels and a baseline routing rule. Compute precision,recall,false positives,missed wins and review workload;aggregate SQL counts alone cannot validate the model. Document sample window and exclusions;do not tune on the holdout. Promote only with approved benefit and downside bounds;rollback on more missed wins,corrections or unassigned leads. Recalibration is quarterly review,not automatic production editing.

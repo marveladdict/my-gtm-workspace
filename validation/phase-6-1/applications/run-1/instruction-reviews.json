@@ -1,0 +1,42 @@
+[
+  {
+    "skill_id": "skill-d19bdedf2044",
+    "path": "skills-library/personalization/persona-insights-analysis/SKILL.md",
+    "source_sha256": "668e5a39488751b980eb3021c30f937400686887f28a55b69b89c69a7da86a69",
+    "complete_source_read": true,
+    "method_review": "Complete372-line original read. Structured document explicitly chosen;one invented call/one persona =>low confidence. Normalize turns,cover all ten dimensions,exact quotations,five goal/pain+three objection+three feature quotes,cross-persona limits,frequencies,full verbatim index and actions.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-1/ElmSpire Renewal;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-1/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-61ea97e80d42",
+    "path": "skills-library/personalization/pain-identifier/SKILL.md",
+    "source_sha256": "63b5ff093c1d19340bf77b8c9e637d20a408a347132e3a0608f304e2b1452535",
+    "complete_source_read": true,
+    "method_review": "Complete140-line original read. Supplied fictional company profile replaces unavailable live-source extraction within this fictional scope. Link signals to three pains,weighted0.30/0.25/0.25/0.20 scores,impact unknowns,angles,confirmation questions and confidence.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-1/ElmSpire Renewal;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-1/instruction-reviews.json"
+    }
+  }
+]

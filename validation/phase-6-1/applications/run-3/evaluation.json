@@ -1,0 +1,42 @@
+{
+  "run": "run-3",
+  "assessment": "Separate post-production same-model assessment;not independent validation.",
+  "status": "PARTIAL",
+  "scores": {
+    "relevance": {
+      "score": 4,
+      "explanation": "Recruitment scope and proof audit directly serve objective."
+    },
+    "method_fidelity": {
+      "score": 2,
+      "explanation": "Cold-call social-proof step incomplete;not waived."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "Offer and proof inventory feed the actual script."
+    },
+    "consistency": {
+      "score": 4,
+      "explanation": "No sourcing/placement claim introduced."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "Proof,authority and agency needs retained."
+    },
+    "plausibility": {
+      "score": 3,
+      "explanation": "Workshop proposition plausible;price unvalidated."
+    },
+    "usefulness": {
+      "score": 2,
+      "explanation": "Two useful artifacts,but call draft not ready."
+    },
+    "no_invented_evidence": {
+      "score": 4,
+      "explanation": "Missing proof produces PARTIAL,not fake customer evidence."
+    }
+  },
+  "total": 27,
+  "maximum": 32,
+  "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+}

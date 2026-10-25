@@ -1,0 +1,42 @@
+{
+  "run": "run-1",
+  "assessment": "Separate post-production same-model assessment;not independent validation.",
+  "status": "PASS",
+  "scores": {
+    "relevance": {
+      "score": 4,
+      "explanation": "Interview-to-account objective retained."
+    },
+    "method_fidelity": {
+      "score": 3,
+      "explanation": "All eleven exact prospect quotes and weighted method present;one-call sample limits confidence."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "Budget/security constraints transfer into the pain ranking."
+    },
+    "consistency": {
+      "score": 4,
+      "explanation": "Pain priority does not override budget or security."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "Authority,impact and evidence limits explicit."
+    },
+    "plausibility": {
+      "score": 3,
+      "explanation": "Queue fit plausible only within fiction."
+    },
+    "usefulness": {
+      "score": 3,
+      "explanation": "Useful confirmation brief,not validated research."
+    },
+    "no_invented_evidence": {
+      "score": 4,
+      "explanation": "No real quote or company observation fabricated."
+    }
+  },
+  "total": 29,
+  "maximum": 32,
+  "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+}

@@ -1,0 +1,39 @@
+{
+  "brief_sha256": "aa3fd11675490168c6797d2bda5544218c4a9ebfe5255f95ff76b8953b6c1f57",
+  "contributions": [
+    {
+      "producer": "first",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "0bb74dc81696e9c5de20394b253d49c7c38bacdfdeeae55b025b92ca01ec9b40",
+      "source_excerpt": "0.8% replies coexist with unresolved sender downside",
+      "consumer_excerpt": "0.8% replies coexist with unresolved sender downside",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    },
+    {
+      "producer": "second",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/second/output.md",
+      "source_sha256": "6ccfcde66efe669eb19f6250b55df9fdd38b0749db5e6021f653ce93f5461680",
+      "source_excerpt": "unsubscribe1.2% blocks celebrating60%opens",
+      "consumer_excerpt": "unsubscribe1.2% blocks celebrating60%opens",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "outputs": {
+    "first": "# FlintHarbor outbound audit\n\nFICTIONAL email-only campaign:1,000 leads,4steps,1,000 sent,8replies,2positive replies,1meeting,600opens,30bounces,2spam complaints,12unsubscribes,warmup score85,35sends/day/inbox. All are invented inputs,not platform pulls. Source benchmark statistics are unverified reference claims,not causal laws.\n\n## Priority1 — sending prerequisites\n\nWarmup score:85. Verdict: below the original's90+ heuristic. Benchmark: source recommends90+ and30/day/inbox;35/day is conditional on stronger engagement than supplied. Root-cause hypothesis:sender-health or list-quality friction could matter;there is no DNS,reputation or mailbox evidence. Fixes:hold any fictional expansion decision;specify separately authorized health/list review before considering volume. No sender was paused or changed. More inboxes are not an authorized action or demonstrated solution.\n\nBounce rate:30/1,000=3%;spam complaint rate:2/1,000=0.2%;unsubscribe rate:12/1,000=1.2%. These indicate downside concerns to review with the complementary benchmark method. Do not attribute them to any particular domain or list provider.\n\n## Priority2 — replies\n\nReply rate:8/1,000=0.8%. Verdict:bad under the original's<2% email-only band. Benchmark:source email-only global1.1%,501–1,000-lead reference1.9%,four-step email reference1.1%;these use different cohorts and are not interchangeable targets. Root cause:weak relevance,offer fit or delivery are plausible,not established. Fix:review the opening's concrete relevance,then isolate one copy variable after health questions are resolved. A high open count does not rule out delivery problems.\n\n## Priority3 — positive replies and meetings\n\nPositive reply rate:2/1,000=0.2%. Verdict:within the source's0.1–0.5% broad reference,below its1–5% “good” range. Positive share of replies=2/8=25%. Meeting rate=1/1,000=0.1%;meeting conversion from replies=1/8=12.5%. A positive reply is not a booked meeting. Root-cause hypotheses:qualification or CTA friction;sample size is tiny. Fix:manually define positive-response categories using fictional examples;review the resource CTA before changing targeting simultaneously.\n\n## Priority4 — opens and interpretation\n\nOpen rate:600/1,000=60%. Verdict:high against source50% heuristic,but unreliable as an engagement measure. Tracking and machine activity can distort it;no pixel implementation was inspected. Clicks and LinkedIn acceptance are unavailable/not applicable,not zero. Do not infer that the subject “works” merely from opens.\n\nRecommendation:retain downside denominators,compare the second method's bands transparently,and choose one reviewable change only after health and cohort definitions are understood. No campaign,experiment,service or research was executed. Source vendor claims are not independently validated.\n\nHandoff anchor: 0.8% replies coexist with unresolved sender downside\n",
+    "second": "# FlintHarbor benchmark reconciliation\n\nFICTIONAL diagnostic application. Uses the prior audit: **0.8% replies coexist with unresolved sender downside**. Same1,000-sent denominator throughout. No sender check,ColdIQ connection,email verification or subscription occurred. The source's vendor promotion and promised benchmark uplift are unverified claims,not required actions for this local reasoning scope.\n\n## Metric bands and2X levers\n\nReply0.8% fits this original's0.5–1.0% baseline table but remains below its2–3%good band;the upstream original calls<2%bad. These are compatible directional diagnoses with different reference populations. The source's separate “no signal”6–8% and “stacked signals”35–40% table must not be merged into a universal forecast. No source provenance or cohort comparability was verified.\n\nOpen60% meets this original's“great” threshold;upstream cautions that opens are unreliable. Keep that caveat—do not optimize for pixels or claim a working subject from the count. Clicks unknown,not0%;no URL or tracking change proposed. “2X” is a potential experiment objective,not an achieved or guaranteed effect.\n\n| Downside metric | Fixture | Original band | Decision |\n| --- | ---: | --- | --- |\n| Bounce | 30/1,000=3% | 2–5%warning | Investigate eligibility/health before scale |\n| Spam | 2/1,000=0.2% | 0.1–0.3%warning | Hold escalation in volume |\n| Unsubscribe | 12/1,000=1.2% | >1%critical | Review audience/relevance/frequency |\n\nMeetings/replies=1/8=12.5%,below this source's20%reference. With only8replies,uncertainty is large. Positive replies2/1,000=0.2%and meetings1/1,000=0.1%remain separate;do not use “PRR” as a meeting count.\n\n## Structure checklist and sequence review\n\nSupplied copy has a new-service-line trigger,a tentative assumption and one resource question. Specific numeric customer proof is missing;mark that checklist item unmet rather than invent it. ATL60-word/2–3-sentence and BTL90-word/3–4-sentence limits are source writing heuristics,not delivery predictors. The supplied three-sentence draft is short,but audience seniority is unspecified;do not declare platform-ready copy.\n\nSource sequence:email1sets context,email2day3uses a different angle,email3day14changes subject/delegation,and breakupoffers a clean exit. Current per-step opens/replies are absent,so expected40–60%email2open behavior cannot be tested. No sequence was rewritten or sent. Lower reply volume suggests relevance/CTA review;health and unsubscribe concerns take priority over adding touches.\n\n## Controlled next decision\n\nKeep sender downside,reply sentiment and eligibility definitions visible. After separately authorized evidence resolves health questions,consider one relevance/CTA change,holding audience and other variables fixed. Root causes remain hypotheses. No proof supports promised2Xresults,signal stacking effectiveness,real mailbox validity or commercial improvement. The application completed comparison and gap diagnosis,not a remediation operation.\n\nHandoff anchor: unsubscribe1.2% blocks celebrating60%opens\n"
+  }
+}

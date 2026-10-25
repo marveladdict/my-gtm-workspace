@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Metric bands"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Structure checklist"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Controlled next decision"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Benchmark disagreements and denominators retained;unsubscribe1.2%critical;missing proof not fabricated.",
+    "Completed local fictional text scope,not external business execution or market validation."
+  ]
+}

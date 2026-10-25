@@ -1,0 +1,254 @@
+[
+  {
+    "run": "run-1",
+    "assessment": "Separate post-production same-model assessment;not independent validation.",
+    "status": "PASS",
+    "scores": {
+      "relevance": {
+        "score": 4,
+        "explanation": "Interview-to-account objective retained."
+      },
+      "method_fidelity": {
+        "score": 3,
+        "explanation": "All eleven exact prospect quotes and weighted method present;one-call sample limits confidence."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Budget/security constraints transfer into the pain ranking."
+      },
+      "consistency": {
+        "score": 4,
+        "explanation": "Pain priority does not override budget or security."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Authority,impact and evidence limits explicit."
+      },
+      "plausibility": {
+        "score": 3,
+        "explanation": "Queue fit plausible only within fiction."
+      },
+      "usefulness": {
+        "score": 3,
+        "explanation": "Useful confirmation brief,not validated research."
+      },
+      "no_invented_evidence": {
+        "score": 4,
+        "explanation": "No real quote or company observation fabricated."
+      }
+    },
+    "total": 29,
+    "maximum": 32,
+    "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+  },
+  {
+    "run": "run-2",
+    "assessment": "Separate post-production same-model assessment;not independent validation.",
+    "status": "PASS",
+    "scores": {
+      "relevance": {
+        "score": 4,
+        "explanation": "Distinct angles lead into a controlled plan."
+      },
+      "method_fidelity": {
+        "score": 3,
+        "explanation": "Source methods applied;power references unavailable and sampling heuristic explicit."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Actual hooks become the two opener arms."
+      },
+      "consistency": {
+        "score": 4,
+        "explanation": "Only opener varies;segment comparison not called causal."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Leads,launch and results unknown;YAMLnull."
+      },
+      "plausibility": {
+        "score": 3,
+        "explanation": "Trigger relevance plausible,not market tested."
+      },
+      "usefulness": {
+        "score": 3,
+        "explanation": "Constants and decision rules actionable for review."
+      },
+      "no_invented_evidence": {
+        "score": 4,
+        "explanation": "No sends,winners or source customer proof invented."
+      }
+    },
+    "total": 29,
+    "maximum": 32,
+    "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+  },
+  {
+    "run": "run-3",
+    "assessment": "Separate post-production same-model assessment;not independent validation.",
+    "status": "PARTIAL",
+    "scores": {
+      "relevance": {
+        "score": 4,
+        "explanation": "Recruitment scope and proof audit directly serve objective."
+      },
+      "method_fidelity": {
+        "score": 2,
+        "explanation": "Cold-call social-proof step incomplete;not waived."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Offer and proof inventory feed the actual script."
+      },
+      "consistency": {
+        "score": 4,
+        "explanation": "No sourcing/placement claim introduced."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Proof,authority and agency needs retained."
+      },
+      "plausibility": {
+        "score": 3,
+        "explanation": "Workshop proposition plausible;price unvalidated."
+      },
+      "usefulness": {
+        "score": 2,
+        "explanation": "Two useful artifacts,but call draft not ready."
+      },
+      "no_invented_evidence": {
+        "score": 4,
+        "explanation": "Missing proof produces PARTIAL,not fake customer evidence."
+      }
+    },
+    "total": 27,
+    "maximum": 32,
+    "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+  },
+  {
+    "run": "run-4",
+    "assessment": "Separate post-production same-model assessment;not independent validation.",
+    "status": "PASS",
+    "scores": {
+      "relevance": {
+        "score": 4,
+        "explanation": "Profile signal drives a post-connection conversation."
+      },
+      "method_fidelity": {
+        "score": 4,
+        "explanation": "Ten analysis areas and constrainedhooks/threeDMbranches applied."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Exact post-angle decision preserved."
+      },
+      "consistency": {
+        "score": 4,
+        "explanation": "Checklist is supplied;fictional reply not claimed real."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Technology,budget and authority unknown."
+      },
+      "plausibility": {
+        "score": 3,
+        "explanation": "Peer conversation plausible under supplied fiction."
+      },
+      "usefulness": {
+        "score": 3,
+        "explanation": "47/53/53-word drafts usable for review."
+      },
+      "no_invented_evidence": {
+        "score": 4,
+        "explanation": "No fabricated case study or hosted asset."
+      }
+    },
+    "total": 30,
+    "maximum": 32,
+    "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+  },
+  {
+    "run": "run-5",
+    "assessment": "Separate post-production same-model assessment;not independent validation.",
+    "status": "PASS",
+    "scores": {
+      "relevance": {
+        "score": 4,
+        "explanation": "Diagnosis and benchmark reconciliation directly address campaign fixture."
+      },
+      "method_fidelity": {
+        "score": 3,
+        "explanation": "Core methods applied;source benchmark claims remain unverified."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Prior downside warning preserved rather than overridden by opens."
+      },
+      "consistency": {
+        "score": 4,
+        "explanation": "PRR,meetings and denominator populations remain separate."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Cause,cohorts and absentmetrics explicit."
+      },
+      "plausibility": {
+        "score": 3,
+        "explanation": "Recommended review plausible;commercial effect unknown."
+      },
+      "usefulness": {
+        "score": 3,
+        "explanation": "Concrete no-scale decision;no sender repair."
+      },
+      "no_invented_evidence": {
+        "score": 4,
+        "explanation": "All counts are frozen fiction,not platform observations."
+      }
+    },
+    "total": 29,
+    "maximum": 32,
+    "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+  },
+  {
+    "run": "run-6",
+    "assessment": "Separate post-production same-model assessment;not independent validation.",
+    "status": "PASS",
+    "scores": {
+      "relevance": {
+        "score": 4,
+        "explanation": "Operating design followed by promotion judgment."
+      },
+      "method_fidelity": {
+        "score": 3,
+        "explanation": "Five standalone specs and complete readback fields;model unvalidated."
+      },
+      "handoff_accuracy": {
+        "score": 4,
+        "explanation": "Holdout requirement drives no-promotion conclusion."
+      },
+      "consistency": {
+        "score": 4,
+        "explanation": "New unshipped rule not equated to historicaltrial."
+      },
+      "unknowns": {
+        "score": 4,
+        "explanation": "Recall,labels,attribution and rule identity unknown."
+      },
+      "plausibility": {
+        "score": 3,
+        "explanation": "Governance logic plausible,not revenue proof."
+      },
+      "usefulness": {
+        "score": 3,
+        "explanation": "Review plan and rollback ownership useful."
+      },
+      "no_invented_evidence": {
+        "score": 4,
+        "explanation": "No real analytics pull or production patch claimed."
+      }
+    },
+    "total": 29,
+    "maximum": 32,
+    "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+  }
+]

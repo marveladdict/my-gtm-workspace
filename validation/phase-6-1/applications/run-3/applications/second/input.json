@@ -1,0 +1,62 @@
+{
+  "brief_sha256": "f7d04b49640561a80e7af3298f557e3903d1ccf52b6f4da82cc2dbef6ea61a91",
+  "brief": {
+    "id": "run-3",
+    "company": "CedarArc Controls Search",
+    "objective": "Define service packaging and a value proposition inventory for fictional specialist recruitment,then draft a cold call training script.",
+    "skills": [
+      "offer-definer",
+      "value-prop-lister",
+      "cold-call-scripts"
+    ],
+    "queries": [
+      "Define service packaging and write a cold call script.",
+      "value-prop-lister"
+    ],
+    "product": "Recruitment role-calibration workshop for industrial controls engineering.",
+    "pricing": "GBP6,000 for a three-week one-role rubric engagement; no sourcing or placement.",
+    "inputs": {
+      "icp": "Fictional UK industrial integrators,70–180staff,commissioning in90days",
+      "persona": "Engineering Director,technical champion; Managing Director signs,authority unverified",
+      "pain": "Repeated screening without an agreed controls competence rubric",
+      "features": [
+        "Role calibration",
+        "Fictional profile exercises",
+        "Acceptance decision log"
+      ],
+      "outcome_target": "One reviewed readiness rubric in three weeks",
+      "alternative": "Unstructured resume reviews",
+      "proof": "No real customer proof; social-proof slot must explicitly state unavailable rather than invent a customer result.",
+      "fictional_meeting": {
+        "prospect": "Example Morgan",
+        "scheduled": "2026-11-03 10:00 UTC",
+        "alternative": "2026-11-05 10:00 UTC"
+      },
+      "signal": "Fictional commissioning milestone90days away",
+      "call_scope": "Training scripts only,no number lookup or dialing. If proof requirement cannot be met,mark partial."
+    },
+    "fictional": true,
+    "label": "All businesses,people,events,quotes andmeasurements are invented fixture inputs;not external evidence.",
+    "scope": "Current user Phase6.1 fictional text application only;no code imports,services,real data or external GTM actions."
+  },
+  "handoffs": [
+    {
+      "producer": "first",
+      "consumer": "second",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "007cbd6f544f091727168d30da1bf060d6835174f96c630ba7d90ac763c262d5",
+      "source_excerpt": "one reviewed controls rubric without placement proof",
+      "consumer_excerpt": "one reviewed controls rubric without placement proof",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "first": "# CedarArc offer definition\n\nFICTIONAL. Supplied UK integrator ICP70–180staff,commissioning in90days; Engineering Director champion and Managing Director signer are assumptions. GBP6,000 buys a three-week one-role calibration engagement; no sourcing or placement. Product materials list role calibration,fictional profile exercises and an acceptance decision log. No customer proof exists.\n\n## Core and feature-to-outcome ladder\n\nOne-sentence offer: Agree one controls-readiness rubric in a three-week calibration workshop.\nAudience: engineering decision owners facing repeated unstructured resume review. Alternative: existing ad hoc screening. Cost of inaction is unknown; no vacancy-loss number supplied.\nFeature → capability → benefit → outcome: calibration exercises → compare fictional profiles against common criteria → make reviewer disagreement explicit → reach a documented readiness standard before authorizing a search [ASSUMPTION target]. A completed rubric is reviewable; hiring success is not promised.\n\n## Three offer levels\n\nLevel1 variations: “Agree one readiness standard in three weeks.” “Review controls evidence without repeating the same brief.” “Move from resume opinions to explicit acceptance criteria.” These are proposed process outcomes,not proven impact.\n\nLevel2: We help UK controls integrators define a shared readiness rubric through one-role calibration and fictional profile exercises,so engineering can make an explicit acceptance decision. Who: supplied integrators;what: one reviewed rubric;how: exercises and decision log;why: clearer technical decisions. Proposed measure: accepted exercise profiles with a documented criterion decision/all accepted exercise profiles.100% coverage is a target,not a result.\n\nLevel3: Problem: no agreed competence evidence. Agitation: reviewers repeatedly restate the brief; time/cost unknown. Solution: three-week one-role workshop. Outcome: a reviewed rubric and decision ownership. Proof: unavailable; no customer numbers,testimonials or placement history. The90-day milestone motivates discussion but does not guarantee a hire or justify vendor spend. Agency,compensation and decision authority remain unconfirmed.\n\n## Channel-specific drafts\n\nSubject1: Agree controls readiness before another review\nSubject2: Give hiring evidence one shared standard\nSubject3: Define the next technical acceptance decision\n\nEmail opener: A commissioning deadline can expose disagreement about technical readiness. A three-week rubric workshop could help your reviewers agree what evidence counts.\n\nLinkedIn: What evidence makes the next controls review a clear decision?\n\n## Quality and proof gates\n\nThe offer is measurable as a deliverable,plainly scoped,and outcome-led. It does not claim saved weeks,filled roles or qualified candidates. Proof,pricing acceptance,actual authority,compensation and agency eligibility remain unknown. The subsequent inventory should rank supported process claims over unsupported savings or performance claims. All drafts are unsent.\n\nHandoff anchor: one reviewed controls rubric without placement proof\n"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "skill_id": "skill-08154f647a95",
+  "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+  "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+  "reason": "Produce the first objective-specific analytical artifact.",
+  "step": "first",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-3/CedarArc Controls Search;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-3/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/first/input.json",
+    "sha256": "26f23d27ee3435632ac086f321d168fab7e6fe38e77d93d1a01ecf155c868a86"
+  },
+  "output": {
+    "path": "applications/first/output.md",
+    "sha256": "007cbd6f544f091727168d30da1bf060d6835174f96c630ba7d90ac763c262d5"
+  },
+  "handoffs": [],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Core and feature-to-outcome ladder"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Three offer levels"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Channel-specific drafts"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Quality and proof gates"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "GBP6k three-week scope retained;unknown proof not converted into a result.",
+    "Completed the reviewed fictional text deliverable;no external operations or real commercial evidence."
+  ]
+}

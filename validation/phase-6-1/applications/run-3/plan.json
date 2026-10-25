@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "kind": "multi_skill_plan",
+  "objective": "Define service packaging and a value proposition inventory for fictional specialist recruitment,then draft a cold call training script.",
+  "operator": "Codex",
+  "notice": "Python discovers, checks dependencies and validates saved evidence. Codex must separately read each complete original and author its output. No model, imported code, service, send or CRM operation is dispatched.",
+  "discovery": [
+    {
+      "query": "Define service packaging and a value proposition inventory for fictional specialist recruitment,then draft a cold call training script.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Define service packaging and a value proposition inventory for fictional specialist recruitment,then draft a cold call training script.",
+          "primary_intent": "service",
+          "capabilities": {
+            "offer": [
+              "value proposition"
+            ],
+            "service": [
+              "service packaging",
+              "service packaging"
+            ],
+            "sequence": [
+              "cold call"
+            ]
+          },
+          "task_facets": {
+            "phone-script": [
+              "cold call"
+            ],
+            "service-offer": [
+              "service packaging"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-12f281253d9f",
+            "slug": "cold-call-scripts",
+            "name": "cold-call-scripts",
+            "category": "sdr-tools",
+            "description": "1-minute cold call script (5 steps) and no-show phone script. Use when training SDRs on calls, building call frameworks, or handling common phone scenarios.",
+            "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+            "quality": "missing_dependencies",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Core cold-call, no-show, and voicemail drafting templates are present. Missing optional references/objections.md limits objection-specific tasks. Use fictional context; do not fabricate social proof or place calls.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ"
+              ],
+              "environment_variable_names": [
+                "COLDIQ_API_KEY"
+              ],
+              "mcp_tools": [
+                "mcp__coldiq__*",
+                "mcp__coldiq__enrich_person",
+                "mcp__coldiq__extract_post_engagement",
+                "mcp__coldiq__fetch_page_content",
+                "mcp__coldiq__find_phone",
+                "mcp__coldiq__find_signals"
+              ],
+              "missing_companions": [
+                "references/objections.md"
+              ],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-036098fe26fc",
+                "name": "sdr-outbound-rules",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-d966f033c77f",
+                "name": "campaign-copywriting",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-f21e330a0c98",
+                "name": "linkedin-sequence",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 158.467,
+            "matched_capabilities": [
+              "sequence"
+            ],
+            "why": [
+              "Task-specific method: phone-script; evidence: cold call (+140 points).",
+              "Metadata evidence: call, cold, script, training (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-08154f647a95",
+            "slug": "offer-definer",
+            "name": "offer-definer",
+            "category": "gtm-strategy",
+            "description": "Transform product descriptions and feature lists into compelling, outcome-focused offers for cold outreach. Use when asked \"how to frame my offer\", \"what should I say in cold emails\", \"how to pitch my product\", \"make my offer clearer\", \"value proposition for outreach\", \"how do I explain what we do\", \"turn features into benefits\", or \"write a one-liner for my product\". Use after ICP and persona are defined, before writing outreach copy.",
+            "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+            "quality": "complete_reference",
+            "resource_type": "skill_instructions",
+            "compatibility": "compatible_unverified",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 23,
+                "text": "Ask for (or extract from URL):"
+              },
+              {
+                "line": 115,
+                "text": "❌ [Specific mistake based on their input]"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-11c6fe47d067",
+                "name": "gtm-action-thinker",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-3e477d5697a7",
+                "name": "pricing-strategy",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-640f363f016a",
+                "name": "gtm-philosophy",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-8ddb8a837adb",
+                "name": "marketing-ideas",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-ce5c0893e681",
+                "name": "AI Sales Playbook — Value-Based Pricing & Deal Upselling",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 133.38,
+            "matched_capabilities": [
+              "service"
+            ],
+            "why": [
+              "Task-specific method: service-offer; evidence: service packaging (+118 points).",
+              "Metadata evidence: cold, proposition, value (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment +3: complete_reference; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-036098fe26fc",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-ce5c0893e681",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-3e477d5697a7",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    },
+    {
+      "query": "Define service packaging and write a cold call script.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Define service packaging and write a cold call script.",
+          "primary_intent": "service",
+          "capabilities": {
+            "service": [
+              "service packaging",
+              "service packaging"
+            ],
+            "sequence": [
+              "cold call"
+            ]
+          },
+          "task_facets": {
+            "phone-script": [
+              "cold call"
+            ],
+            "service-offer": [
+              "service packaging"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-12f281253d9f",
+            "slug": "cold-call-scripts",
+            "name": "cold-call-scripts",
+            "category": "sdr-tools",
+            "description": "1-minute cold call script (5 steps) and no-show phone script. Use when training SDRs on calls, building call frameworks, or handling common phone scenarios.",
+            "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+            "quality": "missing_dependencies",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Core cold-call, no-show, and voicemail drafting templates are present. Missing optional references/objections.md limits objection-specific tasks. Use fictional context; do not fabricate social proof or place calls.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ"
+              ],
+              "environment_variable_names": [
+                "COLDIQ_API_KEY"
+              ],
+              "mcp_tools": [
+                "mcp__coldiq__*",
+                "mcp__coldiq__enrich_person",
+                "mcp__coldiq__extract_post_engagement",
+                "mcp__coldiq__fetch_page_content",
+                "mcp__coldiq__find_phone",
+                "mcp__coldiq__find_signals"
+              ],
+              "missing_companions": [
+                "references/objections.md"
+              ],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-036098fe26fc",
+                "name": "sdr-outbound-rules",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-d966f033c77f",
+                "name": "campaign-copywriting",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-f21e330a0c98",
+                "name": "linkedin-sequence",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 154.295,
+            "matched_capabilities": [
+              "sequence"
+            ],
+            "why": [
+              "Task-specific method: phone-script; evidence: cold call (+140 points).",
+              "Metadata evidence: call, cold, script (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-08154f647a95",
+            "slug": "offer-definer",
+            "name": "offer-definer",
+            "category": "gtm-strategy",
+            "description": "Transform product descriptions and feature lists into compelling, outcome-focused offers for cold outreach. Use when asked \"how to frame my offer\", \"what should I say in cold emails\", \"how to pitch my product\", \"make my offer clearer\", \"value proposition for outreach\", \"how do I explain what we do\", \"turn features into benefits\", or \"write a one-liner for my product\". Use after ICP and persona are defined, before writing outreach copy.",
+            "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+            "quality": "complete_reference",
+            "resource_type": "skill_instructions",
+            "compatibility": "compatible_unverified",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 23,
+                "text": "Ask for (or extract from URL):"
+              },
+              {
+                "line": 115,
+                "text": "❌ [Specific mistake based on their input]"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-11c6fe47d067",
+                "name": "gtm-action-thinker",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-3e477d5697a7",
+                "name": "pricing-strategy",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-640f363f016a",
+                "name": "gtm-philosophy",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-8ddb8a837adb",
+                "name": "marketing-ideas",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-ce5c0893e681",
+                "name": "AI Sales Playbook — Value-Based Pricing & Deal Upselling",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 127.108,
+            "matched_capabilities": [
+              "service"
+            ],
+            "why": [
+              "Task-specific method: service-offer; evidence: service packaging (+118 points).",
+              "Metadata evidence: cold (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment +3: complete_reference; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-036098fe26fc",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-ce5c0893e681",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-3e477d5697a7",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    },
+    {
+      "query": "value-prop-lister",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "value-prop-lister",
+          "primary_intent": null,
+          "capabilities": {},
+          "task_facets": {},
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-7d2fc1de96d4",
+            "slug": "value-prop-lister",
+            "name": "value-prop-lister",
+            "category": "gtm-strategy",
+            "description": "Extract and organize all value propositions from a company website or materials into a structured inventory, categorized by type and mapped to personas and outreach channels. Use when asked \"list my value props\", \"what value do we provide\", \"extract our benefits\", \"summarize our value propositions\", \"what should I highlight in outreach\", \"organize our messaging\", or \"what do we offer customers\". Use to inform offer framing, email copy, and sales enablement.",
+            "path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+            "quality": "complete_reference",
+            "resource_type": "skill_instructions",
+            "compatibility": "compatible_unverified",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Product descriptions and pitch materials are explicit alternatives to fetching a website. Value extraction, hierarchy, persona mapping and channel drafts can use supplied fictional text, while proof gaps remain explicit.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 22,
+                "text": "Ask for at least ONE:"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [],
+            "score": 522.123,
+            "matched_capabilities": [],
+            "why": [
+              "Exact stable ID, slug, or skill name match.",
+              "Metadata evidence: lister, prop, value (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment +3: complete_reference; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": false
+          }
+        ],
+        "deferred_overlaps": [],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    }
+  ],
+  "external_actions": [],
+  "steps": [
+    {
+      "id": "first",
+      "skill": "offer-definer",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "inputs"
+      ],
+      "reason": "Produce the first objective-specific analytical artifact.",
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "review": {
+        "skill_id": "skill-08154f647a95",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          21,
+          23,
+          41,
+          77,
+          85,
+          121
+        ],
+        "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+        "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+        "skill_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-3/CedarArc Controls Search;no historical grant inherited.",
+          "reviewer": "Codex current conversation,complete original reading",
+          "reviewed_on": "2026-10-25",
+          "review_document": "validation/phase-6-1/applications/run-3/instruction-reviews.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase61-run-3",
+        "run_id": "phase61-run-3"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "second",
+      "skill": "value-prop-lister",
+      "depends_on": [
+        "first"
+      ],
+      "requires": [
+        "inputs"
+      ],
+      "reason": "Audit offer claims against supplied product materials and map value to engineering,talent and budget owners.",
+      "skill_id": "skill-7d2fc1de96d4",
+      "path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+      "source_sha256": "34edbf20892973451146ea1805f16c88a0569e97c15d20750cf7ce69edbe9390",
+      "review": {
+        "skill_id": "skill-7d2fc1de96d4",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          20,
+          22,
+          24,
+          29,
+          49,
+          100
+        ],
+        "notes": "Product descriptions and pitch materials are explicit alternatives to fetching a website. Value extraction, hierarchy, persona mapping and channel drafts can use supplied fictional text, while proof gaps remain explicit.",
+        "path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+        "skill_sha256": "34edbf20892973451146ea1805f16c88a0569e97c15d20750cf7ce69edbe9390",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-3/CedarArc Controls Search;no historical grant inherited.",
+          "reviewer": "Codex current conversation,complete original reading",
+          "reviewed_on": "2026-10-25",
+          "review_document": "validation/phase-6-1/applications/run-3/instruction-reviews.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase61-run-3",
+        "run_id": "phase61-run-3"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "third",
+      "skill": "cold-call-scripts",
+      "depends_on": [
+        "first",
+        "second"
+      ],
+      "requires": [
+        "inputs"
+      ],
+      "reason": "Use actual offer and proof-gap inventory in honest training scripts;block the unavailable social-proof statement.",
+      "skill_id": "skill-12f281253d9f",
+      "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+      "source_sha256": "eda3e3c1810cf3a6d20c65ff50f139e9b0ad43f648275798dc2439b9a980a70f",
+      "review": {
+        "skill_id": "skill-12f281253d9f",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          13,
+          20,
+          22,
+          24,
+          48,
+          60
+        ],
+        "notes": "Core cold-call, no-show, and voicemail drafting templates are present. Missing optional references/objections.md limits objection-specific tasks. Use fictional context; do not fabricate social proof or place calls.",
+        "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+        "skill_sha256": "eda3e3c1810cf3a6d20c65ff50f139e9b0ad43f648275798dc2439b9a980a70f",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-3/CedarArc Controls Search;no historical grant inherited.",
+          "reviewer": "Codex current conversation,complete original reading",
+          "reviewed_on": "2026-10-25",
+          "review_document": "validation/phase-6-1/applications/run-3/instruction-reviews.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase61-run-3",
+        "run_id": "phase61-run-3"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    }
+  ],
+  "missing_information": [],
+  "status": "ready_for_codex"
+}

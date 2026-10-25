@@ -1,0 +1,28 @@
+{
+  "queries": [
+    "Design RevOps lifecycle routing and closed loop analytics readback."
+  ],
+  "steps": [
+    {
+      "id": "first",
+      "skill": "revops",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "inputs"
+      ],
+      "reason": "Produce the first objective-specific analytical artifact."
+    },
+    {
+      "id": "second",
+      "skill": "closed-loop-analytics-upgrade",
+      "depends_on": [
+        "first"
+      ],
+      "requires": [
+        "inputs"
+      ],
+      "reason": "Use the actual first output to complete the complementary deliverable."
+    }
+  ]
+}

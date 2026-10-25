@@ -1,0 +1,5 @@
+# Proposed routing — fictional SableDock
+
+Suppression and existing-account ownership precede new-lead assignment. First match:named account→existing accountableAE;second:documented territory/language match→available qualified owner;third:capacity-aware round robin among active reps. If no match or capacity is unknown→Sales Manager fallback queue. Never leave ownership blank or assign to an unavailable rep. Priority influences review ordering,not permission to send.
+
+Log lead ID,rule version,matched conditions,assigned/fallback owner,time,capacity state and reason. Alert owner on a future reviewed implementation;escalate SLA breach to manager without sending any prospect message. Duplicate candidates require human review;CRM wins canonical identity only after a reviewed merge decision. Late data must create a review event rather than silently move ownership. Proposed response targets use the lifecycle document. No form-submit enrichment,calendar booking or service connection is included.

@@ -1,0 +1,25 @@
+experiment:
+  name: fictional-shift-ownership-opener
+  hypothesis: A shift-ownership opener improves positive reply rate for the same cohort.
+  type: copy-only
+  variable: opening sentence only
+  constants: [subject, remaining_body, CTA, offer, audience, geography, infrastructure, sequence_timing]
+success_criteria:
+  positive_reply_rate_target: 0.03
+  baseline: 0.02
+  minimum_sends_per_arm: 2000
+  measurement_date: 2026-11-23
+  sample_size_status: source heuristic; power unverified
+arms:
+  control:
+    smartlead_campaign_id: null
+    description: next-action opener from actual angle output
+  variant:
+    smartlead_campaign_id: null
+    description: second-shift ownership opener from actual angle output
+results:
+  control_positive_reply_rate: null
+  variant_positive_reply_rate: null
+  winner: null
+  confidence: null
+  decision: null

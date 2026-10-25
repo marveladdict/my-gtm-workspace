@@ -1,0 +1,51 @@
+[
+  {
+    "run": "run-1",
+    "company": "ElmSpire Renewal",
+    "skills": [
+      "persona-insights-analysis",
+      "pain-identifier"
+    ]
+  },
+  {
+    "run": "run-2",
+    "company": "ReefStencil Planning",
+    "skills": [
+      "campaign-angle-finder",
+      "experiment-design"
+    ]
+  },
+  {
+    "run": "run-3",
+    "company": "CedarArc Controls Search",
+    "skills": [
+      "offer-definer",
+      "value-prop-lister",
+      "cold-call-scripts"
+    ]
+  },
+  {
+    "run": "run-4",
+    "company": "NorthLoom Academy",
+    "skills": [
+      "linkedin-outbound-angle",
+      "linkedin-sequence"
+    ]
+  },
+  {
+    "run": "run-5",
+    "company": "FlintHarbor Advisory",
+    "skills": [
+      "outbound-analyst",
+      "email-metrics-benchmarks"
+    ]
+  },
+  {
+    "run": "run-6",
+    "company": "SableDock Systems",
+    "skills": [
+      "revops",
+      "closed-loop-analytics-upgrade"
+    ]
+  }
+]

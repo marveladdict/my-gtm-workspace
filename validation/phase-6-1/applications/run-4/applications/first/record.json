@@ -1,0 +1,54 @@
+{
+  "skill_id": "skill-afe2977a350f",
+  "path": "skills-library/linkedin/linkedin-outbound-angle/SKILL.md",
+  "source_sha256": "018298c998f78ffdcbe77af6fc0955cef36ee25d50e5bdda2562a03d45b08fe1",
+  "reason": "Produce the first objective-specific analytical artifact.",
+  "step": "first",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-4/NorthLoom Academy;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-4/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/first/input.json",
+    "sha256": "31af0a70aaed89027308a817eb5a9d6bdcc676cd979bc2a486930bac9373597a"
+  },
+  "output": {
+    "path": "applications/first/output.md",
+    "sha256": "4dab450f1b8a04d0c7f81aed600b8fdc7eb945cda7f512c13fd519134fb326e4"
+  },
+  "handoffs": [],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Profile analysis and fit"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Primary angle"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Two backup angles"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Conversation strategy"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Supplied post drives primary angle;technology unknown scores zero;no authority or ROI claimed.",
+    "Completed the reviewed fictional text deliverable;no external operations or real commercial evidence."
+  ]
+}

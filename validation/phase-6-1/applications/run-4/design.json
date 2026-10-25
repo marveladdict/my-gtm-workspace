@@ -1,0 +1,28 @@
+{
+  "queries": [
+    "Analyze a LinkedIn profile angle then draft LinkedIn messages."
+  ],
+  "steps": [
+    {
+      "id": "first",
+      "skill": "linkedin-outbound-angle",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "inputs"
+      ],
+      "reason": "Produce the first objective-specific analytical artifact."
+    },
+    {
+      "id": "second",
+      "skill": "linkedin-sequence",
+      "depends_on": [
+        "first"
+      ],
+      "requires": [
+        "inputs"
+      ],
+      "reason": "Use the actual first output to complete the complementary deliverable."
+    }
+  ]
+}

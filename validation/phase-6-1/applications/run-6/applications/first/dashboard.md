@@ -1,0 +1,5 @@
+# Proposed dashboard — fictional SableDock
+
+Marketing view:eligible leads,MQL/eligible lead,source mix,missing-fit rate and suppressed counts. Sales view:SQL/MQL,opportunities/SQL,meeting-held/booked,unassigned count,median/p95 response time with business-calendar definition,and owner workloads. Executive view:won/qualified opportunities,pipeline value and coverage against a supplied quota;CAC=approvedsales+marketingcost/newcustomers only if both are observed. LTV:CAC is unknown without retention and cost data.
+
+Each metric stores numerator,denominator,window,cohort ID,rule version and source status. GenericCRM stage events supply lifecycle metrics;manual review supplies correction/missed-win labels;no live pulls occurred. ProposedSLA4business hours is operational policy,not a validated conversion threshold. Source numerical benchmarks remain unverified context. Compare frozenbaseline andcandidate cohorts without mixing source populations;report uncertainty and downside metrics before celebrating improved precision. Missing values remain unknown,not zero. The downstream readback is responsible for a promotion/hold decision.

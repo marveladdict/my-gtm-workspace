@@ -117,6 +117,12 @@ class Hub:
     def interpret(self, request):
         if not isinstance(request, str) or not request.strip() or len(request) > 2000:
             raise ValueError('Describe a task in 1–2000 characters.')
+        from .contradictions import conflicts
+        clashes = conflicts(request)
+        if clashes:
+            return {'request': request.strip(), 'primary_intent': None, 'capabilities': {},
+                    'task_facets': {}, 'constraints': [], 'conflicts': clashes,
+                    'method': 'Bounded explicit requirement conflicts; clarification required before retrieval.'}
         text = request.strip().casefold()
         hits = {key: [phrase for phrase in config[1] if phrase_in(text, phrase)]
                 for key, config in CAPABILITIES.items()}
@@ -201,6 +207,11 @@ class Hub:
         if type(limit) is not int or not 1 <= limit <= 20:
             raise ValueError('Result limit must be between 1 and 20.')
         interpretation = self.interpret(request)
+        if interpretation.get('conflicts'):
+            message = 'Clarification needed: ' + ' '.join(c['explanation'] for c in interpretation['conflicts'])
+            return {'kind': 'discovery', 'interpretation': interpretation, 'catalog_size': len(self.rows),
+                    'status': 'clarification_needed', 'results': [], 'deferred_overlaps': [],
+                    'next_action': message, 'safety': dict(SAFETY)}
         intent_keys = list(interpretation['capabilities']) if capabilities is None else list(capabilities)
         primary_keys = {'outbound': ['sequence', 'messaging'], 'enrichment': ['clay'] if 'clay' in intent_keys else ['enrichment']}.get(interpretation['primary_intent'], [interpretation['primary_intent']])
         if any(key not in CAPABILITIES for key in intent_keys):
@@ -305,6 +316,10 @@ class Hub:
 
     def plan(self, request, context=None):
         interpretation = self.interpret(request)
+        if interpretation.get('conflicts'):
+            return {'kind': 'plan', 'status': 'clarification_needed', 'interpretation': interpretation,
+                    'steps': [], 'message': 'Clarify conflicting requirements: ' + ' '.join(c['explanation'] for c in interpretation['conflicts']),
+                    'safety': dict(SAFETY)}
         chosen_workflow = interpretation['primary_intent']
         if context is None:
             context = {}

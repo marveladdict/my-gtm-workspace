@@ -1,0 +1,26 @@
+{
+  "unit_tests": 168,
+  "unit_failures": 0,
+  "unit_errors": 0,
+  "unit_runtime_seconds": 67.94,
+  "validator_exit_codes": {
+    "hub": 0,
+    "catalog": 0,
+    "phase5": 0,
+    "phase6": 0,
+    "phase61": 0,
+    "history": 0
+  },
+  "historical_status": "PARTIAL",
+  "distinct_complete_skills": 12,
+  "distinct_partial_skills": 1,
+  "applications": 13,
+  "handoffs": 8,
+  "final_contributions": 13,
+  "unchanged_imports": 158,
+  "protected_files": 799,
+  "remaining_exploratory_conflict_failures": 0,
+  "overall_readiness": "PARTIAL",
+  "exploratory_conflicts_fixed": 2,
+  "legacy120_final_full_response_mismatches": 0
+}

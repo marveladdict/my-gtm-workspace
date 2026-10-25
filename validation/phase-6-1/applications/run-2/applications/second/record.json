@@ -1,0 +1,72 @@
+{
+  "skill_id": "skill-764451ec2f90",
+  "path": "skills-library/optimization/experiment-design/SKILL.md",
+  "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+  "reason": "Use the actual first output to complete the complementary deliverable.",
+  "step": "second",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-2/ReefStencil Planning;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-2/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/second/input.json",
+    "sha256": "0e4a6832317634bd1f41427cf8fcf10e9e7c751dbc644e70d43501df99212f3a"
+  },
+  "output": {
+    "path": "applications/second/output.md",
+    "sha256": "c72904f1d75d6f861e979bfef701e4db2c73b53843d86733cbc39b51edbfdfef"
+  },
+  "handoffs": [
+    {
+      "producer": "first",
+      "consumer": "second",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "0b59654148170c6df71b66fc8c044d3686204e41327fcd5df386061818af808c",
+      "source_excerpt": "second-shift ownership is the first opener hypothesis",
+      "consumer_excerpt": "second-shift ownership is the first opener hypothesis",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Hypothesis and arms"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Sampling and decisions"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Artifact and boundaries"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "One opener variable;healthy synthetic baseline;sample heuristic and all null results honest.",
+    "Completed local fictional text scope,not external business execution or market validation."
+  ],
+  "additional_artifacts": [
+    {
+      "path": "applications/second/experiment.yaml",
+      "sha256": "b4670090e219456bed630017e677a4834c3fc6caab31bbc91bd86ad0bd6a2722"
+    }
+  ]
+}

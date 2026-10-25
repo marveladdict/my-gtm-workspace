@@ -1,0 +1,62 @@
+[
+  {
+    "skill_id": "skill-08154f647a95",
+    "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+    "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+    "complete_source_read": true,
+    "method_review": "Complete129-line original read. Core extraction,feature-to-outcome ladder,three levels andone-liners,three5–7word subjects,two-sentence opener,<=80characterLinkedIn draft. No real proof exists;unknowns retained.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-3/CedarArc Controls Search;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-3/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-7d2fc1de96d4",
+    "path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+    "source_sha256": "34edbf20892973451146ea1805f16c88a0569e97c15d20750cf7ce69edbe9390",
+    "complete_source_read": true,
+    "method_review": "Complete original read. Inventory supplied product materials by seven possible categories,only supported findings,three personas,three tiers,channel variants,proof table and gaps. No website fetch or invented proof.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-3/CedarArc Controls Search;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-3/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-12f281253d9f",
+    "path": "skills-library/sdr-tools/cold-call-scripts/SKILL.md",
+    "source_sha256": "eda3e3c1810cf3a6d20c65ff50f139e9b0ad43f648275798dc2439b9a980a70f",
+    "complete_source_read": true,
+    "method_review": "Complete95-line original read. Five-step call,no-show andshort voicemail. No real proof or verifiedphone available;the social-proof step is explicitly blocked rather than fabricated,so the application will bePARTIAL. No optionalColdIQ,packages,objectioncompanion or dialing.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-3/CedarArc Controls Search;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-3/instruction-reviews.json"
+    }
+  }
+]

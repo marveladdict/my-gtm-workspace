@@ -1,0 +1,42 @@
+[
+  {
+    "skill_id": "skill-afe2977a350f",
+    "path": "skills-library/linkedin/linkedin-outbound-angle/SKILL.md",
+    "source_sha256": "018298c998f78ffdcbe77af6fc0955cef36ee25d50e5bdda2562a03d45b08fe1",
+    "complete_source_read": true,
+    "method_review": "Complete339-line original read. Use suppliedfictionalprofile,ten analysisareas,weighted10pointfit,signal-led primary+two backups,DM/email/connectionhooks andevidence. Inferredauthority remains assumption;noURLfetch.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-4/NorthLoom Academy;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-4/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-f21e330a0c98",
+    "path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+    "source_sha256": "dcdc60bdabedf70166d1d34984e441ab12ccac31fd5dc1f785cb0c2a7819a7d1",
+    "complete_source_read": true,
+    "method_review": "Complete292-line original read. Post-acceptancefiction only,M1/M2A/M2B40–70words,observation-first,noI/companypitchinM1,singlequestion,suppliedresourceonly,timingandmultichannelpause.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-4/NorthLoom Academy;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-4/instruction-reviews.json"
+    }
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "skill_id": "skill-f21e330a0c98",
+  "path": "skills-library/linkedin/linkedin-sequence/SKILL.md",
+  "source_sha256": "dcdc60bdabedf70166d1d34984e441ab12ccac31fd5dc1f785cb0c2a7819a7d1",
+  "reason": "Use the actual first output to complete the complementary deliverable.",
+  "step": "second",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-4/NorthLoom Academy;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-4/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/second/input.json",
+    "sha256": "999ed370810273457f136e62d183cd643626160fe36a6ea6bece07d0da9376ed"
+  },
+  "output": {
+    "path": "applications/second/output.md",
+    "sha256": "fbceb93763111eeb093be502bc5a6597c1ca48d7ba64c9b77163a5288244f93e"
+  },
+  "handoffs": [
+    {
+      "producer": "first",
+      "consumer": "second",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "4dab450f1b8a04d0c7f81aed600b8fdc7eb945cda7f512c13fd519134fb326e4",
+      "source_excerpt": "demonstrate handover competence beyond attendance",
+      "consumer_excerpt": "demonstrate handover competence beyond attendance",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## MESSAGE1"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## MESSAGE2A"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## MESSAGE2B"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Sequence notes"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Three actual drafts use upstream post angle;fictional reply and supplied checklist only.",
+    "Completed local fictional text scope,not external business execution or market validation."
+  ]
+}

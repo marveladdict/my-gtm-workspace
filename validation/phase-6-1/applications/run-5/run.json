@@ -1,0 +1,24 @@
+{
+  "operator": "Codex",
+  "status": "PASS",
+  "external_actions": [],
+  "imported_code_executed": false,
+  "applications": [
+    {
+      "step": "first",
+      "record": "applications/first/record.json"
+    },
+    {
+      "step": "second",
+      "record": "applications/second/record.json"
+    }
+  ],
+  "final_deliverable": {
+    "path": "strategy.md",
+    "sha256": "92d847defb6165dbd59f666864112ff3e00e8d76d98ef581c4e16424d222544c"
+  },
+  "synthesis_input": {
+    "path": "synthesis-input.json",
+    "sha256": "0ae624409bff2c5d2a066f7716d009771f9504dde25d3a998a3bbbafe05c8009"
+  }
+}

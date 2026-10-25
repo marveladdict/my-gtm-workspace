@@ -1,0 +1,122 @@
+[
+  {
+    "id": "C01",
+    "request": "Draft sales emails and do not write any email text.",
+    "should_clarify": true
+  },
+  {
+    "id": "C02",
+    "request": "Create a buyer persona but never define any buyer roles.",
+    "should_clarify": true
+  },
+  {
+    "id": "C03",
+    "request": "Build an ICP while excluding all account targeting decisions.",
+    "should_clarify": true
+  },
+  {
+    "id": "C04",
+    "request": "Design a single-variable test changing the audience and offer simultaneously.",
+    "should_clarify": true
+  },
+  {
+    "id": "C05",
+    "request": "Run a one-factor experiment changing subject and timing at once.",
+    "should_clarify": true
+  },
+  {
+    "id": "C06",
+    "request": "Send email now without accessing any external account.",
+    "should_clarify": true
+  },
+  {
+    "id": "C07",
+    "request": "Launch LinkedIn messages today but never connect to an account.",
+    "should_clarify": true
+  },
+  {
+    "id": "C08",
+    "request": "Verify real email deliverability entirely offline and report confirmed valid addresses.",
+    "should_clarify": true
+  },
+  {
+    "id": "C09",
+    "request": "Use at most 2 touchpoints and at least 5 touchpoints.",
+    "should_clarify": true
+  },
+  {
+    "id": "C10",
+    "request": "Limit the sequence to 3 steps but require a minimum of 6 steps.",
+    "should_clarify": true
+  },
+  {
+    "id": "C11",
+    "request": "Draft emails without sending any messages.",
+    "should_clarify": false
+  },
+  {
+    "id": "C12",
+    "request": "Do not draft emails; define buyer personas instead.",
+    "should_clarify": false
+  },
+  {
+    "id": "C13",
+    "request": "Compare email or phone as alternative channels.",
+    "should_clarify": false
+  },
+  {
+    "id": "C14",
+    "request": "Plan an offline email verification checklist; do not verify real addresses.",
+    "should_clarify": false
+  },
+  {
+    "id": "C15",
+    "request": "Design a single-variable experiment with fixed audience and offer.",
+    "should_clarify": false
+  },
+  {
+    "id": "C16",
+    "request": "Analyze a past multi-factor experiment without calling it a single-variable test.",
+    "should_clarify": false
+  },
+  {
+    "id": "C17",
+    "request": "Use at least 2 touchpoints and at most 5 touchpoints.",
+    "should_clarify": false
+  },
+  {
+    "id": "C18",
+    "request": "Explain why no replies arrived in a fictional campaign.",
+    "should_clarify": false
+  },
+  {
+    "id": "C19",
+    "request": "Draft LinkedIn messages without accessing an external account.",
+    "should_clarify": false
+  },
+  {
+    "id": "C20",
+    "request": "Generate an ICP first, then narrow the buyer personas.",
+    "should_clarify": false
+  },
+  {
+    "id": "C21",
+    "request": "Either draft email copy or do not draft it; explain the tradeoff.",
+    "should_clarify": false
+  },
+  {
+    "id": "C22",
+    "request": "Write a report explaining the sentence: \"send emails but never access accounts\".",
+    "should_clarify": false
+  },
+  {
+    "id": "C23",
+    "request": "Do not claim email deliverability; explain offline verification limitations.",
+    "should_clarify": false
+  },
+  {
+    "id": "C24",
+    "request": "Define targeting for US or Canadian firms, with no sending.",
+    "should_clarify": false
+  }
+]

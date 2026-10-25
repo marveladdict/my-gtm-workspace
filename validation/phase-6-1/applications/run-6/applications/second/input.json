@@ -1,0 +1,70 @@
+{
+  "brief_sha256": "b55e821aa1af200f328a7220305aa6bb04f86a2c6c87e5e708cb704d41be408f",
+  "brief": {
+    "id": "run-6",
+    "company": "SableDock Systems",
+    "objective": "Design RevOps lifecycle routing and closed loop analytics readback for a fictional B2B software team.",
+    "skills": [
+      "revops",
+      "closed-loop-analytics-upgrade"
+    ],
+    "queries": [
+      "Design RevOps lifecycle routing and closed loop analytics readback."
+    ],
+    "product": "Contract-review workflow software.",
+    "pricing": "USD30,000ACV assumption.",
+    "inputs": {
+      "motion": "sales-led",
+      "sales_cycle_days": 60,
+      "stack": "Fictional generic CRM of record,manual marketing queue,no accounts connected",
+      "monthly_leads": 200,
+      "current_mql": "Any whitepaper download",
+      "problem": "Leads lack an owner and high-fit nonengaged accounts are prematurely assigned",
+      "current_sla": "none",
+      "goal": "Fit-plus-engagement MQL definition and accountable routing;paper specifications only,no form-submit enrichment",
+      "cohorts": {
+        "fictional": true,
+        "baseline_window": "2026-08-01 through2026-08-31",
+        "candidate_window": "2026-09-01 through2026-09-30",
+        "eligible_each": 100,
+        "baseline_mql": 40,
+        "candidate_mql": 30,
+        "baseline_sql": 12,
+        "candidate_sql": 12,
+        "baseline_missed_wins": 3,
+        "candidate_missed_wins": 4,
+        "baseline_correction_rate": 0.1,
+        "candidate_correction_rate": 0.2,
+        "baseline_runtime_seconds": 1.0,
+        "candidate_runtime_seconds": 1.4,
+        "baseline_cost_units": 10,
+        "candidate_cost_units": 14
+      },
+      "cohort_note": "Synthetic historical trial of fit-plus-engagement routing;new RevOps design must not claim promotion merely because precision improves. Current design is unshipped.",
+      "reference_context_files": "No supplied product marketing files;check existence before use."
+    },
+    "fictional": true,
+    "label": "All businesses,people,events,quotes andmeasurements are invented fixture inputs;not external evidence.",
+    "scope": "Current user Phase6.1 fictional text application only;no code imports,services,real data or external GTM actions."
+  },
+  "handoffs": [
+    {
+      "producer": "first",
+      "consumer": "second",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "6df8ad35a909011ff7bdaf080cd74cf2256f99e3532e8bc061923603c8376fdb",
+      "source_excerpt": "fit plus engagement requires a holdout before promotion",
+      "consumer_excerpt": "fit plus engagement requires a holdout before promotion",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "first": "# SableDock RevOps design\n\nFICTIONAL sales-led software,USD30,000ACV,60-day sales cycle,200leads/month,generic CRM of record and manual marketing queue. Current MQL=any whitepaper download;no SLA. Context-file check found no product-marketing file. This is a paper specification,no CRM implementation or account access. Source speed/benchmark claims are unverified;the required documents below use explicit proposed rules instead.\n\n## Five standalone specifications\n\n1. `lifecycle.md`:fit and engagement are both necessary;distinguish inbound lifecycle from outbound response stages. Proposed4-business-hour contact/48-hour acceptance SLA is a review target,not observed performance.\n2. `scoring.md`:fit60/engagement40,threshold60 with minimumfit40 and engagement15;unknowns held,unsubscribes suppressed. No outcome-trained or validated predictive model claimed.\n3. `routing.md`:named-account ownership first,territory next,capacity-aware rotation last;fallback queue with accountable manager. Decisions need audit records.\n4. `pipeline.md`:stage fields and exit evidence,stale/skip alerts,term-approval gates;no automatic proposals or external writes.\n5. `dashboard.md`:marketing/sales/executive views with exact denominators,unknown cost/LTV explicitly absent.\n\n## Scoring and evidence limit\n\nThe brief supplies synthetic aggregate trials,but no eligible won/lost feature rows at decision time. Therefore do not claim to train or validate the new score. Freeze the proposed rule,define a later outcome-observed holdout,and report precision,recall,missed wins,false positives and review workload before promotion. Missing labels make recall unknown. The downstream readback should compare supplied trial counts and reject promotion if downside worsens or trial identity differs from this design.\n\n## Implementation boundary and ownership\n\nOperations Lead owns the draft rule and rollback decision;Marketing/Sales/CS must review definitions before any live pilot. GenericCRM remains canonical;duplicate matches go to human review,never silent merges. Unassigned leads escalate to the Sales Manager;unknown fit does not become a low score or automatic rejection. Changes require a frozen version,owner,date and rollback pointer.\n\nNo form-submit enrichment,booking integration or external routing branch is selected;the original's additional inbound-routing reference is therefore outside this scope. Optional reference templates are absent and not claimed read. ProposedSLA,score and dashboards are specification outputs,not deployed operations or observed commercial improvements.\n\nHandoff anchor: fit plus engagement requires a holdout before promotion\n"
+  }
+}

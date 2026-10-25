@@ -1,0 +1,42 @@
+{
+  "run": "run-5",
+  "assessment": "Separate post-production same-model assessment;not independent validation.",
+  "status": "PASS",
+  "scores": {
+    "relevance": {
+      "score": 4,
+      "explanation": "Diagnosis and benchmark reconciliation directly address campaign fixture."
+    },
+    "method_fidelity": {
+      "score": 3,
+      "explanation": "Core methods applied;source benchmark claims remain unverified."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "Prior downside warning preserved rather than overridden by opens."
+    },
+    "consistency": {
+      "score": 4,
+      "explanation": "PRR,meetings and denominator populations remain separate."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "Cause,cohorts and absentmetrics explicit."
+    },
+    "plausibility": {
+      "score": 3,
+      "explanation": "Recommended review plausible;commercial effect unknown."
+    },
+    "usefulness": {
+      "score": 3,
+      "explanation": "Concrete no-scale decision;no sender repair."
+    },
+    "no_invented_evidence": {
+      "score": 4,
+      "explanation": "All counts are frozen fiction,not platform observations."
+    }
+  },
+  "total": 29,
+  "maximum": 32,
+  "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+}

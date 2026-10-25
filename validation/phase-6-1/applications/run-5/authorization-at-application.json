@@ -1,0 +1,32 @@
+{
+  "authorization_id": "phase61-run-5",
+  "run_id": "phase61-run-5",
+  "state": "active",
+  "capabilities": [
+    "instruction_application"
+  ],
+  "scope": "fictional_text_only",
+  "expires_at": "2026-10-26T08:18:23.194632+00:00",
+  "run_directory": "validation/phase-6-1/applications/run-5",
+  "objective_sha256": "e818e15dcbdaf0398b5d0892dc1b12e069965e0383f808392f15dcb9db45e78f",
+  "brief_sha256": "1bb25adff0151d760782236b278a69b11ab7402aca8503d1203565e6df2ab032",
+  "design_sha256": "ede1d62427ed37d46bd10a0a4ddb493c8af73686855ad0bc852098a082d64f68",
+  "review_evidence": {
+    "path": "validation/phase-6-1/applications/run-5/instruction-reviews.json",
+    "sha256": "b0855dc6f86a842149d2a9a011b881fee49e137a30a86131a6454f251267e00c"
+  },
+  "skills": [
+    {
+      "skill_id": "skill-e56a2de19d92",
+      "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+      "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+      "review_sha256": "7914b5e0bf966586379940c28ed8a53a85f81997c9c522528afa00fc47aba67e"
+    },
+    {
+      "skill_id": "skill-57cadf8fc40a",
+      "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+      "source_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+      "review_sha256": "cd2097e56ef81e104712c760f4921ed8830ba7afa57e27b67289cfdd17e573f0"
+    }
+  ]
+}

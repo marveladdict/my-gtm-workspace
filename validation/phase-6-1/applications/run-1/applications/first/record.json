@@ -1,0 +1,50 @@
+{
+  "skill_id": "skill-d19bdedf2044",
+  "path": "skills-library/personalization/persona-insights-analysis/SKILL.md",
+  "source_sha256": "668e5a39488751b980eb3021c30f937400686887f28a55b69b89c69a7da86a69",
+  "reason": "Produce the first objective-specific analytical artifact.",
+  "step": "first",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-1/ElmSpire Renewal;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-1/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/first/input.json",
+    "sha256": "692c3b92bbda564b2f913ffee61d86497937bbc70248b0802c12a59c9f3bdfa8"
+  },
+  "output": {
+    "path": "applications/first/output.md",
+    "sha256": "735e83f095a09504179df9a88059dc53a260635721ad61d38ca96fbaed0c687d"
+  },
+  "handoffs": [],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Persona profile and exact verbatim bank"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Cross-persona synthesis and frequency"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Recommendations and full verbatim index"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Exact supplied11prospect turns and objection handling retained;one-call confidence low.",
+    "Completed the reviewed fictional text deliverable;no external operations or real commercial evidence."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "skill_id": "skill-e9ded2106354",
+  "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+  "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+  "reason": "Produce the first objective-specific analytical artifact.",
+  "step": "first",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-2/ReefStencil Planning;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-2/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/first/input.json",
+    "sha256": "ac0f99cfa9891529b92ddd2d992b98472791585449cbe6d205588bfb5a7fe1a0"
+  },
+  "output": {
+    "path": "applications/first/output.md",
+    "sha256": "0b59654148170c6df71b66fc8c044d3686204e41327fcd5df386061818af808c"
+  },
+  "handoffs": [],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Angle1"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Angle2"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Angle3"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Comparison and testing"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Three distinct pain hypotheses;signal-led opener first;50-send rule not treated as significance.",
+    "Completed the reviewed fictional text deliverable;no external operations or real commercial evidence."
+  ]
+}

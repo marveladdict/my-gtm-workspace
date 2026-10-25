@@ -1,0 +1,54 @@
+{
+  "skill_id": "skill-e56a2de19d92",
+  "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+  "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+  "reason": "Produce the first objective-specific analytical artifact.",
+  "step": "first",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-5/FlintHarbor Advisory;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-5/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/first/input.json",
+    "sha256": "f54ed92147b59d38d9dbbcca1fd3cab3d238072281168e5610199e932f932aa0"
+  },
+  "output": {
+    "path": "applications/first/output.md",
+    "sha256": "0bb74dc81696e9c5de20394b253d49c7c38bacdfdeeae55b025b92ca01ec9b40"
+  },
+  "handoffs": [],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Priority1"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Priority2"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Priority3"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Priority4"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "All denominators recomputed;0.2%PRR kept distinct from0.1%meeting rate;causes unproved.",
+    "Completed the reviewed fictional text deliverable;no external operations or real commercial evidence."
+  ]
+}

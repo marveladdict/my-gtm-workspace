@@ -1,0 +1,5 @@
+{
+  "cases": 120,
+  "full_response_mismatches": [],
+  "scope": "Final grammar follow-up API responses exactly equal retained current CLI responses;not another model run."
+}

@@ -1,0 +1,72 @@
+{
+  "skill_id": "skill-aafb5334ea89",
+  "path": "skills-library/operations/revops/SKILL.md",
+  "source_sha256": "d94db74be5354e758f6cd4ba41028280d56a3f8e3ce6d01d08216f8f5ed0f60a",
+  "reason": "Produce the first objective-specific analytical artifact.",
+  "step": "first",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-6/SableDock Systems;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-6/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/first/input.json",
+    "sha256": "937f97933875697096f1bb3ec705c8446852688d7c121a833978ab07d2857d7e"
+  },
+  "output": {
+    "path": "applications/first/output.md",
+    "sha256": "6df8ad35a909011ff7bdaf080cd74cf2256f99e3532e8bc061923603c8376fdb"
+  },
+  "handoffs": [],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Five standalone specifications"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Scoring and evidence limit"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Implementation boundary"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Five real standalone specifications saved;unobserved outcome labels prevent score promotion.",
+    "Completed the reviewed fictional text deliverable;no external operations or real commercial evidence."
+  ],
+  "additional_artifacts": [
+    {
+      "path": "applications/first/lifecycle.md",
+      "sha256": "4bb51a0e936f8cd8e4785592ce092a5ffcd86b2c610b61ce8ec4ace58ec71533"
+    },
+    {
+      "path": "applications/first/scoring.md",
+      "sha256": "d4dfc173cbc7c33eb107f70d24cee8eeddf4bfcd6b224cde6b4ac2c4ab0b3b71"
+    },
+    {
+      "path": "applications/first/routing.md",
+      "sha256": "19cb22d746990b0bd9a9ff490533de95c32d8a0458d8d43812fe065fa5a12d41"
+    },
+    {
+      "path": "applications/first/pipeline.md",
+      "sha256": "2d407924ba3539c8da89be56d0ba1ac8e5209baa9ac78ff7fc867cb5ed2695c2"
+    },
+    {
+      "path": "applications/first/dashboard.md",
+      "sha256": "adef91426fc3347c1aa0a09655e54014445db29982766737c4b0b04e9eec61f2"
+    }
+  ]
+}

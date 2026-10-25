@@ -1,0 +1,39 @@
+{
+  "brief_sha256": "b55e821aa1af200f328a7220305aa6bb04f86a2c6c87e5e708cb704d41be408f",
+  "contributions": [
+    {
+      "producer": "first",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "6df8ad35a909011ff7bdaf080cd74cf2256f99e3532e8bc061923603c8376fdb",
+      "source_excerpt": "fit plus engagement requires a holdout before promotion",
+      "consumer_excerpt": "fit plus engagement requires a holdout before promotion",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    },
+    {
+      "producer": "second",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/second/output.md",
+      "source_sha256": "e92293307117a0af4298808ba974d0ed33e0c178940052d32bb6e3c0711cf744",
+      "source_excerpt": "precision improves but downside and provenance prevent promotion",
+      "consumer_excerpt": "precision improves but downside and provenance prevent promotion",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "outputs": {
+    "first": "# SableDock RevOps design\n\nFICTIONAL sales-led software,USD30,000ACV,60-day sales cycle,200leads/month,generic CRM of record and manual marketing queue. Current MQL=any whitepaper download;no SLA. Context-file check found no product-marketing file. This is a paper specification,no CRM implementation or account access. Source speed/benchmark claims are unverified;the required documents below use explicit proposed rules instead.\n\n## Five standalone specifications\n\n1. `lifecycle.md`:fit and engagement are both necessary;distinguish inbound lifecycle from outbound response stages. Proposed4-business-hour contact/48-hour acceptance SLA is a review target,not observed performance.\n2. `scoring.md`:fit60/engagement40,threshold60 with minimumfit40 and engagement15;unknowns held,unsubscribes suppressed. No outcome-trained or validated predictive model claimed.\n3. `routing.md`:named-account ownership first,territory next,capacity-aware rotation last;fallback queue with accountable manager. Decisions need audit records.\n4. `pipeline.md`:stage fields and exit evidence,stale/skip alerts,term-approval gates;no automatic proposals or external writes.\n5. `dashboard.md`:marketing/sales/executive views with exact denominators,unknown cost/LTV explicitly absent.\n\n## Scoring and evidence limit\n\nThe brief supplies synthetic aggregate trials,but no eligible won/lost feature rows at decision time. Therefore do not claim to train or validate the new score. Freeze the proposed rule,define a later outcome-observed holdout,and report precision,recall,missed wins,false positives and review workload before promotion. Missing labels make recall unknown. The downstream readback should compare supplied trial counts and reject promotion if downside worsens or trial identity differs from this design.\n\n## Implementation boundary and ownership\n\nOperations Lead owns the draft rule and rollback decision;Marketing/Sales/CS must review definitions before any live pilot. GenericCRM remains canonical;duplicate matches go to human review,never silent merges. Unassigned leads escalate to the Sales Manager;unknown fit does not become a low score or automatic rejection. Changes require a frozen version,owner,date and rollback pointer.\n\nNo form-submit enrichment,booking integration or external routing branch is selected;the original's additional inbound-routing reference is therefore outside this scope. Optional reference templates are absent and not claimed read. ProposedSLA,score and dashboards are specification outputs,not deployed operations or observed commercial improvements.\n\nHandoff anchor: fit plus engagement requires a holdout before promotion\n",
+    "second": "# SableDock closed-loop readback\n\nFICTIONAL. Uses the actual RevOps output: **fit plus engagement requires a holdout before promotion**. Verdict:**unproven;do not promote**. The new paper design is unshipped;supplied aggregate cohorts describe a fictional earlier trial,not verified results of this exact rule.\n\n## Change,owner and data status\n\nChange tested in fiction:fit-plus-engagement routing instead of download-only qualification. Proposed design owner:Operations Lead. Baseline window:August1–31,2026. Candidate:September1–30,2026. Source systems pulled:none. Inputs are frozen synthetic CRM/manual-review summaries,not platform analytics or a successful connector pull. Owner feedback,attribution completeness and decision-time won/lost rows are absent. No current-code,prompt,skill or CRM patch was promoted.\n\n## Baseline versus candidate\n\n| Metric | Baseline | Candidate | Delta and interpretation |\n| --- | ---: | ---: | --- |\n| SQL/MQL precision proxy | 12/40=30% | 12/30=40% | +10percentage points;not won-deal precision |\n| SQL/eligible | 12/100=12% | 12/100=12% | No improvement in qualified volume |\n| MQL review workload | 40 | 30 | -25%,but corrections worsen |\n| Reported missed wins | 3 | 4 | +1;true-win denominator unavailable |\n| Human correction rate | 10% | 20% | Doubled,adverse |\n| Runtime | 1.0seconds | 1.4seconds | +40%,adverse |\n| Cost | 10synthetic units | 14synthetic units | +40%;not actual spend |\n\nPrimary metric winner:candidate on SQL/MQL only. Secondary outcome volume is tied;downside is worse. Recall,false-positive win labels,and revenue effect cannot be calculated from these aggregates. Do not infer wins from SQLs or use an unknown denominator.\n\n## Judgment and caveats\n\nThe source's promotion rule requires a primary benefit or repeatable signal with acceptable downside. The candidate fails the downside condition and lacks exact rule identity,observed outcomes and comparable windows. August/September seasonality,cohort mix and manual-label changes are plausible confounders,not proven explanations. No statement that this is a completed live closed loop is warranted.\n\n## Candidate patch and next readback\n\nPropose a written rule-version/eligibility contract,not a change to an imported skill. Add decision-time feature timestamps,reason-coded corrections,capacity and suppression checks,and later won/lost labels. Freeze the next candidate before a new holdout;retain the prior fictional baseline until review. A real trial requires separate operational authorization and rollback ownership.\n\nNext proposed readback:November25,2026,conditional on an authorized cohort with sufficient follow-up. Report SQL/eligible and won-outcome precision/recall,missed wins,review workload,corrections,cost/runtime and attribution status. Decide keep testing,rollback or promote only from actual comparable evidence. Better-looking precision alone does not justify adoption.\n\nHandoff anchor: precision improves but downside and provenance prevent promotion\n"
+  }
+}
