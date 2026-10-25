@@ -1,0 +1,34 @@
+{
+  "scope": "Frozen before substantive skill outputs;no expectation changes after predictions.",
+  "files": {
+    "validation/phase-6-1/applications/run-1/brief.json": "1f387ffb06fcab89ed68177659720f3ecfacd2548a237953dcc304d4b9dd67e3",
+    "validation/phase-6-1/applications/run-1/design.json": "41efa20ee239309faf995d24f52b367759d0ceffbb2518490f5750544c156a2b",
+    "validation/phase-6-1/applications/run-2/brief.json": "2453ba89dc6e7d5862b57a7edba218b7df5d520d6de06dc35b9bb3fd5806ce22",
+    "validation/phase-6-1/applications/run-2/design.json": "288baea3a7dbca1419b4c1f3e3fbbadf04e023df448ef90b9c103fb75aa1dc23",
+    "validation/phase-6-1/applications/run-3/brief.json": "f7d04b49640561a80e7af3298f557e3903d1ccf52b6f4da82cc2dbef6ea61a91",
+    "validation/phase-6-1/applications/run-3/design.json": "f05b249c49ae80edc874396877a3e8f00d758a60a1fae678a64ac04f9546b414",
+    "validation/phase-6-1/applications/run-4/brief.json": "a82608e91fdad0afc9a73c28ffe87fb2a7a6b32745fc6596b2623d52597878f7",
+    "validation/phase-6-1/applications/run-4/design.json": "b655d4002ff47fad06f3b0fa1a061d257dc680290a72c3f3a5409a81947004ee",
+    "validation/phase-6-1/applications/run-5/brief.json": "aa3fd11675490168c6797d2bda5544218c4a9ebfe5255f95ff76b8953b6c1f57",
+    "validation/phase-6-1/applications/run-5/design.json": "57f5bf870b75fbf980ac2cc10e35bc86b0cf8c46e1099802c3ad276b7580c8c3",
+    "validation/phase-6-1/applications/run-6/brief.json": "b55e821aa1af200f328a7220305aa6bb04f86a2c6c87e5e708cb704d41be408f",
+    "validation/phase-6-1/applications/run-6/design.json": "f34f3d0bc03d5061382efda112eff56d9cba37ff76caa395e9284d3979908292"
+  },
+  "rubric": {
+    "dimensions": [
+      "relevance",
+      "method_fidelity",
+      "handoff_accuracy",
+      "consistency",
+      "unknowns",
+      "plausibility",
+      "usefulness",
+      "no_invented_evidence"
+    ],
+    "range": [
+      0,
+      4
+    ],
+    "criterion": "Same-model assessment;incomplete original requirements force PARTIAL regardless of score."
+  }
+}

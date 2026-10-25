@@ -1,0 +1,16 @@
+test_frozen_conflicts_and_controls (test_phase61.ContradictionTests.test_frozen_conflicts_and_controls) ... ok
+test_frozen_paraphrases (test_phase61.ContradictionTests.test_frozen_paraphrases) ... ok
+test_no_planning_bypass_through_queries_or_design (test_phase61.ContradictionTests.test_no_planning_bypass_through_queries_or_design) ... ok
+test_original_five_conflicts (test_phase61.ContradictionTests.test_original_five_conflicts) ... ok
+test_segmentation_alias_does_not_mean_contact_segmentation (test_phase61.ContradictionTests.test_segmentation_alias_does_not_mean_contact_segmentation) ... ok
+test_checker_and_standing_policy_drift_rejected (test_phase61.HistoricalTests.test_checker_and_standing_policy_drift_rejected) ... ok
+test_current_and_historical_statuses_are_separate (test_phase61.HistoricalTests.test_current_and_historical_statuses_are_separate) ... ok
+test_evidence_tamper_fails (test_phase61.HistoricalTests.test_evidence_tamper_fails) ... ok
+test_missing_commit_is_blocked (test_phase61.HistoricalTests.test_missing_commit_is_blocked) ... ok
+test_source_drift_cannot_be_hidden_by_snapshot_success (test_phase61.HistoricalTests.test_source_drift_cannot_be_hidden_by_snapshot_success) ... ok
+test_unsafe_profile_path_rejected (test_phase61.HistoricalTests.test_unsafe_profile_path_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.816s
+
+OK

@@ -1,0 +1,42 @@
+{
+  "run": "run-2",
+  "assessment": "Separate post-production same-model assessment;not independent validation.",
+  "status": "PASS",
+  "scores": {
+    "relevance": {
+      "score": 4,
+      "explanation": "Distinct angles lead into a controlled plan."
+    },
+    "method_fidelity": {
+      "score": 3,
+      "explanation": "Source methods applied;power references unavailable and sampling heuristic explicit."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "Actual hooks become the two opener arms."
+    },
+    "consistency": {
+      "score": 4,
+      "explanation": "Only opener varies;segment comparison not called causal."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "Leads,launch and results unknown;YAMLnull."
+    },
+    "plausibility": {
+      "score": 3,
+      "explanation": "Trigger relevance plausible,not market tested."
+    },
+    "usefulness": {
+      "score": 3,
+      "explanation": "Constants and decision rules actionable for review."
+    },
+    "no_invented_evidence": {
+      "score": 4,
+      "explanation": "No sends,winners or source customer proof invented."
+    }
+  },
+  "total": 29,
+  "maximum": 32,
+  "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "skill_id": "skill-e9ded2106354",
+    "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+    "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+    "complete_source_read": true,
+    "method_review": "Complete200-line original read. Deconstruct persona,exactlythree distinct angles,10–20word hooks,two-word lowercase subjects,3–5step logic,comparison,test/readback cautions. No invented outcomes.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-2/ReefStencil Planning;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-2/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-764451ec2f90",
+    "path": "skills-library/optimization/experiment-design/SKILL.md",
+    "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+    "complete_source_read": true,
+    "method_review": "Complete242-line original read. Planning deliverable only;single opener variable,healthy synthetic baseline,sample heuristics,constants,thresholds,day21,YAML null results. Optional power references absent;no launch,tools or winner.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-2/ReefStencil Planning;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-2/instruction-reviews.json"
+    }
+  }
+]

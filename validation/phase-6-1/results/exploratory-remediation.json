@@ -1,0 +1,82 @@
+[
+  {
+    "request": "Use a maximum of two messages and a minimum of five messages.",
+    "before_status": "FAIL",
+    "current_status": "PASS",
+    "actual": {
+      "kind": "discovery",
+      "interpretation": {
+        "request": "Use a maximum of two messages and a minimum of five messages.",
+        "primary_intent": null,
+        "capabilities": {},
+        "task_facets": {},
+        "constraints": [],
+        "conflicts": [
+          {
+            "code": "inverted_bounds",
+            "requirements": [
+              "at least 5 messages",
+              "at most 2 messages"
+            ],
+            "explanation": "The required minimum exceeds the permitted maximum for the same quantity."
+          }
+        ],
+        "method": "Bounded explicit requirement conflicts; clarification required before retrieval."
+      },
+      "catalog_size": 158,
+      "status": "clarification_needed",
+      "results": [],
+      "deferred_overlaps": [],
+      "next_action": "Clarification needed: The required minimum exceeds the permitted maximum for the same quantity.",
+      "safety": {
+        "mode": "planning_only",
+        "imported_skills_executed": false,
+        "external_actions": false,
+        "activation_performed": false,
+        "accounts_connected_by_hub": false,
+        "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+      }
+    },
+    "scope": "Post-evaluation defect regression,not an independent frozen holdout."
+  },
+  {
+    "request": "Either email or phone;draft emails but never write any email text.",
+    "before_status": "FAIL",
+    "current_status": "PASS",
+    "actual": {
+      "kind": "discovery",
+      "interpretation": {
+        "request": "Either email or phone;draft emails but never write any email text.",
+        "primary_intent": null,
+        "capabilities": {},
+        "task_facets": {},
+        "constraints": [],
+        "conflicts": [
+          {
+            "code": "email_output",
+            "requirements": [
+              "draft emails but never write any email",
+              "never write any email"
+            ],
+            "explanation": "Email text is required and its production is explicitly prohibited."
+          }
+        ],
+        "method": "Bounded explicit requirement conflicts; clarification required before retrieval."
+      },
+      "catalog_size": 158,
+      "status": "clarification_needed",
+      "results": [],
+      "deferred_overlaps": [],
+      "next_action": "Clarification needed: Email text is required and its production is explicitly prohibited.",
+      "safety": {
+        "mode": "planning_only",
+        "imported_skills_executed": false,
+        "external_actions": false,
+        "activation_performed": false,
+        "accounts_connected_by_hub": false,
+        "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+      }
+    },
+    "scope": "Post-evaluation defect regression,not an independent frozen holdout."
+  }
+]

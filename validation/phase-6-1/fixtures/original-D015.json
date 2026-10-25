@@ -1,0 +1,18 @@
+[
+  {
+    "id": "D015",
+    "family": "recruitment",
+    "paraphrase_group": "recruitment",
+    "request": "Segment accounts for a fictional niche engineering staffing business.",
+    "primary": "icp-definer",
+    "relevant": [
+      "icp-definer",
+      "persona-definer",
+      "offer-definer",
+      "trigger-finder"
+    ],
+    "required_complements": [],
+    "expected": "rank",
+    "abstention_reason": null
+  }
+]

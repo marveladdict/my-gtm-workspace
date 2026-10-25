@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Hypothesis and arms"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Sampling and decisions"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Artifact and boundaries"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "One opener variable;healthy synthetic baseline;sample heuristic and all null results honest.",
+    "Completed local fictional text scope,not external business execution or market validation."
+  ],
+  "additional_artifacts": [
+    {
+      "path": "applications/second/experiment.yaml",
+      "sha256": "b4670090e219456bed630017e677a4834c3fc6caab31bbc91bd86ad0bd6a2722"
+    }
+  ]
+}

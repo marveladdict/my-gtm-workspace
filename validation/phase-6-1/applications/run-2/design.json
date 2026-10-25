@@ -1,0 +1,29 @@
+{
+  "queries": [
+    "Generate three distinct campaign angles for an operations director.",
+    "Design a controlled single variable experiment."
+  ],
+  "steps": [
+    {
+      "id": "first",
+      "skill": "campaign-angle-finder",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "inputs"
+      ],
+      "reason": "Produce the first objective-specific analytical artifact."
+    },
+    {
+      "id": "second",
+      "skill": "experiment-design",
+      "depends_on": [
+        "first"
+      ],
+      "requires": [
+        "inputs"
+      ],
+      "reason": "Use the actual first output to complete the complementary deliverable."
+    }
+  ]
+}

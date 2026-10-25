@@ -1,0 +1,39 @@
+{
+  "id": "run-3",
+  "company": "CedarArc Controls Search",
+  "objective": "Define service packaging and a value proposition inventory for fictional specialist recruitment,then draft a cold call training script.",
+  "skills": [
+    "offer-definer",
+    "value-prop-lister",
+    "cold-call-scripts"
+  ],
+  "queries": [
+    "Define service packaging and write a cold call script.",
+    "value-prop-lister"
+  ],
+  "product": "Recruitment role-calibration workshop for industrial controls engineering.",
+  "pricing": "GBP6,000 for a three-week one-role rubric engagement; no sourcing or placement.",
+  "inputs": {
+    "icp": "Fictional UK industrial integrators,70–180staff,commissioning in90days",
+    "persona": "Engineering Director,technical champion; Managing Director signs,authority unverified",
+    "pain": "Repeated screening without an agreed controls competence rubric",
+    "features": [
+      "Role calibration",
+      "Fictional profile exercises",
+      "Acceptance decision log"
+    ],
+    "outcome_target": "One reviewed readiness rubric in three weeks",
+    "alternative": "Unstructured resume reviews",
+    "proof": "No real customer proof; social-proof slot must explicitly state unavailable rather than invent a customer result.",
+    "fictional_meeting": {
+      "prospect": "Example Morgan",
+      "scheduled": "2026-11-03 10:00 UTC",
+      "alternative": "2026-11-05 10:00 UTC"
+    },
+    "signal": "Fictional commissioning milestone90days away",
+    "call_scope": "Training scripts only,no number lookup or dialing. If proof requirement cannot be met,mark partial."
+  },
+  "fictional": true,
+  "label": "All businesses,people,events,quotes andmeasurements are invented fixture inputs;not external evidence.",
+  "scope": "Current user Phase6.1 fictional text application only;no code imports,services,real data or external GTM actions."
+}

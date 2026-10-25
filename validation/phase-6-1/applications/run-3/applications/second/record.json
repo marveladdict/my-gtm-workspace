@@ -1,0 +1,66 @@
+{
+  "skill_id": "skill-7d2fc1de96d4",
+  "path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+  "source_sha256": "34edbf20892973451146ea1805f16c88a0569e97c15d20750cf7ce69edbe9390",
+  "reason": "Audit offer claims against supplied product materials and map value to engineering,talent and budget owners.",
+  "step": "second",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-3/CedarArc Controls Search;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-3/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/second/input.json",
+    "sha256": "7d1c72ad89d447a0143d472eadeb2c48bc017942d80b62d149399cdcd74a6c6c"
+  },
+  "output": {
+    "path": "applications/second/output.md",
+    "sha256": "798d708fbda4064c2fdb889764fcf3ca45cea529cd84b4d0f5c0afbd6d8d87f2"
+  },
+  "handoffs": [
+    {
+      "producer": "first",
+      "consumer": "second",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "007cbd6f544f091727168d30da1bf060d6835174f96c630ba7d90ac763c262d5",
+      "source_excerpt": "one reviewed controls rubric without placement proof",
+      "consumer_excerpt": "one reviewed controls rubric without placement proof",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Primary value and inventory"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Persona mapping and hierarchy"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Proof table and gaps"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Only supported material statements categorized;customer proof explicitly absent and scope conflict identified.",
+    "Completed local fictional text scope,not external business execution or market validation."
+  ]
+}

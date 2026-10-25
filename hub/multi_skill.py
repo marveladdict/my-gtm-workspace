@@ -79,6 +79,11 @@ def prepare(hub, request, brief=None, design=None, *, authorization_id=None, run
               'operator': 'Codex', 'notice': NOTICE, 'discovery': raw,
               'external_actions': [], 'steps': [], 'missing_information': [],
               'status': 'awaiting_codex_design'}
+    clashes = [c for query in raw for c in query['result']['interpretation'].get('conflicts', [])]
+    if clashes:
+        result.update(status='clarification_needed', conflicts=clashes,
+                      missing_information=['Resolve the conflicting objective or deliverable query before selecting skills.'])
+        return result
     if not design.get('steps'):
         result['missing_information'] = ['Codex must select complementary candidates, explain selection and supply dependencies.']
         return result

@@ -1,0 +1,38 @@
+{
+  "request": "Draft emails if approved;otherwise do not write any email text.",
+  "actual": {
+    "kind": "discovery",
+    "interpretation": {
+      "request": "Draft emails if approved;otherwise do not write any email text.",
+      "primary_intent": null,
+      "capabilities": {},
+      "task_facets": {},
+      "constraints": [],
+      "conflicts": [
+        {
+          "code": "email_output",
+          "requirements": [
+            "draft emails",
+            "do not write any email"
+          ],
+          "explanation": "Email text is required and its production is explicitly prohibited."
+        }
+      ],
+      "method": "Bounded explicit requirement conflicts; clarification required before retrieval."
+    },
+    "catalog_size": 158,
+    "status": "clarification_needed",
+    "results": [],
+    "deferred_overlaps": [],
+    "next_action": "Clarification needed: Email text is required and its production is explicitly prohibited.",
+    "safety": {
+      "mode": "planning_only",
+      "imported_skills_executed": false,
+      "external_actions": false,
+      "activation_performed": false,
+      "accounts_connected_by_hub": false,
+      "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+    }
+  },
+  "expected": "not clarification_needed;these are conditional alternatives"
+}

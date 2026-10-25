@@ -1,0 +1,32 @@
+{
+  "authorization_id": "phase61-run-6",
+  "run_id": "phase61-run-6",
+  "state": "active",
+  "capabilities": [
+    "instruction_application"
+  ],
+  "scope": "fictional_text_only",
+  "expires_at": "2026-10-26T08:18:23.195706+00:00",
+  "run_directory": "validation/phase-6-1/applications/run-6",
+  "objective_sha256": "43037d59b92af71a9af9d11331c0b39424e0e1f19f63db337a14443f1a708c90",
+  "brief_sha256": "9217de4cb5e091166fec47684331d7af654eff13eefedef6cb75ad3a1823f766",
+  "design_sha256": "5a258d4ef567bdff41b3c2496e16bf47587e4e854becd85edc630a9c9d6cdecf",
+  "review_evidence": {
+    "path": "validation/phase-6-1/applications/run-6/instruction-reviews.json",
+    "sha256": "b0f100caa5d059613f82fb501ddec24674d417e55a201b272693e68042c1835f"
+  },
+  "skills": [
+    {
+      "skill_id": "skill-aafb5334ea89",
+      "path": "skills-library/operations/revops/SKILL.md",
+      "source_sha256": "d94db74be5354e758f6cd4ba41028280d56a3f8e3ce6d01d08216f8f5ed0f60a",
+      "review_sha256": "f61a93c6bce6df434aac0554527db86c65ec64ae17c419b7f5589baaf9121f37"
+    },
+    {
+      "skill_id": "skill-64b57d48a3f9",
+      "path": "skills-library/analytics/closed-loop-analytics-upgrade/SKILL.md",
+      "source_sha256": "a3c096bdf46f02fe2f7bff76391c4bff601ec4c24906b4ffe47106058980d3ac",
+      "review_sha256": "39f625587450bbb99c39b5416bd781994330bc27190b5df3024aa856324f39eb"
+    }
+  ]
+}

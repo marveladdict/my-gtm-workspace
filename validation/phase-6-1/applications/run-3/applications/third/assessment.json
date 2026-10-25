@@ -1,0 +1,24 @@
+{
+  "status": "PARTIAL",
+  "method_requirements_followed": [
+    {
+      "requirement": "Five-step framework with unavailable proof explicitly blocked",
+      "output_excerpt": "## Five-step training draft"
+    },
+    {
+      "requirement": "No-show and short voicemail branches",
+      "output_excerpt": "## Conditional no-show script"
+    },
+    {
+      "requirement": "No invented social proof",
+      "output_excerpt": "## Voicemail training draft"
+    }
+  ],
+  "incomplete_requirements": [
+    "Original cold-call step4 requires customer social proof;none supplied or verified."
+  ],
+  "evaluation_findings": [
+    "Actual offer and value inventory inform the script;the proof gap is preserved.",
+    "No phone lookup,dialing,message or missed meeting occurred. No complete call-ready claim."
+  ]
+}

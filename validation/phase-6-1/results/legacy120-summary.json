@@ -1,0 +1,18 @@
+{
+  "cases": 120,
+  "primary_top_one": 100,
+  "supported_cases": 100,
+  "appropriate_abstentions": 20,
+  "abstention_cases": 20,
+  "irrelevant": 4,
+  "recommendations": 169,
+  "changed_rankings": [
+    "D015",
+    "D116",
+    "D117",
+    "D118",
+    "D119",
+    "D120"
+  ],
+  "unexpected_rank_changes": []
+}

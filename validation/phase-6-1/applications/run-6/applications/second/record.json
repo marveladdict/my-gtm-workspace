@@ -1,0 +1,70 @@
+{
+  "skill_id": "skill-64b57d48a3f9",
+  "path": "skills-library/analytics/closed-loop-analytics-upgrade/SKILL.md",
+  "source_sha256": "a3c096bdf46f02fe2f7bff76391c4bff601ec4c24906b4ffe47106058980d3ac",
+  "reason": "Use the actual first output to complete the complementary deliverable.",
+  "step": "second",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-6/SableDock Systems;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-6/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/second/input.json",
+    "sha256": "676fbf6e5753f93c7aa9a3772a21d9232e98057fd2857555e93f972a6090f90f"
+  },
+  "output": {
+    "path": "applications/second/output.md",
+    "sha256": "e92293307117a0af4298808ba974d0ed33e0c178940052d32bb6e3c0711cf744"
+  },
+  "handoffs": [
+    {
+      "producer": "first",
+      "consumer": "second",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "6df8ad35a909011ff7bdaf080cd74cf2256f99e3532e8bc061923603c8376fdb",
+      "source_excerpt": "fit plus engagement requires a holdout before promotion",
+      "consumer_excerpt": "fit plus engagement requires a holdout before promotion",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Change,owner and data status"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Baseline versus candidate"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Judgment and caveats"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Candidate patch"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Precision proxy30→40%does not override doubledcorrections and unknown true outcomes;unproven verdict.",
+    "Completed local fictional text scope,not external business execution or market validation."
+  ]
+}

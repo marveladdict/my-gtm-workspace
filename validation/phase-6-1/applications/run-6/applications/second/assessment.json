@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Change,owner and data status"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Baseline versus candidate"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Judgment and caveats"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Candidate patch"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Precision proxy30\u219240%does not override doubledcorrections and unknown true outcomes;unproven verdict.",
+    "Completed local fictional text scope,not external business execution or market validation."
+  ]
+}

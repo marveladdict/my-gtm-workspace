@@ -1,0 +1,42 @@
+[
+  {
+    "skill_id": "skill-e56a2de19d92",
+    "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+    "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+    "complete_source_read": true,
+    "method_review": "Complete206-line original read. Fullsyntheticmetric audit,channel/list/stepscontext,source benchmarkverdicts,deliverabilityfirst,rootcausesas hypotheses,one–twofixes,PRRnotmeetings. Originalvendorstatisticsunverified.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-5/FlintHarbor Advisory;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-5/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-57cadf8fc40a",
+    "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+    "source_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+    "complete_source_read": true,
+    "method_review": "Complete150-line original read. Reconcile sourcebenchmarks,2Xleversas hypotheses,safetybands,senioritycopylimits,sequenceandpriorities. Vendorpromotion/toolinstallation excluded;noverifiedsendingclaim.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-5/FlintHarbor Advisory;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-5/instruction-reviews.json"
+    }
+  }
+]

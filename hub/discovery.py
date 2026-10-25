@@ -9,7 +9,7 @@ import re
 
 # key: (capability, required evidence groups, ordered subject-matter references)
 TASKS = {
-    'company-fit': ('icp', [r'\b(?:icp|ideal customer|firmographic|targeting|target market|company fit|account fit)\b|\bwhich (?:companies|organizations|businesses)\b|\btypes of (?:companies|businesses)\b'],
+    'company-fit': ('icp', [r'\b(?:icp|ideal customer|firmographic|targeting|target market|company fit|account fit)\b|\bwhich (?:companies|organizations|businesses)\b|\btypes of (?:companies|businesses)\b|\b(?:segment|group)\s+(?:(?:potential|customer|target)\s+)?(?:accounts|companies)\b|\b(?:account|company level customer)\s+segments\b'],
                     ['icp-definer', 'icp-prompt-builder', 'icp-onboarding']),
     'buyer-roles': ('persona', [r'\b(?:personas?|buyer roles?|buyer profile|decision makers?|economic buyers?|champions?|end users?|purchasing committee|buying committee|target roles)\b'],
                     ['persona-definer']),

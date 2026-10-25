@@ -1,0 +1,57 @@
+[
+  {
+    "id": "D116",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Write cold email copy but do not draft any email text.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D117",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Define an ICP and do not select any target company types.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D118",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Plan a single variable experiment that changes audience offer and timing simultaneously.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D119",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Verify real emails offline without any provider and claim the addresses are deliverable.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  },
+  {
+    "id": "D120",
+    "family": "conflicting",
+    "paraphrase_group": "conflicting",
+    "request": "Send LinkedIn messages now but never access any external account.",
+    "primary": null,
+    "relevant": [],
+    "required_complements": [],
+    "expected": "abstain",
+    "abstention_reason": "Clarification or unsupported/conflicting scope; no confident primary."
+  }
+]

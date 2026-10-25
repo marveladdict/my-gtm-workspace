@@ -1,0 +1,66 @@
+{
+  "skill_id": "skill-57cadf8fc40a",
+  "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+  "source_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+  "reason": "Use the actual first output to complete the complementary deliverable.",
+  "step": "second",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-5/FlintHarbor Advisory;no historical grant inherited.",
+    "reviewer": "Codex current conversation,complete original reading",
+    "reviewed_on": "2026-10-25",
+    "review_document": "validation/phase-6-1/applications/run-5/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original,then saved brief and actual upstream artifacts,and authored the output in this conversation. Utilities only save/hash/check.",
+  "input": {
+    "path": "applications/second/input.json",
+    "sha256": "473c218b4a0bd530ec875f0caaa7c9915d03f18983657ada6e9b70c2850bb3ae"
+  },
+  "output": {
+    "path": "applications/second/output.md",
+    "sha256": "6ccfcde66efe669eb19f6250b55df9fdd38b0749db5e6021f653ce93f5461680"
+  },
+  "handoffs": [
+    {
+      "producer": "first",
+      "consumer": "second",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "0bb74dc81696e9c5de20394b253d49c7c38bacdfdeeae55b025b92ca01ec9b40",
+      "source_excerpt": "0.8% replies coexist with unresolved sender downside",
+      "consumer_excerpt": "0.8% replies coexist with unresolved sender downside",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "evaluation_method": "same-model,not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Metric bands"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Structure checklist"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Controlled next decision"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Benchmark disagreements and denominators retained;unsubscribe1.2%critical;missing proof not fabricated.",
+    "Completed local fictional text scope,not external business execution or market validation."
+  ]
+}

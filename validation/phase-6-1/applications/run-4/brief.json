@@ -1,0 +1,52 @@
+{
+  "id": "run-4",
+  "company": "NorthLoom Academy",
+  "objective": "Analyze a fictional LinkedIn profile angle, then draft LinkedIn messages after a fictional accepted connection.",
+  "skills": [
+    "linkedin-outbound-angle",
+    "linkedin-sequence"
+  ],
+  "queries": [
+    "Analyze a LinkedIn profile angle then draft LinkedIn messages."
+  ],
+  "product": "Supervisor handover practice workshops for Irish manufacturers.",
+  "pricing": "EUR9,000 for a twelve-person four-week workshop assumption.",
+  "inputs": {
+    "icp": "Irish manufacturers,150–350staff,promoting first-time supervisors",
+    "personas": "L&D Director and Operations Director",
+    "differentiator": "Rubric-scored synthetic shift practice,not attendance alone",
+    "pains": [
+      "Inconsistent escalation ownership",
+      "No observed practice before shift responsibility"
+    ],
+    "profile": {
+      "fictional": true,
+      "name": "Example Rowan",
+      "title": "Learning and Development Director",
+      "company": "Fictional NorthLoom Works",
+      "employees": 240,
+      "industry": "manufacturing",
+      "tenure_months": 3,
+      "headline": "Building practical supervisor capability",
+      "about": "Prefers short practical exercises and observable feedback.",
+      "experience": "Former Training Manager,now L&D Director",
+      "activity_quote": "New supervisors need to show the handover,not just attend the induction.",
+      "activity_date": "2026-10-22",
+      "skills": [
+        "cohort design",
+        "facilitation"
+      ],
+      "tools": "Training calendar supplied;other stack unknown",
+      "education": "unknown",
+      "recommendations": "none supplied"
+    },
+    "interaction": "Fictional connection accepted;no other interaction",
+    "resource": "Supplied checklist: name the owner,describe next action,set escalation date.",
+    "fictional_reply": "The hard part is agreeing who owns an escalation between shifts.",
+    "proof": "No real metrics or client names.",
+    "channel": "LinkedIn DM drafts;also provide original angle-method email hook,not an email campaign."
+  },
+  "fictional": true,
+  "label": "All businesses,people,events,quotes andmeasurements are invented fixture inputs;not external evidence.",
+  "scope": "Current user Phase6.1 fictional text application only;no code imports,services,real data or external GTM actions."
+}

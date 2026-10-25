@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Core and feature-to-outcome ladder"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Three offer levels"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Channel-specific drafts"
+    },
+    {
+      "requirement": "Original method stage with concrete output evidence",
+      "output_excerpt": "## Quality and proof gates"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "GBP6k three-week scope retained;unknown proof not converted into a result.",
+    "Completed the reviewed fictional text deliverable;no external operations or real commercial evidence."
+  ]
+}

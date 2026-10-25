@@ -1,0 +1,42 @@
+{
+  "run": "run-6",
+  "assessment": "Separate post-production same-model assessment;not independent validation.",
+  "status": "PASS",
+  "scores": {
+    "relevance": {
+      "score": 4,
+      "explanation": "Operating design followed by promotion judgment."
+    },
+    "method_fidelity": {
+      "score": 3,
+      "explanation": "Five standalone specs and complete readback fields;model unvalidated."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "Holdout requirement drives no-promotion conclusion."
+    },
+    "consistency": {
+      "score": 4,
+      "explanation": "New unshipped rule not equated to historicaltrial."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "Recall,labels,attribution and rule identity unknown."
+    },
+    "plausibility": {
+      "score": 3,
+      "explanation": "Governance logic plausible,not revenue proof."
+    },
+    "usefulness": {
+      "score": 3,
+      "explanation": "Review plan and rollback ownership useful."
+    },
+    "no_invented_evidence": {
+      "score": 4,
+      "explanation": "No real analytics pull or production patch claimed."
+    }
+  },
+  "total": 29,
+  "maximum": 32,
+  "scope": "Review of fictional text deliverables only;no proven commercial effectiveness."
+}

@@ -1,0 +1,28 @@
+{
+  "queries": [
+    "Analyze fictional call transcripts for pains and objections."
+  ],
+  "steps": [
+    {
+      "id": "first",
+      "skill": "persona-insights-analysis",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "inputs"
+      ],
+      "reason": "Produce the first objective-specific analytical artifact."
+    },
+    {
+      "id": "second",
+      "skill": "pain-identifier",
+      "depends_on": [
+        "first"
+      ],
+      "requires": [
+        "inputs"
+      ],
+      "reason": "Use the actual first output to complete the complementary deliverable."
+    }
+  ]
+}

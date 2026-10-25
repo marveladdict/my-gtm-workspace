@@ -1,0 +1,41 @@
+{
+  "queries": [
+    "Define service packaging and write a cold call script.",
+    "value-prop-lister"
+  ],
+  "steps": [
+    {
+      "id": "first",
+      "skill": "offer-definer",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "inputs"
+      ],
+      "reason": "Produce the first objective-specific analytical artifact."
+    },
+    {
+      "id": "second",
+      "skill": "value-prop-lister",
+      "depends_on": [
+        "first"
+      ],
+      "requires": [
+        "inputs"
+      ],
+      "reason": "Audit offer claims against supplied product materials and map value to engineering,talent and budget owners."
+    },
+    {
+      "id": "third",
+      "skill": "cold-call-scripts",
+      "depends_on": [
+        "first",
+        "second"
+      ],
+      "requires": [
+        "inputs"
+      ],
+      "reason": "Use actual offer and proof-gap inventory in honest training scripts;block the unavailable social-proof statement."
+    }
+  ]
+}

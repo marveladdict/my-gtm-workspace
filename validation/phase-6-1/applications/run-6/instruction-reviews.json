@@ -1,0 +1,42 @@
+[
+  {
+    "skill_id": "skill-aafb5334ea89",
+    "path": "skills-library/operations/revops/SKILL.md",
+    "source_sha256": "d94db74be5354e758f6cd4ba41028280d56a3f8e3ce6d01d08216f8f5ed0f60a",
+    "complete_source_read": true,
+    "method_review": "Complete349-line original read. Checkcontextfiles,thenfivestandalonedocs lifecycle/scoring/routing/pipeline/dashboard. GenericCRM,paperonly;noenrichmentbranch. Prospectiveholdoutandrollbackrules,noautomaticpromotion.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-6/SableDock Systems;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-6/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-64b57d48a3f9",
+    "path": "skills-library/analytics/closed-loop-analytics-upgrade/SKILL.md",
+    "source_sha256": "a3c096bdf46f02fe2f7bff76391c4bff601ec4c24906b4ffe47106058980d3ac",
+    "complete_source_read": true,
+    "method_review": "Complete169-line original read. Readbackfields,baseline/candidatecomparison,owner/windows/cost/corrections/confounders,unprovenorrollbackdecision,nextpatch/readbackdate. Syntheticcohortsnotplatformpulls;noexternalwrites.",
+    "rights": "No express private-use restriction identified;provenance/license unresolved;no imported text redistribution.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Current user Phase6.1 sectionD authorizes new fictional applications for run-6/SableDock Systems;no historical grant inherited.",
+      "reviewer": "Codex current conversation,complete original reading",
+      "reviewed_on": "2026-10-25",
+      "review_document": "validation/phase-6-1/applications/run-6/instruction-reviews.json"
+    }
+  }
+]

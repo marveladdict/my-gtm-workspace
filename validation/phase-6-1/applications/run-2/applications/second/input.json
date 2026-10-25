@@ -1,0 +1,58 @@
+{
+  "brief_sha256": "2453ba89dc6e7d5862b57a7edba218b7df5d520d6de06dc35b9bb3fd5806ce22",
+  "brief": {
+    "id": "run-2",
+    "company": "ReefStencil Planning",
+    "objective": "Generate campaign angles for fictional packaging operations, then design a controlled experiment.",
+    "skills": [
+      "campaign-angle-finder",
+      "experiment-design"
+    ],
+    "queries": [
+      "Generate three distinct campaign angles for an operations director.",
+      "Design a controlled single variable experiment."
+    ],
+    "product": "Packaging order-exception ownership planner.",
+    "pricing": "EUR20,000/year assumption.",
+    "inputs": {
+      "persona": "Operations Director,fictional German packaging supplier,220staff,owns order-exception review",
+      "trigger": "A fictional second shift starts in8weeks",
+      "constraints": "English drafts,EU manufacturing,no sends",
+      "past_angles": [],
+      "proof": "None",
+      "baseline": {
+        "fictional": true,
+        "sent": 1000,
+        "replies": 40,
+        "positive_replies": 20,
+        "window": "2026-09-01 through2026-09-21"
+      },
+      "experiment_scope": "Plan only; compare two openers,all other copy/list/offer/infrastructure/timing fixed. No campaign launch or measurement.",
+      "assumed_launch": "2026-11-02",
+      "resource": "A synthetic ownership checklist: item,owner,next action,review date."
+    },
+    "fictional": true,
+    "label": "All businesses,people,events,quotes andmeasurements are invented fixture inputs;not external evidence.",
+    "scope": "Current user Phase6.1 fictional text application only;no code imports,services,real data or external GTM actions."
+  },
+  "handoffs": [
+    {
+      "producer": "first",
+      "consumer": "second",
+      "source_artifact": "applications/first/output.md",
+      "source_sha256": "0b59654148170c6df71b66fc8c044d3686204e41327fcd5df386061818af808c",
+      "source_excerpt": "second-shift ownership is the first opener hypothesis",
+      "consumer_excerpt": "second-shift ownership is the first opener hypothesis",
+      "data_used": "Full actual upstream output,not a planned template.",
+      "transformation": "Apply the next original method to the specific upstream decision and evidence limits.",
+      "omissions": "No real external evidence,accounts or operations.",
+      "uncertainties": [
+        "Synthetic inputs do not validate real demand or effectiveness.",
+        "No independent semantic review."
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "first": "# ReefStencil campaign angles\n\nFICTIONAL. Operations Director at a220-person German packaging supplier; second shift in8weeks. Owns exception review. [ASSUMPTION] pressures: unclear responsibilities,unexplained aging and loss of credibility across shifts. Current workaround unknown; no customer proof,competitor claim or previous angle. No outcome has been observed.\n\n## Angle1 — shift-boundary ownership\n\nCore tension: exceptions cross a shift boundary without an agreed next owner. Why: the supplied shift transition makes responsibility design timely; a director needs a reviewable decision before the new rota settles. Pain focus: “Whose item is this now?”\nCampaign hook: Your second shift can inherit an exception queue without inheriting clear ownership decisions.\nSubject line: shift ownership\nSequence logic:1 name the handover tension;2 explain ambiguous responsibility;3 offer the supplied synthetic ownership checklist,without customer proof;4 ask which role can decide ownership;5 close respectfully without guilt or further contact pressure. Best when: the shift plan is real within the fictional brief. Avoid: claiming fewer delays or treating a new shift as consent.\n\n## Angle2 — aging without next actions\n\nCore tension: a reviewed queue can still lack a next action. Why: a director can see item age yet still be unable to explain what happens next. This is a workflow-state hypothesis,not another shift-capacity claim.\nCampaign hook: Your oldest order exceptions can survive another review when the next action stays undefined.\nSubject line: review decisions\nSequence logic:1 name undefined actions;2 distinguish age from decisions;3 offer the actual checklist;4 ask how reviews record next actions;5 close politely. Best when: a supplied review record confirms the issue. Avoid: inventing backlog counts or cost.\n\n## Angle3 — escalation credibility\n\nCore tension: managers face escalation without a defensible decision trail. Why: the director may need to explain decisions to other leaders; the credibility concern differs from ownership and item state. Personal concern remains an assumption.\nCampaign hook: Your operations review becomes harder to defend when exception decisions leave no shared trail.\nSubject line: escalation evidence\nSequence logic:1 name missing decision evidence;2 explore what escalation needs;3 offer the checklist as a discussion aid;4 shift to the reviewing stakeholder;5 close without implying a missed obligation. Best when: an escalation-review mandate is supplied. Avoid: fabricated testimonials or embarrassment claims about a real person.\n\n## Comparison and testing\n\nStart with angle1 because the shift transition is supplied; angles2/3 need confirmation. Segment-based comparisons can generate hypotheses but cannot isolate copy effects. For a clean copy-only experiment,use the same audience and vary only one opener; the next original method will specify constants and stopping rules. Primary signal: replies/sent; secondary sentiment:positive,neutral,OOO,angry. The source's50-send elimination rule is directional triage,not statistical evidence; do not declare a winner from it. No send,test or outcome occurred.\n\nHandoff anchor: second-shift ownership is the first opener hypothesis\n"
+  }
+}

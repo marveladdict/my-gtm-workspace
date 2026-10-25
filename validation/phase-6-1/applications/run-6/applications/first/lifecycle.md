@@ -1,0 +1,5 @@
+# Proposed lifecycle — fictional SableDock
+
+CRM is the canonical record;all stages require a stable ID,source and owner. Subscriber:consented content subscription→Lead only after supplied company/role context. Lead:identified fixture→MQL only if fit>=40,engagement>=15,total>=60 and no suppression. MQL:Marketing owns until Sales explicitly accepts/rejects;contact target4business hours,decision48hours. SQL:Sales confirms problem and qualification conversation;advance to Opportunity only with documented need,budget process,authority and timeline. Opportunity:AE owns until won/lost;Customer:CS accepts documented commercial handoff;Evangelist:only after separately evidenced permission,not an automatic status.
+
+Rejected MQLs return to recycle with reason:wrong fit,not now,duplicate,missing facts or suppressed. Unknown data is held for review. Outbound stages remain separate:targeted,in sequence,replied,positive,meeting booked,meeting held,opportunity. Sending is not implemented here. Every transition logs old/new stage,timestamp,actor and evidence;SLA time uses a configured business calendar,not assumed24-hour coverage.

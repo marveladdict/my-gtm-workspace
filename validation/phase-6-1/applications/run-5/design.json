@@ -1,0 +1,28 @@
+{
+  "queries": [
+    "Diagnose email campaign performance and compare email benchmarks."
+  ],
+  "steps": [
+    {
+      "id": "first",
+      "skill": "outbound-analyst",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "inputs"
+      ],
+      "reason": "Produce the first objective-specific analytical artifact."
+    },
+    {
+      "id": "second",
+      "skill": "email-metrics-benchmarks",
+      "depends_on": [
+        "first"
+      ],
+      "requires": [
+        "inputs"
+      ],
+      "reason": "Use the actual first output to complete the complementary deliverable."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "methodology": "Authored before software changes and before predictions. Same-model fixture author; not independent human validation. No expectations changed after predictions.",
+  "files": {
+    "fixtures/original-conflicts.json": "1db6681e356e8c2cb24974289b2c088ebc49f8a13b2024b59460caad2da2de9d",
+    "fixtures/original-D015.json": "78a3698899f3b20aa5c6350fba7904a431cea0846f36ff95a6a96e2684d0a64b",
+    "fixtures/paraphrases.json": "8c60c52d424f48869c2241e074a706a77061e30143e623ebb1b68b0efb2426e5",
+    "fixtures/conflicts.json": "07647957a2f908a62f1410a40d73d395c695d0fbe3f3ff177b2e1249febbf490"
+  }
+}

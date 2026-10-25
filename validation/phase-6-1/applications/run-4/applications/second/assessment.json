@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## MESSAGE1"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## MESSAGE2A"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## MESSAGE2B"
+    },
+    {
+      "requirement": "Original method output requirements",
+      "output_excerpt": "## Sequence notes"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Three actual drafts use upstream post angle;fictional reply and supplied checklist only.",
+    "Completed local fictional text scope,not external business execution or market validation."
+  ]
+}

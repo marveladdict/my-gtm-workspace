@@ -1,0 +1,110 @@
+{
+  "id": "run-1",
+  "company": "ElmSpire Renewal",
+  "objective": "Analyze fictional call transcripts for pains and objections, then prioritize account pain hypotheses.",
+  "skills": [
+    "persona-insights-analysis",
+    "pain-identifier"
+  ],
+  "queries": [
+    "Analyze fictional call transcripts for pains and objections."
+  ],
+  "product": "Synthetic renewal ownership queue for commercial equipment distributors.",
+  "pricing": "USD12,000/year assumption.",
+  "inputs": {
+    "report_format": "structured document",
+    "target_personas": [
+      "Renewal Operations Manager"
+    ],
+    "focus": "all dimensions equally",
+    "calls": [
+      {
+        "id": "CALL-F1",
+        "date": "2026-10-20",
+        "duration_minutes": 12,
+        "prospect": "Example Avery",
+        "title": "Renewal Operations Manager",
+        "company": "Fictional ElmSpire Distribution",
+        "employees": 110,
+        "industry": "commercial equipment distribution",
+        "stage": "early evaluation",
+        "outcome": "unknown",
+        "turns": [
+          [
+            "Prospect",
+            "A named owner for each renewal is the goal this quarter."
+          ],
+          [
+            "Prospect",
+            "Our spreadsheet hides the next action."
+          ],
+          [
+            "Prospect",
+            "Two offices keep different versions of the account notes."
+          ],
+          [
+            "Prospect",
+            "Explaining an overdue renewal to the director is embarrassing."
+          ],
+          [
+            "Prospect",
+            "The team needs a review queue before the next office opens."
+          ],
+          [
+            "Prospect",
+            "The price is not in this quarter's budget."
+          ],
+          [
+            "Rep",
+            "We can discuss the budget cycle before proposing scope."
+          ],
+          [
+            "Prospect",
+            "Security must approve any account export."
+          ],
+          [
+            "Rep",
+            "The review can start with invented records only."
+          ],
+          [
+            "Prospect",
+            "Changing the team routine during renewal week is difficult."
+          ],
+          [
+            "Rep",
+            "The product will solve all of that."
+          ],
+          [
+            "Prospect",
+            "We need a named-owner field."
+          ],
+          [
+            "Prospect",
+            "Could the queue show overdue review dates?"
+          ],
+          [
+            "Prospect",
+            "An exportable decision log is required."
+          ]
+        ]
+      }
+    ],
+    "company_profile": {
+      "industry": "equipment distribution",
+      "employees": 110,
+      "stage": "private growth",
+      "sells": "maintenance agreements to factories",
+      "stack": "CRM export and two office spreadsheets",
+      "signals": [
+        "Fictional second office opens in60days",
+        "Fictional renewal review in14days"
+      ],
+      "funding": "unknown"
+    },
+    "budget": "not allocated",
+    "proof": "None; all transcript words were invented before application."
+  },
+  "fictional": true,
+  "label": "All businesses,people,events,quotes andmeasurements are invented fixture inputs;not external evidence.",
+  "scope": "Current user Phase6.1 fictional text application only;no code imports,services,real data or external GTM actions."
+}

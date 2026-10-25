@@ -1,0 +1,37 @@
+{
+  "id": "run-5",
+  "company": "FlintHarbor Advisory",
+  "objective": "Diagnose fictional email campaign performance and compare email benchmarks before proposing changes.",
+  "skills": [
+    "outbound-analyst",
+    "email-metrics-benchmarks"
+  ],
+  "queries": [
+    "Diagnose email campaign performance and compare email benchmarks."
+  ],
+  "product": "Process advisory for specialist maritime equipment suppliers.",
+  "pricing": "USD15,000 project assumption.",
+  "inputs": {
+    "campaign": {
+      "fictional": true,
+      "channel": "email only",
+      "leads": 1000,
+      "sequence_steps": 4,
+      "sent": 1000,
+      "replies": 8,
+      "positive_replies": 2,
+      "meetings": 1,
+      "opens": 600,
+      "bounces": 30,
+      "spam_complaints": 2,
+      "unsubscribes": 12,
+      "warmup_score": 85,
+      "daily_per_inbox": 35
+    },
+    "copy": "Your team has a new service line. That may change ownership of quote exceptions. Would a process checklist be useful?",
+    "constraints": "Source benchmark claims are unverified;calculate fixture ratios precisely,do not infer causality or promise2X improvement. No real sender checks."
+  },
+  "fictional": true,
+  "label": "All businesses,people,events,quotes andmeasurements are invented fixture inputs;not external evidence.",
+  "scope": "Current user Phase6.1 fictional text application only;no code imports,services,real data or external GTM actions."
+}
