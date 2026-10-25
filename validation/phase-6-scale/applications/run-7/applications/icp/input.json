@@ -1,0 +1,47 @@
+{
+  "brief_sha256": "49d2d043cb01439ee65d90927e71cc6a1b8b817ff08d5d94f6a613f83f3d9b85",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "BastionFern Security",
+    "business_type": "B2B cybersecurity services",
+    "objective": "Develop a fictional GTM strategy for BastionFern Security: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "A service designing evidence ownership for vendor-security questionnaire responses.",
+    "pricing": "USD 40,000 eight-week advisory engagement; no penetration testing.",
+    "constraints": "US B2B SaaS firms, 100–350 employees, entering enterprise procurement; exclude incident response and government classified work.",
+    "role_hypotheses": {
+      "champion": "Security Director",
+      "economic_buyer": "CISO",
+      "influencer": "Sales Engineering Director"
+    },
+    "features": "Questionnaire evidence index, reviewer responsibilities and expiry policy; no certification, audit opinion or security guarantee.",
+    "pilot_scope": "Eight-week tabletop using entirely fictional questionnaires.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional software firm enters its first enterprise procurement review.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic questionnaire has 14 answers with expired evidence links.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "Actual control maturity",
+      "Legal representations",
+      "Buyer response SLA",
+      "Evidence permissions",
+      "Procurement urgency"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [],
+  "upstream_outputs": {},
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

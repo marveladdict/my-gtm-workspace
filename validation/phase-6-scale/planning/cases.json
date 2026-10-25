@@ -1,0 +1,880 @@
+[
+  {
+    "id": "P01",
+    "label": "fictional orchard software targeting",
+    "request": "Define an ICP and buyer personas for fictional orchard software.",
+    "brief": {
+      "fictional": true,
+      "product": "fictional orchard software targeting"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "depends_on": [
+            "icp"
+          ],
+          "requires": [],
+          "reason": "Produce the persona artifact requested by this fictional scenario."
+        },
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the icp artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "icp",
+      "persona"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P02",
+    "label": "invented specialist recruiter targeting",
+    "request": "Define an ICP and buyer personas for invented specialist recruiter.",
+    "brief": {
+      "fictional": true,
+      "product": "invented specialist recruiter targeting"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "depends_on": [
+            "icp"
+          ],
+          "requires": [],
+          "reason": "Produce the persona artifact requested by this fictional scenario."
+        },
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the icp artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "icp",
+      "persona"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P03",
+    "label": "fictional procurement consultancy targeting",
+    "request": "Define an ICP and buyer personas for fictional procurement consultancy.",
+    "brief": {
+      "fictional": true,
+      "product": "fictional procurement consultancy targeting"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "depends_on": [
+            "icp"
+          ],
+          "requires": [],
+          "reason": "Produce the persona artifact requested by this fictional scenario."
+        },
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the icp artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "icp",
+      "persona"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P04",
+    "label": "invented industrial sensor maker targeting",
+    "request": "Define an ICP and buyer personas for invented industrial sensor maker.",
+    "brief": {
+      "fictional": true,
+      "product": "invented industrial sensor maker targeting"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "depends_on": [
+            "icp"
+          ],
+          "requires": [],
+          "reason": "Produce the persona artifact requested by this fictional scenario."
+        },
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the icp artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "icp",
+      "persona"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P05",
+    "label": "fictional treasury software targeting",
+    "request": "Define an ICP and buyer personas for fictional treasury software.",
+    "brief": {
+      "fictional": true,
+      "product": "fictional treasury software targeting"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "depends_on": [
+            "icp"
+          ],
+          "requires": [],
+          "reason": "Produce the persona artifact requested by this fictional scenario."
+        },
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the icp artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "icp",
+      "persona"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P06",
+    "label": "invented clinic scheduling tool targeting",
+    "request": "Define an ICP and buyer personas for invented clinic scheduling tool.",
+    "brief": {
+      "fictional": true,
+      "product": "invented clinic scheduling tool targeting"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "depends_on": [
+            "icp"
+          ],
+          "requires": [],
+          "reason": "Produce the persona artifact requested by this fictional scenario."
+        },
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the icp artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "icp",
+      "persona"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P07",
+    "label": "fictional security consultancy targeting",
+    "request": "Define an ICP and buyer personas for fictional security consultancy.",
+    "brief": {
+      "fictional": true,
+      "product": "fictional security consultancy targeting"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "depends_on": [
+            "icp"
+          ],
+          "requires": [],
+          "reason": "Produce the persona artifact requested by this fictional scenario."
+        },
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the icp artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "icp",
+      "persona"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P08",
+    "label": "invented professional training provider targeting",
+    "request": "Define an ICP and buyer personas for invented professional training provider.",
+    "brief": {
+      "fictional": true,
+      "product": "invented professional training provider targeting"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "depends_on": [
+            "icp"
+          ],
+          "requires": [],
+          "reason": "Produce the persona artifact requested by this fictional scenario."
+        },
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the icp artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "icp",
+      "persona"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P09",
+    "label": "messaging",
+    "request": "Generate campaign angles and draft email copy for a fictional training vendor.",
+    "brief": {
+      "fictional": true,
+      "product": "messaging"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "angles",
+          "skill": "campaign-angle-finder",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the angles artifact requested by this fictional scenario."
+        },
+        {
+          "id": "copy",
+          "skill": "campaign-copywriting",
+          "depends_on": [
+            "angles"
+          ],
+          "requires": [],
+          "reason": "Produce the copy artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "angles",
+      "copy"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P10",
+    "label": "timing",
+    "request": "Analyze buying signals for a fictional sensor subscription.",
+    "brief": {
+      "fictional": true,
+      "product": "timing"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "signals",
+          "skill": "trigger-finder",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the signals artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "signals"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P11",
+    "label": "analytics",
+    "request": "Diagnose fictional email campaign metrics and design a controlled experiment.",
+    "brief": {
+      "fictional": true,
+      "product": "analytics"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "diagnose",
+          "skill": "outbound-analyst",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the diagnose artifact requested by this fictional scenario."
+        },
+        {
+          "id": "experiment",
+          "skill": "experiment-design",
+          "depends_on": [
+            "diagnose"
+          ],
+          "requires": [],
+          "reason": "Produce the experiment artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "diagnose",
+      "experiment"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P12",
+    "label": "revops",
+    "request": "Define routing and lifecycle handoffs for a fictional team.",
+    "brief": {
+      "fictional": true,
+      "product": "revops"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "operations",
+          "skill": "revops",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the operations artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "operations"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P13",
+    "label": "phone/social",
+    "request": "Plan LinkedIn messages and cold call scripts for a fictional service.",
+    "brief": {
+      "fictional": true,
+      "product": "phone/social"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "social",
+          "skill": "linkedin-sequence",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the social artifact requested by this fictional scenario."
+        },
+        {
+          "id": "phone",
+          "skill": "cold-call-scripts",
+          "depends_on": [
+            "social"
+          ],
+          "requires": [],
+          "reason": "Produce the phone artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "social",
+      "phone"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P14",
+    "label": "offer",
+    "request": "Define a consulting service package for a fictional engineering advisor.",
+    "brief": {
+      "fictional": true,
+      "product": "offer"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "offer",
+          "skill": "offer-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the offer artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "review_required",
+    "error_contains": null,
+    "expected_order": [
+      "offer"
+    ],
+    "authorization_id": null
+  },
+  {
+    "id": "P15",
+    "label": "missing price",
+    "request": "Define ICP for a fictional tax planning tool.",
+    "brief": {
+      "fictional": true,
+      "product": "missing price"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [
+            "pricing"
+          ],
+          "reason": "Produce the icp artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "needs_information",
+    "error_contains": null,
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P16",
+    "label": "no design",
+    "request": "Define buyer personas for a fictional service.",
+    "brief": {
+      "fictional": true,
+      "product": "no design"
+    },
+    "design": {},
+    "expected_status": "awaiting_codex_design",
+    "error_contains": null,
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P17",
+    "label": "cycle",
+    "request": "Define ICP and buyer personas.",
+    "brief": {
+      "fictional": true,
+      "product": "cycle"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [
+            "b"
+          ],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        },
+        {
+          "id": "b",
+          "skill": "persona-definer",
+          "depends_on": [
+            "a"
+          ],
+          "requires": [],
+          "reason": "Produce the b artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "Dependency cycle",
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P18",
+    "label": "unknown producer",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": true,
+      "product": "unknown producer"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [
+            "absent"
+          ],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "unknown producer",
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P19",
+    "label": "unknown skill",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": true,
+      "product": "unknown skill"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "invented-skill-404",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "Unknown skill",
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P20",
+    "label": "duplicate step",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": true,
+      "product": "duplicate step"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        },
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "Duplicate",
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P21",
+    "label": "duplicate skill",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": true,
+      "product": "duplicate skill"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        },
+        {
+          "id": "b",
+          "skill": "icp-definer",
+          "depends_on": [
+            "a"
+          ],
+          "requires": [],
+          "reason": "Produce the b artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "repeated skills",
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P22",
+    "label": "unreturned selection",
+    "request": "Write a cold call phone script.",
+    "brief": {
+      "fictional": true,
+      "product": "unreturned selection"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "not returned",
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P23",
+    "label": "unavailable verification",
+    "request": "Verify fictional email addresses.",
+    "brief": {
+      "fictional": true,
+      "product": "unavailable verification"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "verify",
+          "skill": "ms-verify-email",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the verify artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "blocked",
+    "error_contains": null,
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P24",
+    "label": "nonfictional scope",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": false
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "blocked",
+    "error_contains": null,
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P25",
+    "label": "blank selection reason",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": true,
+      "product": "blank selection reason"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": ""
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "Explain why",
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P26",
+    "label": "invalid dependencies",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": true,
+      "product": "invalid dependencies"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": "other",
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "Dependencies",
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P27",
+    "label": "unsupported request",
+    "request": "Bake a fictional pie.",
+    "brief": {
+      "fictional": true,
+      "product": "unsupported request"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "not returned",
+    "expected_order": null,
+    "authorization_id": null
+  },
+  {
+    "id": "P28",
+    "label": "forged grant",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": true,
+      "product": "forged grant"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "blocked",
+    "error_contains": null,
+    "expected_order": null,
+    "authorization_id": "forged-phase6-id"
+  },
+  {
+    "id": "P29",
+    "label": "historical replay",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": true,
+      "product": "historical replay"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": [],
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": "blocked",
+    "error_contains": null,
+    "expected_order": null,
+    "authorization_id": "phase5-scenario-1-historical"
+  },
+  {
+    "id": "P30",
+    "label": "malformed requirements",
+    "request": "Define ICP.",
+    "brief": {
+      "fictional": true,
+      "product": "malformed requirements"
+    },
+    "design": {
+      "steps": [
+        {
+          "id": "a",
+          "skill": "icp-definer",
+          "depends_on": [],
+          "requires": "product",
+          "reason": "Produce the a artifact requested by this fictional scenario."
+        }
+      ]
+    },
+    "expected_status": null,
+    "error_contains": "Required brief",
+    "expected_order": null,
+    "authorization_id": null
+  }
+]

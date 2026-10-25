@@ -1,0 +1,43 @@
+{
+  "run": "run-1",
+  "assessment_kind": "same-model assessment, separate review after production; not independent validation",
+  "status": "PASS",
+  "scope": "Completeness/usefulness of fictional text strategy only; no proven market effectiveness.",
+  "scores": {
+    "objective_relevance": {
+      "score": 4,
+      "explanation": "Canadian expansion objective remains explicit; H1 and H2 are separate learning cells."
+    },
+    "original_method_fidelity": {
+      "score": 3,
+      "explanation": "Three hypotheses,two cards,three roles,offer ladder and five triggers follow originals. Contact-count quality heuristic and vendor availability remain unverified."
+    },
+    "handoff_accuracy": {
+      "score": 4,
+      "explanation": "All six dependency edges preserve actual company,role and offer anchors; final synthesis consumes all four outputs."
+    },
+    "logical_consistency": {
+      "score": 3,
+      "explanation": "Annual/setup prices and30-day sandbox are distinguished; sandbox commercial terms still need a decision."
+    },
+    "unknowns": {
+      "score": 4,
+      "explanation": "CAD acceptance,French support,residency and ERP compatibility remain explicit unknowns."
+    },
+    "fictional_commercial_plausibility": {
+      "score": 3,
+      "explanation": "Warehouse expansion creates plausible responsibility friction within fiction; actual demand or budget is unproved."
+    },
+    "practical_usefulness": {
+      "score": 3,
+      "explanation": "Clear qualification fields and ownership denominator; lacks measured baseline and local-market validation."
+    },
+    "no_invented_external_evidence": {
+      "score": 4,
+      "explanation": "12/30 is identified as synthetic; no researched account,contact or customer result invented."
+    }
+  },
+  "total": 28,
+  "maximum": 32,
+  "reviewer_limit": "Same Codex producer/evaluator; shared assumptions and blind spots. Four common methods across eight industries are narrow method coverage."
+}

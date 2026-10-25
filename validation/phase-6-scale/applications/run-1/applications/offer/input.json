@@ -1,0 +1,84 @@
+{
+  "brief_sha256": "4f2edee74ec7f725bbfb6ce69f5b5abf1fd4153b06f93a095e6fe25483e6d6ec",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "QuayLedger",
+    "business_type": "SaaS new-market entry",
+    "objective": "Develop a fictional GTM strategy for QuayLedger: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "A subscription tool assigning an owner and reconciliation checklist to inventory exceptions; expand from a fictional home market into Canada.",
+    "pricing": "CAD 18,000 per year; optional CAD 2,000 guided setup.",
+    "constraints": "Canadian specialty wholesalers, 80–300 employees, 2–5 warehouses; exclude consumer retailers and single-site firms.",
+    "role_hypotheses": {
+      "champion": "Inventory Control Director",
+      "economic_buyer": "COO",
+      "influencer": "Warehouse Systems Manager"
+    },
+    "features": "Read-only exception import, named ownership, daily aging view; no ERP replacement.",
+    "pilot_scope": "30-day sandbox using synthetic inventory exceptions; no ERP connection.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional regional expansion creates a third warehouse.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic weekly exception queue has 30 items, 12 with no owner.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "CAD pricing acceptance",
+      "French-language support needs",
+      "Canadian data residency requirements",
+      "ERP compatibility"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "offer",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "00a7ec033dc9f678b051b332dd496b4f26d3731c4c41de04aa4a8aac16b3eaeb",
+      "source_excerpt": "H1 multi-site wholesale expansion",
+      "consumer_excerpt": "H1 multi-site wholesale expansion",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "CAD pricing acceptance",
+        "French-language support needs",
+        "Canadian data residency requirements",
+        "ERP compatibility"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "offer",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "4b6a38d471e1a6784e27705b6a50b63a9425f797c68d51cc388857d9b16f58c6",
+      "source_excerpt": "Inventory Control Director: ownership before escalation",
+      "consumer_excerpt": "Inventory Control Director: ownership before escalation",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "CAD pricing acceptance",
+        "French-language support needs",
+        "Canadian data residency requirements",
+        "ERP compatibility"
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "icp": "# QuayLedger — original ICP method application\n\nFICTIONAL. Intake: inventory exception ownership software; no existing customers; CAD18,000/year plus optional CAD2,000 setup. Canada, specialty wholesalers, 80–300 employees, 2–5 warehouses. F1 is a fictional third warehouse; F2 is a synthetic queue with 12/30 unowned items. Neither is market proof. Every segmentation, stack, role and score below is [ASSUMPTION].\n\n## Three hypotheses and scoring\n\nPain / budget / reach / timing are subjective 1–5 judgments, maximum20.\n\n| Hypothesis and operational filters | Pain | Budget | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| H1 multi-site wholesale expansion: 80–180 staff, privately held, Canada, third warehouse opening; ERP plus spreadsheet exceptions; Inventory Control Director, exception aging | 5 | 3 | 3 | 5 | 16 |\n| H2 established distributor integration: 180–300 staff, privately held, Canada, 4–5 warehouses; two ERP exports; COO, reconciliation backlog | 4 | 4 | 3 | 3 | 14 |\n| H3 stable two-warehouse wholesaler: 80–150 staff, privately held, Canada; one ERP, no ownership change; Warehouse Systems Manager, queue completion | 2 | 3 | 3 | 2 | 10 |\n\n## Top-two full cards\n\n**H1 multi-site wholesale expansion —16/20 (5/3/3/5).** Firmographics: Canadian specialty wholesalers, 80–180 staff, private growth, third warehouse planned. Technographics: exportable ERP exception list and spreadsheet routing; vendors unknown. Trigger: a site opening creates cross-site responsibility. Buyer: Inventory Control Director; KPI aged exceptions with named owners. Personal pain: being asked to explain unresolved discrepancies; business pain: inconsistent routing. Feature mapping: read-only imports and named ownership. Messaging: make every expansion exception someone's next action. Proof hook: a future sandbox ownership audit; no customer outcome exists. List filters: Inventory Control Director/Inventory Director,80–180 staff, private expansion, ERP export capability, inventory-control hiring. Exclude retailers, single-site firms and replacement-ERP projects.\n\n**H2 established distributor integration —14/20 (4/4/3/3).** Firmographics: Canada,180–300 staff,4–5 sites, private distributor with two administrative systems. Stack: separate ERP exports [ASSUMPTION]. Trigger: a permitted internal consolidation project. Buyer: COO; KPI overdue cross-site items. Personal pain: escalation meetings without clear owners; business pain: split responsibility. Feature: one exception aging view without replacing systems. Angle: agree cross-site ownership before consolidation. Proof hook: a synthetic two-export reconciliation demonstration, not measured savings. Filters: COO/Director Operations,180–300 employees, private growth, dual export processes, integration-project hiring. Exclude finance-led ERP replacement.\n\n## Narrowing and specificity\n\nChoose H1 first: it combines site-count constraint, expansion trigger and a named role. Keep H2 as a separate learning cell. The source's500–5,000-contact heuristic cannot be verified offline; no contact count or list was produced. Too few eligible accounts would justify expanding title variants before dropping the operational trigger. CAD willingness to pay, French support, residency and ERP compatibility remain unknown. F2 motivates testing ownership; it does not show the product improves it.\n\nHandoff anchor: H1 multi-site wholesale expansion\n",
+    "persona": "# QuayLedger — original persona method application\n\nFICTIONAL. Uses the saved ICP output: H1 multi-site wholesale expansion. Product and CAD18,000 annual price are supplied; users are inventory staff, signer unknown. The source's5–50K/year director heuristic suggests a director conversation, not verified purchasing authority; no currency equivalence assumed. All role details, scores and channels are [ASSUMPTION].\n\n## Three role hypotheses\n\n| Role / seniority / team / reports to / decision role / channel | Pain | Power | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Inventory Control Director; director,4–10 controllers,COO; champion; email | 5 | 3 | 3 | 5 | 16 |\n| COO; executive,3–6 functional leads,CEO; proposed economic buyer; email then invited call | 4 | 5 | 2 | 4 | 15 |\n| Warehouse Systems Manager; manager,2–4 analysts,IT Director; technical influencer; email | 3 | 2 | 3 | 3 | 11 |\n\nThird role hypothesis: the systems manager resents incompatible exports, is measured on import failures, and might block untested ERP access. Expansion creates timing; export schema review is more relevant than an outcome pitch.\n\n## Top-two persona cards\n\n**Inventory Control Director —16/20 (5/3/3/5).** Titles: Inventory Control Director,Inventory Director. Director of4–10; reports toCOO. Daily frustration: asking who owns each exception. Career concern: appearing unprepared in escalation reviews. Repetitive burden: manually chasing aged items. KPIs: unassigned item count,age to disposition. Decision role: champion; budget authority unknown. Trigger: third warehouse launch. Hook: eliminate owner-chasing so you can enter the review with a clear next action. Proof sought: an auditable synthetic owner-assignment walkthrough; none yet measured. Channel/timing: concise email draft during site-transition planning, then an invited process review; practical,nontechnical tone. Filters: exact title variants,80–180 employees,Canada,2→3 warehouses,inventory-control hiring or new operational responsibility.\n\n**COO —15/20 (4/5/2/4).** Titles: COO,Chief Operating Officer. Executive with3–6 leads; reports toCEO. Frustrations: resolving cross-site disputes,defending expansion readiness,repeatedly forwarding unresolved lists. KPIs: overdue exceptions and clear operational ownership; no invented cost savings. Proposed economic buyer,subject to finance/procurement. Trigger: warehouse operating-model approval. Hook: replace escalation ambiguity with accountable site ownership. Proof sought: a before/after synthetic responsibility trace,not a testimonial. Channel/timing: brief email draft before a planning review; formal outcome-focused language. Filters: COO/Head of Operations,80–180 employees,Canadian wholesalers,third-site project; actual budget and contactability unknown.\n\n## Narrowness and uncertainty\n\nKeep company filters from H1; add title variants before loosening size.500–5,000 matched contacts is unmeasured. Team sizes,reporting chains,authority and responsiveness need validation. French support,residency and ERP compatibility could invalidate the approach; none are silently resolved.\n\nHandoff anchor: Inventory Control Director: ownership before escalation\n"
+  },
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

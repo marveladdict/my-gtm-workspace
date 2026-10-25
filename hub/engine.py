@@ -66,7 +66,7 @@ class Hub:
     def __init__(self, root=ROOT):
         self.root = Path(root).resolve()
         source = json.loads((self.root / 'catalog/skills.json').read_text())
-        if source.get('schema_version') != 2 or not isinstance(source.get('skills'), list) or not source['skills']:
+        if not isinstance(source, dict) or source.get('schema_version') != 2 or not isinstance(source.get('skills'), list) or not source['skills']:
             raise ValueError('A nonempty Phase 2 schema-version-2 catalog is required.')
         self.rows = source['skills']
         self.by_id, self.by_slug = {}, {}

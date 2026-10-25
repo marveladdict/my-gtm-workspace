@@ -1,0 +1,279 @@
+{
+  "tests_run": 54,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "tests": [
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_changed_original_source_rejected",
+      "status": "PASS",
+      "seconds": 0.051673474999915925
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_cli_preserves_history_and_refuses_borrowed_authorization",
+      "status": "PASS",
+      "seconds": 0.7750972970000021
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_copy_cannot_use_live_grant_in_a_different_directory",
+      "status": "PASS",
+      "seconds": 0.018178352000177256
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_expired_or_unbounded_active_grants_rejected",
+      "status": "PASS",
+      "seconds": 0.01620852299993203
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_forged_historical_receipt_is_rejected",
+      "status": "PASS",
+      "seconds": 0.01656718499998533
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_forged_id_or_inline_approval_is_rejected",
+      "status": "PASS",
+      "seconds": 0.013690981000081592
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_historical_runs_validate_with_no_global_phase5_approvals",
+      "status": "PASS",
+      "seconds": 0.6986849950001215
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_incomplete_review_cannot_be_authorized_by_a_registry_binding",
+      "status": "PASS",
+      "seconds": 0.11254350000012892
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_malformed_or_duplicate_registry_rejected",
+      "status": "PASS",
+      "seconds": 0.015402729000015825
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_mismatched_run_objective_brief_and_design_are_rejected",
+      "status": "PASS",
+      "seconds": 0.01784481999993659
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_mismatched_source_binding_rejected",
+      "status": "PASS",
+      "seconds": 0.07867107100014437
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_missing_registry_does_not_fall_back_to_standing_permission",
+      "status": "PASS",
+      "seconds": 0.016591890000199783
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_new_authorized_plan_can_be_archived_and_validated_without_global_promotion",
+      "status": "PASS",
+      "seconds": 0.8728897880000659
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_new_explicit_review_and_run_grant_can_prepare_workflow",
+      "status": "PASS",
+      "seconds": 0.36053012399997897
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_new_workflow_cannot_inherit_historical_or_standing_workflow_permission",
+      "status": "PASS",
+      "seconds": 0.03701076400011516
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_only_preexisting_standing_approval_remains",
+      "status": "PASS",
+      "seconds": 0.41181984900003954
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_review_evidence_path_escape_and_symlink_rejected",
+      "status": "PASS",
+      "seconds": 0.01684226999987004
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_revoked_or_out_of_scope_grants_rejected",
+      "status": "PASS",
+      "seconds": 0.01350321800009624
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_stale_review_file_and_rehashed_forgery_are_rejected",
+      "status": "PASS",
+      "seconds": 0.07771854599991457
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_unreviewed_run_entry_rejected_even_if_hashes_match",
+      "status": "PASS",
+      "seconds": 0.10223333799990542
+    },
+    {
+      "test": "test_run_authorization.RunAuthorizationTests.test_unreviewed_skill_cannot_borrow_another_skill_grant",
+      "status": "PASS",
+      "seconds": 0.08701814300002297
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_additional_yaml_is_bound",
+      "status": "PASS",
+      "seconds": 0.3437769100000878
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_all_imports_catalog_and_native_area_unchanged",
+      "status": "PASS",
+      "seconds": 6.280230220000021
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_artifact_tamper_rejected",
+      "status": "PASS",
+      "seconds": 0.3696745129998362
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_dependencies_are_sorted_and_invalid_graphs_rejected",
+      "status": "PASS",
+      "seconds": 0.0001387469999372115
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_different_third_request_requires_review",
+      "status": "PASS",
+      "seconds": 0.005130914999881497
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_downstream_reuse_must_exist_even_if_record_is_rehashed",
+      "status": "PASS",
+      "seconds": 0.3635076789998948
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_external_action_declaration_rejected",
+      "status": "PASS",
+      "seconds": 0.0031159239999851707
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_external_service_blocks_instead_of_running",
+      "status": "PASS",
+      "seconds": 0.004646757000045909
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_failed_records_cannot_pad_application_minimum",
+      "status": "PASS",
+      "seconds": 0.36444347099995866
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_final_deliverable_requires_every_upstream_output",
+      "status": "PASS",
+      "seconds": 0.0036374610001530527
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_incomplete_application_cannot_pass",
+      "status": "PASS",
+      "seconds": 0.3679120649999277
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_missing_handoff_rejected_even_with_updated_input_hash",
+      "status": "PASS",
+      "seconds": 0.3721961399999145
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_missing_product_is_reported",
+      "status": "PASS",
+      "seconds": 0.006426922000173363
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_natural_language_uses_existing_discovery",
+      "status": "PASS",
+      "seconds": 0.010905416000014156
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_no_design_does_not_claim_execution",
+      "status": "PASS",
+      "seconds": 0.0045583470000565285
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_path_escape_and_symlink_rejected",
+      "status": "PASS",
+      "seconds": 0.007312005000130739
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_source_snapshot_tamper_rejected",
+      "status": "PASS",
+      "seconds": 0.004144577000033678
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_two_saved_runs_have_distinct_methods_and_real_bindings",
+      "status": "PASS",
+      "seconds": 0.6660993719999624
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_unfictional_scope_is_blocked",
+      "status": "PASS",
+      "seconds": 0.004332585999918592
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_unknown_skill_rejected",
+      "status": "PASS",
+      "seconds": 0.003826199000059205
+    },
+    {
+      "test": "test_multi_skill.MultiSkillTests.test_unreturned_skill_cannot_be_injected",
+      "status": "PASS",
+      "seconds": 0.0038968630001363636
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_catalog_and_review_top_level_schema_rejected_cleanly",
+      "status": "PASS",
+      "seconds": 0.23518120200014891
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_corrupted_json_is_rejected_at_cli",
+      "status": "PASS",
+      "seconds": 0.17244511600006263
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_cycle_and_unknown_producer_are_rejected",
+      "status": "PASS",
+      "seconds": 0.00017207700011567795
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_discovery_repeats_are_equal",
+      "status": "PASS",
+      "seconds": 0.0565705290000551
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_explicit_invalid_steps_not_treated_as_absent",
+      "status": "PASS",
+      "seconds": 0.00029964800000925607
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_invalid_discovery_types_fail_cleanly",
+      "status": "PASS",
+      "seconds": 6.66109999656328e-05
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_invalid_limits_fail_cleanly",
+      "status": "PASS",
+      "seconds": 5.470299993248773e-05
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_long_valid_request_and_boundary",
+      "status": "PASS",
+      "seconds": 0.009208976999843799
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_malformed_graph_nodes_get_validation_errors",
+      "status": "PASS",
+      "seconds": 8.704399988346267e-05
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_missing_artifact_is_rejected",
+      "status": "PASS",
+      "seconds": 0.5372732550001729
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_wide_graph_keeps_every_dependency_before_consumer",
+      "status": "PASS",
+      "seconds": 0.0035817949999454868
+    },
+    {
+      "test": "test_phase6_reliability.ReliabilityTests.test_workflow_check_wrong_top_level_json_has_no_traceback",
+      "status": "PASS",
+      "seconds": 0.7821005910000167
+    }
+  ],
+  "scope": "Temporary integrity/authorization fixtures grant no model,tool or external permission. Historical outputs are mutation fixtures,not new GTM executions."
+}

@@ -1,0 +1,83 @@
+{
+  "brief_sha256": "de492aa50b9a9a845cda16b8d8fa6486841638ab75776cfe04488998220f02c1",
+  "contributions": [
+    {
+      "producer": "icp",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "1f362995e99e799a587ace485739e8a247956bc9e023652bc73ec0023b39a036",
+      "source_excerpt": "H1 entity expansion reconciliation",
+      "consumer_excerpt": "H1 entity expansion reconciliation",
+      "data_used": "Actual icp output supplied in full as synthesis input.",
+      "transformation": "Combine the selected account/role/offer/timing hypotheses into an actionable fictional review plan.",
+      "omissions": "No external execution, verified contacts, customer proof or measured effectiveness.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "bf901c73cccbe968f4415a3d6876476404748d2dafcde3dee075329caf6676a5",
+      "source_excerpt": "Treasury Director: review ownership before first close",
+      "consumer_excerpt": "Treasury Director: review ownership before first close",
+      "data_used": "Actual persona output supplied in full as synthesis input.",
+      "transformation": "Combine the selected account/role/offer/timing hypotheses into an actionable fictional review plan.",
+      "omissions": "No external execution, verified contacts, customer proof or measured effectiveness.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "837437a9884f9a55316b883d0cf0762e524c16ee5e239a48a75bad9cd1b34855",
+      "source_excerpt": "six-week synthetic reconciliation review simulation",
+      "consumer_excerpt": "six-week synthetic reconciliation review simulation",
+      "data_used": "Actual offer output supplied in full as synthesis input.",
+      "transformation": "Combine the selected account/role/offer/timing hypotheses into an actionable fictional review plan.",
+      "omissions": "No external execution, verified contacts, customer proof or measured effectiveness.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    },
+    {
+      "producer": "triggers",
+      "consumer": "final-strategy",
+      "source_artifact": "applications/triggers/output.md",
+      "source_sha256": "0b109d4cbe5bfe0f400e1c0b2600a17a152fe785eec69fb07fdf235c28ffb1b6",
+      "source_excerpt": "entity setup before the first close-review decision",
+      "consumer_excerpt": "entity setup before the first close-review decision",
+      "data_used": "Actual triggers output supplied in full as synthesis input.",
+      "transformation": "Combine the selected account/role/offer/timing hypotheses into an actionable fictional review plan.",
+      "omissions": "No external execution, verified contacts, customer proof or measured effectiveness.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    }
+  ],
+  "outputs": {
+    "icp": "# ClearTrellis Treasury — original ICP method application\n\nFICTIONAL. Intake: reconciliation-exception and sign-off software; USD72,000/year; no customers, funds movement or custody. US subscription businesses,250–900 staff,3+ legal entities; banks and consumer lenders excluded. F1 creates a fictional fourth entity; F2 contains18 unmatched synthetic entries. All inferred filters, stacks, roles and scores below are [ASSUMPTION].\n\n## Three hypotheses and scoring\n\nSubjective pain/budget/reach/timing,1–5 each.\n\n| Hypothesis and operational filters | Pain | Budget | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| H1 entity expansion reconciliation: US private subscription firms,350–650 staff,adding entity4; accounting exports plus spreadsheet approvals; Treasury Director, unresolved-entry aging | 5 | 4 | 3 | 5 | 17 |\n| H2 controller review standardization: US growth firms,650–900 staff,5+ entities; accounting platform and separate evidence store; Controller, sign-off completeness | 4 | 4 | 3 | 3 | 14 |\n| H3 stable three-entity close: US private firms,250–350 staff,no expansion; spreadsheets; CFO, close-review turnaround | 2 | 3 | 3 | 2 | 10 |\n\n## Top-two full cards\n\n**H1 entity expansion reconciliation —17/20 (5/4/3/5).** Firmographics: US private B2B subscription businesses,350–650 staff,transitioning from three to four legal entities. Stack: exportable accounting ledgers plus manual reviewer sign-off; vendor unknown. Trigger: fourth-entity setup changes reconciliation responsibilities. Buyer: Treasury Director; KPI aged unmatched items with a reviewer. Personal pain: explaining exceptions without an agreed owner; business pain: fragmented close review. Feature: read-only reconciliation queue and approval evidence. Angle: assign the fourth entity's exceptions before its first close. Proof hook: synthetic three-entity review trace, not shorter close claims. Filters: Treasury Director/Head of Treasury,350–650 employees,private growth,multi-entity accounting,treasury-operations hiring. Exclude regulated banking and payment execution.\n\n**H2 controller review standardization —14/20 (4/4/3/3).** Firmographics: US subscription companies,650–900 employees,5+ entities,growth-stage with a scheduled review-process redesign. Stack: accounting system and separate evidence repository [ASSUMPTION]. Trigger: reviewer reassignment exposes inconsistent sign-off. Buyer: Controller; KPI exceptions with complete review lineage. Pain: substantiating decisions across entities; feature: approval evidence and aging summaries. Angle: make sign-off traceable across five entities. Proof: a synthetic missing-reviewer audit, never an audit opinion. Filters: Controller/Corporate Controller,650–900 staff,growth stage,evidence repository,accounting-operations vacancies. CFO budget and procurement approval unknown.\n\n## Narrowing and specificity\n\nH1 has the clearest operational change; H2 remains secondary. Source500–5,000-contact list feasibility was not measured. Avoid broadening into banks merely to enlarge a list; expand treasury-title variants first. Security diligence, accounting compatibility, retention, authority and real close duration remain unknown.18 synthetic unmatched entries show no prevalence or financial materiality. No live ledger was accessed.\n\nHandoff anchor: H1 entity expansion reconciliation\n",
+    "persona": "# ClearTrellis Treasury — original persona method application\n\nFICTIONAL. Consumes H1 entity expansion reconciliation. USD72,000/year falls in the source'sVP-level heuristic,so director interest needs executive sponsorship. Users are treasury reviewers; signer unknown. All role details,scores and channels are [ASSUMPTION],not verified authority.\n\n## Three role hypotheses\n\n| Role / seniority / team / reports to / decision role / channel | Pain | Power | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Treasury Director; director,4–9 analysts,CFO; champion; email | 5 | 3 | 3 | 5 | 16 |\n| CFO; executive,4–7 finance leads,CEO; proposed economic buyer; email/invited call | 4 | 5 | 2 | 4 | 15 |\n| Controller; director,5–12 accountants,CFO; approval/evidence influencer; email | 4 | 3 | 3 | 3 | 13 |\n\nThird role: Controller dislikes sign-offs without traceability,is measured on review completeness,and may block a workflow that fails retention rules. Entity setup creates a review window,not automatic approval.\n\n## Top-two persona cards\n\n**Treasury Director —16/20 (5/3/3/5).** Titles:Treasury Director,Head of Treasury Operations. Director of4–9 analysts; reports toCFO. Pains: explaining unmatched items,being accountable for a close queue without owners,repeatedly chasing reviewer sign-off. KPIs: aged unmatched items and review completeness. Champion requiring finance/security approval. Trigger: fourth-entity first close. Hook: know who reviews the next entity's exceptions before close begins. Proof sought: synthetic review lineage across three entities; actual close speed unknown. Channel/timing: concise email draft during entity setup,then invited synthetic walkthrough. Filters:US B2B subscriptions,350–650 staff,3→4 entities,treasury-director titles,treasury operations hiring. No ledger access implied.\n\n**CFO —15/20 (4/5/2/4).** Titles:CFO,Chief Financial Officer. Executive with4–7 leads; reports toCEO. Pains: approving spend without evidence,unclear accountability across entities,repeat exceptions escalated without decisions. KPIs: review coverage and documented close responsibilities; cash outcome not claimed. Proposed economic buyer,procurement delegation unknown. Trigger: entity expansion budget review. Hook: see accountable review coverage before funding a new workflow. Proof: a synthetic exception audit trail,not financial assurance. Channel: brief formal email draft ahead of a finance process review; invited meeting including controller and security. Filters:same H1 company boundaries,CFO,growth/entity responsibility. No payment,custody or accounting advice.\n\n## Narrowness and uncertainty\n\nThe source500–5,000-contact benchmark is unmeasured. Expand treasury-title variants while preserving entity count. Security,system compatibility,retention,budget and close duration are open. Price suggests sponsorship; it does not prove aCFO will buy or a director can sign.\n\nHandoff anchor: Treasury Director: review ownership before first close\n",
+    "offer": "# Offer Definition: ClearTrellis Treasury\n\nFICTIONAL. Uses H1 entity expansion reconciliation and Treasury Director: review ownership before first close. Supplied price USD72,000/year. Every process outcome is a proposed [ASSUMPTION] target; the product moves no funds and provides no custody or financial advice.\n\n## Core offer summary and ladder\n\nOne-sentence offer: Make reconciliation review ownership traceable in a six-week synthetic close simulation.\nAudience: US B2B subscription firms,350–650 staff,adding entity4; Treasury Director champion,CFO sponsor unverified.\nProblem: unmatched entries lack an accountable reviewer. Alternative: accounting exports with spreadsheet sign-offs. Cost of inaction unknown; F2's18 entries have no supplied monetary value.\nFeature → Capability → Benefit → Outcome: read-only exception queue and approval evidence → follow each synthetic item to an owner and decision → make reviewer coverage visible [target] → decide whether the proposed close-review workflow is acceptable before adoption [target].\nProof point: none; no shortened close,financial accuracy or customer testimonial.\n\n## Offer hierarchy\n\nLevel 1 — three one-liners:\n- Outcome + speed: Map review ownership in a six-week synthetic close.\n- Effort saved: Review three entities without chasing separate sign-off sheets.\n- Transformation: Move from unmatched entries to accountable review decisions.\n\nLevel 2 — value proposition: We help expanding subscription finance teams define reconciliation review ownership through a synthetic three-entity close simulation,so treasury can evaluate the workflow before a new entity's first close.\nWho: H1 nonbank subscriptions. What: reviewer coverage and exception aging. How: read-only synthetic ledgers and traceable decisions. Why: accountable process review. Proposed acceptance: each accepted fixture entry has a reviewer and state; target100%,not observed performance or audit assurance.\n\nLevel 3 — full offer: Problem: “Who signed off this exception?” [invented phrasing]. Agitation:18 unmatched entries in F2; real close cost unknown. Solution: six-week simulation across three invented entities. Outcome: documented ownership and retention questions. Proof: absent. Scope excludes real ledgers,payment initiation,custody,accounting advice,system integration and security certification. The fourth-entity transition motivates discovery; the supplied sandbox uses three entities and does not pretend to simulate a fourth.\n\n## Channel-specific drafts\n\nSubject 1: Assign reconciliation reviewers before entity expansion\nSubject 2: Trace close decisions across three entities\nSubject 3: Give unmatched entries a clear reviewer\n\nEmail opener: An added legal entity can make reconciliation ownership harder to trace. A six-week synthetic close could help your team evaluate a shared review workflow.\n\nLinkedIn: Who owns each reconciliation exception before the next close?\n\n## Common mistakes and quality review\n\nDo not claim a faster close or infer financial materiality from18 entries. Do not imply three simulated entities prove readiness for four. Specific scope and measurable review coverage are useful; security,compatibility,retention,budget and actual close duration remain unknown. No finance system accessed or message sent.\n\nHandoff anchor: six-week synthetic reconciliation review simulation\n",
+    "triggers": "# ClearTrellis Treasury — original strategic trigger playbook\n\nFICTIONAL, strategic mode. Uses H1 entity expansion reconciliation; Treasury Director: review ownership before first close; six-week synthetic reconciliation review simulation. No triggers in use. Entity setup can create a review-ownership decision before first close. It does not prove financial materiality,budget or accounting suitability. All timing and rankings are [ASSUMPTION].\n\n## Five trigger cards\n\n| Trigger / signal | Why it matters and angle | Window / who | Available in lemlist / external detection |\n| --- | --- | --- | --- |\n| T1 fourth legal entity created; F1 supplied fiction | New reconciliation responsibility needs an owner; discuss review design before first close | 4–8 weeks before close [hypothesis]; Treasury Director | Source-described Yes,custom public signals if genuinely public,unverified; future authorized supplied entity announcement |\n| T2 unmatched entries; F2=18 synthetic entries | Direct illustration of review work,not financial loss; ask how reviewers are assigned | Next scheduled close-design review; Treasury Director | No,private ledger data; future permitted aggregate intake,never payment access |\n| T3 new treasury leader; hypothetical fiction | New mandate may standardize reviewer accountability | First30 days [hypothesis]; Head of Treasury | Source-described Yes,job change/new hire,unverified; future authorized role announcement |\n| T4 accounting-system migration; hypothetical fiction | Evidence retention and review roles need design before mapping locks | 6–12 weeks before specification lock; Controller | Source-described Yes,technology change for a public signal,unverified; private migration requires supplied project brief |\n| T5 finance review-policy revision; hypothetical fiction | Clear approver rules may make the simulation relevant; distinguish process from audit assurance | Before policy sign-off,2–4 weeks [hypothesis]; CFO/Controller | No,private policy not a verified feed; future authorized policy-scope summary |\n\n## Priority stack\n\n1. T1: best alignment with H1 and a defined first-close decision.\n2. T5: confirms a review-governance need without asserting ledger correctness.\n3. T4: useful only after system and retention constraints are understood.\n\n## Sequencing and evidence policy\n\nCombine T1 with a separately confirmed reviewer gap. Draft a process question for Treasury Director,then invite CFO/controller/security to a synthetic simulation scope review. The simulation contains three invented entities,so it cannot prove readiness for the fourth. Stop before real ledgers,financial advice,payments or integrations.\n\nFuture records need entity fixture IDs,event and first-close dates,source permission,expiry,review owner and corroboration. Reconfirm close dates each review. Vendor fields are unverified source mappings,not proof of access. No entity registry,financial account or real company researched. Security diligence,compatibility,retention,authority and actual close time remain unknown.\n\nHandoff anchor: entity setup before the first close-review decision\n"
+  }
+}

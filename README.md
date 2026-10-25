@@ -50,6 +50,8 @@ Phase 5 adds [Codex-operated multi-skill workflows](experiments/phase-5-multi-sk
 
 Phase 5 case approvals are archived for historical validation only. A new workflow needs a new, matching per-run review and authorization; it cannot inherit these case approvals. The pre-existing standing ICP permission is preserved. See [run authorization](docs/skill-review-and-activation.md#multi-skill-run-authorization).
 
+Phase 6 adds [offline scale and reliability evidence](validation/phase-6-scale/README.md): 120 discovery requests, 30 planning simulations, eight actual fictional four-skill workflows, 500-request deterministic load batches, and malformed-input fixes. The [report](validation/phase-6-scale/reports/phase-6-report.md) separates passing software checks from same-model strategy assessments and records unresolved conflict handling and historical-checker limits. All completed run grants are archived.
+
 ## Start here
 
 1. Browse the [searchable skill index](catalog/index.md).

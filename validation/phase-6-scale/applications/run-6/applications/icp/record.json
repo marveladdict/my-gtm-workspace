@@ -1,0 +1,46 @@
+{
+  "skill_id": "skill-5adafea9f665",
+  "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+  "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+  "reason": "Compare narrow company hypotheses before selecting roles.",
+  "step": "icp",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-6 / ClinicHarbor Admin only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-6/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/icp/input.json",
+    "sha256": "c9ce96d513c214acfdef6cdb72b23bd0c17ab39dc5414b0a2530e1855910d97a"
+  },
+  "output": {
+    "path": "applications/icp/output.md",
+    "sha256": "1ff6e00837494a507fc7e2ae1dc92f136b02876f44851769d5e423cb78606e73"
+  },
+  "handoffs": [],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Intake, three scored hypotheses and two full cards",
+      "output_excerpt": "## Top-two full cards"
+    },
+    {
+      "requirement": "Narrowing and contact-volume feasibility addressed honestly",
+      "output_excerpt": "## Narrowing and specificity"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Administrative ownership distinguished from clinical effectiveness and patient data.",
+    "All subjective scores and inferred filters labeled assumptions. Source contact-volume quality question addressed as unmeasured; this text deliverable does not claim list validation."
+  ]
+}

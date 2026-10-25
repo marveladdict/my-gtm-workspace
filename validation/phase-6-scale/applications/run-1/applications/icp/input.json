@@ -1,0 +1,46 @@
+{
+  "brief_sha256": "4f2edee74ec7f725bbfb6ce69f5b5abf1fd4153b06f93a095e6fe25483e6d6ec",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "QuayLedger",
+    "business_type": "SaaS new-market entry",
+    "objective": "Develop a fictional GTM strategy for QuayLedger: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "A subscription tool assigning an owner and reconciliation checklist to inventory exceptions; expand from a fictional home market into Canada.",
+    "pricing": "CAD 18,000 per year; optional CAD 2,000 guided setup.",
+    "constraints": "Canadian specialty wholesalers, 80–300 employees, 2–5 warehouses; exclude consumer retailers and single-site firms.",
+    "role_hypotheses": {
+      "champion": "Inventory Control Director",
+      "economic_buyer": "COO",
+      "influencer": "Warehouse Systems Manager"
+    },
+    "features": "Read-only exception import, named ownership, daily aging view; no ERP replacement.",
+    "pilot_scope": "30-day sandbox using synthetic inventory exceptions; no ERP connection.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional regional expansion creates a third warehouse.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic weekly exception queue has 30 items, 12 with no owner.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "CAD pricing acceptance",
+      "French-language support needs",
+      "Canadian data residency requirements",
+      "ERP compatibility"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [],
+  "upstream_outputs": {},
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

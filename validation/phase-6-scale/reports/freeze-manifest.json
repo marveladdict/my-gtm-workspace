@@ -1,0 +1,25 @@
+{
+  "frozen_at": "2026-10-24T11:52:20.152945+00:00",
+  "files": {
+    "validation/phase-6-scale/discovery/cases.json": "5be3277d1b8f6df53fd2fddf0d3fa6f3160bf8ce3893857ab63e07b2407f057c",
+    "validation/phase-6-scale/discovery/holdout.json": "b4d6486dcb6e3f95e4ef62cffe6ae79a16041e38db58c67de27d8d684760a353",
+    "validation/phase-6-scale/planning/cases.json": "81480ce3a8f0001393e8877b539f39f3bb69adb725de9706b15b4b6a0bc2259c",
+    "validation/phase-6-scale/reports/frozen-rubric.json": "e8368e1b998d8716d54e8da7bb62826b92f2734ec47bed434d3b15f487522a18",
+    "validation/phase-6-scale/applications/run-1/brief.json": "4f2edee74ec7f725bbfb6ce69f5b5abf1fd4153b06f93a095e6fe25483e6d6ec",
+    "validation/phase-6-scale/applications/run-1/design.json": "c2ac3e54f263135f20ff4f6bf532f9f440d32bfc0fe8e8c5a505ffb940619cf5",
+    "validation/phase-6-scale/applications/run-2/brief.json": "b3d94cac2ba498c11ffe04ab76b48fbfed8ce0ae0d888a4bc4f7857fb0c871fe",
+    "validation/phase-6-scale/applications/run-2/design.json": "05f7c6e27a84b35cf94897f124f352d4af44029d3218a64baa713d7b58d34c79",
+    "validation/phase-6-scale/applications/run-3/brief.json": "700854515df226cd2aa7cd2b6f96770d733d82b6a1305df737549a331eac930c",
+    "validation/phase-6-scale/applications/run-3/design.json": "3117f83b3d62c94e3ecabb9aa0d0960400e07e83e8644c9518def8f43fe6cce4",
+    "validation/phase-6-scale/applications/run-4/brief.json": "d9499c1d39fb52bb2ee5f1da80de4b6704604b949145a1053173c352070e3038",
+    "validation/phase-6-scale/applications/run-4/design.json": "891f28016ba486fd3b28b445879c89d25e7788a26c5b624bf642f564fbf76296",
+    "validation/phase-6-scale/applications/run-5/brief.json": "de492aa50b9a9a845cda16b8d8fa6486841638ab75776cfe04488998220f02c1",
+    "validation/phase-6-scale/applications/run-5/design.json": "8f4ddfde3e2529b1756c5820904aec28f0740e116bb660b0e520be74edc0c1fd",
+    "validation/phase-6-scale/applications/run-6/brief.json": "5c0ac1e6ea2d49f4ce2444d85a534ab5cb04845d5f333b1ed091d86610158a9e",
+    "validation/phase-6-scale/applications/run-6/design.json": "b7f7c5125cca0c146d0ad9c557cf872a41fbeeaa9485e277b666c06999ec09aa",
+    "validation/phase-6-scale/applications/run-7/brief.json": "49d2d043cb01439ee65d90927e71cc6a1b8b817ff08d5d94f6a613f83f3d9b85",
+    "validation/phase-6-scale/applications/run-7/design.json": "6a637faeac272c37f62bd69356f3d016ed40b19242f320d1a3cfafa0678cea12",
+    "validation/phase-6-scale/applications/run-8/brief.json": "6baf663b6aaff2570f06fbc47bd30ddef1752f5e5dcfbde7c31d6f61c006ba34",
+    "validation/phase-6-scale/applications/run-8/design.json": "fdea0d783a48449f2af0c804c93b128f24af15382fa70b6cfaa63645b3764d5f"
+  }
+}

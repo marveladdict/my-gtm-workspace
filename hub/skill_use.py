@@ -141,7 +141,7 @@ def require_run_capability(root, identifier, authorization_id, *, run_id, run_di
 def load_reviews(root, rows):
     root = Path(root).resolve()
     data = json.loads((root / REVIEW_PATH).read_text())
-    if data.get('schema_version') != 1 or not isinstance(data.get('reviews'), list):
+    if not isinstance(data, dict) or data.get('schema_version') != 1 or not isinstance(data.get('reviews'), list):
         raise ValueError('Invalid skill-use review schema.')
     by_id = {row['id']: row for row in rows}
     reviews = {}

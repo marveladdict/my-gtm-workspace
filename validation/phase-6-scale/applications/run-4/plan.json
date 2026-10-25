@@ -1,0 +1,1398 @@
+{
+  "schema_version": 1,
+  "kind": "multi_skill_plan",
+  "objective": "Develop a fictional GTM strategy for ThermaRail Instruments: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+  "operator": "Codex",
+  "notice": "Python discovers, checks dependencies and validates saved evidence. Codex must separately read each complete original and author its output. No model, imported code, service, send or CRM operation is dispatched.",
+  "discovery": [
+    {
+      "query": "Develop a fictional GTM strategy for ThermaRail Instruments: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Develop a fictional GTM strategy for ThermaRail Instruments: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+          "primary_intent": "service",
+          "capabilities": {
+            "icp": [
+              "icp",
+              "icp"
+            ],
+            "signals": [
+              "buying signals",
+              "signals"
+            ],
+            "service": [
+              "service packaging",
+              "service packaging"
+            ],
+            "persona": [
+              "personas"
+            ]
+          },
+          "task_facets": {
+            "company-fit": [
+              "icp"
+            ],
+            "buyer-roles": [
+              "personas"
+            ],
+            "event-timing": [
+              "signals"
+            ],
+            "service-offer": [
+              "service packaging"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-ed13cb5dccc2",
+            "slug": "trigger-finder",
+            "name": "trigger-finder",
+            "category": "sales-triggers",
+            "description": "Buying trigger analysis skill for outbound sales teams. Identifies and interprets trigger events (funding, hiring, tool changes, job changes, LinkedIn activity, M&A, etc.) to help time outreach and sharpen messaging. Works in two modes: (1) Strategic — given an ICP, recommends the best triggers to activate and the right messaging angle for each; (2) Tactical — given a specific company or signal, explains how to exploit it right now. ALWAYS use this skill when the user mentions signals, triggers, buying intent, \"right time to reach out\", timing outreach, \"they just raised\", \"they just hired\", \"they changed jobs\", job postings, funding rounds, tech stack changes, LinkedIn activity, or any event-based prospecting. Use it even if the user just says \"when should I reach out to X\".",
+            "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+            "quality": "complete_reference",
+            "resource_type": "skill_instructions",
+            "compatibility": "external_runtime_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Strategic trigger cards and tactical interpretation can be produced from fictional product/ICP/event inputs using the supplied framework. Tool feature and timing claims require qualification; detection/setup is separate.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 33,
+                "text": "Read the user's input carefully. There are two modes:"
+              },
+              {
+                "line": 43,
+                "text": "If the input is ambiguous, ask one question: \"Are you looking to build a trigger strategy for a segment, or react to a specific signal for one company?\""
+              },
+              {
+                "line": 49,
+                "text": "When working strategically, ask for:"
+              },
+              {
+                "line": 81,
+                "text": "When reacting to a specific signal, ask for (if not already given):"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [
+                "HubSpot",
+                "Salesforce",
+                "lemlist"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-2bb14f0095f2",
+                "name": "linkedin-engager-icp",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-58edcfb3832d",
+                "name": "social-signal-campaign",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5b7ed5c3d2b0",
+                "name": "competitor-engagers",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5ce6c74e68b7",
+                "name": "signal-sourcer",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-ed8ef0aeae87",
+                "name": "buying-signals-6",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 152.529,
+            "matched_capabilities": [
+              "signals"
+            ],
+            "why": [
+              "Task-specific method: event-timing; evidence: signals (+140 points).",
+              "Metadata evidence: buying, icp, signals (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment +3: complete_reference; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-5adafea9f665",
+            "slug": "icp-definer",
+            "name": "icp-definer",
+            "category": "gtm-strategy",
+            "description": "Define and prioritize narrow Ideal Customer Profiles (ICPs) for outbound targeting. Use when asked \"who should we target\", \"define ICP\", \"best customers for X\", \"outbound targeting\", \"who gets most value\", \"segment customers\", \"narrow audience\", \"prioritize accounts\", \"who should we reach out to\", or \"build me an outbound ICP\". Always use this skill before building any list or writing any outreach.",
+            "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "external_runtime_required",
+            "activation_status": "inactive",
+            "readiness": "Reviewed fictional-text Markdown application in Codex is approved; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Full standalone ICP instructions specify intake, 3–5 hypotheses, four 1–5 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+              "capabilities": {
+                "instruction_application": "approved",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 19,
+                "text": "## Step 1 — Gather inputs"
+              },
+              {
+                "line": 21,
+                "text": "Ask for in a single message:"
+              },
+              {
+                "line": 93,
+                "text": "If truly blocked (no product info): ask for website URL or 2-3 best existing customers — those always reveal the real ICP faster than any framework."
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [
+                "HubSpot",
+                "Salesforce"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-12d1c653c545",
+                "name": "persona-definer",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-49c12448cc30",
+                "name": "icp-onboarding",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-63e4d8e872ec",
+                "name": "icp-prompt-builder",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 127.417,
+            "matched_capabilities": [
+              "icp"
+            ],
+            "why": [
+              "Task-specific method: company-fit; evidence: icp (+118 points).",
+              "Metadata evidence: icp, strategy (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-12d1c653c545",
+            "slug": "persona-definer",
+            "name": "persona-definer",
+            "category": "gtm-strategy",
+            "description": "Identify and prioritize buyer personas at the contact level for outbound targeting. Use when asked \"who should I email\", \"define buyer persona\", \"what role to target\", \"who is the decision maker\", \"who has this pain\", \"which title to reach out to\", \"should I target VPs or Directors\", or \"contact-level targeting\". Use AFTER ICP is defined (ICP = which companies, Persona = which person at those companies).",
+            "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "compatible_unverified",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 19,
+                "text": "## Step 1 — Gather inputs"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-49c12448cc30",
+                "name": "icp-onboarding",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5adafea9f665",
+                "name": "icp-definer",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-63e4d8e872ec",
+                "name": "icp-prompt-builder",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 112.649,
+            "matched_capabilities": [
+              "persona"
+            ],
+            "why": [
+              "Task-specific method: buyer-roles; evidence: personas (+96 points).",
+              "Metadata evidence: buyer, icp, personas, strategy (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-08154f647a95",
+            "slug": "offer-definer",
+            "name": "offer-definer",
+            "category": "gtm-strategy",
+            "description": "Transform product descriptions and feature lists into compelling, outcome-focused offers for cold outreach. Use when asked \"how to frame my offer\", \"what should I say in cold emails\", \"how to pitch my product\", \"make my offer clearer\", \"value proposition for outreach\", \"how do I explain what we do\", \"turn features into benefits\", or \"write a one-liner for my product\". Use after ICP and persona are defined, before writing outreach copy.",
+            "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+            "quality": "complete_reference",
+            "resource_type": "skill_instructions",
+            "compatibility": "compatible_unverified",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 23,
+                "text": "Ask for (or extract from URL):"
+              },
+              {
+                "line": 115,
+                "text": "❌ [Specific mistake based on their input]"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-11c6fe47d067",
+                "name": "gtm-action-thinker",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-3e477d5697a7",
+                "name": "pricing-strategy",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-640f363f016a",
+                "name": "gtm-philosophy",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-8ddb8a837adb",
+                "name": "marketing-ideas",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-ce5c0893e681",
+                "name": "AI Sales Playbook — Value-Based Pricing & Deal Upselling",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 94.732,
+            "matched_capabilities": [
+              "service"
+            ],
+            "why": [
+              "Task-specific method: service-offer; evidence: service packaging (+80 points).",
+              "Metadata evidence: icp, outcome, strategy (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment +3: complete_reference; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-ed8ef0aeae87",
+            "slug": "buying-signals-6",
+            "name": "buying-signals-6",
+            "category": "gtm-strategy",
+            "description": "6 buying signals ranked by purchase correlation - Former Customers, New Leadership, High-Intent Website, Tech Stack Change, Expansion, and Hiring/Downsizing. Use when prioritizing outreach, building signal-based campaigns, or setting up intent tracking.",
+            "path": "skills-library/gtm-strategy/buying-signals-6/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "The signal taxonomy can be applied to supplied fictional facts to prioritize hypotheses without live service access. ColdIQ calls are conditional on live data/connection. Numerical performance claims are unverified source assertions, not validated outputs.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ",
+                "Salesforce"
+              ],
+              "environment_variable_names": [
+                "COLDIQ_API_KEY"
+              ],
+              "mcp_tools": [
+                "mcp__coldiq__*",
+                "mcp__coldiq__find_emails",
+                "mcp__coldiq__find_people",
+                "mcp__coldiq__find_signals",
+                "mcp__coldiq__search_jobs",
+                "mcp__coldiq__search_web"
+              ],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-2bb14f0095f2",
+                "name": "linkedin-engager-icp",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-58edcfb3832d",
+                "name": "social-signal-campaign",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5b7ed5c3d2b0",
+                "name": "competitor-engagers",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5ce6c74e68b7",
+                "name": "signal-sourcer",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-ed13cb5dccc2",
+                "name": "trigger-finder",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 70.162,
+            "matched_capabilities": [
+              "signals"
+            ],
+            "why": [
+              "Task-specific method: event-timing; evidence: signals (+55 points).",
+              "Metadata evidence: buying, signals, strategy (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-e613aa4cbd13",
+            "slug": "clay-buying-signals-5",
+            "name": "clay-buying-signals-5",
+            "category": "clay-workflows",
+            "description": "5 buying signals for Clay: Job Changes, Hiring, Website Visitors, Funding, Tech Changes with setup instructions.",
+            "path": "skills-library/clay-workflows/clay-buying-signals-5/SKILL.md",
+            "quality": "external_reference_only",
+            "resource_type": "external_reference_pointer",
+            "compatibility": "insufficient_information",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "installation_pointer",
+              "reasoning_scope": "none",
+              "required_resources": [
+                "Upstream skill body/package"
+              ],
+              "notes": "This local file contains descriptive metadata and an external install pointer, not the actual operational instructions. Installation is not authorized.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ",
+                "Clay"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "claimed_in_file_not_verified",
+            "alternatives_and_complements": [],
+            "score": -5.657,
+            "matched_capabilities": [],
+            "why": [
+              "Metadata evidence: buying, signals (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -5: external_reference_only; no execution approval implied.",
+              "Current-hash usability review: installation_pointer (-10); scope none. No execution approval implied."
+            ],
+            "overlap_protected": false
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-63e4d8e872ec",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-ce5c0893e681",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-3e477d5697a7",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-49c12448cc30",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    },
+    {
+      "query": "Define ICP and account fit for fictional ThermaRail Instruments.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Define ICP and account fit for fictional ThermaRail Instruments.",
+          "primary_intent": "icp",
+          "capabilities": {
+            "icp": [
+              "icp",
+              "icp"
+            ]
+          },
+          "task_facets": {
+            "company-fit": [
+              "icp"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-5adafea9f665",
+            "slug": "icp-definer",
+            "name": "icp-definer",
+            "category": "gtm-strategy",
+            "description": "Define and prioritize narrow Ideal Customer Profiles (ICPs) for outbound targeting. Use when asked \"who should we target\", \"define ICP\", \"best customers for X\", \"outbound targeting\", \"who gets most value\", \"segment customers\", \"narrow audience\", \"prioritize accounts\", \"who should we reach out to\", or \"build me an outbound ICP\". Always use this skill before building any list or writing any outreach.",
+            "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "external_runtime_required",
+            "activation_status": "inactive",
+            "readiness": "Reviewed fictional-text Markdown application in Codex is approved; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Full standalone ICP instructions specify intake, 3–5 hypotheses, four 1–5 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+              "capabilities": {
+                "instruction_application": "approved",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 19,
+                "text": "## Step 1 — Gather inputs"
+              },
+              {
+                "line": 21,
+                "text": "Ask for in a single message:"
+              },
+              {
+                "line": 93,
+                "text": "If truly blocked (no product info): ask for website URL or 2-3 best existing customers — those always reveal the real ICP faster than any framework."
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [
+                "HubSpot",
+                "Salesforce"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-12d1c653c545",
+                "name": "persona-definer",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-49c12448cc30",
+                "name": "icp-onboarding",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-63e4d8e872ec",
+                "name": "icp-prompt-builder",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 147.189,
+            "matched_capabilities": [
+              "icp"
+            ],
+            "why": [
+              "Task-specific method: company-fit; evidence: icp (+140 points).",
+              "Metadata evidence: icp (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-63e4d8e872ec",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-49c12448cc30",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    },
+    {
+      "query": "Define buyer personas for fictional ThermaRail Instruments.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Define buyer personas for fictional ThermaRail Instruments.",
+          "primary_intent": "icp",
+          "capabilities": {
+            "persona": [
+              "personas"
+            ]
+          },
+          "task_facets": {
+            "buyer-roles": [
+              "personas"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-12d1c653c545",
+            "slug": "persona-definer",
+            "name": "persona-definer",
+            "category": "gtm-strategy",
+            "description": "Identify and prioritize buyer personas at the contact level for outbound targeting. Use when asked \"who should I email\", \"define buyer persona\", \"what role to target\", \"who is the decision maker\", \"who has this pain\", \"which title to reach out to\", \"should I target VPs or Directors\", or \"contact-level targeting\". Use AFTER ICP is defined (ICP = which companies, Persona = which person at those companies).",
+            "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "compatible_unverified",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 19,
+                "text": "## Step 1 — Gather inputs"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-49c12448cc30",
+                "name": "icp-onboarding",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5adafea9f665",
+                "name": "icp-definer",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-63e4d8e872ec",
+                "name": "icp-prompt-builder",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 151.998,
+            "matched_capabilities": [
+              "persona"
+            ],
+            "why": [
+              "Task-specific method: buyer-roles; evidence: personas (+140 points).",
+              "Metadata evidence: buyer, personas (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    },
+    {
+      "query": "Define an outcome-led service package for fictional ThermaRail Instruments.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Define an outcome-led service package for fictional ThermaRail Instruments.",
+          "primary_intent": "service",
+          "capabilities": {
+            "service": [
+              "service package",
+              "service package"
+            ]
+          },
+          "task_facets": {
+            "service-offer": [
+              "service package"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-08154f647a95",
+            "slug": "offer-definer",
+            "name": "offer-definer",
+            "category": "gtm-strategy",
+            "description": "Transform product descriptions and feature lists into compelling, outcome-focused offers for cold outreach. Use when asked \"how to frame my offer\", \"what should I say in cold emails\", \"how to pitch my product\", \"make my offer clearer\", \"value proposition for outreach\", \"how do I explain what we do\", \"turn features into benefits\", or \"write a one-liner for my product\". Use after ICP and persona are defined, before writing outreach copy.",
+            "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+            "quality": "complete_reference",
+            "resource_type": "skill_instructions",
+            "compatibility": "compatible_unverified",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 23,
+                "text": "Ask for (or extract from URL):"
+              },
+              {
+                "line": 115,
+                "text": "❌ [Specific mistake based on their input]"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-11c6fe47d067",
+                "name": "gtm-action-thinker",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-3e477d5697a7",
+                "name": "pricing-strategy",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-640f363f016a",
+                "name": "gtm-philosophy",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-8ddb8a837adb",
+                "name": "marketing-ideas",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-ce5c0893e681",
+                "name": "AI Sales Playbook — Value-Based Pricing & Deal Upselling",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 150.963,
+            "matched_capabilities": [
+              "service"
+            ],
+            "why": [
+              "Task-specific method: service-offer; evidence: service package (+140 points).",
+              "Metadata evidence: outcome (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment +3: complete_reference; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-ce5c0893e681",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-3e477d5697a7",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    },
+    {
+      "query": "Prioritize buying signals for fictional ThermaRail Instruments.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Prioritize buying signals for fictional ThermaRail Instruments.",
+          "primary_intent": "hiring",
+          "capabilities": {
+            "signals": [
+              "buying signals",
+              "signals"
+            ]
+          },
+          "task_facets": {
+            "event-timing": [
+              "signals"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-ed13cb5dccc2",
+            "slug": "trigger-finder",
+            "name": "trigger-finder",
+            "category": "sales-triggers",
+            "description": "Buying trigger analysis skill for outbound sales teams. Identifies and interprets trigger events (funding, hiring, tool changes, job changes, LinkedIn activity, M&A, etc.) to help time outreach and sharpen messaging. Works in two modes: (1) Strategic — given an ICP, recommends the best triggers to activate and the right messaging angle for each; (2) Tactical — given a specific company or signal, explains how to exploit it right now. ALWAYS use this skill when the user mentions signals, triggers, buying intent, \"right time to reach out\", timing outreach, \"they just raised\", \"they just hired\", \"they changed jobs\", job postings, funding rounds, tech stack changes, LinkedIn activity, or any event-based prospecting. Use it even if the user just says \"when should I reach out to X\".",
+            "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+            "quality": "complete_reference",
+            "resource_type": "skill_instructions",
+            "compatibility": "external_runtime_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "Strategic trigger cards and tactical interpretation can be produced from fictional product/ICP/event inputs using the supplied framework. Tool feature and timing claims require qualification; detection/setup is separate.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [
+              {
+                "line": 33,
+                "text": "Read the user's input carefully. There are two modes:"
+              },
+              {
+                "line": 43,
+                "text": "If the input is ambiguous, ask one question: \"Are you looking to build a trigger strategy for a segment, or react to a specific signal for one company?\""
+              },
+              {
+                "line": 49,
+                "text": "When working strategically, ask for:"
+              },
+              {
+                "line": 81,
+                "text": "When reacting to a specific signal, ask for (if not already given):"
+              }
+            ],
+            "dependencies": {
+              "service_mentions": [
+                "HubSpot",
+                "Salesforce",
+                "lemlist"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-2bb14f0095f2",
+                "name": "linkedin-engager-icp",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-58edcfb3832d",
+                "name": "social-signal-campaign",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5b7ed5c3d2b0",
+                "name": "competitor-engagers",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5ce6c74e68b7",
+                "name": "signal-sourcer",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-ed8ef0aeae87",
+                "name": "buying-signals-6",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 151.28,
+            "matched_capabilities": [
+              "signals"
+            ],
+            "why": [
+              "Task-specific method: event-timing; evidence: signals (+140 points).",
+              "Metadata evidence: buying, signals (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment +3: complete_reference; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-ed8ef0aeae87",
+            "slug": "buying-signals-6",
+            "name": "buying-signals-6",
+            "category": "gtm-strategy",
+            "description": "6 buying signals ranked by purchase correlation - Former Customers, New Leadership, High-Intent Website, Tech Stack Change, Expansion, and Hiring/Downsizing. Use when prioritizing outreach, building signal-based campaigns, or setting up intent tracking.",
+            "path": "skills-library/gtm-strategy/buying-signals-6/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "The signal taxonomy can be applied to supplied fictional facts to prioritize hypotheses without live service access. ColdIQ calls are conditional on live data/connection. Numerical performance claims are unverified source assertions, not validated outputs.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ",
+                "Salesforce"
+              ],
+              "environment_variable_names": [
+                "COLDIQ_API_KEY"
+              ],
+              "mcp_tools": [
+                "mcp__coldiq__*",
+                "mcp__coldiq__find_emails",
+                "mcp__coldiq__find_people",
+                "mcp__coldiq__find_signals",
+                "mcp__coldiq__search_jobs",
+                "mcp__coldiq__search_web"
+              ],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-2bb14f0095f2",
+                "name": "linkedin-engager-icp",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-58edcfb3832d",
+                "name": "social-signal-campaign",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5b7ed5c3d2b0",
+                "name": "competitor-engagers",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-5ce6c74e68b7",
+                "name": "signal-sourcer",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-ed13cb5dccc2",
+                "name": "trigger-finder",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 67.649,
+            "matched_capabilities": [
+              "signals"
+            ],
+            "why": [
+              "Task-specific method: event-timing; evidence: signals (+55 points).",
+              "Metadata evidence: buying, signals (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-e613aa4cbd13",
+            "slug": "clay-buying-signals-5",
+            "name": "clay-buying-signals-5",
+            "category": "clay-workflows",
+            "description": "5 buying signals for Clay: Job Changes, Hiring, Website Visitors, Funding, Tech Changes with setup instructions.",
+            "path": "skills-library/clay-workflows/clay-buying-signals-5/SKILL.md",
+            "quality": "external_reference_only",
+            "resource_type": "external_reference_pointer",
+            "compatibility": "insufficient_information",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "installation_pointer",
+              "reasoning_scope": "none",
+              "required_resources": [
+                "Upstream skill body/package"
+              ],
+              "notes": "This local file contains descriptive metadata and an external install pointer, not the actual operational instructions. Installation is not authorized.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ",
+                "Clay"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "claimed_in_file_not_verified",
+            "alternatives_and_complements": [],
+            "score": -5.657,
+            "matched_capabilities": [],
+            "why": [
+              "Metadata evidence: buying, signals (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -5: external_reference_only; no execution approval implied.",
+              "Current-hash usability review: installation_pointer (-10); scope none. No execution approval implied."
+            ],
+            "overlap_protected": false
+          }
+        ],
+        "deferred_overlaps": [],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    }
+  ],
+  "external_actions": [],
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "depends_on": [],
+      "requires": [
+        "product",
+        "pricing",
+        "constraints"
+      ],
+      "reason": "Compare narrow company hypotheses before selecting roles.",
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "review": {
+        "skill_id": "skill-5adafea9f665",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": false,
+        "evidence_lines": [
+          19,
+          31,
+          46,
+          61,
+          89,
+          99
+        ],
+        "notes": "Full standalone ICP instructions specify intake, 3–5 hypotheses, four 1–5 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+        "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+        "skill_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+          "reviewer": "Codex, current Phase 6 conversation after full original reading",
+          "reviewed_on": "2026-10-24",
+          "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase6-run-4-text",
+        "run_id": "phase6-run-4"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "product",
+        "pricing"
+      ],
+      "reason": "Map selected company problems to specific buyer roles and approval chains.",
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "review": {
+        "skill_id": "skill-12d1c653c545",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": false,
+        "evidence_lines": [
+          19,
+          35,
+          50,
+          63,
+          100
+        ],
+        "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+        "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+        "skill_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+          "reviewer": "Codex, current Phase 6 conversation after full original reading",
+          "reviewed_on": "2026-10-24",
+          "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase6-run-4-text",
+        "run_id": "phase6-run-4"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "features",
+        "proof"
+      ],
+      "reason": "Translate the selected audience and personal pain into bounded outcome-led packaging.",
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "review": {
+        "skill_id": "skill-08154f647a95",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          21,
+          23,
+          41,
+          77,
+          85,
+          121
+        ],
+        "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+        "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+        "skill_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+          "reviewer": "Codex, current Phase 6 conversation after full original reading",
+          "reviewed_on": "2026-10-24",
+          "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase6-run-4-text",
+        "run_id": "phase6-run-4"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "triggers",
+      "skill": "trigger-finder",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "current_triggers"
+      ],
+      "reason": "Prioritize event-based timing against the actual selected audience, role and offer.",
+      "skill_id": "skill-ed13cb5dccc2",
+      "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+      "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+      "review": {
+        "skill_id": "skill-ed13cb5dccc2",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          31,
+          35,
+          47,
+          60,
+          79,
+          86,
+          100
+        ],
+        "notes": "Strategic trigger cards and tactical interpretation can be produced from fictional product/ICP/event inputs using the supplied framework. Tool feature and timing claims require qualification; detection/setup is separate.",
+        "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+        "skill_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+          "reviewer": "Codex, current Phase 6 conversation after full original reading",
+          "reviewed_on": "2026-10-24",
+          "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase6-run-4-text",
+        "run_id": "phase6-run-4"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    }
+  ],
+  "missing_information": [],
+  "status": "ready_for_codex"
+}

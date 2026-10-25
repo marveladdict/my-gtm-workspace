@@ -1,0 +1,41 @@
+{
+  "fictional": true,
+  "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+  "company": "ClearTrellis Treasury",
+  "business_type": "Fintech software",
+  "objective": "Develop a fictional GTM strategy for ClearTrellis Treasury: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+  "product": "Software organizing treasury reconciliation exceptions and recording reviewer sign-off for nonbank business finance teams.",
+  "pricing": "USD 72,000 per year, with no funds movement or custody.",
+  "constraints": "US B2B subscription companies, 250–900 employees, three or more legal entities; exclude banks and consumer lending.",
+  "role_hypotheses": {
+    "champion": "Treasury Director",
+    "economic_buyer": "CFO",
+    "influencer": "Controller"
+  },
+  "features": "Read-only synthetic ledger reconciliation, exception aging and approval evidence; no financial advice or payment initiation.",
+  "pilot_scope": "Six-week synthetic close simulation across three invented entities.",
+  "synthetic_facts": [
+    {
+      "id": "F1",
+      "text": "A fictional group creates a fourth legal entity.",
+      "status": "FICTIONAL_SUPPLIED"
+    },
+    {
+      "id": "F2",
+      "text": "A synthetic month-end fixture has 18 unmatched entries.",
+      "status": "FICTIONAL_SUPPLIED"
+    }
+  ],
+  "existing_customers": [],
+  "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+  "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+  "unknowns": [
+    "Security diligence",
+    "Accounting system compatibility",
+    "Record retention",
+    "Budget authority",
+    "Actual close duration"
+  ],
+  "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+  "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+}

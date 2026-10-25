@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode,context and five complete trigger cards",
+      "output_excerpt": "## Five trigger cards"
+    },
+    {
+      "requirement": "Top-three priorities with reasons",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Sequencing,evidence freshness and repeatability boundaries",
+      "output_excerpt": "## Sequencing and evidence policy"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Shift change distinguished from equipment cause or safety urgency.",
+    "All three actual upstream anchors reused. Vendor mappings attributed and unverified; time windows are assumptions. No monitoring or setup executed."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "brief_sha256": "b3d94cac2ba498c11ffe04ab76b48fbfed8ce0ae0d888a4bc4f7857fb0c871fe",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "ForgeSpan Search",
+    "business_type": "Specialist recruitment services",
+    "objective": "Develop a fictional GTM strategy for ForgeSpan Search: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "A recruitment service assessing industrial controls engineers against an employer-approved commissioning rubric.",
+    "pricing": "GBP 12,000 fixed six-week search; compensation and placement charges excluded.",
+    "constraints": "UK industrial integrators, 60–220 employees, commissioning a new production line within 90 days; exclude temporary general labour.",
+    "role_hypotheses": {
+      "champion": "Engineering Director",
+      "economic_buyer": "Managing Director",
+      "influencer": "Talent Acquisition Lead"
+    },
+    "features": "Role calibration, anonymized synthetic assessment rubric and weekly shortlist decision log; no candidate sourcing in this exercise.",
+    "pilot_scope": "One-role six-week search specification using fictional candidate profiles only.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional integrator has an unfilled controls role for 40 days.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic commissioning schedule has a milestone in 75 days.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "Employer agency policy",
+      "Candidate availability",
+      "Compensation band",
+      "Permission for future real candidate handling"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "9ee21b7fb241e6aff3f206969b0b6995064677535eb24035654d5b45d645bc85",
+      "source_excerpt": "H1 commissioning-bound controls vacancies",
+      "consumer_excerpt": "H1 commissioning-bound controls vacancies",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn company fit into role-specific pain, authority and KPI hypotheses.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Employer agency policy",
+        "Candidate availability",
+        "Compensation band",
+        "Permission for future real candidate handling"
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "icp": "# ForgeSpan Search — original ICP method application\n\nFICTIONAL. Product: controls-engineer recruitment against an employer rubric. No customers or candidate evidence. GBP12,000 for six weeks excludes compensation and placement charges. UK industrial integrators,60–220 employees, commissioning within90 days. F1 supplies a40-day fictional vacancy; F2 a75-day synthetic milestone. All hypotheses, tools, roles, authority and scores are [ASSUMPTION].\n\n## Three hypotheses and scoring\n\nFour subjective1–5 dimensions; maximum20.\n\n| Hypothesis and operational filters | Pain | Budget | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| H1 commissioning-bound controls vacancies: UK private integrators,60–140 staff, commissioning in60–90 days; applicant spreadsheet and project scheduler; Engineering Director, milestone staffing coverage | 5 | 3 | 3 | 5 | 16 |\n| H2 parallel commissioning teams: UK private integrators,140–220 staff, two new lines in90 days; ATS and skill matrix; Managing Director, delivery capacity | 4 | 4 | 3 | 4 | 15 |\n| H3 evergreen controls bench: UK integrators,60–220 staff, no dated project; ATS only; Talent Acquisition Lead, time to qualified slate | 3 | 3 | 3 | 1 | 10 |\n\n## Top-two full cards\n\n**H1 commissioning-bound controls vacancies —16/20 (5/3/3/5).** Firmographics: UK,60–140 employees, private integrator with a controls vacancy and60–90-day commissioning window. Stack: applicant spreadsheet plus milestone schedule, vendor unknown. Trigger: vacancy persists while the project approaches. Buyer: Engineering Director; KPI approved competence coverage by milestone. Personal pain: reviewing unsuitable resumes while accountable for commissioning; company pain: an unresolved skill gap. Feature mapping: agreed rubric and shortlist decision log. Angle: establish the evidence for readiness before screening another profile. Proof hook: employer acceptance of a synthetic assessment; no fill-rate claim. Filters: Engineering Director/Head of Controls,60–140 staff, private project growth, controls-engineering vacancy, dated commissioning. Exclude general labour and mandates with no engineering approver.\n\n**H2 parallel commissioning teams —15/20 (4/4/3/4).** Firmographics: UK,140–220 staff, private integrator supporting two new lines within90 days. Stack: ATS plus project skill matrix [ASSUMPTION]. Trigger: concurrent staffing plans overload technical reviewers. Buyer: Managing Director; KPI projects with confirmed technical coverage. Pain: resource trade-offs and technical-review bottlenecks. Feature: repeatable role calibration and weekly decisions. Angle: distinguish acceptable readiness evidence across two teams. Proof hook: a tabletop comparison of fictional profiles against the same rubric. Filters: Managing Director/Engineering Director,140–220 employees, private growth, skill-matrix workflow, two commissioning-role openings. No assumed available candidate pool.\n\n## Narrowing and specificity\n\nPrioritize H1 because a dated gap is clearer than general recruitment interest. H2 requires validating whether one-role scope is useful across parallel projects. The500–5,000-contact source test is an unmeasured heuristic; specialist UK reach might be too small. Broaden title synonyms before diluting controls specificity. Agency policy, compensation, candidate availability and future personal-data permission are unknown. No live jobs or people were searched.\n\nHandoff anchor: H1 commissioning-bound controls vacancies\n"
+  },
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

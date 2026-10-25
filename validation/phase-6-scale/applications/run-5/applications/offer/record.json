@@ -1,0 +1,91 @@
+{
+  "skill_id": "skill-08154f647a95",
+  "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+  "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+  "reason": "Translate the selected audience and personal pain into bounded outcome-led packaging.",
+  "step": "offer",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-5 / ClearTrellis Treasury only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-5/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/offer/input.json",
+    "sha256": "a4af6ad00d67b570eece0c145dba481da9f21d2f80c3bdf62ef2aed70b9271c3"
+  },
+  "output": {
+    "path": "applications/offer/output.md",
+    "sha256": "837437a9884f9a55316b883d0cf0762e524c16ee5e239a48a75bad9cd1b34855"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "offer",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "1f362995e99e799a587ace485739e8a247956bc9e023652bc73ec0023b39a036",
+      "source_excerpt": "H1 entity expansion reconciliation",
+      "consumer_excerpt": "H1 entity expansion reconciliation",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "offer",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "bf901c73cccbe968f4415a3d6876476404748d2dafcde3dee075329caf6676a5",
+      "source_excerpt": "Treasury Director: review ownership before first close",
+      "consumer_excerpt": "Treasury Director: review ownership before first close",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Core extraction and outcome ladder",
+      "output_excerpt": "Feature → Capability → Benefit → Outcome:"
+    },
+    {
+      "requirement": "Three levels and explicit proposition breakdown",
+      "output_excerpt": "## Offer hierarchy"
+    },
+    {
+      "requirement": "Three subjects, two-sentence opener and short LinkedIn draft",
+      "output_excerpt": "## Channel-specific drafts"
+    },
+    {
+      "requirement": "Quality review and proof gaps",
+      "output_excerpt": "## Common mistakes and quality review"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Three-entity sandbox kept distinct from fourth-entity market trigger.",
+    "Subject lengths [6, 6, 6]; LinkedIn 61 characters. Outcomes are review targets,not proof; no fabricated customer results."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "brief_sha256": "d9499c1d39fb52bb2ee5f1da80de4b6704604b949145a1053173c352070e3038",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "ThermaRail Instruments",
+    "business_type": "Industrial technology",
+    "objective": "Develop a fictional GTM strategy for ThermaRail Instruments: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "A condition-monitoring kit flagging abnormal heat patterns on packaging lines for technician review.",
+    "pricing": "EUR 60,000 annual subscription for two lines; installation and safety engineering separate.",
+    "constraints": "German packaging manufacturers, 150–600 employees, two or more automated lines; exclude hazardous process control and medical devices.",
+    "role_hypotheses": {
+      "champion": "Maintenance Director",
+      "economic_buyer": "Plant Manager",
+      "influencer": "Automation Engineer"
+    },
+    "features": "Synthetic sensor trend review, threshold annotations and inspection queue; advisory only, no automated shutdown.",
+    "pilot_scope": "Two-line offline feasibility study using synthetic temperature traces.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional plant adds a second packaging shift.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic log has four unplanned inspection stops in one month.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "Sensor calibration",
+      "Hardware certification",
+      "Safety review",
+      "Downtime causes",
+      "Works council requirements"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [],
+  "upstream_outputs": {},
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

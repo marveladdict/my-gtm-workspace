@@ -1,0 +1,91 @@
+{
+  "skill_id": "skill-08154f647a95",
+  "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+  "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+  "reason": "Translate the selected audience and personal pain into bounded outcome-led packaging.",
+  "step": "offer",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-8 / CraftOrbit Academy only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-8/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/offer/input.json",
+    "sha256": "530b0af0164b7be124f48579d8b9ec8ee1ccc1c44579ca83faada6db242f1e9e"
+  },
+  "output": {
+    "path": "applications/offer/output.md",
+    "sha256": "07c87f4886a2367e4cae4768fc94fdcd8bbdb7edd246d02a881284db2ffe0a3d"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "offer",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "77c7b886bf237b93f4fe2ff879bafe3413230d5adfc18e999733844db947a682",
+      "source_excerpt": "H1 new-supervisor cohort",
+      "consumer_excerpt": "H1 new-supervisor cohort",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Shift release time",
+        "Language accessibility",
+        "Instructor capacity",
+        "Baseline competence",
+        "Observed workplace transfer"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "offer",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "824dfe5876d9a8236fc04a6b1a307b32f965a5cda90491a0c6ca1589d8e5644b",
+      "source_excerpt": "Learning and Development Director: demonstrate beyond attendance",
+      "consumer_excerpt": "Learning and Development Director: demonstrate beyond attendance",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Shift release time",
+        "Language accessibility",
+        "Instructor capacity",
+        "Baseline competence",
+        "Observed workplace transfer"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Core extraction and outcome ladder",
+      "output_excerpt": "Feature → Capability → Benefit → Outcome:"
+    },
+    {
+      "requirement": "Three levels and explicit proposition breakdown",
+      "output_excerpt": "## Offer hierarchy"
+    },
+    {
+      "requirement": "Three subjects, two-sentence opener and short LinkedIn draft",
+      "output_excerpt": "## Channel-specific drafts"
+    },
+    {
+      "requirement": "Quality review and proof gaps",
+      "output_excerpt": "## Common mistakes and quality review"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Twelve-seat cap kept distinct from 10–14 supervisor segment.",
+    "Subject lengths [6, 6, 6]; LinkedIn 68 characters. Outcomes are review targets,not proof; no fabricated customer results."
+  ]
+}

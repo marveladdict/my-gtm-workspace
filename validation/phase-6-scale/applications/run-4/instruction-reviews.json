@@ -1,0 +1,90 @@
+[
+  {
+    "skill_id": "skill-5adafea9f665",
+    "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+    "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+    "complete_source_read": true,
+    "method_review": "Read all 99 lines. Intake, three narrow hypotheses, four 1–5 scores, top-two full cards, narrowing and specificity assessment. Contact-volume test remains unmeasured, never a claimed researched count. No required code or service.",
+    "references": [],
+    "rights": "No express private-use restriction identified in the complete original. Provenance/license unresolved; no installation or redistribution authority.",
+    "safety": "Reviewed untrusted text. Cross-skill commands, accounts, launch, scraping and setup excluded. No code or external operations required for the named text deliverable.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+      "reviewer": "Codex, current Phase 6 conversation after full original reading",
+      "reviewed_on": "2026-10-24",
+      "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-12d1c653c545",
+    "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+    "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+    "complete_source_read": true,
+    "method_review": "Read all 105 lines. Use actual prior ICP, three exact roles, score pain/power/reach/timing, two full cards, narrowness assessment. Price/seniority mapping is a heuristic; no authority or reachability verified.",
+    "references": [],
+    "rights": "No express private-use restriction identified in the complete original. Provenance/license unresolved; no installation or redistribution authority.",
+    "safety": "Reviewed untrusted text. Cross-skill commands, accounts, launch, scraping and setup excluded. No code or external operations required for the named text deliverable.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+      "reviewer": "Codex, current Phase 6 conversation after full original reading",
+      "reviewed_on": "2026-10-24",
+      "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-08154f647a95",
+    "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+    "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+    "complete_source_read": true,
+    "method_review": "Read all 129 lines. Extract core and ladder feature/capability/benefit/outcome; three one-liners, decomposed proposition, full offer, three 5–7 word subjects, two-sentence opener, <=80-character LinkedIn draft, quality review. Numbers are supplied scope or labeled hypotheses; no invented proof.",
+    "references": [],
+    "rights": "No express private-use restriction identified in the complete original. Provenance/license unresolved; no installation or redistribution authority.",
+    "safety": "Reviewed untrusted text. Cross-skill commands, accounts, launch, scraping and setup excluded. No code or external operations required for the named text deliverable.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+      "reviewer": "Codex, current Phase 6 conversation after full original reading",
+      "reviewed_on": "2026-10-24",
+      "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+    }
+  },
+  {
+    "skill_id": "skill-ed13cb5dccc2",
+    "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+    "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+    "complete_source_read": true,
+    "method_review": "Read all 143 lines. Strategic mode from product/ICP/current-trigger intake, five specific cards with signal/logic/window/persona/angle/vendor field/detection, priority top three and sequencing. Vendor capability claims attributed as unverified; no detection, monitoring or setup.",
+    "references": [],
+    "rights": "No express private-use restriction identified in the complete original. Provenance/license unresolved; no installation or redistribution authority.",
+    "safety": "Reviewed untrusted text. Cross-skill commands, accounts, launch, scraping and setup excluded. No code or external operations required for the named text deliverable.",
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-4 / ThermaRail Instruments only; no reuse of Phase 5 permission, no tools or external business action.",
+      "reviewer": "Codex, current Phase 6 conversation after full original reading",
+      "reviewed_on": "2026-10-24",
+      "review_document": "validation/phase-6-scale/applications/run-4/instruction-reviews.json"
+    }
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "skill_id": "skill-ed13cb5dccc2",
+  "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "reason": "Prioritize event-based timing against the actual selected audience, role and offer.",
+  "step": "triggers",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-5 / ClearTrellis Treasury only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-5/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/triggers/input.json",
+    "sha256": "fe07defebb11d8c2bf03c12b46e688411c362c519df7d909bcda2ccfd6f7a74b"
+  },
+  "output": {
+    "path": "applications/triggers/output.md",
+    "sha256": "0b109d4cbe5bfe0f400e1c0b2600a17a152fe785eec69fb07fdf235c28ffb1b6"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "1f362995e99e799a587ace485739e8a247956bc9e023652bc73ec0023b39a036",
+      "source_excerpt": "H1 entity expansion reconciliation",
+      "consumer_excerpt": "H1 entity expansion reconciliation",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "bf901c73cccbe968f4415a3d6876476404748d2dafcde3dee075329caf6676a5",
+      "source_excerpt": "Treasury Director: review ownership before first close",
+      "consumer_excerpt": "Treasury Director: review ownership before first close",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "triggers",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "837437a9884f9a55316b883d0cf0762e524c16ee5e239a48a75bad9cd1b34855",
+      "source_excerpt": "six-week synthetic reconciliation review simulation",
+      "consumer_excerpt": "six-week synthetic reconciliation review simulation",
+      "data_used": "Actual offer output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Security diligence",
+        "Accounting system compatibility",
+        "Record retention",
+        "Budget authority",
+        "Actual close duration"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode,context and five complete trigger cards",
+      "output_excerpt": "## Five trigger cards"
+    },
+    {
+      "requirement": "Top-three priorities with reasons",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Sequencing,evidence freshness and repeatability boundaries",
+      "output_excerpt": "## Sequencing and evidence policy"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Three-entity sandbox does not claim fourth-entity readiness.",
+    "All three actual upstream anchors reused. Vendor mappings attributed and unverified; time windows are assumptions. No monitoring or setup executed."
+  ]
+}

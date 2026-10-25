@@ -16,6 +16,14 @@ def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def read_object(path):
+    """Reject valid JSON scalars/arrays before consuming evidence fields."""
+    value = json.loads(Path(path).read_text())
+    if not isinstance(value, dict):
+        raise ValueError('Evidence must be a JSON object: ' + str(path))
+    return value
+
+
 def local_file(root, relative):
     """Evidence may only refer to regular files within its run directory."""
     if not isinstance(relative, str) or not relative or Path(relative).is_absolute():
@@ -31,8 +39,10 @@ def local_file(root, relative):
 def ordered(steps):
     if not isinstance(steps, list) or not steps:
         raise ValueError('A design needs at least one step.')
+    if any(not isinstance(s, dict) or not isinstance(s.get('id'), str) or not s['id'] for s in steps):
+        raise ValueError('Each graph step needs a nonempty string ID.')
     ids = [s['id'] for s in steps]
-    if len(set(ids)) != len(ids) or any(not isinstance(k, str) or not k for k in ids):
+    if len(set(ids)) != len(ids):
         raise ValueError('Duplicate or invalid step ID.')
     for step in steps:
         deps = step.get('depends_on')
@@ -56,6 +66,8 @@ def prepare(hub, request, brief=None, design=None, *, authorization_id=None, run
     design = {} if design is None else design
     if not isinstance(brief, dict) or not isinstance(design, dict):
         raise ValueError('Brief and design must be JSON objects.')
+    if 'steps' in design and not isinstance(design['steps'], list):
+        raise ValueError('Design steps must be a list.')
     raw = [{'query': request, 'result': hub.discover(request, limit=20)}]
     queries = design.get('queries', [])
     if not isinstance(queries, list) or len(queries) > 20:
@@ -141,15 +153,15 @@ def check_run(hub, run_dir, minimum=4):
     authenticated log. Hashes detect drift, not dishonesty by an evidence author.
     """
     root = Path(run_dir).resolve()
-    manifest = json.loads(local_file(root, 'run.json').read_text())
-    brief = json.loads(local_file(root, 'brief.json').read_text())
-    design = json.loads(local_file(root, 'design.json').read_text())
-    plan = json.loads(local_file(root, 'plan.json').read_text())
+    manifest = read_object(local_file(root, 'run.json'))
+    brief = read_object(local_file(root, 'brief.json'))
+    design = read_object(local_file(root, 'design.json'))
+    plan = read_object(local_file(root, 'plan.json'))
     if brief.get('fictional') is not True or manifest.get('operator') != 'Codex':
         raise ValueError('A fictional Codex-operated run is required.')
     if manifest.get('external_actions') != [] or manifest.get('imported_code_executed') is not False:
         raise ValueError('Only text applications with no declared external operations are allowed.')
-    receipt = json.loads(local_file(root, 'authorization.json').read_text())
+    receipt = read_object(local_file(root, 'authorization.json'))
     historical_reviews = {}
     for spec in plan['steps']:
         reviewed = require_run_capability(hub.root, spec['skill_id'], receipt.get('authorization_id'),
@@ -178,7 +190,7 @@ def check_run(hub, run_dir, minimum=4):
     outputs, handoff_count, statuses = {}, 0, {}
     for app in applications:
         spec = steps[app['step']]
-        record = json.loads(local_file(root, app['record']).read_text())
+        record = read_object(local_file(root, app['record']))
         for key in ('skill_id', 'path', 'source_sha256', 'reason'):
             if record[key] != spec[key]:
                 raise ValueError('Application identity/selection mismatch: ' + key)
@@ -205,7 +217,7 @@ def check_run(hub, run_dir, minimum=4):
         for ref in record.get('additional_artifacts', []):
             if digest(local_file(root, ref['path'])) != ref['sha256']:
                 raise ValueError('Additional artifact drift.')
-        inputs = json.loads(texts['input'])
+        inputs = read_object(local_file(root, record['input']['path']))
         if inputs['brief_sha256'] != digest(local_file(root, 'brief.json')):
             raise ValueError('Brief binding drift.')
         if inputs['brief'] != brief:
@@ -255,7 +267,7 @@ def check_run(hub, run_dir, minimum=4):
     synthesis_path = local_file(root, synthesis_ref['path'])
     if digest(synthesis_path) != synthesis_ref['sha256']:
         raise ValueError('Synthesis input drift.')
-    synthesis = json.loads(synthesis_path.read_text())
+    synthesis = read_object(synthesis_path)
     if synthesis['brief_sha256'] != digest(local_file(root, 'brief.json')):
         raise ValueError('Synthesis brief drift.')
     if [u['producer'] for u in synthesis['contributions']] != list(steps):

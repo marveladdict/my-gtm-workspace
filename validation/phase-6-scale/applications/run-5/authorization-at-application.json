@@ -1,0 +1,44 @@
+{
+  "authorization_id": "phase6-run-5-text",
+  "run_id": "phase6-run-5",
+  "state": "active",
+  "capabilities": [
+    "instruction_application"
+  ],
+  "scope": "fictional_text_only",
+  "expires_at": "2026-10-25T11:54:00.490994+00:00",
+  "run_directory": "validation/phase-6-scale/applications/run-5",
+  "objective_sha256": "efe4728419d137052b494ac8c22a7034598797e20e815914de5447117859b00d",
+  "brief_sha256": "540b36411e0f1965c7ce31abe1d4251c4184993267dd66acae375824bfe97fdf",
+  "design_sha256": "0366c5b13a57f5edfa865d092c0070bc223aa9c7dd84eea954dc4f1cd441a457",
+  "review_evidence": {
+    "path": "validation/phase-6-scale/applications/run-5/instruction-reviews.json",
+    "sha256": "966d0c02e32a198de06175a278522a3e652da6f98b2fc0fd63fb8a06088e7589"
+  },
+  "skills": [
+    {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "review_sha256": "2831afe2f5e8c1adac884e2275b9b52025ba5517daf86940de225dccc6d8d63a"
+    },
+    {
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "review_sha256": "cac99f34ca91233648618eca67b1af482974f60f54392eff5dfe5887cefa280d"
+    },
+    {
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "review_sha256": "8436f9f95b64e0c1a19186192b8b23dab8b9b2dc20845a344c68438b3ec78854"
+    },
+    {
+      "skill_id": "skill-ed13cb5dccc2",
+      "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+      "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+      "review_sha256": "b207ed5c6f51dd036bf0ef8ce66311e4662e855aaf21e8303517ef6a4f22bb81"
+    }
+  ]
+}

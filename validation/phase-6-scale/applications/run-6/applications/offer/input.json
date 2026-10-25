@@ -1,0 +1,87 @@
+{
+  "brief_sha256": "5c0ac1e6ea2d49f4ce2444d85a534ab5cb04845d5f333b1ed091d86610158a9e",
+  "brief": {
+    "fictional": true,
+    "label": "All companies, people, inputs and observations are fictional; no external evidence.",
+    "company": "ClinicHarbor Admin",
+    "business_type": "Healthcare administration software",
+    "objective": "Develop a fictional GTM strategy for ClinicHarbor Admin: define ICP, buyer personas, outcome-led service packaging and buying signals.",
+    "product": "Administrative software tracking referral-routing ownership without clinical decision-making.",
+    "pricing": "USD 30,000 annual subscription for one administrative team.",
+    "constraints": "US outpatient provider groups, 100–400 staff, 3–8 sites; exclude inpatient clinical systems and single-practitioner offices.",
+    "role_hypotheses": {
+      "champion": "Referral Operations Director",
+      "economic_buyer": "COO",
+      "influencer": "Privacy Officer"
+    },
+    "features": "Synthetic referral status queue, owner assignment and aging summary; no patient data or treatment recommendations.",
+    "pilot_scope": "Four-week sandbox with invented administrative tokens and no patient attributes.",
+    "synthetic_facts": [
+      {
+        "id": "F1",
+        "text": "A fictional group opens a fourth site.",
+        "status": "FICTIONAL_SUPPLIED"
+      },
+      {
+        "id": "F2",
+        "text": "A synthetic referral queue has 25 tokens, 9 lacking an owner.",
+        "status": "FICTIONAL_SUPPLIED"
+      }
+    ],
+    "existing_customers": [],
+    "proof": "Unknown: no real customers, results, testimonials, contact counts or market research.",
+    "current_triggers": "None in use; strategic mode requested, not detection or setup.",
+    "unknowns": [
+      "Privacy agreement requirements",
+      "EHR compatibility",
+      "Clinical escalation boundaries",
+      "Staff adoption",
+      "Actual queue delay"
+    ],
+    "operating_scope": "Drafts and fictional reasoning only. No imported code, external services, account access, outreach or real personal data.",
+    "approval_scope": "Phase 6 user request authorizes new reviewed fictional text applications; no stakeholder approval of future commercial actions."
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "offer",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "1ff6e00837494a507fc7e2ae1dc92f136b02876f44851769d5e423cb78606e73",
+      "source_excerpt": "H1 multi-site referral ownership",
+      "consumer_excerpt": "H1 multi-site referral ownership",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Privacy agreement requirements",
+        "EHR compatibility",
+        "Clinical escalation boundaries",
+        "Staff adoption",
+        "Actual queue delay"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "offer",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "509fbcb4089569d7e9fdfc8d266a18f9b2aff4fad24c5bcc951c16e7ba7d4401",
+      "source_excerpt": "Referral Operations Director: ownership before new-site routing",
+      "consumer_excerpt": "Referral Operations Director: ownership before new-site routing",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Turn selected account/role constraints into scope and outcome language.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Privacy agreement requirements",
+        "EHR compatibility",
+        "Clinical escalation boundaries",
+        "Staff adoption",
+        "Actual queue delay"
+      ]
+    }
+  ],
+  "upstream_outputs": {
+    "icp": "# ClinicHarbor Admin — original ICP method application\n\nFICTIONAL. Intake: referral-routing ownership software, USD30,000/year for one administrative team. No customers. US outpatient groups,100–400 staff,3–8 sites; no inpatient clinical system or sole practice. F1 opens a fictional fourth site; F2 has9/25 synthetic tokens without owners. All inferred segments, stacks, roles and scores are [ASSUMPTION]. No patient data exists.\n\n## Three hypotheses and scoring\n\nSubjective1–5 pain/budget/reach/timing, maximum20.\n\n| Hypothesis and operational filters | Pain | Budget | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| H1 multi-site referral ownership: US private outpatient groups,150–280 staff,opening site4; scheduling system plus manual routing list; Referral Operations Director, unassigned administrative tokens | 5 | 3 | 3 | 5 | 16 |\n| H2 shared administration transition: US outpatient groups,280–400 staff,6–8 sites; scheduling exports and centralized queue; COO, administrative ownership coverage | 4 | 4 | 3 | 3 | 14 |\n| H3 stable three-site office: US private groups,100–150 staff,no expansion; manual queue; Office Operations Manager, routing completion | 2 | 3 | 3 | 2 | 10 |\n\n## Top-two full cards\n\n**H1 multi-site referral ownership —16/20 (5/3/3/5).** Firmographics: US private outpatient provider groups,150–280 staff,three sites adding a fourth. Stack: scheduling software plus manual routing,actual EHR unknown. Trigger: new site changes administrative ownership. Buyer: Referral Operations Director; KPI unassigned administrative tokens and aging. Personal pain: chasing unclear responsibility; business pain: inconsistent administrative routing. Feature: owner assignment and aging summary. Angle: agree ownership before routing work to the fourth site. Proof hook: a sandbox token ownership audit, not patient access or care improvement. Filters: Referral Operations Director/Director of Patient Access Operations,150–280 staff,private expansion,manual routing workflow,referral-coordinator hiring. Titles indicate administration, not clinical authority.\n\n**H2 shared administration transition —14/20 (4/4/3/3).** Firmographics: US outpatient groups,280–400 staff,6–8 sites,centralizing administrative work. Stack: scheduling exports and a shared queue [ASSUMPTION]. Trigger: centralization redesigns responsibility. Buyer: COO; KPI administrative tasks with accountable owners. Pain: resolving site disputes without a shared queue; feature: status and aging view. Angle: clarify site-to-center responsibility before changing work allocation. Proof: synthetic routing trace across sites; no claim of shorter treatment delays. Filters: COO/VP Operations,280–400 staff,centralization stage,shared workflow tools,administrative-lead hiring. Privacy approval precedes any future real data.\n\n## Narrowing and specificity\n\nH1 first, H2 later. Source500–5,000-contact feasibility remains unknown; specialist titles could constrain reach. Expand title synonyms while retaining site count and administrative scope. Privacy terms, EHR compatibility, clinical escalation boundaries, adoption and actual delay are open.9/25=36% only in the invented fixture; it is not a patient outcome or market statistic.\n\nHandoff anchor: H1 multi-site referral ownership\n",
+    "persona": "# ClinicHarbor Admin — original persona method application\n\nFICTIONAL. Consumes H1 multi-site referral ownership. USD30,000/year points toward a director under the source heuristic; administrative users and contract signer differ. No clinical user or patient information supplied. All proposed role details,scores and channels are [ASSUMPTION].\n\n## Three role hypotheses\n\n| Role / seniority / team / reports to / decision role / channel | Pain | Power | Reach | Timing | Total |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Referral Operations Director; director,6–15 coordinators,COO; champion; email | 5 | 3 | 3 | 5 | 16 |\n| COO; executive,3–7 administrative leads,CEO; proposed economic buyer; email/invited call | 4 | 5 | 2 | 4 | 15 |\n| Privacy Officer; director,1–4 privacy staff,legal/compliance lead; blocking gate; invited scope review | 4 | 3 | 2 | 3 | 12 |\n\nThird role: Privacy Officer fears unbounded patient-data intake,is measured on approved data scope,and may block any real-data deployment. A sandbox using only synthetic administrative tokens avoids pretending that approval has been obtained.\n\n## Top-two persona cards\n\n**Referral Operations Director —16/20 (5/3/3/5).** Titles:Referral Operations Director,Director of Patient Access Operations. Director of6–15 coordinators; reports toCOO. Pains: chasing unclear site ownership,defending administrative backlogs,manually forwarding status questions. KPIs: unassigned administrative items and item aging,not clinical outcomes. Champion,authority unknown. Trigger: fourth-site administrative opening. Hook: agree the owner of each routing task before the new site receives work. Proof sought: synthetic token audit with a named owner and state; no care-improvement claim. Channel/timing: concise email draft during site workflow planning,then invited administrative walkthrough. Filters:US outpatient groups,150–280 staff,3→4 sites,operations-director variants,coordinator hiring.\n\n**COO —15/20 (4/5/2/4).** Titles:COO,VP Administrative Operations. Executive with3–7 administrative leads; reports toCEO. Pains: site responsibility disputes,approving tools with unknown adoption,repeat status escalations. KPIs: accountable administrative task coverage and adoption readiness. Proposed economic buyer; privacy/IT/procurement gates remain. Trigger: new-site operating model review. Hook: clarify routing responsibility before adding another site's queue. Proof: a synthetic cross-site responsibility trace,not reduced treatment delay. Channel: formal email draft before operations review; invited meeting including privacy andIT. Filters:same H1 boundaries,COO/VP Operations,fourth-site mandate. No clinical authority inferred.\n\n## Narrowness and uncertainty\n\nNo500–5,000-contact count verified. Expand administrative-title variants while retaining outpatient/site constraints. Privacy agreements,EHR compatibility,clinical escalation,adoption and queue duration remain unknown. A synthetic token is not patient data; future deployment needs an independently reviewed scope.\n\nHandoff anchor: Referral Operations Director: ownership before new-site routing\n"
+  },
+  "application_scope": "Current Codex reading and fictional text reasoning only; this script generated no GTM output."
+}

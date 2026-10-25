@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Intake, three scored hypotheses and two full cards",
+      "output_excerpt": "## Top-two full cards"
+    },
+    {
+      "requirement": "Narrowing and contact-volume feasibility addressed honestly",
+      "output_excerpt": "## Narrowing and specificity"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Inspection advisory distinguished from process control and downtime causation.",
+    "All subjective scores and inferred filters labeled assumptions. Source contact-volume quality question addressed as unmeasured; this text deliverable does not claim list validation."
+  ]
+}

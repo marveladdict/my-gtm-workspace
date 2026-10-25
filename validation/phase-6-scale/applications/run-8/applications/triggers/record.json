@@ -1,0 +1,105 @@
+{
+  "skill_id": "skill-ed13cb5dccc2",
+  "path": "skills-library/sales-triggers/trigger-finder/SKILL.md",
+  "source_sha256": "2885f2b0c23a6c0d9ee4fb27070611b4e04c730b1938165e1670d5d354434d26",
+  "reason": "Prioritize event-based timing against the actual selected audience, role and offer.",
+  "step": "triggers",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Explicit current user Phase 6 request, Layer C, eight fictional workflows. New authorization for phase6-run-8 / CraftOrbit Academy only; no reuse of Phase 5 permission, no tools or external business action.",
+    "reviewer": "Codex, current Phase 6 conversation after full original reading",
+    "reviewed_on": "2026-10-24",
+    "review_document": "validation/phase-6-scale/applications/run-8/instruction-reviews.json"
+  },
+  "actual_execution": "Codex read the complete original in this conversation, then the saved fictional brief and upstream text, and authored this output. Utilities save/hash/validate artifacts only.",
+  "input": {
+    "path": "applications/triggers/input.json",
+    "sha256": "a79d0691641f8e73044bb639c860a9af1f814fd8c58efcbb7ad0482621dfcca7"
+  },
+  "output": {
+    "path": "applications/triggers/output.md",
+    "sha256": "0db3b4bd6f30414a8dde249e55462208cb15ed84683f96df14d4d03d323d872f"
+  },
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "triggers",
+      "source_artifact": "applications/icp/output.md",
+      "source_sha256": "77c7b886bf237b93f4fe2ff879bafe3413230d5adfc18e999733844db947a682",
+      "source_excerpt": "H1 new-supervisor cohort",
+      "consumer_excerpt": "H1 new-supervisor cohort",
+      "data_used": "Actual icp output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Shift release time",
+        "Language accessibility",
+        "Instructor capacity",
+        "Baseline competence",
+        "Observed workplace transfer"
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "triggers",
+      "source_artifact": "applications/persona/output.md",
+      "source_sha256": "824dfe5876d9a8236fc04a6b1a307b32f965a5cda90491a0c6ca1589d8e5644b",
+      "source_excerpt": "Learning and Development Director: demonstrate beyond attendance",
+      "consumer_excerpt": "Learning and Development Director: demonstrate beyond attendance",
+      "data_used": "Actual persona output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Shift release time",
+        "Language accessibility",
+        "Instructor capacity",
+        "Baseline competence",
+        "Observed workplace transfer"
+      ]
+    },
+    {
+      "producer": "offer",
+      "consumer": "triggers",
+      "source_artifact": "applications/offer/output.md",
+      "source_sha256": "07c87f4886a2367e4cae4768fc94fdcd8bbdb7edd246d02a881284db2ffe0a3d",
+      "source_excerpt": "six-week twelve-person handover practice cohort",
+      "consumer_excerpt": "six-week twelve-person handover practice cohort",
+      "data_used": "Actual offer output in upstream_outputs, including the selected anchor.",
+      "transformation": "Use the audience, role and bounded offer to prioritize event relevance.",
+      "omissions": "No fabricated market evidence, authority, contact volumes or observed performance.",
+      "uncertainties": [
+        "Shift release time",
+        "Language accessibility",
+        "Instructor capacity",
+        "Baseline competence",
+        "Observed workplace transfer"
+      ]
+    }
+  ],
+  "evaluation_method": "same-model assessment; not independent",
+  "status": "PASS",
+  "method_requirements_followed": [
+    {
+      "requirement": "Strategic mode,context and five complete trigger cards",
+      "output_excerpt": "## Five trigger cards"
+    },
+    {
+      "requirement": "Top-three priorities with reasons",
+      "output_excerpt": "## Priority stack"
+    },
+    {
+      "requirement": "Sequencing,evidence freshness and repeatability boundaries",
+      "output_excerpt": "## Sequencing and evidence policy"
+    }
+  ],
+  "incomplete_requirements": [],
+  "evaluation_findings": [
+    "Promotion availability labeled coming-soon in source; release-time/capacity gates retained.",
+    "All three actual upstream anchors reused. Vendor mappings attributed and unverified; time windows are assumptions. No monitoring or setup executed."
+  ]
+}

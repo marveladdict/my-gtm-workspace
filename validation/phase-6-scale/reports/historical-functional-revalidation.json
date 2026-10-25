@@ -1,0 +1,32 @@
+{
+  "scope": "Historical snapshot validation, not claim old checker passes against changed current code/policy.",
+  "returncode": 0,
+  "restored_hash_matched_files": [
+    {
+      "path": "AGENTS.md",
+      "historical_sha256": "612e13fd32e5d4f6f730a6309379f261321164dc212d29406881b895ee1157a6",
+      "current_sha256": "290ad2816db913e831d967323bdfb7ff9ec509bedefc023b8a481361b8f15a4f",
+      "historical_ref": "90916149a6ca6a8d4c3db805a39bcc9c1e1e6c89"
+    },
+    {
+      "path": "hub/engine.py",
+      "historical_sha256": "8f34167d372cda93cdc5d83777c2106df559134b22e5e30578694b7dd3c393fb",
+      "current_sha256": "7be61e96afe2c5960ce6555f6e81fa9e6676439be17c62a563dfff4359d56ddd",
+      "historical_ref": "90916149a6ca6a8d4c3db805a39bcc9c1e1e6c89"
+    },
+    {
+      "path": "hub/skill_use.py",
+      "historical_sha256": "3def7d267305aa92ecc1e762a9d8436ada14c9cdee7b0c2b80c896a2a5a72c4b",
+      "current_sha256": "37e02f58794d29801b7345a7333c3d64a99906e686e26d8f6609a7813dc4201d",
+      "historical_ref": "90916149a6ca6a8d4c3db805a39bcc9c1e1e6c89"
+    },
+    {
+      "path": "scripts/hub.py",
+      "historical_sha256": "72afb2cba5cf81c7254ac19a528aa21e5c62750f5d381d6460091e642f6eda44",
+      "current_sha256": "68343c88281e964d386ecb37ac48c8a2ca51976d48a48d8d57f1db81ba94096e",
+      "historical_ref": "90916149a6ca6a8d4c3db805a39bcc9c1e1e6c89"
+    }
+  ],
+  "stdout": "{\n  \"status\": \"passed\",\n  \"individual_records\": 42,\n  \"status_counts\": {\n    \"PASS\": 38,\n    \"PARTIAL\": 4\n  },\n  \"protected_files_unchanged\": 183,\n  \"review_overlay_restored\": true,\n  \"artifact_properties\": {\n    \"sdr_rewrite_words\": 66,\n    \"linkedin_dm_word_counts\": {\n      \"MESSAGE 1 \u2014 after fixture acceptance\": 50,\n      \"MESSAGE 2A \u2014 within 24h of the supplied reply\": 53,\n      \"MESSAGE 2B \u2014 3\u20135 days later if no reply\": 54\n    },\n    \"campaign_angle_hook_lengths\": [\n      14,\n      15,\n      15\n    ],\n    \"campaign_angle_subjects\": [\n      \"handoff ownership\",\n      \"owner review\",\n      \"review evidence\"\n    ],\n    \"exact_prospect_utterances_present\": 15,\n    \"spintax_expansions_and_immutable_tokens\": 8,\n    \"discovery_raw_outputs_verified\": 8\n  },\n  \"notice\": \"Verifies evidence integrity and selected output properties, not semantic correctness, market truth, independent replication, licensing, native auto-discovery or external behavior.\"\n}\n",
+  "stderr": ""
+}
