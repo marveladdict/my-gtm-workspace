@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+  "status": "AWAITING_AUTHORIZATION",
+  "objective": "Define market segments, buyer pain points, a service offer and acquisition messaging for fictional professional services firm CedarQuay Compliance.",
+  "brief": {
+    "objective": "Define market segments, buyer pain points, a service offer and acquisition messaging for fictional professional services firm CedarQuay Compliance.",
+    "business": "CedarQuay is an invented cybersecurity consulting service for US regional accounting firms, 30–100 staff, preparing a client security questionnaire. Proposed fixed-price $9000 four-week assessment, excluding remediation, certification and penetration testing. Buyer hypothesis managing partner; champion operations director. No customer outcomes or social proof exist.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Compare service-market account segments.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ],
+  "queries": [
+    "Define market segments and ICP."
+  ],
+  "records": {},
+  "started": {},
+  "files": {
+    "revisions/000002/plan.json": "687b00ae1da495ecc93bee989dcce6e4759eaef13ea58313c2e4e946142c7096"
+  },
+  "authorization_id": null,
+  "final": null,
+  "revision": 2,
+  "previous_sha256": "48ee7ba4ef01b503b1ef6c50e78074102cb74ed59949ac496a1f9bba84fe0d44",
+  "event": "add-step",
+  "updated_at": "2026-10-25T09:50:16.749398+00:00",
+  "plan_ref": "revisions/000002/plan.json"
+}

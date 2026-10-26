@@ -4,6 +4,15 @@ A personal, multi-source library for learning GTM engineering, Clay, research, e
 
 **158 preserved skill/reference files, 38 categories; reviewed imported Markdown can now be applied directly by Codex.** Native installation, code execution, external actions, and redistribution are separate capabilities. Being collected does not establish safety, rights, completeness, or a service connection.
 
+## Use the practical offline workbench
+
+```bash
+python3 -B scripts/workbench.py start "Define an ICP and buyer personas for a fictional business" --business "Invented training service; proposed price 10000 dollars; no customers" --fictional
+python3 -B scripts/workbench.py list
+```
+
+The workbench saves isolated projects, uses existing discovery/planning and per-run authorization, prepares exact Codex work orders, records actual artifacts/handoffs, checks final exports and resumes saved work. Python does not apply Markdown or invoke a model. Read the [first-time guide](docs/workbench-first-run.md) and [Phase 7 evidence](validation/phase-7-workbench/README.md). Three fictional projects have real Codex-authored outputs; two experiment plans remain partial, and real-world effectiveness is unverified.
+
 ## Get a tailored fictional ICP from Codex
 
 In Codex chat, describe a new fictional business:

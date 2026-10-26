@@ -1,0 +1,6 @@
+{
+  "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+  "business": "AuditSprout is an invented evidence-request SaaS for US B2B software teams, 40–150 employees, preparing their first annual security audit. Price hypothesis $12000/year. No customers or verified results. The product assigns evidence owners, tracks deadlines and exports a review checklist. No audit or certification guarantee.",
+  "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+  "fictional": true
+}

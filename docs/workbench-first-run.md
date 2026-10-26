@@ -1,0 +1,120 @@
+# Your first offline GTM project
+
+Run these commands from this repository. Python 3.10 or later is sufficient; there is nothing to install.
+
+```bash
+python3 -B scripts/workbench.py
+python3 -B scripts/workbench.py start "Define an ICP and buyer personas for a fictional training business" --business "Invented training service for US industrial teams; proposed price 10000 dollars; no customers yet" --constraints "Offline drafts only" --fictional
+```
+
+The command prints a unique project ID, such as `p-...`, its directory, status and next action. Copy that ID in place of `PROJECT` below. This ID identifies one run; approval for another project will not transfer.
+
+```bash
+python3 -B scripts/workbench.py resume PROJECT
+python3 -B scripts/workbench.py discover PROJECT
+```
+
+Discovery shows each method's contribution, selection reason, local scope, missing resources, complements and permission boundary. It uses the existing Hub engine. A contradictory request prints a clarification requirement and returns no recommendations. It only recognizes documented patterns, so read the objective yourself too.
+
+The easiest way to proceed is to ask Codex in the same repository:
+
+> Resume PROJECT using scripts/workbench.py. Review its request and discovery, ask only for missing inputs, and use add-step to prepare a justified dependency order. Save an approval-request. Do not apply an imported method until its exact run grant passes. Keep all original checkpoints and record actual artifacts.
+
+You do not need to assemble JSON, move outputs between methods or install imported skills. Codex chooses and explains the design; Python checks discovery membership, ordering, required brief fields, current hashes and permissions. Planning is not execution.
+
+## Supplying an answer or clarification
+
+```bash
+python3 -B scripts/workbench.py info PROJECT --key pricing --value "10000 dollars per year, untested"
+python3 -B scripts/workbench.py clarify PROJECT "Define an ICP and buyer personas; produce drafts only"
+python3 -B scripts/workbench.py plan PROJECT
+```
+
+Before a method starts, input/design changes invalidate a selected grant. After work starts, inputs and design are frozen: create a new project for changed requirements. Do not replace saved evidence.
+
+## Approval is a separate checkpoint
+
+```bash
+python3 -B scripts/workbench.py approval-request PROJECT
+```
+
+This saves the exact objective/brief/design hashes and selected original file hashes, plus the permitted operation and exclusions. It **does not approve anything**. Expected status is `AWAITING_AUTHORIZATION` unless missing information or a resource blocks the plan.
+
+The owner/policy reviewer must approve that concrete request, review every full original, save per-run reviews and register an expiring grant using the existing [authorization procedure](skill-review-and-activation.md#multi-skill-run-authorization). No workbench command creates or edits grants. An `approved` brief field, skill's standing permission or grant ID from another run cannot substitute.
+
+Once the matching reviewed grant exists:
+
+```bash
+python3 -B scripts/workbench.py authorize PROJECT --id REGISTERED-GRANT-ID
+python3 -B scripts/workbench.py begin PROJECT icp
+```
+
+`begin` returns saved input and `CODEX.md` paths. Give those to Codex. It must read the full exact original and actual inputs, follow mandatory questions/checkpoints, and author the output in the named project inbox. The CLI invokes no model and executes no imported tools. If a requirement cannot be met, record the limit or stop.
+
+## Recording and finding real outputs
+
+After Codex writes `inbox/icp/output.md`, it records the actual application with an evaluation and literal evidence excerpts. For example:
+
+```bash
+python3 -B scripts/workbench.py record PROJECT icp --evaluation "Same-model review; assumptions remain unverified" --method "Scored hypotheses::EXACT TEXT FROM OUTPUT"
+python3 -B scripts/workbench.py resume PROJECT
+```
+
+Subsequent `begin` commands preserve complete actual upstream outputs automatically. `record` requires `--uses PRODUCER::EXACT-DOWNSTREAM-EXCERPT` for every dependency. `--artifact experiment.yaml` preserves an additional file from that step inbox. Use `--status PARTIAL --incomplete "Specific missing requirement"` when needed; a partial producer cannot silently feed another step.
+
+When all planned methods have actual records:
+
+```bash
+python3 -B scripts/workbench.py synthesis PROJECT
+# Ask Codex to read the saved synthesis input and write inbox/final/strategy.md.
+python3 -B scripts/workbench.py finalize PROJECT --synthesis --uses icp::EXACT-FINAL-EXCERPT --uses persona::EXACT-FINAL-EXCERPT
+python3 -B scripts/workbench.py validate PROJECT
+python3 -B scripts/workbench.py resume PROJECT
+```
+
+Supply a contribution for **every** step in your plan; the two above are just an example. `finalize` also seals a Phase 5–6-compatible run and checks it. Without `--synthesis`, it exports a clearly labeled verbatim collection of actual method outputs, not a model-authored synthesis. Without all step records, it refuses to create a strategy.
+
+Read `deliverables/export-NNNNNN/strategy.md`, `summary.md`, `source-methods.json` and `supporting/` in the project directory. Every export is immutable and hashed. Exporting a planning summary creates no strategy. The latest export directory is in saved state; existing exports stay reviewable.
+
+```bash
+python3 -B scripts/workbench.py report PROJECT
+python3 -B scripts/workbench.py export PROJECT
+python3 -B scripts/workbench.py list
+```
+
+Close your terminal and run `resume PROJECT` later. State, inputs, records and hashes persist; `resume` does not apply skills or refresh authority. A reviewer should archive a completed grant with the sealed run's plan/manifest hashes. Archived grants validate historical evidence but never start new work.
+
+## Reading the status
+
+| Status | Meaning / next step |
+|---|---|
+| PLANNED | Choose and explain discovery candidates; no method has run |
+| NEEDS_INFORMATION | Supply missing information or resolve contradictions |
+| AWAITING_AUTHORIZATION | Review/register the exact run grant |
+| READY_FOR_CODEX | Current registry checks pass; Codex still must apply methods |
+| IN_PROGRESS | Saved inputs and some application work exist |
+| COMPLETED | All planned recorded outputs PASS and a final deliverable exists |
+| PARTIAL | Final output exists with explicit incomplete requirements |
+| BLOCKED | Scope/resource/grant or recorded blocker prevents progress |
+| FAILED | A recorded failure or corrupt project needs inspection |
+
+`COMPLETED` describes the fictional text scope, not real market readiness. Same-model evaluations and hashes cannot establish faithful reasoning or commercial effectiveness. No cloud/API/account integration is included.
+
+## If a command fails
+
+Errors explain the missing artifact, excerpt, dependency or grant and return exit code 2 without a traceback. Use `resume PROJECT` and command `--help`. Do not edit trusted registry or evidence merely to clear an error. An expired/revoked grant needs a legitimate reviewed replacement. Corrupted evidence fails closed.
+
+A `.lock` directory means another writer may be active. After an actual process crash, verify there is no writer, then preserve any `.pending-*`/unpublished revision for inspection before removing the empty lock. A crash after revision publication but before `CURRENT` replacement requires manual recovery; the CLI will not silently discard evidence. This is a single-machine filesystem workflow, not a concurrent database.
+
+## Operator command reference
+
+`start`, `list`, `resume`, `review`, `discover`, `clarify`, `info`, `add-step`, `plan`, `approval-request`, `authorize`, `begin`, `record`, `synthesis`, `finalize`, `report`, `export`, `validate`, `seal-run`. `--json` works before or after the command.
+
+Codex can build a step without hand-written JSON:
+
+```bash
+python3 -B scripts/workbench.py add-step PROJECT icp --skill icp-definer --why "Prioritize company fit" --requires business --expects "Three to five scored hypotheses and two full cards" --handoff "Carry selected segment, filters and proof gaps into persona work"
+python3 -B scripts/workbench.py add-step PROJECT persona --skill persona-definer --query "Define buyer personas" --why "Identify champion and approver" --after icp --expects "Scored role hypotheses and two persona cards" --handoff "Preserve ICP boundaries and unknown buying authority"
+```
+
+The additional query calls the same discovery engine. It cannot inject an unrelated method or bypass a contradictory objective.

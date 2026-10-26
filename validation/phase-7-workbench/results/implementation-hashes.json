@@ -1,0 +1,18 @@
+{
+  "files": {
+    "hub/workbench.py": "d6d3a027d77c5c69db4306dc102d40ed258d1090ec97f83b837ac6ec3b3518d4",
+    "scripts/workbench.py": "06f4197b24aa8fb48e87de18781f1bd1d01fab533e008f404a2cf2d537fb36f6",
+    "tests/test_workbench.py": "4c9d68b491204979a2f4da9fe1c358075126d827f0ce4161be58af1ad417e000",
+    "validation/phase-7-workbench/check_evidence.py": "78be355457505d98cb818c7a4da52d24106af1a2b1c2a518f70a1571baa8aa68"
+  },
+  "test_summary": {
+    "status": "PASS",
+    "tests": 211,
+    "failures": 0,
+    "seconds": 87.962,
+    "existing_baseline_tests": 168,
+    "new_workbench_tests": 43,
+    "log": "results/unittest.txt"
+  },
+  "tests_log_sha256": "ab3b65bfa71c1780e4307248b2e2d5efa224555c9ea13354e0870e443cd0fdf5"
+}

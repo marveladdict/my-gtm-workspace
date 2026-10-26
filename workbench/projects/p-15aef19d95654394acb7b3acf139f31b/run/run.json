@@ -1,0 +1,36 @@
+{
+  "operator": "Codex",
+  "external_actions": [],
+  "imported_code_executed": false,
+  "status": "PARTIAL",
+  "applications": [
+    {
+      "step": "icp",
+      "record": "revisions/000010/record.json"
+    },
+    {
+      "step": "persona",
+      "record": "revisions/000012/record.json"
+    },
+    {
+      "step": "offer",
+      "record": "revisions/000014/record.json"
+    },
+    {
+      "step": "angles",
+      "record": "revisions/000016/record.json"
+    },
+    {
+      "step": "experiment",
+      "record": "revisions/000018/record.json"
+    }
+  ],
+  "final_deliverable": {
+    "path": "revisions/000020/strategy.md",
+    "sha256": "627348cbbe747ee27da4ef5dee31f08a61edf4c6cc2cd2bae2cd1cf2cb20be47"
+  },
+  "synthesis_input": {
+    "path": "revisions/000020/synthesis-input.json",
+    "sha256": "0744a2fa4d6a73b588d6d3e731b45b45a041c374e3495f8beb263a87def47639"
+  }
+}

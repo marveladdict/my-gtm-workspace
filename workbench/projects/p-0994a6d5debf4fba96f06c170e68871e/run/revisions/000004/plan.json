@@ -1,0 +1,923 @@
+{
+  "schema_version": 1,
+  "kind": "multi_skill_plan",
+  "objective": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+  "operator": "Codex",
+  "notice": "Python discovers, checks dependencies and validates saved evidence. Codex must separately read each complete original and author its output. No model, imported code, service, send or CRM operation is dispatched.",
+  "discovery": [
+    {
+      "query": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+          "primary_intent": "analytics",
+          "capabilities": {
+            "sequence": [
+              "outbound",
+              "campaign"
+            ],
+            "analytics": [
+              "underperforming",
+              "outbound",
+              "underperforming"
+            ],
+            "experiments": [
+              "experiment",
+              "experiment"
+            ]
+          },
+          "task_facets": {
+            "campaign-diagnosis": [
+              "outbound",
+              "underperforming"
+            ],
+            "controlled-test": [
+              "experiment"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-e56a2de19d92",
+            "slug": "outbound-analyst",
+            "name": "Outbound Analyst",
+            "category": "measurement-testing",
+            "description": "Give a clear, honest verdict on outreach stats — not \"it depends.\" Every metric has a benchmark. Pull the right one, deliver the verdict, explain the root cause, and give 1–2 concrete fixes. No padding.",
+            "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [
+                "User-supplied fictional campaign metrics/context"
+              ],
+              "notes": "The diagnostic rules, benchmark tables, and output format are all inline. Treat numerical benchmark and causal statements as unverified source assertions, not independently established research.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "lemlist"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-0e8a1af8b0c8",
+                "name": "analytics-tracking",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-6405effa0aa4",
+                "name": "positive-reply-scoring",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-64b57d48a3f9",
+                "name": "closed-loop-analytics-upgrade",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-764451ec2f90",
+                "name": "experiment-design",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-d49bfce1016a",
+                "name": "ab-test-setup",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 146.58,
+            "matched_capabilities": [
+              "analytics"
+            ],
+            "why": [
+              "Task-specific method: campaign-diagnosis; evidence: outbound, underperforming (+140 points).",
+              "Metadata evidence: outbound (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-764451ec2f90",
+            "slug": "experiment-design",
+            "name": "experiment-design",
+            "category": "optimization",
+            "description": "Framework for running single-variable cold email experiments. Defines experiment types (list-only, copy-only, combined), confidence weighting, minimum sample sizes, and success criteria. Use when the user wants to improve a campaign, test a new list vs old one, or compare copy variants. Prevents the #1 learning-loop mistake — changing list + copy + offer at once and losing all signal.",
+            "path": "skills-library/optimization/experiment-design/SKILL.md",
+            "quality": "missing_dependencies",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [
+                "Supplied fictional baseline/context or explicit missing-baseline status"
+              ],
+              "notes": "The core experiment-design deliverable is an inline plan with hypothesis, one variable, controls and success criteria. Launch, metrics retrieval, exact power calculations and later result evaluation are separate scopes; the sample-size table is an unverified heuristic.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "Smartlead",
+                "Prospeo",
+                "Instantly"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [
+                "references/example-experiments/",
+                "references/sample-size-calculator.md"
+              ],
+              "unresolved_paths": [
+                "~/cold-email-ai-skills/profiles/"
+              ],
+              "unresolved_skill_or_route_references": [
+                "disco-like",
+                "prospeo-full-export"
+              ],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-0e8a1af8b0c8",
+                "name": "analytics-tracking",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-6405effa0aa4",
+                "name": "positive-reply-scoring",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-64b57d48a3f9",
+                "name": "closed-loop-analytics-upgrade",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-d49bfce1016a",
+                "name": "ab-test-setup",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-e56a2de19d92",
+                "name": "Outbound Analyst",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 127.022,
+            "matched_capabilities": [
+              "experiments"
+            ],
+            "why": [
+              "Task-specific method: controlled-test; evidence: experiment (+118 points).",
+              "Metadata evidence: campaign, experiment (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-57cadf8fc40a",
+            "slug": "email-metrics-benchmarks",
+            "name": "email-metrics-benchmarks",
+            "category": "sdr-tools",
+            "description": "Email metrics to track, 2X levers, and structure checklist for cold outreach. Use when analyzing campaign performance, setting benchmarks, or optimizing email metrics.",
+            "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "The metrics, diagnostic framework, and copy checklist are present for supplied fictional campaign figures. Numerical benchmarks are source assertions rather than verified evidence or promised results; verification services are optional.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ"
+              ],
+              "environment_variable_names": [
+                "COLDIQ_API_KEY"
+              ],
+              "mcp_tools": [
+                "mcp__coldiq__*",
+                "mcp__coldiq__find_emails",
+                "mcp__coldiq__verify_email"
+              ],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [],
+            "score": 61.246,
+            "matched_capabilities": [
+              "analytics"
+            ],
+            "why": [
+              "Task-specific method: campaign-diagnosis; evidence: outbound, underperforming (+55 points).",
+              "Metadata evidence: campaign (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-64b57d48a3f9",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          },
+          {
+            "id": "skill-d49bfce1016a",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    },
+    {
+      "query": "Analyze an underperforming outbound campaign.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Analyze an underperforming outbound campaign.",
+          "primary_intent": "analytics",
+          "capabilities": {
+            "sequence": [
+              "outbound",
+              "campaign"
+            ],
+            "analytics": [
+              "underperforming",
+              "outbound",
+              "underperforming"
+            ]
+          },
+          "task_facets": {
+            "campaign-diagnosis": [
+              "outbound",
+              "underperforming"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-e56a2de19d92",
+            "slug": "outbound-analyst",
+            "name": "Outbound Analyst",
+            "category": "measurement-testing",
+            "description": "Give a clear, honest verdict on outreach stats — not \"it depends.\" Every metric has a benchmark. Pull the right one, deliver the verdict, explain the root cause, and give 1–2 concrete fixes. No padding.",
+            "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [
+                "User-supplied fictional campaign metrics/context"
+              ],
+              "notes": "The diagnostic rules, benchmark tables, and output format are all inline. Treat numerical benchmark and causal statements as unverified source assertions, not independently established research.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "lemlist"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-0e8a1af8b0c8",
+                "name": "analytics-tracking",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-6405effa0aa4",
+                "name": "positive-reply-scoring",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-64b57d48a3f9",
+                "name": "closed-loop-analytics-upgrade",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-764451ec2f90",
+                "name": "experiment-design",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-d49bfce1016a",
+                "name": "ab-test-setup",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 146.58,
+            "matched_capabilities": [
+              "analytics"
+            ],
+            "why": [
+              "Task-specific method: campaign-diagnosis; evidence: outbound, underperforming (+140 points).",
+              "Metadata evidence: outbound (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-57cadf8fc40a",
+            "slug": "email-metrics-benchmarks",
+            "name": "email-metrics-benchmarks",
+            "category": "sdr-tools",
+            "description": "Email metrics to track, 2X levers, and structure checklist for cold outreach. Use when analyzing campaign performance, setting benchmarks, or optimizing email metrics.",
+            "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "The metrics, diagnostic framework, and copy checklist are present for supplied fictional campaign figures. Numerical benchmarks are source assertions rather than verified evidence or promised results; verification services are optional.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ"
+              ],
+              "environment_variable_names": [
+                "COLDIQ_API_KEY"
+              ],
+              "mcp_tools": [
+                "mcp__coldiq__*",
+                "mcp__coldiq__find_emails",
+                "mcp__coldiq__verify_email"
+              ],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [],
+            "score": 61.246,
+            "matched_capabilities": [
+              "analytics"
+            ],
+            "why": [
+              "Task-specific method: campaign-diagnosis; evidence: outbound, underperforming (+55 points).",
+              "Metadata evidence: campaign (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-64b57d48a3f9",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    },
+    {
+      "query": "Interpret email campaign metrics and benchmarks.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Interpret email campaign metrics and benchmarks.",
+          "primary_intent": "analytics",
+          "capabilities": {
+            "sequence": [
+              "campaign"
+            ],
+            "analytics": [
+              "email",
+              "metrics"
+            ]
+          },
+          "task_facets": {
+            "campaign-diagnosis": [
+              "email",
+              "metrics"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-e56a2de19d92",
+            "slug": "outbound-analyst",
+            "name": "Outbound Analyst",
+            "category": "measurement-testing",
+            "description": "Give a clear, honest verdict on outreach stats — not \"it depends.\" Every metric has a benchmark. Pull the right one, deliver the verdict, explain the root cause, and give 1–2 concrete fixes. No padding.",
+            "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [
+                "User-supplied fictional campaign metrics/context"
+              ],
+              "notes": "The diagnostic rules, benchmark tables, and output format are all inline. Treat numerical benchmark and causal statements as unverified source assertions, not independently established research.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "lemlist"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-0e8a1af8b0c8",
+                "name": "analytics-tracking",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-6405effa0aa4",
+                "name": "positive-reply-scoring",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-64b57d48a3f9",
+                "name": "closed-loop-analytics-upgrade",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-764451ec2f90",
+                "name": "experiment-design",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-d49bfce1016a",
+                "name": "ab-test-setup",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 144,
+            "matched_capabilities": [
+              "analytics"
+            ],
+            "why": [
+              "Task-specific method: campaign-diagnosis; evidence: email, metrics (+140 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          },
+          {
+            "id": "skill-57cadf8fc40a",
+            "slug": "email-metrics-benchmarks",
+            "name": "email-metrics-benchmarks",
+            "category": "sdr-tools",
+            "description": "Email metrics to track, 2X levers, and structure checklist for cold outreach. Use when analyzing campaign performance, setting benchmarks, or optimizing email metrics.",
+            "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+            "quality": "requires_review",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [],
+              "notes": "The metrics, diagnostic framework, and copy checklist are present for supplied fictional campaign figures. Numerical benchmarks are source assertions rather than verified evidence or promised results; verification services are optional.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "ColdIQ"
+              ],
+              "environment_variable_names": [
+                "COLDIQ_API_KEY"
+              ],
+              "mcp_tools": [
+                "mcp__coldiq__*",
+                "mcp__coldiq__find_emails",
+                "mcp__coldiq__verify_email"
+              ],
+              "missing_companions": [],
+              "unresolved_paths": [],
+              "unresolved_skill_or_route_references": [],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [],
+            "score": 77,
+            "matched_capabilities": [
+              "analytics"
+            ],
+            "why": [
+              "Task-specific method: campaign-diagnosis; evidence: email, metrics (+55 points).",
+              "Metadata evidence: benchmarks, campaign, email, metrics (BM25 relevance, capped at 18 points).",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-64b57d48a3f9",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    },
+    {
+      "query": "Design a controlled experiment.",
+      "result": {
+        "kind": "discovery",
+        "interpretation": {
+          "request": "Design a controlled experiment.",
+          "primary_intent": "analytics",
+          "capabilities": {
+            "experiments": [
+              "experiment",
+              "experiment"
+            ]
+          },
+          "task_facets": {
+            "controlled-test": [
+              "experiment"
+            ]
+          },
+          "constraints": [],
+          "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+        },
+        "catalog_size": 158,
+        "status": "matched",
+        "results": [
+          {
+            "id": "skill-764451ec2f90",
+            "slug": "experiment-design",
+            "name": "experiment-design",
+            "category": "optimization",
+            "description": "Framework for running single-variable cold email experiments. Defines experiment types (list-only, copy-only, combined), confidence weighting, minimum sample sizes, and success criteria. Use when the user wants to improve a campaign, test a new list vs old one, or compare copy variants. Prevents the #1 learning-loop mistake — changing list + copy + offer at once and losing all signal.",
+            "path": "skills-library/optimization/experiment-design/SKILL.md",
+            "quality": "missing_dependencies",
+            "resource_type": "skill_instructions",
+            "compatibility": "adaptation_required",
+            "activation_status": "inactive",
+            "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+            "instruction_use": {
+              "classification": "local_complete",
+              "reasoning_scope": "complete",
+              "required_resources": [
+                "Supplied fictional baseline/context or explicit missing-baseline status"
+              ],
+              "notes": "The core experiment-design deliverable is an inline plan with hypothesis, one variable, controls and success criteria. Launch, metrics retrieval, exact power calculations and later result evaluation are separate scopes; the sample-size table is an unverified heuristic.",
+              "capabilities": {
+                "instruction_application": "review_required",
+                "local_tools": "requires_explicit_authorization",
+                "external_actions": "requires_explicit_authorization"
+              }
+            },
+            "inputs_evidence": [],
+            "dependencies": {
+              "service_mentions": [
+                "Smartlead",
+                "Prospeo",
+                "Instantly"
+              ],
+              "environment_variable_names": [],
+              "mcp_tools": [],
+              "missing_companions": [
+                "references/example-experiments/",
+                "references/sample-size-calculator.md"
+              ],
+              "unresolved_paths": [
+                "~/cold-email-ai-skills/profiles/"
+              ],
+              "unresolved_skill_or_route_references": [
+                "disco-like",
+                "prospeo-full-export"
+              ],
+              "runtime_tool_evidence": [],
+              "connection_status": "Not connected by this hub; mentions may be optional or examples."
+            },
+            "license_status": "needs_review",
+            "source_status": "unknown",
+            "alternatives_and_complements": [
+              {
+                "id": "skill-0e8a1af8b0c8",
+                "name": "analytics-tracking",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-6405effa0aa4",
+                "name": "positive-reply-scoring",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-64b57d48a3f9",
+                "name": "closed-loop-analytics-upgrade",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-d49bfce1016a",
+                "name": "ab-test-setup",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              },
+              {
+                "id": "skill-e56a2de19d92",
+                "name": "Outbound Analyst",
+                "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+              }
+            ],
+            "score": 147.281,
+            "matched_capabilities": [
+              "experiments"
+            ],
+            "why": [
+              "Task-specific method: controlled-test; evidence: experiment (+140 points).",
+              "Metadata evidence: experiment (BM25 relevance, capped at 18 points).",
+              "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+              "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+            ],
+            "overlap_protected": true
+          }
+        ],
+        "deferred_overlaps": [
+          {
+            "id": "skill-d49bfce1016a",
+            "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+          }
+        ],
+        "next_action": "Review the inactive references and their evidence.",
+        "safety": {
+          "mode": "planning_only",
+          "imported_skills_executed": false,
+          "external_actions": false,
+          "activation_performed": false,
+          "accounts_connected_by_hub": false,
+          "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+        }
+      }
+    }
+  ],
+  "external_actions": [],
+  "steps": [
+    {
+      "id": "diagnosis",
+      "skill": "outbound-analyst",
+      "reason": "Separate delivery, targeting and message hypotheses.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original outbound-analyst required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-e56a2de19d92",
+      "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+      "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+      "review": {
+        "skill_id": "skill-e56a2de19d92",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "User-supplied fictional campaign metrics/context"
+        ],
+        "optional_external": false,
+        "evidence_lines": [
+          14,
+          27,
+          169,
+          188
+        ],
+        "notes": "The diagnostic rules, benchmark tables, and output format are all inline. Treat numerical benchmark and causal statements as unverified source assertions, not independently established research.",
+        "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+        "skill_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+        "instruction_application": {
+          "decision": "review_required"
+        }
+      },
+      "readiness": "REVIEW_REQUIRED",
+      "authorization": {
+        "status": "required",
+        "reason": "Every new workflow needs its own registered review and authorization."
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "metrics",
+      "skill": "email-metrics-benchmarks",
+      "reason": "Reconcile denominators and avoid unsupported benchmark conclusions.",
+      "depends_on": [
+        "diagnosis"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original email-metrics-benchmarks required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-57cadf8fc40a",
+      "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+      "source_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+      "review": {
+        "skill_id": "skill-57cadf8fc40a",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          11,
+          13,
+          20,
+          22,
+          46,
+          95,
+          118
+        ],
+        "notes": "The metrics, diagnostic framework, and copy checklist are present for supplied fictional campaign figures. Numerical benchmarks are source assertions rather than verified evidence or promised results; verification services are optional.",
+        "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+        "skill_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+        "instruction_application": {
+          "decision": "review_required"
+        }
+      },
+      "readiness": "REVIEW_REQUIRED",
+      "authorization": {
+        "status": "required",
+        "reason": "Every new workflow needs its own registered review and authorization."
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Hold audience, delivery and offer constant while testing one opener.",
+      "depends_on": [
+        "diagnosis",
+        "metrics"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "review": {
+        "skill_id": "skill-764451ec2f90",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional baseline/context or explicit missing-baseline status"
+        ],
+        "optional_external": true,
+        "evidence_lines": [
+          38,
+          40,
+          52,
+          78,
+          94,
+          182,
+          214
+        ],
+        "notes": "The core experiment-design deliverable is an inline plan with hypothesis, one variable, controls and success criteria. Launch, metrics retrieval, exact power calculations and later result evaluation are separate scopes; the sample-size table is an unverified heuristic.",
+        "path": "skills-library/optimization/experiment-design/SKILL.md",
+        "skill_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+        "instruction_application": {
+          "decision": "review_required"
+        }
+      },
+      "readiness": "REVIEW_REQUIRED",
+      "authorization": {
+        "status": "required",
+        "reason": "Every new workflow needs its own registered review and authorization."
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    }
+  ],
+  "missing_information": [],
+  "status": "review_required"
+}

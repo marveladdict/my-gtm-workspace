@@ -1,0 +1,93 @@
+[
+  {
+    "skill_id": "skill-e56a2de19d92",
+    "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+    "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+    "complete_source_read": true,
+    "assessment": {
+      "purpose": "Separate delivery, targeting and message hypotheses.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Original outbound-analyst required output with labeled assumptions and proof gaps.",
+      "resources": [
+        "User-supplied fictional campaign metrics/context"
+      ],
+      "compatibility": "Full original read in the current conversation; fictional supplied/assumed text only. Original external tool suggestions are not dispatched. Required missing proof remains unknown; home-path experiment output is redirected into this isolated project under repository instructions.",
+      "mandatory_checkpoints": "Original intake and quality checks remain mandatory; absent inputs are not supplied by authorization. No fabricated research, proof, sends or experiment outcomes.",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction found in the exact file. No redistribution grant claimed."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+      "reviewer": "Codex, same model as application; not independent",
+      "reviewed_on": "2026-10-25T09:53:54.581237+00:00",
+      "review_document": "validation/phase-7-workbench/reviews/p-0994a6d5debf4fba96f06c170e68871e.json"
+    }
+  },
+  {
+    "skill_id": "skill-57cadf8fc40a",
+    "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+    "source_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+    "complete_source_read": true,
+    "assessment": {
+      "purpose": "Reconcile denominators and avoid unsupported benchmark conclusions.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Original email-metrics-benchmarks required output with labeled assumptions and proof gaps.",
+      "resources": [],
+      "compatibility": "Full original read in the current conversation; fictional supplied/assumed text only. Original external tool suggestions are not dispatched. Required missing proof remains unknown; home-path experiment output is redirected into this isolated project under repository instructions.",
+      "mandatory_checkpoints": "Original intake and quality checks remain mandatory; absent inputs are not supplied by authorization. No fabricated research, proof, sends or experiment outcomes.",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction found in the exact file. No redistribution grant claimed."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+      "reviewer": "Codex, same model as application; not independent",
+      "reviewed_on": "2026-10-25T09:53:54.581277+00:00",
+      "review_document": "validation/phase-7-workbench/reviews/p-0994a6d5debf4fba96f06c170e68871e.json"
+    }
+  },
+  {
+    "skill_id": "skill-764451ec2f90",
+    "path": "skills-library/optimization/experiment-design/SKILL.md",
+    "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+    "complete_source_read": true,
+    "assessment": {
+      "purpose": "Hold audience, delivery and offer constant while testing one opener.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "resources": [
+        "Supplied fictional baseline/context or explicit missing-baseline status"
+      ],
+      "compatibility": "Full original read in the current conversation; fictional supplied/assumed text only. Original external tool suggestions are not dispatched. Required missing proof remains unknown; home-path experiment output is redirected into this isolated project under repository instructions.",
+      "mandatory_checkpoints": "Original intake and quality checks remain mandatory; absent inputs are not supplied by authorization. No fabricated research, proof, sends or experiment outcomes.",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction found in the exact file. No redistribution grant claimed."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+      "reviewer": "Codex, same model as application; not independent",
+      "reviewed_on": "2026-10-25T09:53:54.581305+00:00",
+      "review_document": "validation/phase-7-workbench/reviews/p-0994a6d5debf4fba96f06c170e68871e.json"
+    }
+  }
+]

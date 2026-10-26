@@ -1,0 +1,278 @@
+{
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Compare service-market account segments.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "review": {
+        "skill_id": "skill-5adafea9f665",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": false,
+        "evidence_lines": [
+          19,
+          31,
+          46,
+          61,
+          89,
+          99
+        ],
+        "notes": "Full standalone ICP instructions specify intake, 3–5 hypotheses, four 1–5 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+        "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+        "skill_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+          "reviewer": "Codex, same model as application; not independent",
+          "reviewed_on": "2026-10-25T09:53:54.558389+00:00",
+          "review_document": "validation/phase-7-workbench/reviews/p-12cfd91eb7004bccbac3b91ba5e29724.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase7-b-text",
+        "run_id": "p-12cfd91eb7004bccbac3b91ba5e29724"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Distinguish managing partner authority from operations champion.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original persona-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "review": {
+        "skill_id": "skill-12d1c653c545",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": false,
+        "evidence_lines": [
+          19,
+          35,
+          50,
+          63,
+          100
+        ],
+        "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+        "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+        "skill_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+          "reviewer": "Codex, same model as application; not independent",
+          "reviewed_on": "2026-10-25T09:53:54.558428+00:00",
+          "review_document": "validation/phase-7-workbench/reviews/p-12cfd91eb7004bccbac3b91ba5e29724.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase7-b-text",
+        "run_id": "p-12cfd91eb7004bccbac3b91ba5e29724"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "pain",
+      "skill": "pain-identifier",
+      "reason": "Translate questionnaire friction into a ranked pain inventory.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original pain-identifier required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-61ea97e80d42",
+      "path": "skills-library/personalization/pain-identifier/SKILL.md",
+      "source_sha256": "63b5ff093c1d19340bf77b8c9e637d20a408a347132e3a0608f304e2b1452535",
+      "review": {
+        "skill_id": "skill-61ea97e80d42",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional company profile, solution and observable signals"
+        ],
+        "optional_external": true,
+        "evidence_lines": [
+          20,
+          25,
+          29,
+          48,
+          75,
+          90,
+          126
+        ],
+        "notes": "The signal-to-pain mapping, weighted rubric, output and confidence categories are inline. Complete supplied fictional facts permit local analysis; external LinkedIn/website/Crunchbase collection is an additional scope, never implied by this classification.",
+        "path": "skills-library/personalization/pain-identifier/SKILL.md",
+        "skill_sha256": "63b5ff093c1d19340bf77b8c9e637d20a408a347132e3a0608f304e2b1452535",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+          "reviewer": "Codex, same model as application; not independent",
+          "reviewed_on": "2026-10-25T09:53:54.558452+00:00",
+          "review_document": "validation/phase-7-workbench/reviews/p-12cfd91eb7004bccbac3b91ba5e29724.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase7-b-text",
+        "run_id": "p-12cfd91eb7004bccbac3b91ba5e29724"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Package a bounded paid assessment and draft acquisition messages.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "pain"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original offer-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "review": {
+        "skill_id": "skill-08154f647a95",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          21,
+          23,
+          41,
+          77,
+          85,
+          121
+        ],
+        "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+        "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+        "skill_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+          "reviewer": "Codex, same model as application; not independent",
+          "reviewed_on": "2026-10-25T09:53:54.558472+00:00",
+          "review_document": "validation/phase-7-workbench/reviews/p-12cfd91eb7004bccbac3b91ba5e29724.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase7-b-text",
+        "run_id": "p-12cfd91eb7004bccbac3b91ba5e29724"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "value",
+      "skill": "value-prop-lister",
+      "reason": "Audit claims and channel messaging against fictional source material.",
+      "depends_on": [
+        "offer",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original value-prop-lister required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-7d2fc1de96d4",
+      "path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+      "source_sha256": "34edbf20892973451146ea1805f16c88a0569e97c15d20750cf7ce69edbe9390",
+      "review": {
+        "skill_id": "skill-7d2fc1de96d4",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          20,
+          22,
+          24,
+          29,
+          49,
+          100
+        ],
+        "notes": "Product descriptions and pitch materials are explicit alternatives to fetching a website. Value extraction, hierarchy, persona mapping and channel drafts can use supplied fictional text, while proof gaps remain explicit.",
+        "path": "skills-library/gtm-strategy/value-prop-lister/SKILL.md",
+        "skill_sha256": "34edbf20892973451146ea1805f16c88a0569e97c15d20750cf7ce69edbe9390",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+          "reviewer": "Codex, same model as application; not independent",
+          "reviewed_on": "2026-10-25T09:53:54.558492+00:00",
+          "review_document": "validation/phase-7-workbench/reviews/p-12cfd91eb7004bccbac3b91ba5e29724.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase7-b-text",
+        "run_id": "p-12cfd91eb7004bccbac3b91ba5e29724"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    }
+  ]
+}

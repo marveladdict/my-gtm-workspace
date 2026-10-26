@@ -1,0 +1,77 @@
+{
+  "queries": [
+    "Define ICP for fictional SaaS.",
+    "Define buyer personas.",
+    "Frame our offer as an outcome value proposition.",
+    "Find campaign angles for outbound email.",
+    "Design a controlled experiment."
+  ],
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Prioritize narrow company hypotheses.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Map users, champions and budget owners.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original persona-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Develop positioning and initial channel messages.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original offer-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "angles",
+      "skill": "campaign-angle-finder",
+      "reason": "Compare pain-led outreach angles.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original campaign-angle-finder required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Define measurement and a single-variable experiment.",
+      "depends_on": [
+        "angles"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ]
+}

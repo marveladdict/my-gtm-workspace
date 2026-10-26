@@ -1,0 +1,30 @@
+experiment:
+  name: auditsprout-ownership-opener-conditional
+  hypothesis: "An ownership opener improves positive replies within a fixed first-audit cohort."
+  type: copy-only
+  variable: first sentence only
+  constants: [account segment, persona, account assignment, offer, subject, remaining body, CTA, infrastructure, sequence, schedule]
+success_criteria:
+  positive_reply_rate_target: null
+  baseline: null
+  minimum_sends_per_arm: 2000
+  measurement_date: null
+  sample_status: provisional until baseline and effect are known
+arms:
+  control:
+    smartlead_campaign_id: null
+    description: "Provisional neutral review-queue opener; no historical control."
+  variant:
+    smartlead_campaign_id: null
+    description: "Ownership-tension opener from campaign angle 1."
+results:
+  control_positive_reply_rate: null
+  variant_positive_reply_rate: null
+  winner: null
+  confidence: null
+  decision: null
+execution:
+  status: blocked
+  reasons: [no shipped baseline, no measured effect, no infrastructure evidence, no launch authorization]
+  timezone: America/Los_Angeles
+  proposed_start_date: null

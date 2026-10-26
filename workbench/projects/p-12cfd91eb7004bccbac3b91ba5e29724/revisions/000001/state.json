@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+  "status": "PLANNED",
+  "objective": "Define market segments, buyer pain points, a service offer and acquisition messaging for fictional professional services firm CedarQuay Compliance.",
+  "brief": {
+    "objective": "Define market segments, buyer pain points, a service offer and acquisition messaging for fictional professional services firm CedarQuay Compliance.",
+    "business": "CedarQuay is an invented cybersecurity consulting service for US regional accounting firms, 30–100 staff, preparing a client security questionnaire. Proposed fixed-price $9000 four-week assessment, excluding remediation, certification and penetration testing. Buyer hypothesis managing partner; champion operations director. No customer outcomes or social proof exist.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "steps": [],
+  "queries": [],
+  "records": {},
+  "started": {},
+  "files": {},
+  "authorization_id": null,
+  "final": null,
+  "revision": 1,
+  "previous_sha256": null,
+  "event": "project_created",
+  "updated_at": "2026-10-25T09:50:16.367209+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "skill_id": "skill-5adafea9f665",
+  "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+  "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+  "reason": "Compare service-market account segments.",
+  "step": "icp",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+    "reviewer": "Codex, same model as application; not independent",
+    "reviewed_on": "2026-10-25T09:53:54.558389+00:00",
+    "review_document": "validation/phase-7-workbench/reviews/p-12cfd91eb7004bccbac3b91ba5e29724.json"
+  },
+  "status": "PASS",
+  "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+  "method_requirements_followed": [
+    {
+      "requirement": "supplied intake and assumptions",
+      "output_excerpt": "No customer results exist"
+    },
+    {
+      "requirement": "three scored hypotheses",
+      "output_excerpt": "17/20"
+    },
+    {
+      "requirement": "top two full cards",
+      "output_excerpt": "## ICP 2"
+    },
+    {
+      "requirement": "narrowing and specificity check",
+      "output_excerpt": "500–5,000"
+    }
+  ],
+  "evaluation_findings": [
+    "Same-model qualitative review: supplied brief preserved, required method structure and arithmetic checked; hypotheses and missing proof remain explicit. No independent semantic or commercial validation."
+  ],
+  "incomplete_requirements": [],
+  "handoffs": [],
+  "input": {
+    "path": "revisions/000010/input.json",
+    "sha256": "3e1bcf0bf97fc526dff3d02849b9a31937d7199d67be61737e6645a7554df92a"
+  },
+  "output": {
+    "path": "revisions/000010/output.md",
+    "sha256": "68a0aeb5cc807f3bf5da768c1c92d54e8daff5784a974102650fb4f9f92964c8"
+  },
+  "additional_artifacts": []
+}

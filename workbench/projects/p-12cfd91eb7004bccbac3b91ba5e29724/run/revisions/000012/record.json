@@ -1,0 +1,68 @@
+{
+  "skill_id": "skill-12d1c653c545",
+  "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+  "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+  "reason": "Distinguish managing partner authority from operations champion.",
+  "step": "persona",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+    "reviewer": "Codex, same model as application; not independent",
+    "reviewed_on": "2026-10-25T09:53:54.558428+00:00",
+    "review_document": "validation/phase-7-workbench/reviews/p-12cfd91eb7004bccbac3b91ba5e29724.json"
+  },
+  "status": "PASS",
+  "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+  "method_requirements_followed": [
+    {
+      "requirement": "input and price heuristic",
+      "output_excerpt": "heuristic"
+    },
+    {
+      "requirement": "three role hypotheses and scores",
+      "output_excerpt": "13/20"
+    },
+    {
+      "requirement": "top-two full persona cards",
+      "output_excerpt": "## Persona 2"
+    },
+    {
+      "requirement": "narrowness test without contact-count fabrication",
+      "output_excerpt": "500–5,000"
+    }
+  ],
+  "evaluation_findings": [
+    "Same-model review: hypotheses, authority and missing proof remain labeled; original required structure and denominator arithmetic checked. No external validity inferred."
+  ],
+  "incomplete_requirements": [],
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "revisions/000010/output.md",
+      "source_sha256": "68a0aeb5cc807f3bf5da768c1c92d54e8daff5784a974102650fb4f9f92964c8",
+      "source_excerpt": "# CedarQuay — service-market ICP hypotheses\n\nOriginal method: `skills-library/gtm-strategy/icp-definer/SKILL.md`.\nSupplied fictional offer: $9,000, four-week cybersecurity assessment for US regional accounting firms, 30–100 staff, responding to a client security questionnaire. Remediation, certification and penetration testing are excluded. No customer results exist. Managing partner and operations director are buyer hypotheses.\n\nAll scores, stack, funding/ownership, authority and inferred filters below are [ASSUMPTION], not observed market facts.\n\n| Segment hypothesis | Firmographics and technology | Trigger; buyer and KPI | Pain | Budget | Reach | Timing | Total |\n|---|---|---|---:|---:|---:|---:|---:|\n| Questionnaire-driven firm | US accounting, 50–80 staff, [ASSUMPTION] privately owned, document repository | A client questionnaire due; Operations Director; unresolved questionnaire items | 5 | 4 | 3 | 5 | 17/20 |\n| Partner-led firm | US accounting, 30–49 staff, [ASSUMPTION] partnership, spreadsheet ownership tracker | Client requests evidence with no internal coordinator; Managing Partner; client-response completion | 4 | 3 | 3 | 4 | 14/20 |\n| Larger regional practice | US accounting, 81–100 staff, [ASSUMPTION] independent, ticketing plus documents | Several client questionnaires overlap; Operations Director; duplicate evidence requests | 4 | 4 | 3 | 3 | 14/20 |\n\nTie-break [ASSUMPTION]: develop questionnaire-driven and partner-led cards first because the first questionnaire event is clearer; larger-firm capacity may be more complex than the fixed scope.\n\n## ICP 1 — Questionnaire-driven firm\n\nScore: 17/20 (Pain 5, Budget 4, Reach 3, Timing 5), [ASSUMPTION].\nFirmographics: US regional accounting practice, 50–80 employees, privately owned [ASSUMPTION]; venture funding is not required.\nTechnographics: [ASSUMPTION] shared document repository and spreadsheet tracker. No particular stack has been checked.\nTrigger: a client asks for a security questionnaire with a real internal response date; date and request authenticity must be confirmed later.\nBuyer: Operations Director champion, Managing Partner potential economic buyer. Primary KPI: unresolved questionnaire items at the agreed review date.\nCore pain: owners cannot distinguish missing documentation from unresolved security controls, creating approval delays.\nFeature mapping: a bounded assessment can map questions to owners, document gaps and produce a prioritized report; it cannot remediate controls or guarantee questionnaire acceptance.\nMessaging angle: turn a client questionnaire into an owned, prioritized assessment backlog.\nProof hook: a sample anonymized report or legitimate customer completion evidence could demonstrate the process. Neither customer proof nor outcomes are available here.\nList filters: Operations Director/COO/Managing Partner, US accounting practice, 50–80 staff, client questionnaire event. Verify stack and authority; do not infer a named client relationship.\n\n## ICP 2 — Partner-led firm\n\nScore: 14/20 (Pain 4, Budget 3, Reach 3, Timing 4), [ASSUMPTION].\nFirmographics: US accounting partnership, 30–49 staff, mature private practice [ASSUMPTION].\nTechnographics: [ASSUMPTION] spreadsheet tracker and shared documents.\nTrigger: first significant client security questionnaire without a designated coordinator.\nBuyer: Managing Partner [ASSUMPTION]; primary KPI: client-response completion without unplanned partner work.\nCore pain: questionnaire decisions interrupt billable work while uncertainty about assessment boundaries raises purchase risk.\nFeature mapping: four-week assessment with written exclusions makes the work bounded; the service supplies a gap inventory rather than a security certification.\nMessaging angle: know which questionnaire gaps need an owner before committing to remediation work.\nProof hook: inspectable scope and sample report, with no customer performance claims. A report demonstration remains to be created.\nList filters: Managing Partner/Practice Administrator/Operations Director, US, accounting, 30–49 staff, questionnaire deadline. Ownership, exact titles and budget remain unverified.\n\n## Narrowness and next decision\n\nPrioritize ICP 1. Keep ICP 2 as a hypothesis requiring price and capacity discovery. The size, client-questionnaire trigger and buyer role are practical filters, but the original 500–5,000-contact specificity test is unverified: no list search was performed. Broaden title variants if too narrow; tighten the questionnaire window if too broad. No contact list, verified company profile or market validation is claimed.\n\nHandoff decision: Prioritize US 50–80-person regional accounting firms facing a client security questionnaire, with an operations champion and partner budget review.\n",
+      "consumer_excerpt": "Prioritize US 50–80-person regional accounting firms facing a client security questionnaire",
+      "data_used": "Full upstream output preserved in actual input.",
+      "transformation": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "omissions": "No external verification.",
+      "uncertainties": [
+        "Fictional assumptions and same-model evaluation; no market proof."
+      ]
+    }
+  ],
+  "input": {
+    "path": "revisions/000012/input.json",
+    "sha256": "5fd47c41d40074206c04e2e25c90695cb57ce89f4ecf49cc9b647fd24a2c3e80"
+  },
+  "output": {
+    "path": "revisions/000012/output.md",
+    "sha256": "95cca7d6176a0d223385de5c3b8c2a4f05b3837fe711507be21e05961e19d6ab"
+  },
+  "additional_artifacts": []
+}

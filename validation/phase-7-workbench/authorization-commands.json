@@ -1,0 +1,53 @@
+[
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "authorize",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "--id",
+      "phase7-a-text"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/authorization-commands.json.gz",
+    "raw_index": 0,
+    "stdout_sha256": "72b97b5cdbc8a4ba9f3eb202cadf25e07015cc1d75ad8d7b5034fec605555f92",
+    "stdout_summary": "Project: p-15aef19d95654394acb7b3acf139f31b\nStatus: READY_FOR_CODEX\nDevelop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.\nSaved revision: 8; recorded steps: 0\nDirectory: /workspace/my-gtm-workspace/workbench/projects/p-15aef19d95654394acb7b3acf139f31b\nNext: Use begin STEP; give its CODEX.md and saved input to Codex.\nicp: icp-definer | READY_FOR_CODEX | PLANNED | after: brief\n  Why: Prioritize narrow company hypotheses.\n  Expected: Original icp-definer required output with labeled assumptions and proof gaps.\n  Contract: C"
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "authorize",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "--id",
+      "phase7-b-text"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/authorization-commands.json.gz",
+    "raw_index": 1,
+    "stdout_sha256": "c7cebe1d16973bbf8a6d78859287eca53910cabea52443654103aef39c69d8ff",
+    "stdout_summary": "Project: p-12cfd91eb7004bccbac3b91ba5e29724\nStatus: READY_FOR_CODEX\nDefine market segments, buyer pain points, a service offer and acquisition messaging for fictional professional services firm CedarQuay Compliance.\nSaved revision: 8; recorded steps: 0\nDirectory: /workspace/my-gtm-workspace/workbench/projects/p-12cfd91eb7004bccbac3b91ba5e29724\nNext: Use begin STEP; give its CODEX.md and saved input to Codex.\nicp: icp-definer | READY_FOR_CODEX | PLANNED | after: brief\n  Why: Compare service-market account segments.\n  Expected: Original icp-definer required output with labeled assumptions and pr"
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "authorize",
+      "p-0994a6d5debf4fba96f06c170e68871e",
+      "--id",
+      "phase7-c-text"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/authorization-commands.json.gz",
+    "raw_index": 2,
+    "stdout_sha256": "e4e242143a7b1cc0467670d2a6245403b0abe2ab6e646aaf9f2def50fdb3c7cf",
+    "stdout_summary": "Project: p-0994a6d5debf4fba96f06c170e68871e\nStatus: READY_FOR_CODEX\nAnalyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.\nSaved revision: 6; recorded steps: 0\nDirectory: /workspace/my-gtm-workspace/workbench/projects/p-0994a6d5debf4fba96f06c170e68871e\nNext: Use begin STEP; give its CODEX.md and saved input to Codex.\ndiagnosis: outbound-analyst | READY_FOR_CODEX | PLANNED | after: brief\n  Why: Separate delivery, targeting and message hypotheses.\n  Expected: Original outbound-analyst required output with labeled assu"
+  }
+]

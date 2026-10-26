@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+  "status": "PLANNED",
+  "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+  "brief": {
+    "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+    "business": "AuditSprout is an invented evidence-request SaaS for US B2B software teams, 40–150 employees, preparing their first annual security audit. Price hypothesis $12000/year. No customers or verified results. The product assigns evidence owners, tracks deadlines and exports a review checklist. No audit or certification guarantee.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "steps": [],
+  "queries": [],
+  "records": {},
+  "started": {},
+  "files": {},
+  "authorization_id": null,
+  "final": null,
+  "revision": 1,
+  "previous_sha256": null,
+  "event": "project_created",
+  "updated_at": "2026-10-25T09:50:14.262967+00:00"
+}

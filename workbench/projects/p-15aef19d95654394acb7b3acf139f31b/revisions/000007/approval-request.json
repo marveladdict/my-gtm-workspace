@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "kind": "approval_request_not_authority",
+  "run_id": "p-15aef19d95654394acb7b3acf139f31b",
+  "run_directory": "workbench/projects/p-15aef19d95654394acb7b3acf139f31b/run",
+  "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+  "objective_sha256": "002e9f9246a18e70dadb0c66146b60b9eb8f7b4d894a7cdb7f351b996b569dec",
+  "brief": {
+    "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+    "business": "AuditSprout is an invented evidence-request SaaS for US B2B software teams, 40–150 employees, preparing their first annual security audit. Price hypothesis $12000/year. No customers or verified results. The product assigns evidence owners, tracks deadlines and exports a review checklist. No audit or certification guarantee.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "brief_sha256": "975cdd99da83f4933a0922c45880e7699d9470265fa1200fd7353ce2bd292d42",
+  "design": {
+    "queries": [
+      "Define ICP for fictional SaaS.",
+      "Define buyer personas.",
+      "Frame our offer as an outcome value proposition.",
+      "Find campaign angles for outbound email.",
+      "Design a controlled experiment."
+    ],
+    "steps": [
+      {
+        "id": "icp",
+        "skill": "icp-definer",
+        "reason": "Prioritize narrow company hypotheses.",
+        "depends_on": [],
+        "requires": [
+          "business"
+        ],
+        "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+        "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+      },
+      {
+        "id": "persona",
+        "skill": "persona-definer",
+        "reason": "Map users, champions and budget owners.",
+        "depends_on": [
+          "icp"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Original persona-definer required output with labeled assumptions and proof gaps.",
+        "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+      },
+      {
+        "id": "offer",
+        "skill": "offer-definer",
+        "reason": "Develop positioning and initial channel messages.",
+        "depends_on": [
+          "icp",
+          "persona"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Original offer-definer required output with labeled assumptions and proof gaps.",
+        "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+      },
+      {
+        "id": "angles",
+        "skill": "campaign-angle-finder",
+        "reason": "Compare pain-led outreach angles.",
+        "depends_on": [
+          "icp",
+          "persona",
+          "offer"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Original campaign-angle-finder required output with labeled assumptions and proof gaps.",
+        "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+      },
+      {
+        "id": "experiment",
+        "skill": "experiment-design",
+        "reason": "Define measurement and a single-variable experiment.",
+        "depends_on": [
+          "angles"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+        "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+      }
+    ]
+  },
+  "design_sha256": "661280f1cd42a249f7aca75d7bdb3307ae71107800fc82b962632a3dfb7027f5",
+  "skills": [
+    {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "reason": "Prioritize narrow company hypotheses.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "reason": "Map users, champions and budget owners.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original persona-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "reason": "Develop positioning and initial channel messages.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original offer-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "skill_id": "skill-e9ded2106354",
+      "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+      "reason": "Compare pain-led outreach angles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original campaign-angle-finder required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "reason": "Define measurement and a single-variable experiment.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ],
+  "scope": "fictional_text_only",
+  "allowed_operation": "Codex reads original Markdown and authors local text.",
+  "excluded_operations": [
+    "imported code",
+    "external actions",
+    "real customer data"
+  ],
+  "review_required": "Read every full original; record per-run reviews and applicable owner approval. A policy reviewer registers an expiring grant in hub/workflow-authorizations.json. This request cannot grant permission."
+}

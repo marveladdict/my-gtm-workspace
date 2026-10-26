@@ -1,0 +1,48 @@
+test_additional_artifacts_are_preserved_and_hash_checked (test_workbench.WorkbenchTests.test_additional_artifacts_are_preserved_and_hash_checked) ... ok
+test_another_project_cannot_reuse_a_grant (test_workbench.WorkbenchTests.test_another_project_cannot_reuse_a_grant) ... ok
+test_approval_packet_does_not_mutate_registry (test_workbench.WorkbenchTests.test_approval_packet_does_not_mutate_registry) ... ok
+test_busy_project_fails_without_overwrite (test_workbench.WorkbenchTests.test_busy_project_fails_without_overwrite) ... ok
+test_changed_input_invalidates_authorization (test_workbench.WorkbenchTests.test_changed_input_invalidates_authorization) ... ok
+test_codex_synthesis_requires_all_contribution_excerpts (test_workbench.WorkbenchTests.test_codex_synthesis_requires_all_contribution_excerpts) ... ok
+test_completion_label_requires_actual_records_and_final (test_workbench.WorkbenchTests.test_completion_label_requires_actual_records_and_final) ... ok
+test_constraints_are_included_in_conflict_review (test_workbench.WorkbenchTests.test_constraints_are_included_in_conflict_review) ... ok
+test_contradiction_stops_recommendations_and_begin (test_workbench.WorkbenchTests.test_contradiction_stops_recommendations_and_begin) ... ok
+test_control_characters_are_rejected_before_project_creation (test_workbench.WorkbenchTests.test_control_characters_are_rejected_before_project_creation) ... ok
+test_corrupted_pointer_and_state_are_rejected (test_workbench.WorkbenchTests.test_corrupted_pointer_and_state_are_rejected) ... ok
+test_cross_project_output_reference_rejected (test_workbench.WorkbenchTests.test_cross_project_output_reference_rejected) ... ok
+test_deliverable_and_run_export_tamper_rejected (test_workbench.WorkbenchTests.test_deliverable_and_run_export_tamper_rejected) ... ok
+test_existing_discovery_is_called (test_workbench.WorkbenchTests.test_existing_discovery_is_called) ... ok
+test_expiry_is_rechecked_when_recording (test_workbench.WorkbenchTests.test_expiry_is_rechecked_when_recording) ... ok
+test_export_before_completion_does_not_hide_later_deliverable (test_workbench.WorkbenchTests.test_export_before_completion_does_not_hide_later_deliverable) ... ok
+test_failed_evaluation_cannot_become_completed_after_export (test_workbench.WorkbenchTests.test_failed_evaluation_cannot_become_completed_after_export) ... ok
+test_final_strategy_requires_actual_applications (test_workbench.WorkbenchTests.test_final_strategy_requires_actual_applications) ... ok
+test_handoffs_use_actual_outputs_and_validate_final (test_workbench.WorkbenchTests.test_handoffs_use_actual_outputs_and_validate_final) ... ok
+test_intake_rejects_empty_and_long_requests (test_workbench.WorkbenchTests.test_intake_rejects_empty_and_long_requests) ... ok
+test_interactive_start_with_closed_input_has_friendly_error (test_workbench.WorkbenchTests.test_interactive_start_with_closed_input_has_friendly_error) ... ok
+test_invalid_downstream_binding_rejected (test_workbench.WorkbenchTests.test_invalid_downstream_binding_rejected) ... ok
+test_invalid_graph_and_unrelated_skill_fail_without_saving (test_workbench.WorkbenchTests.test_invalid_graph_and_unrelated_skill_fail_without_saving) ... ok
+test_invalid_state_transition_rejected (test_workbench.WorkbenchTests.test_invalid_state_transition_rejected) ... ok
+test_long_constraints_have_their_own_limit_and_persist (test_workbench.WorkbenchTests.test_long_constraints_have_their_own_limit_and_persist) ... ok
+test_missing_artifact_and_method_excerpt_are_rejected (test_workbench.WorkbenchTests.test_missing_artifact_and_method_excerpt_are_rejected) ... ok
+test_missing_business_and_fictional_scope (test_workbench.WorkbenchTests.test_missing_business_and_fictional_scope) ... ok
+test_no_self_approval_from_brief_or_cli_id (test_workbench.WorkbenchTests.test_no_self_approval_from_brief_or_cli_id) ... ok
+test_old_export_tampering_remains_detectable (test_workbench.WorkbenchTests.test_old_export_tampering_remains_detectable) ... ok
+test_partial_cannot_claim_pass (test_workbench.WorkbenchTests.test_partial_cannot_claim_pass) ... ok
+test_partial_evaluation_visible_in_export (test_workbench.WorkbenchTests.test_partial_evaluation_visible_in_export) ... ok
+test_path_traversal_and_symlinks_rejected (test_workbench.WorkbenchTests.test_path_traversal_and_symlinks_rejected) ... ok
+test_plain_english_start_and_uniqueness (test_workbench.WorkbenchTests.test_plain_english_start_and_uniqueness) ... ok
+test_planning_cannot_jump_directly_to_execution_or_completion (test_workbench.WorkbenchTests.test_planning_cannot_jump_directly_to_execution_or_completion) ... ok
+test_project_artifact_tampering_and_deletion_fail (test_workbench.WorkbenchTests.test_project_artifact_tampering_and_deletion_fail) ... ok
+test_record_and_resume_preserve_actual_artifacts (test_workbench.WorkbenchTests.test_record_and_resume_preserve_actual_artifacts) ... ok
+test_record_cannot_overwrite_or_precede_begin (test_workbench.WorkbenchTests.test_record_cannot_overwrite_or_precede_begin) ... ok
+test_repeated_resume_begin_export_and_finalize_are_idempotent (test_workbench.WorkbenchTests.test_repeated_resume_begin_export_and_finalize_are_idempotent) ... ok
+test_required_inputs_and_dependency_order (test_workbench.WorkbenchTests.test_required_inputs_and_dependency_order) ... ok
+test_started_run_inputs_are_immutable (test_workbench.WorkbenchTests.test_started_run_inputs_are_immutable) ... ok
+test_state_vocabulary_and_list_reports_corruption (test_workbench.WorkbenchTests.test_state_vocabulary_and_list_reports_corruption) ... ok
+test_unknown_project_friendly_cli_error (test_workbench.WorkbenchTests.test_unknown_project_friendly_cli_error) ... ok
+test_valid_grant_and_exact_codex_handoff (test_workbench.WorkbenchTests.test_valid_grant_and_exact_codex_handoff) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 28.407s
+
+OK

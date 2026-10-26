@@ -1,0 +1,11 @@
+{
+  "brief": {
+    "objective": "Define market segments, buyer pain points, a service offer and acquisition messaging for fictional professional services firm CedarQuay Compliance.",
+    "business": "CedarQuay is an invented cybersecurity consulting service for US regional accounting firms, 30–100 staff, preparing a client security questionnaire. Proposed fixed-price $9000 four-week assessment, excluding remediation, certification and penetration testing. Buyer hypothesis managing partner; champion operations director. No customer outcomes or social proof exist.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "brief_sha256": "8c2d951b462c4737909c9cd486bdb59e022c67f9d375f7d0caf91643e14cd7fa",
+  "upstream_outputs": {},
+  "handoffs": []
+}

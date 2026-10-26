@@ -1,0 +1,89 @@
+[
+  {
+    "check": "hub",
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/hub.py",
+      "validate",
+      "--json"
+    ],
+    "returncode": 0,
+    "status": "passed",
+    "stdout": "hub.stdout",
+    "stderr": "hub.stderr"
+  },
+  {
+    "check": "catalog",
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/catalog.py",
+      "validate"
+    ],
+    "returncode": 0,
+    "status": "PASS",
+    "stdout": "catalog.stdout",
+    "stderr": "catalog.stderr"
+  },
+  {
+    "check": "phase5",
+    "argv": [
+      "python3",
+      "-B",
+      "experiments/phase-5-multi-skill/validation/check_evidence.py"
+    ],
+    "returncode": 0,
+    "status": "PASS",
+    "stdout": "phase5.stdout",
+    "stderr": "phase5.stderr"
+  },
+  {
+    "check": "phase6",
+    "argv": [
+      "python3",
+      "-B",
+      "validation/phase-6-scale/scripts/check_evidence.py"
+    ],
+    "returncode": 0,
+    "status": "PASS",
+    "stdout": "phase6.stdout",
+    "stderr": "phase6.stderr"
+  },
+  {
+    "check": "phase61",
+    "argv": [
+      "python3",
+      "-B",
+      "validation/phase-6-1/scripts/check_evidence.py"
+    ],
+    "returncode": 0,
+    "status": "PASS",
+    "stdout": "phase61.stdout",
+    "stderr": "phase61.stderr"
+  },
+  {
+    "check": "history",
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/history.py"
+    ],
+    "returncode": 0,
+    "status": "PARTIAL",
+    "stdout": "history.stdout",
+    "stderr": "history.stderr"
+  },
+  {
+    "check": "phase7",
+    "argv": [
+      "python3",
+      "-B",
+      "validation/phase-7-workbench/check_evidence.py"
+    ],
+    "returncode": 0,
+    "status": "PASS",
+    "stdout": "phase7.stdout",
+    "stderr": "phase7.stderr"
+  }
+]

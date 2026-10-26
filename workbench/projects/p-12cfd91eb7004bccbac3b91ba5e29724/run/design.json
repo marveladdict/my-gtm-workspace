@@ -1,0 +1,78 @@
+{
+  "queries": [
+    "Define market segments and ICP.",
+    "Define buyer personas.",
+    "Identify buyer pain points.",
+    "Define service offer and value proposition.",
+    "List and categorize our value propositions."
+  ],
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Compare service-market account segments.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Distinguish managing partner authority from operations champion.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original persona-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "pain",
+      "skill": "pain-identifier",
+      "reason": "Translate questionnaire friction into a ranked pain inventory.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original pain-identifier required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Package a bounded paid assessment and draft acquisition messages.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "pain"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original offer-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "value",
+      "skill": "value-prop-lister",
+      "reason": "Audit claims and channel messaging against fictional source material.",
+      "depends_on": [
+        "offer",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original value-prop-lister required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ]
+}

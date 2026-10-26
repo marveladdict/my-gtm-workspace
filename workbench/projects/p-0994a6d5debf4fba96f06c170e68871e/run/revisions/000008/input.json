@@ -1,0 +1,11 @@
+{
+  "brief": {
+    "objective": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+    "business": "Fictional QueueFern training campaign. Synthetic prior cohort: 1000 attempted, 950 delivered, 30 replies, 5 positive replies, 2 meetings. Synthetic current cohort: 1000 attempted, 900 delivered, 18 replies, 3 positive replies, 1 meeting. Segments and copy changed together; cohorts are not randomized. Offers target operations directors at 50–200 person logistics firms; no live messages or logs exist.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "brief_sha256": "04f33987e738ab564c0e4f2d4b5ba3bb41167dbd1822c91b282aa03c93c37d0b",
+  "upstream_outputs": {},
+  "handoffs": []
+}

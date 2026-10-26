@@ -1,0 +1,47 @@
+{
+  "queries": [
+    "Analyze an underperforming outbound campaign.",
+    "Interpret email campaign metrics and benchmarks.",
+    "Design a controlled experiment."
+  ],
+  "steps": [
+    {
+      "id": "diagnosis",
+      "skill": "outbound-analyst",
+      "reason": "Separate delivery, targeting and message hypotheses.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original outbound-analyst required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "metrics",
+      "skill": "email-metrics-benchmarks",
+      "reason": "Reconcile denominators and avoid unsupported benchmark conclusions.",
+      "depends_on": [
+        "diagnosis"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original email-metrics-benchmarks required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Hold audience, delivery and offer constant while testing one opener.",
+      "depends_on": [
+        "diagnosis",
+        "metrics"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ]
+}
