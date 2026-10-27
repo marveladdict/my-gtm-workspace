@@ -1,0 +1,98 @@
+[
+  {
+    "name": "unittest",
+    "argv": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "exit_code": 0,
+    "seconds": 78.493,
+    "at": "2026-10-27T08:54:57.734360+00:00"
+  },
+  {
+    "name": "hub",
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/hub.py",
+      "validate",
+      "--json"
+    ],
+    "exit_code": 0,
+    "seconds": 6.0,
+    "at": "2026-10-27T08:55:03.734708+00:00"
+  },
+  {
+    "name": "catalog",
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/catalog.py",
+      "validate"
+    ],
+    "exit_code": 0,
+    "seconds": 5.34,
+    "at": "2026-10-27T08:55:09.075091+00:00"
+  },
+  {
+    "name": "phase5",
+    "argv": [
+      "python3",
+      "-B",
+      "experiments/phase-5-multi-skill/validation/check_evidence.py"
+    ],
+    "exit_code": 0,
+    "seconds": 5.73,
+    "at": "2026-10-27T08:55:14.805546+00:00"
+  },
+  {
+    "name": "phase6",
+    "argv": [
+      "python3",
+      "-B",
+      "validation/phase-6-scale/scripts/check_evidence.py"
+    ],
+    "exit_code": 0,
+    "seconds": 2.254,
+    "at": "2026-10-27T08:55:17.059340+00:00"
+  },
+  {
+    "name": "phase61",
+    "argv": [
+      "python3",
+      "-B",
+      "validation/phase-6-1/scripts/check_evidence.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.953,
+    "at": "2026-10-27T08:55:18.012677+00:00"
+  },
+  {
+    "name": "history",
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/history.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.788,
+    "at": "2026-10-27T08:55:18.800882+00:00"
+  },
+  {
+    "name": "phase7",
+    "argv": [
+      "python3",
+      "-B",
+      "validation/phase-7-workbench/check_evidence.py"
+    ],
+    "exit_code": 0,
+    "seconds": 7.271,
+    "at": "2026-10-27T08:55:26.071510+00:00"
+  }
+]

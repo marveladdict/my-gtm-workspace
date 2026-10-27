@@ -1,0 +1,177 @@
+[
+  {
+    "skill_id": "skill-5adafea9f665",
+    "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+    "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+    "complete_source_read": true,
+    "lines_read": 99,
+    "assessment": {
+      "purpose": "Select narrow company segments before writing messages.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "3-5 hypotheses scored on four original dimensions; top-two full ICP cards; explicit exclusions, assumptions, proof gaps and unverified list-size test.",
+      "handoff_contract": "Carry selected segment boundaries, inferred stacks, triggers, buyer roles, exclusions and unknown proof into downstream steps.",
+      "review_document": "validation/phase-7-5-hands-on/review-notes.md",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction identified; no redistribution grant claimed.",
+      "mandatory_checkpoints": "Original intake, confirmation, source QA and evidence requirements retained. See method-specific review notes."
+    },
+    "decision": {
+      "decision": "pending_owner_authorization",
+      "full_text_review": true,
+      "reviewer": "Codex; same model as intended application, not independent",
+      "reviewed_on": "2026-10-27T08:53:14.968380+00:00",
+      "authorization": "NOT APPROVED: exact owner response required before an active grant can be registered."
+    }
+  },
+  {
+    "skill_id": "skill-12d1c653c545",
+    "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+    "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+    "complete_source_read": true,
+    "lines_read": 105,
+    "assessment": {
+      "purpose": "Identify end users, champions, economic buyers and approval roles at the proposed price.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "2-4 role hypotheses scored on original four dimensions; top-two full persona cards with personal pain, KPIs, approval chain, channels and unverified reachability.",
+      "handoff_contract": "Preserve ICP boundaries and tentative authority; pass role-specific pains, motivation, buyer and user distinctions to offer, angles and copy.",
+      "review_document": "validation/phase-7-5-hands-on/review-notes.md",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction identified; no redistribution grant claimed.",
+      "mandatory_checkpoints": "Original intake, confirmation, source QA and evidence requirements retained. See method-specific review notes."
+    },
+    "decision": {
+      "decision": "pending_owner_authorization",
+      "full_text_review": true,
+      "reviewer": "Codex; same model as intended application, not independent",
+      "reviewed_on": "2026-10-27T08:53:14.968450+00:00",
+      "authorization": "NOT APPROVED: exact owner response required before an active grant can be registered."
+    }
+  },
+  {
+    "skill_id": "skill-08154f647a95",
+    "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+    "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+    "complete_source_read": true,
+    "lines_read": 129,
+    "assessment": {
+      "purpose": "Translate the supplied support-insight capability into a bounded outcome offer.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Feature-capability-benefit-outcome ladder; three one-liners; explicit value proposition and full offer; three 5-7 word subjects, two-sentence opener, 80-character LinkedIn text; proof gaps; differentiation hypotheses against generic alternatives only.",
+      "handoff_contract": "Carry the stated capability, persona pain, proposed $12,000 price, untested outcomes and absence of proof; never promote desired results into promises.",
+      "review_document": "validation/phase-7-5-hands-on/review-notes.md",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction identified; no redistribution grant claimed.",
+      "mandatory_checkpoints": "Original intake, confirmation, source QA and evidence requirements retained. See method-specific review notes."
+    },
+    "decision": {
+      "decision": "pending_owner_authorization",
+      "full_text_review": true,
+      "reviewer": "Codex; same model as intended application, not independent",
+      "reviewed_on": "2026-10-27T08:53:14.968493+00:00",
+      "authorization": "NOT APPROVED: exact owner response required before an active grant can be registered."
+    }
+  },
+  {
+    "skill_id": "skill-e9ded2106354",
+    "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+    "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+    "complete_source_read": true,
+    "lines_read": 200,
+    "assessment": {
+      "purpose": "Produce exactly three distinct pain-led messaging angles.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Persona deconstruction; exactly three angles with tension, rationale, pain, 10-20 word hooks, two-word lowercase subjects, sequence logic, use/avoid conditions and comparison; source 50-send rule explicitly qualified as a heuristic.",
+      "handoff_contract": "Carry three distinct pains, hooks and decision rationale into draft copy and conditional experimentation; preserve absence of observed signals and customer stories.",
+      "review_document": "validation/phase-7-5-hands-on/review-notes.md",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction identified; no redistribution grant claimed.",
+      "mandatory_checkpoints": "Original intake, confirmation, source QA and evidence requirements retained. See method-specific review notes."
+    },
+    "decision": {
+      "decision": "pending_owner_authorization",
+      "full_text_review": true,
+      "reviewer": "Codex; same model as intended application, not independent",
+      "reviewed_on": "2026-10-27T08:53:14.968551+00:00",
+      "authorization": "NOT APPROVED: exact owner response required before an active grant can be registered."
+    }
+  },
+  {
+    "skill_id": "skill-d966f033c77f",
+    "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+    "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+    "complete_source_read": true,
+    "lines_read": 911,
+    "assessment": {
+      "purpose": "Write substantive unsent examples through the original confirmation process.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Owner-confirmed direction, subject/opener and body structure before final copy; three first-touch variants, standalone follow-ups, variable source table, exact matching variants.yaml, original QA and 0-100 rubric; all fictional personalization labeled.",
+      "handoff_contract": "Carry actual approved draft text, constraints, fictional variable provenance, proof gaps and incomplete requirements to independent-in-workflow copy screening and final synthesis.",
+      "review_document": "validation/phase-7-5-hands-on/review-notes.md",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction identified; no redistribution grant claimed.",
+      "mandatory_checkpoints": "Original intake, confirmation, source QA and evidence requirements retained. See method-specific review notes."
+    },
+    "decision": {
+      "decision": "pending_owner_authorization",
+      "full_text_review": true,
+      "reviewer": "Codex; same model as intended application, not independent",
+      "reviewed_on": "2026-10-27T08:53:14.968824+00:00",
+      "authorization": "NOT APPROVED: exact owner response required before an active grant can be registered."
+    }
+  },
+  {
+    "skill_id": "skill-764451ec2f90",
+    "path": "skills-library/optimization/experiment-design/SKILL.md",
+    "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+    "complete_source_read": true,
+    "lines_read": 242,
+    "assessment": {
+      "purpose": "Define measurement and a gated single-variable test while preserving the missing baseline stop.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Original experiment hypothesis, single variable/constants, baseline sanity gate, sample-size and day-21 requirements, success/failure/inconclusive rules, conditional YAML and empty results; explicitly PARTIAL until shipped baseline and execution inputs exist.",
+      "handoff_contract": "Carry conditional recommendations, unknown numerical targets, denominator definitions and missing baseline into final strategy without implying launch or causal evidence.",
+      "review_document": "validation/phase-7-5-hands-on/review-notes.md",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction identified; no redistribution grant claimed.",
+      "mandatory_checkpoints": "Original intake, confirmation, source QA and evidence requirements retained. See method-specific review notes."
+    },
+    "decision": {
+      "decision": "pending_owner_authorization",
+      "full_text_review": true,
+      "reviewer": "Codex; same model as intended application, not independent",
+      "reviewed_on": "2026-10-27T08:53:14.968934+00:00",
+      "authorization": "NOT APPROVED: exact owner response required before an active grant can be registered."
+    }
+  },
+  {
+    "skill_id": "skill-9abdfc917883",
+    "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+    "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+    "complete_source_read": true,
+    "lines_read": 167,
+    "assessment": {
+      "purpose": "Apply the copy method's required companion guardrails to the actual drafts.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Full subject/body ban and format scan; exact flagged wording and rewrites if needed; copy IDs and final reviewed drafts; no deliverability claim, deployment or automatic sending.",
+      "handoff_contract": "Preserve reviewed unsent copy and remaining limitations in final synthesis. This is same-model QA, not independent verification.",
+      "review_document": "validation/phase-7-5-hands-on/review-notes.md",
+      "rights": "Unverified provenance/license; no express applicable private interpretation restriction identified; no redistribution grant claimed.",
+      "mandatory_checkpoints": "Original intake, confirmation, source QA and evidence requirements retained. See method-specific review notes."
+    },
+    "decision": {
+      "decision": "pending_owner_authorization",
+      "full_text_review": true,
+      "reviewer": "Codex; same model as intended application, not independent",
+      "reviewed_on": "2026-10-27T08:53:14.969010+00:00",
+      "authorization": "NOT APPROVED: exact owner response required before an active grant can be registered."
+    }
+  }
+]

@@ -1,0 +1,58 @@
+# Fictional conditional plan only. No upload, launch or measured result.
+status: PARTIAL
+execution_status: NOT_STARTED
+experiment:
+  name: signalharbor-conditional-opener-comparison
+  hypothesis: >-
+    After a healthy baseline exists for the same qualified support-director
+    segment, a repeat-escalation question opener will produce a higher positive
+    first-reply rate than an outcome-first opener.
+  type: copy-only
+  variable: first sentence only; exact strings not yet frozen
+  constants:
+    - qualified ICP 1 support-director segment
+    - account-level randomization and one first-contact observation per lead
+    - subject, remaining body, CTA and all follow-up copy
+    - offer and price disclosure
+    - sender and infrastructure mix
+    - schedule, sequence and observation window
+baseline_gate:
+  shipped_campaign_duration_days_required: 21
+  source_minimum_sends: 200
+  source_overall_reply_rate_floor: 0.01
+  observed_total_sent: null
+  observed_overall_reply_rate: null
+  met: false
+success_criteria:
+  positive_reply_rate_target: null
+  baseline: null
+  failure_threshold: null
+  minimum_meaningful_effect: null
+  minimum_sends_per_arm: null
+  measurement_date: null
+  measurement_rule: after all leads finish the full sequence and reply window, at least day 21
+sample_size:
+  source_default_heuristic_per_arm: 2000
+  heuristic_is_calculated_sample: false
+  exact_power_calculation_available: false
+arms:
+  control:
+    smartlead_campaign_id: null
+    description: outcome-first opener; exact approved control not frozen
+  variant:
+    smartlead_campaign_id: null
+    description: repeat-escalation question opener; exact alternative not frozen
+results:
+  control_positive_reply_rate: null
+  variant_positive_reply_rate: null
+  winner: null
+  confidence: null
+  decision: null
+incomplete_requirements:
+  - no shipped baseline or measured response data
+  - no approved recipients, sending infrastructure or launch authority
+  - exact final copy and numerical thresholds not frozen
+  - no measured baseline or calculated required sample
+  - no launch or measurement date
+  - detailed source references absent locally
+  - no campaign execution, scoring or results

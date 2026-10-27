@@ -1,0 +1,10 @@
+{
+  "source": "Owner message in current Codex conversation; operator-transcribed, not a signed identity attestation.",
+  "received_and_registered_at": "2026-10-27T08:58:04.890254+00:00",
+  "expires_at": "2026-10-29T08:58:04.890254+00:00",
+  "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+  "owner_message_verbatim": "I explicitly approve the SignalHarbor project `p-6ce38cfb7e0e41228a4e7b4086bfac6c` for a 48-hour, run-specific authorization to apply the seven reviewed original skills to fictional Markdown content only.\n\nThis authorization does not permit external APIs, real customer data, paid services, outreach, or imported code execution.\n\nPreserve all three mandatory Campaign Copywriting confirmation checkpoints and request my approval separately when required. Mark incomplete experiment requirements as PARTIAL rather than inventing evidence.\n\nProceed with the authorized workflow, save actual outputs and handoffs, and complete the Phase 7.5 usability evaluation. Do not merge any PR.",
+  "approval_request_sha256": "28067ae31db91d5bd063e2e14673c035241e0d410d2900313e88b6bbe228e1e7",
+  "scope": "fictional_text_only",
+  "copy_confirmations": "Three separate decisions remain pending."
+}

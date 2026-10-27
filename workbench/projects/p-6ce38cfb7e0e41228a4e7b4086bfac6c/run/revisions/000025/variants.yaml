@@ -1,0 +1,44 @@
+# Fictional text serialization only. Not authorized for upload or sending.
+name: "SignalHarbor fictional repeat escalations"
+status: "DRAFT_OFFLINE_ONLY"
+schedule:
+  timezone: "America/New_York"
+  days: [1, 2, 3, 4, 5]
+  start_hour: "08:00"
+  end_hour: "17:00"
+  min_time_btw_emails: 10
+  max_leads_per_day: 0
+inbox_selection:
+  tag: "none-offline-only"
+  count: 0
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: "A"
+        subject: "repeat escalations"
+        body: "{{first_name}}, could one clear recurring-issue summary help your next product discussion?\n\nYour team at {{company_name}} may already have a way to do this.\n\nIf repeated ticket examples are difficult to organize, your next review could start with a clearer account of the recurring issue.\n\nYour team could use SignalHarbor to organize recurring support issues into actionable insights.\n\nWould a fictional example be useful?"
+      - label: "B"
+        subject: "repeat escalations"
+        body: "{{first_name}}, could one clear recurring-issue summary help your next product discussion?\n\nYour team at {{company_name}} may already bring recurring themes into product reviews.\n\nIf the same issue needs explaining again, you could assess whether a structured summary makes the discussion clearer.\n\nYour team could use SignalHarbor to organize recurring support issues into actionable insights.\n\nWould a fictional example be useful?"
+      - label: "C"
+        subject: "repeat escalations"
+        body: "{{first_name}}, could one clear recurring-issue summary help your next product discussion?\n\nYour team at {{company_name}} may already have a clear support-to-product review process.\n\nWhen examples of the same issue are scattered, you could assess a more focused way to organize them.\n\nYour team could use SignalHarbor to organize recurring support issues into actionable insights.\n\nWould a fictional example be useful?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: "A"
+        subject: ""
+        body: "{{first_name}}, a recurring issue can be harder to explain when its examples sit across several ticket summaries.\n\nYour team at {{company_name}} may already reconcile those examples.\n\nYour next review could test whether one theme is clear enough for Product to assess.\n\nYour team could use SignalHarbor to organize recurring support issues into actionable insights.\n\nWould a fictional example be useful?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: "A"
+        subject: "support themes"
+        body: "{{first_name}}, a product discussion can need more than a list of repeated tickets.\n\nYour team at {{company_name}} may already explain which recurring issue deserves attention.\n\nIf that discussion is still difficult, you could assess whether a clearer theme gives the review a useful starting point.\n\nYour team could use SignalHarbor to organize recurring support issues into actionable insights.\n\nWould a fictional example be useful?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: "A"
+        subject: "theme outline"
+        body: "{{first_name}}, you could assess a recurring support theme by asking what repeats, where the examples differ, and what decision is needed.\n\nYour team at {{company_name}} can use those questions to judge whether a summary is useful.\n\nYour team could use SignalHarbor to organize recurring support issues into actionable insights.\n\nWould a fictional example be useful?"

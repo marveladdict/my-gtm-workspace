@@ -1,0 +1,11 @@
+{
+  "checkpoint": 3,
+  "status": "approved",
+  "selected_option": 1,
+  "owner_response_verbatim": "1",
+  "interpreted_selection": "Option 1 — fictional resource example, from the immediately preceding confirmation 3 request.",
+  "cta": "Would a fictional example be useful?",
+  "source": "Owner message in current Codex conversation.",
+  "recorded_at": "2026-10-27T09:23:25.016064+00:00",
+  "request_sha256": "d14403437d4fdbd8ed955920453624ac91e873b51849616d182c20b6c29451e4"
+}

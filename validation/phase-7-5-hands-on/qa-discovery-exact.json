@@ -1,0 +1,308 @@
+{
+  "kind": "discovery",
+  "interpretation": {
+    "request": "spam-word-checker",
+    "primary_intent": "deliverability",
+    "capabilities": {
+      "deliverability": [
+        "spam",
+        "spam"
+      ]
+    },
+    "task_facets": {
+      "sender-health": [
+        "spam"
+      ]
+    },
+    "constraints": [],
+    "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+  },
+  "catalog_size": 158,
+  "status": "matched",
+  "results": [
+    {
+      "id": "skill-9abdfc917883",
+      "slug": "spam-word-checker",
+      "name": "spam-word-checker",
+      "category": "deliverability",
+      "description": "Always-on spam and deliverability guardrails for cold email copy. Apply these rules whenever writing, reviewing, or QA-ing subject lines, openers, follow-ups, CTAs, or any cold outreach copy. Trigger on phrases like \"check this for spam\", \"spam word check\", \"deliverability review\", \"QA this copy\", \"flag banned words\", \"check subject line\", \"is this safe to send\", \"scan for spam triggers\", or any time cold email copy is being generated or reviewed. Also trigger automatically as a background rule whenever the campaign-copywriting or cold-email-copywriting skill is active -- these guardrails apply to EVERY piece of outbound copy generated, even if the user does not explicitly ask for a check.",
+      "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "quality": "requires_review",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "Complete in-conversation copy review/rewrite checklist without mandatory scripts or APIs. Global auto-trigger claims cannot grant authority; language heuristics are not guarantees of inbox placement, and factual names/claims must remain accurate. Downstream launch requires separate authorization.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 11,
+          "text": "the user does not explicitly ask for a check."
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Smartlead"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [],
+        "runtime_tool_evidence": [],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 519.846,
+      "matched_capabilities": [],
+      "why": [
+        "Exact stable ID, slug, or skill name match.",
+        "Metadata evidence: checker, spam, word (BM25 relevance, capped at 18 points).",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": false
+    },
+    {
+      "id": "skill-7d61bf781dd2",
+      "slug": "email-deliverability-audit",
+      "name": "email-deliverability-audit",
+      "category": "deliverability",
+      "description": "Diagnostic audit for a running cold email program. Checks domain authentication (SPF/DKIM/DMARC), inbox health/reputation from Smartlead, bounce rate by inbox type, and optionally runs a spam placement test via Smartlead's Smart Delivery API. Outputs markdown report + CSV with per-domain/per-inbox scores and concrete action items. Use when reply rates drop, when bounces spike, when onboarding someone else's account, or as a weekly/monthly health check.",
+      "path": "skills-library/deliverability/email-deliverability-audit/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "missing_resources",
+        "reasoning_scope": "partial",
+        "required_resources": [
+          "scripts/audit-inboxes.ts",
+          "scripts/check-domain-auth.ts",
+          "scripts/audit-performance.ts",
+          "references/dns-records.md",
+          "Smartlead account/API",
+          "DNS tool for live auth checks"
+        ],
+        "notes": "Full audit requires missing collection scripts/reference and live account/DNS evidence. Supplied diagnostics permit partial report synthesis; optional seed-email placement test would be an external action even if readback is read-only.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [
+        {
+          "line": 77,
+          "text": "## Inputs"
+        }
+      ],
+      "dependencies": {
+        "service_mentions": [
+          "Smartlead",
+          "MillionVerifier",
+          "Zapmail"
+        ],
+        "environment_variable_names": [
+          "SMARTLEAD_API_KEY"
+        ],
+        "mcp_tools": [],
+        "missing_companions": [
+          "references/dns-records.md",
+          "scripts/audit-inboxes.ts",
+          "scripts/audit-performance.ts",
+          "scripts/check-domain-auth.ts",
+          "scripts/run-spam-test.ts"
+        ],
+        "unresolved_paths": [
+          "/tmp/audit/auth.csv",
+          "/tmp/audit/inboxes.csv",
+          "/tmp/audit/performance.csv",
+          "/tmp/audit/spam-test.json"
+        ],
+        "unresolved_skill_or_route_references": [
+          "inbox-lifecycle-manager"
+        ],
+        "runtime_tool_evidence": [
+          {
+            "line": 14,
+            "text": "| DNS auth | SPF, DKIM, DMARC present on each sending domain | `dig` commands |"
+          },
+          {
+            "line": 91,
+            "text": "npx tsx scripts/audit-inboxes.ts --all --out=/tmp/audit/inboxes.csv"
+          },
+          {
+            "line": 99,
+            "text": "npx tsx scripts/check-domain-auth.ts --from-csv=/tmp/audit/inboxes.csv --out=/tmp/audit/auth.csv"
+          },
+          {
+            "line": 104,
+            "text": "dig TXT <domain> +short                             # SPF"
+          },
+          {
+            "line": 105,
+            "text": "dig TXT _dmarc.<domain> +short                      # DMARC"
+          },
+          {
+            "line": 108,
+            "text": "dig TXT   google._domainkey.<domain>    +short      # Google / Gmail-backed \u2014 the common one"
+          },
+          {
+            "line": 109,
+            "text": "dig CNAME selector1._domainkey.<domain> +short      # Microsoft 365 \u2014 a CNAME, TXT returns nothing"
+          },
+          {
+            "line": 110,
+            "text": "dig CNAME selector2._domainkey.<domain> +short      # Microsoft 365, second key"
+          },
+          {
+            "line": 111,
+            "text": "dig TXT   default._domainkey.<domain>   +short      # generic fallback, frequently empty"
+          },
+          {
+            "line": 124,
+            "text": "npx tsx scripts/audit-performance.ts --days=30 --out=/tmp/audit/performance.csv"
+          },
+          {
+            "line": 136,
+            "text": "npx tsx scripts/run-spam-test.ts --campaign-id=12345 --senders=100 --out=/tmp/audit/spam-test.json"
+          },
+          {
+            "line": 272,
+            "text": "- `scripts/check-domain-auth.ts` \u2014 dig-based SPF/DKIM/DMARC checks"
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [
+        {
+          "id": "skill-d06cd7adea6a",
+          "name": "ms-verify-email",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-e546f8a2f5c4",
+          "name": "ms-cold-email-domain-health-check",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        },
+        {
+          "id": "skill-f4251cc2ef4b",
+          "name": "ms-email-waterfall",
+          "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+        }
+      ],
+      "score": 132.029,
+      "matched_capabilities": [
+        "deliverability"
+      ],
+      "why": [
+        "Task-specific method: sender-health; evidence: spam (+140 points).",
+        "Metadata evidence: spam (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+        "Current-hash usability review: missing_resources (-8); scope partial. No execution approval implied."
+      ],
+      "overlap_protected": true
+    },
+    {
+      "id": "skill-230b96b93d23",
+      "slug": "deliverability-incident-response",
+      "name": "deliverability-incident-response",
+      "category": "deliverability",
+      "description": "Triage playbook for when cold email deliverability breaks. Decision-tree guidance for \"I landed in spam\", \"bounce rate spiked\", \"domain blacklisted\", \"inbox blocked in warmup\", \"reply rate dropped\". Tells you what to check first, what to fix, and how long the fix takes. Pair with /email-deliverability-audit for diagnosis.",
+      "path": "skills-library/deliverability/deliverability-incident-response/SKILL.md",
+      "quality": "missing_dependencies",
+      "resource_type": "skill_instructions",
+      "compatibility": "external_runtime_required",
+      "activation_status": "inactive",
+      "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+      "instruction_use": {
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "notes": "A substantive diagnostic decision tree can produce a complete triage recommendation from supplied fictional symptoms, DSNs, and metrics. Account lookups, campaign pauses, DNS edits, revalidation, and replacement are distinct operational actions, not required to explain the diagnosis. Missing remediation helpers do not prevent the local triage deliverable.",
+        "capabilities": {
+          "instruction_application": "review_required",
+          "local_tools": "requires_explicit_authorization",
+          "external_actions": "requires_explicit_authorization"
+        }
+      },
+      "inputs_evidence": [],
+      "dependencies": {
+        "service_mentions": [
+          "Smartlead",
+          "MillionVerifier",
+          "Zapmail"
+        ],
+        "environment_variable_names": [],
+        "mcp_tools": [],
+        "missing_companions": [
+          "scripts/set-warmup.ts",
+          "scripts/tag-inboxes.ts"
+        ],
+        "unresolved_paths": [],
+        "unresolved_skill_or_route_references": [
+          "inbox-lifecycle-manager"
+        ],
+        "runtime_tool_evidence": [
+          {
+            "line": 180,
+            "text": "- **Domain >90 days old + blacklisted** \u2192 try repair. Stop sending for 7 days, submit delisting requests, slowly resume."
+          },
+          {
+            "line": 204,
+            "text": "npx tsx scripts/tag-inboxes.ts --ids=<id> --add-tag=retired --remove-tag=active"
+          },
+          {
+            "line": 207,
+            "text": "npx tsx scripts/set-warmup.ts --mode=disable --ids=<id>"
+          }
+        ],
+        "connection_status": "Not connected by this hub; mentions may be optional or examples."
+      },
+      "license_status": "needs_review",
+      "source_status": "unknown",
+      "alternatives_and_complements": [],
+      "score": 59.51,
+      "matched_capabilities": [
+        "deliverability"
+      ],
+      "why": [
+        "Task-specific method: sender-health; evidence: spam (+55 points).",
+        "Metadata evidence: spam (BM25 relevance, capped at 18 points).",
+        "Documentation adjustment -3: missing_dependencies; no execution approval implied.",
+        "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+      ],
+      "overlap_protected": false
+    }
+  ],
+  "deferred_overlaps": [
+    {
+      "id": "skill-e546f8a2f5c4",
+      "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+    }
+  ],
+  "next_action": "Review the inactive references and their evidence.",
+  "safety": {
+    "mode": "planning_only",
+    "imported_skills_executed": false,
+    "external_actions": false,
+    "activation_performed": false,
+    "accounts_connected_by_hub": false,
+    "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+  }
+}

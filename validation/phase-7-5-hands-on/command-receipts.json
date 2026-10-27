@@ -1,0 +1,26 @@
+{
+  "captures": "commands.jsonl.gz",
+  "compressed_sha256": "eb3c8965f6e4f7f8fcac20144dd800928c963d36e8f73591049f412c661c6cca",
+  "uncompressed_sha256": "dd55d3e7acbb128b8575e9c086b65bd4bc696b8dd16f405f96d0c13b6c8d9516",
+  "invocations": 59,
+  "expected_rejections": 6,
+  "command_counts": {
+    "help": 1,
+    "start": 1,
+    "review": 1,
+    "discover": 10,
+    "info": 3,
+    "add-step": 7,
+    "plan": 1,
+    "approval-request": 1,
+    "resume": 5,
+    "begin": 11,
+    "finalize": 2,
+    "authorize": 3,
+    "export": 1,
+    "validate": 4,
+    "record": 7,
+    "synthesis": 1
+  },
+  "notice": "Exact subprocess captures recorded by the operator; not a signed execution attestation. Internal finalize/seal/export calls are not separate CLI invocations. Git recovery, shell reads, authoring helpers and validation subprocesses are excluded."
+}

@@ -1,0 +1,13 @@
+{
+  "brief": {
+    "objective": "Develop an initial offline GTM strategy for fictional SignalHarbor: narrow ICPs, buyer personas and pain hypotheses, positioning and competitive differentiation hypotheses, three outbound messaging angles, unsent personalized email drafts, qualification questions, measurement and a conditional experiment plan.",
+    "business": "SignalHarbor is a fictional early-stage B2B SaaS startup with no paying customers. Its platform helps medium-sized companies identify recurring customer-support problems and organize them into actionable insights. Target market: United States. Proposed annual price: $12,000, unvalidated. Resources: one founder, no dedicated sales team. GTM budget: $0. No customer interviews, competitor research, campaign results, paying users or validated proof have been supplied. Detailed capabilities, integrations, buyers, support volume, triggers and buying authority are unknown; any inferred attributes must be labeled [ASSUMPTION].",
+    "constraints": "Offline research over supplied fictional text and local Markdown only. Text deliverables only. No real company research, external accounts, paid APIs, scraping, outreach, imported code or live campaigns. No invented evidence, statistics, competitors or results. Preserve mandatory skill checkpoints. Missing proof/baseline stays unknown and incomplete requirements produce PARTIAL/BLOCKED. GitHub repository evidence delivery is separately authorized by the owner.",
+    "fictional": true,
+    "evidence_gaps": "No interviews, market statistics, customer proof, verified account signals, competitor comparisons, tested willingness to pay, approved recipient list or shipped campaign baseline. Product integrations, data access model, privacy/security posture and implementation effort are unknown. Invented example contacts must be explicitly fictional. Do not fill evidence gaps with invented observations.",
+    "method_boundaries": "Only the fictional text deliverable can PASS. Preserve copywriting direction, subject/opener and body confirmations as separate owner checkpoints; run approval does not answer them. Preserve experiment baseline, minimum sample, day-21 and outcome requirements; conditionally plan and record PARTIAL where missing. Save YAML text artifacts inside the isolated project inbox, with no uploads or sends. Source benchmarks and thresholds are unverified heuristics, not SignalHarbor results."
+  },
+  "brief_sha256": "a5da0cdb2c23908395e3f6de3d837e3b179232b358704177d091bf5bf264d4f2",
+  "upstream_outputs": {},
+  "handoffs": []
+}

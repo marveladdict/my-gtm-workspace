@@ -1,0 +1,13 @@
+{
+  "command": [
+    "git",
+    "diff",
+    "--cached",
+    "--check"
+  ],
+  "exit_code": 2,
+  "classification": "COSMETIC_EXISTING_GENERATOR_BEHAVIOR",
+  "findings": 6,
+  "file": "deliverables/export-000030/summary.md",
+  "detail": "Six generated empty Incomplete: fields have trailing spaces. Preserve immutable exports and their hashes; no functionality or evidence validator failure. Same cosmetic behavior was recorded in Phase 7."
+}

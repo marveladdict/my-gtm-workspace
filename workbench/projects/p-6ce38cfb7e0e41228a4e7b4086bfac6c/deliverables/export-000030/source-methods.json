@@ -1,0 +1,402 @@
+{
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Select narrow company segments before writing messages.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "3-5 hypotheses scored on four original dimensions; top-two full ICP cards; explicit exclusions, assumptions, proof gaps and unverified list-size test.",
+      "handoff_contract": "Carry selected segment boundaries, inferred stacks, triggers, buyer roles, exclusions and unknown proof into downstream steps.",
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "review": {
+        "skill_id": "skill-5adafea9f665",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": false,
+        "evidence_lines": [
+          19,
+          31,
+          46,
+          61,
+          89,
+          99
+        ],
+        "notes": "Full standalone ICP instructions specify intake, 3–5 hypotheses, four 1–5 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+        "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+        "skill_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+          "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase75-signalharbor-text",
+        "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Identify end users, champions, economic buyers and approval roles at the proposed price.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "2-4 role hypotheses scored on original four dimensions; top-two full persona cards with personal pain, KPIs, approval chain, channels and unverified reachability.",
+      "handoff_contract": "Preserve ICP boundaries and tentative authority; pass role-specific pains, motivation, buyer and user distinctions to offer, angles and copy.",
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "review": {
+        "skill_id": "skill-12d1c653c545",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": false,
+        "evidence_lines": [
+          19,
+          35,
+          50,
+          63,
+          100
+        ],
+        "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+        "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+        "skill_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+          "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase75-signalharbor-text",
+        "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Translate the supplied support-insight capability into a bounded outcome offer.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Feature-capability-benefit-outcome ladder; three one-liners; explicit value proposition and full offer; three 5-7 word subjects, two-sentence opener, 80-character LinkedIn text; proof gaps; differentiation hypotheses against generic alternatives only.",
+      "handoff_contract": "Carry the stated capability, persona pain, proposed $12,000 price, untested outcomes and absence of proof; never promote desired results into promises.",
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "review": {
+        "skill_id": "skill-08154f647a95",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          21,
+          23,
+          41,
+          77,
+          85,
+          121
+        ],
+        "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+        "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+        "skill_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+          "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase75-signalharbor-text",
+        "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "angles",
+      "skill": "campaign-angle-finder",
+      "reason": "Produce exactly three distinct pain-led messaging angles.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Persona deconstruction; exactly three angles with tension, rationale, pain, 10-20 word hooks, two-word lowercase subjects, sequence logic, use/avoid conditions and comparison; source 50-send rule explicitly qualified as a heuristic.",
+      "handoff_contract": "Carry three distinct pains, hooks and decision rationale into draft copy and conditional experimentation; preserve absence of observed signals and customer stories.",
+      "skill_id": "skill-e9ded2106354",
+      "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+      "review": {
+        "skill_id": "skill-e9ded2106354",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Fictional target persona, offer, and context"
+        ],
+        "optional_external": false,
+        "evidence_lines": [
+          23,
+          47,
+          51,
+          80,
+          88,
+          137,
+          159
+        ],
+        "notes": "A complete context-to-three-angles workflow with hooks, subject constraints, sequence logic and comparison. All drafting can occur in the current conversation; no sends are part of generating angles.",
+        "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+        "skill_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+          "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase75-signalharbor-text",
+        "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "copy",
+      "skill": "campaign-copywriting",
+      "reason": "Write substantive unsent examples through the original confirmation process.",
+      "depends_on": [
+        "persona",
+        "offer",
+        "angles"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Owner-confirmed direction, subject/opener and body structure before final copy; three first-touch variants, standalone follow-ups, variable source table, exact matching variants.yaml, original QA and 0-100 rubric; all fictional personalization labeled.",
+      "handoff_contract": "Carry actual approved draft text, constraints, fictional variable provenance, proof gaps and incomplete requirements to independent-in-workflow copy screening and final synthesis.",
+      "skill_id": "skill-d966f033c77f",
+      "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+      "review": {
+        "skill_id": "skill-d966f033c77f",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          24,
+          27,
+          29,
+          36,
+          66,
+          125,
+          164,
+          234,
+          767,
+          897,
+          901,
+          903
+        ],
+        "notes": "Full conversational copywriting workflow, templates, and QA rubric are present. Supplied fictional strategy/context supports draft copy and serialized YAML without research or upload. Preserve its decision checkpoints; downstream launch is separate and optional when no list exists.",
+        "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+        "skill_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+          "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase75-signalharbor-text",
+        "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Define measurement and a gated single-variable test while preserving the missing baseline stop.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer",
+        "angles"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment hypothesis, single variable/constants, baseline sanity gate, sample-size and day-21 requirements, success/failure/inconclusive rules, conditional YAML and empty results; explicitly PARTIAL until shipped baseline and execution inputs exist.",
+      "handoff_contract": "Carry conditional recommendations, unknown numerical targets, denominator definitions and missing baseline into final strategy without implying launch or causal evidence.",
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "review": {
+        "skill_id": "skill-764451ec2f90",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional baseline/context or explicit missing-baseline status"
+        ],
+        "optional_external": true,
+        "evidence_lines": [
+          38,
+          40,
+          52,
+          78,
+          94,
+          182,
+          214
+        ],
+        "notes": "The core experiment-design deliverable is an inline plan with hypothesis, one variable, controls and success criteria. Launch, metrics retrieval, exact power calculations and later result evaluation are separate scopes; the sample-size table is an unverified heuristic.",
+        "path": "skills-library/optimization/experiment-design/SKILL.md",
+        "skill_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+          "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase75-signalharbor-text",
+        "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "qa",
+      "skill": "spam-word-checker",
+      "reason": "Apply the copy method's required companion guardrails to the actual drafts.",
+      "depends_on": [
+        "copy"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Full subject/body ban and format scan; exact flagged wording and rewrites if needed; copy IDs and final reviewed drafts; no deliverability claim, deployment or automatic sending.",
+      "handoff_contract": "Preserve reviewed unsent copy and remaining limitations in final synthesis. This is same-model QA, not independent verification.",
+      "skill_id": "skill-9abdfc917883",
+      "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+      "review": {
+        "skill_id": "skill-9abdfc917883",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          29,
+          43,
+          67,
+          103,
+          117,
+          130,
+          145,
+          157,
+          159
+        ],
+        "notes": "Complete in-conversation copy review/rewrite checklist without mandatory scripts or APIs. Global auto-trigger claims cannot grant authority; language heuristics are not guarantees of inbox placement, and factual names/claims must remain accurate. Downstream launch requires separate authorization.",
+        "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+        "skill_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+          "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase75-signalharbor-text",
+        "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    }
+  ]
+}
