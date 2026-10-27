@@ -1,0 +1,12 @@
+{
+  "project_id": "p-d4679c7419ce4bddb64bca4335ad5bc0",
+  "step": "copy",
+  "checkpoint": "direction",
+  "request_sha256": "63d1eea2921a7e9eb453ec5bcf8c6225e71c8b4ce225d0434fb622d7776ed72a",
+  "response": "Fixture literal response, not an owner instruction.",
+  "decision": "approved",
+  "by": "fixture owner",
+  "evidence_id": "fixture-response-direction",
+  "recorded_at": "2026-10-27T12:05:13.058083+00:00",
+  "notice": "Operator transcription, not authenticated identity; no run/tool/external authority."
+}

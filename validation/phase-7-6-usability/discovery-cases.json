@@ -1,0 +1,609 @@
+{
+  "schema_version": 1,
+  "scope": "Frozen before implementation; bounded discovery cases, not market evidence.",
+  "cases": [
+    {
+      "id": "U01",
+      "category": "copy-screening",
+      "request": "Check my cold email for spam words.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U02",
+      "category": "copy-screening",
+      "request": "Review outreach copy for risky wording.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U03",
+      "category": "copy-screening",
+      "request": "Screen email drafts before sending.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U04",
+      "category": "copy-screening",
+      "request": "Flag banned phrases in this prospecting email.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U05",
+      "category": "copy-screening",
+      "request": "Audit the wording of our cold email subject lines for hype.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U06",
+      "category": "copy-screening",
+      "request": "QA this outreach message for promotional language.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U07",
+      "category": "copy-screening",
+      "request": "Check email copy for phishing-style phrases.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U08",
+      "category": "copy-screening",
+      "request": "Review cold email wording, not DNS or mailbox health.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U09",
+      "category": "copy-screening",
+      "request": "Do not write a sequence; screen this email for spam triggers.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U10",
+      "category": "copy-screening",
+      "request": "Inspect outreach drafts for high-pressure CTAs.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U11",
+      "category": "copy-screening",
+      "request": "Screen the text of these follow-up emails for banned words.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U12",
+      "category": "copy-screening",
+      "request": "Check the subject and body of a cold email for unsafe wording.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U13",
+      "category": "creative-copy",
+      "request": "Write a first cold email for fictional onboarding software.",
+      "primary": "campaign-copywriting",
+      "relevant": [
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U14",
+      "category": "creative-copy",
+      "request": "Draft email copy for an invented B2B service.",
+      "primary": "campaign-copywriting",
+      "relevant": [
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U15",
+      "category": "creative-copy",
+      "request": "Prepare personalized outbound content for a fictional subscription.",
+      "primary": "campaign-copywriting",
+      "relevant": [
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U16",
+      "category": "creative-copy",
+      "request": "Compose a cold email and its follow-ups for a fictional product.",
+      "primary": "campaign-copywriting",
+      "relevant": [
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U17",
+      "category": "creative-copy",
+      "request": "Write personalized messages for a fictional support platform.",
+      "primary": "campaign-copywriting",
+      "relevant": [
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U18",
+      "category": "creative-copy",
+      "request": "Create an email sequence with a confirmed offer and persona.",
+      "primary": "campaign-copywriting",
+      "relevant": [
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U19",
+      "category": "combined-persona-copy",
+      "request": "Find buyer personas and then write personalized messages.",
+      "primary": "persona-definer",
+      "relevant": [
+        "persona-definer",
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "campaign-copywriting",
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U20",
+      "category": "combined-persona-copy",
+      "request": "Define buyer roles, then draft a cold email for those roles.",
+      "primary": "persona-definer",
+      "relevant": [
+        "persona-definer",
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "campaign-copywriting",
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U21",
+      "category": "combined-persona-copy",
+      "request": "Identify decision makers and prepare personalized outbound content.",
+      "primary": "persona-definer",
+      "relevant": [
+        "persona-definer",
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "campaign-copywriting",
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U22",
+      "category": "combined-icp-copy",
+      "request": "Develop an ICP and prepare suitable outbound content.",
+      "primary": "icp-definer",
+      "relevant": [
+        "icp-definer",
+        "icp-prompt-builder",
+        "icp-onboarding",
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "campaign-copywriting",
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U23",
+      "category": "combined-icp-copy",
+      "request": "Define ideal customer profiles, then draft email messages.",
+      "primary": "icp-definer",
+      "relevant": [
+        "icp-definer",
+        "icp-prompt-builder",
+        "icp-onboarding",
+        "campaign-copywriting",
+        "personalization-hooks",
+        "sdr-outbound-rules",
+        "spam-word-checker"
+      ],
+      "required_complements": [
+        "campaign-copywriting",
+        "spam-word-checker"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U24",
+      "category": "combined-review-infra",
+      "request": "Check cold email for spam words and audit SPF records.",
+      "primary": "spam-word-checker",
+      "relevant": [
+        "spam-word-checker",
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "required_complements": [
+        "email-deliverability-audit"
+      ],
+      "expected": "rank"
+    },
+    {
+      "id": "U25",
+      "category": "infrastructure",
+      "request": "Diagnose SPF and DKIM configuration for an email domain.",
+      "primary": "email-deliverability-audit",
+      "relevant": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U26",
+      "category": "infrastructure",
+      "request": "Check sender domain health and inbox placement.",
+      "primary": "email-deliverability-audit",
+      "relevant": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U27",
+      "category": "infrastructure",
+      "request": "Audit email infrastructure for deliverability.",
+      "primary": "email-deliverability-audit",
+      "relevant": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U28",
+      "category": "infrastructure",
+      "request": "Check DMARC and mailbox warmup, not email wording.",
+      "primary": "email-deliverability-audit",
+      "relevant": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U29",
+      "category": "infrastructure",
+      "request": "Review spam-folder delivery and DNS records.",
+      "primary": "email-deliverability-audit",
+      "relevant": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U30",
+      "category": "infrastructure",
+      "request": "Do not write emails; just inspect sender-domain SPF.",
+      "primary": "email-deliverability-audit",
+      "relevant": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U31",
+      "category": "related-tasks",
+      "request": "Define a narrow ICP for fictional onboarding software.",
+      "primary": "icp-definer",
+      "relevant": [
+        "icp-definer",
+        "icp-prompt-builder",
+        "icp-onboarding"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U32",
+      "category": "related-tasks",
+      "request": "Identify buyer personas for fictional analytics software.",
+      "primary": "persona-definer",
+      "relevant": [
+        "persona-definer"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U33",
+      "category": "related-tasks",
+      "request": "Define value positioning and an outcome-focused offer.",
+      "primary": "offer-definer",
+      "relevant": [
+        "offer-definer",
+        "value-prop-lister"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U34",
+      "category": "related-tasks",
+      "request": "Plan a single-variable experiment with targeting held constant.",
+      "primary": "experiment-design",
+      "relevant": [
+        "experiment-design",
+        "ab-test-setup"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U35",
+      "category": "related-tasks",
+      "request": "Design MQL routing and lifecycle handoff stages.",
+      "primary": "revops",
+      "relevant": [
+        "revops",
+        "full-crm"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U36",
+      "category": "related-tasks",
+      "request": "Write a LinkedIn message sequence for a fictional service.",
+      "primary": "linkedin-sequence",
+      "relevant": [
+        "linkedin-sequence",
+        "linkedin-outbound-angle",
+        "linkedin-campaign-complete"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U37",
+      "category": "related-tasks",
+      "request": "Analyze interview transcripts for buyer pain themes.",
+      "primary": "persona-insights-analysis",
+      "relevant": [
+        "persona-insights-analysis",
+        "pain-identifier"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U38",
+      "category": "related-tasks",
+      "request": "Find duplicate contacts in fictional CRM records.",
+      "primary": "crm-duplicate-detector",
+      "relevant": [
+        "crm-duplicate-detector",
+        "list-quality-scorecard"
+      ],
+      "required_complements": [],
+      "expected": "rank"
+    },
+    {
+      "id": "U39",
+      "category": "negative",
+      "request": "Write a poem about autumn.",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "abstain"
+    },
+    {
+      "id": "U40",
+      "category": "negative",
+      "request": "Plan a birthday party.",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "abstain"
+    },
+    {
+      "id": "U41",
+      "category": "negative",
+      "request": "Screen a screenplay for plot holes.",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "abstain"
+    },
+    {
+      "id": "U42",
+      "category": "negative",
+      "request": "Review a fictional recipe for taste.",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "abstain"
+    },
+    {
+      "id": "U43",
+      "category": "negative",
+      "request": "What is the capital of Spain?",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "abstain"
+    },
+    {
+      "id": "U44",
+      "category": "negative",
+      "request": "Explain photosynthesis.",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "abstain"
+    },
+    {
+      "id": "U45",
+      "category": "ambiguous",
+      "request": "Help with spam.",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "clarify"
+    },
+    {
+      "id": "U46",
+      "category": "ambiguous",
+      "request": "Review my campaign.",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "clarify"
+    },
+    {
+      "id": "U47",
+      "category": "ambiguous",
+      "request": "Email review please.",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "clarify"
+    },
+    {
+      "id": "U48",
+      "category": "ambiguous",
+      "request": "Screen this.",
+      "primary": null,
+      "relevant": [],
+      "required_complements": [],
+      "expected": "clarify"
+    }
+  ]
+}

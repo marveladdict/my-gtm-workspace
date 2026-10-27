@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "kind": "approval_request_not_authority",
+  "run_id": "p-7a1f363b93d84bdb8b05ed9a259f9e2f",
+  "run_directory": "workbench/projects/p-7a1f363b93d84bdb8b05ed9a259f9e2f/run",
+  "objective": "Define an ICP, buyer personas and value positioning; then write personalized cold email copy, screen its wording for spam, and design a conditional single-variable experiment.",
+  "objective_sha256": "ac63a63dc698dcc97ad10661f024b10927a92b63cfb386d63ee316424b0a3b36",
+  "brief": {
+    "objective": "Define an ICP, buyer personas and value positioning; then write personalized cold email copy, screen its wording for spam, and design a conditional single-variable experiment.",
+    "business": "HarborMint Analytics is a fictional B2B subscription platform that organizes customer onboarding delays into operational themes. Target market: US B2B software companies. Proposed price: 9000 dollars annually. Stage: no paying customers.",
+    "constraints": "Fictional text only; offline Markdown reasoning and local draft artifacts only. No real company research, live customer data, outbound messaging, paid tools, imported code execution, external APIs or integrations. No fabricated customer proof or campaign baseline. Preserve all original Campaign Copywriting confirmations separately. Missing experiment baseline and results must remain PARTIAL. Engineering GitHub publication is separately authorized, outside imported-method scope.",
+    "fictional": true,
+    "evidence_declarations": {
+      "customer_proof": {
+        "status": "MISSING",
+        "note": "Owner supplied no paying customers; no customer proof supplied."
+      },
+      "campaign_baseline": {
+        "status": "MISSING",
+        "note": "Owner explicitly disallows fabricated campaign baseline; none supplied."
+      },
+      "contact_population": {
+        "status": "UNKNOWN",
+        "note": "No list research or measured contact population supplied or authorized."
+      },
+      "product_compatibility": {
+        "status": "UNKNOWN",
+        "note": "No supplied external integration or technical product compatibility evidence."
+      }
+    }
+  },
+  "brief_sha256": "fcd0b7a538bcd58066512de28b55b004029cd3010493735f778cd5fb5aac7eb0",
+  "design": {
+    "queries": [
+      "Define an ICP and buyer personas",
+      "Frame an offer and value proposition for outreach",
+      "Write cold email copy and check drafts for spam words",
+      "Design a single-variable experiment"
+    ],
+    "steps": [
+      {
+        "id": "icp",
+        "skill": "icp-definer",
+        "reason": "Prioritize company hypotheses before defining contacts.",
+        "depends_on": [],
+        "requires": [
+          "business"
+        ],
+        "expects": "3-5 scored hypotheses, top-two full cards, explicit assumptions and unverified contact population.",
+        "handoff_contract": "Pass segment boundaries, inferred stack and triggers, exclusions and proof gaps.",
+        "checkpoints": []
+      },
+      {
+        "id": "persona",
+        "skill": "persona-definer",
+        "reason": "Choose role hypotheses inside the selected ICP.",
+        "depends_on": [
+          "icp"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "2-4 scored persona hypotheses, top-two full cards, buyer and user distinctions.",
+        "handoff_contract": "Pass unverified buyer authority, pains, KPIs and role boundaries.",
+        "checkpoints": []
+      },
+      {
+        "id": "offer",
+        "skill": "offer-definer",
+        "reason": "Translate the supplied capability into a conditional offer for those roles.",
+        "depends_on": [
+          "icp",
+          "persona"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Feature-to-outcome ladder, three offer levels and channel versions; no invented results.",
+        "handoff_contract": "Pass proposed offer, proof gaps, conditional benefits and exact channel text.",
+        "checkpoints": []
+      },
+      {
+        "id": "copy",
+        "skill": "campaign-copywriting",
+        "reason": "Draft unsent fictional sequence after three distinct owner decisions.",
+        "depends_on": [
+          "persona",
+          "offer"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Three separately confirmed gates, final variants and matching local variants.yaml, QA and honest limits.",
+        "handoff_contract": "Pass exact draft text, fictional variable sources, QA score and missing proof.",
+        "checkpoints": [
+          {
+            "id": "direction",
+            "label": "Campaign direction"
+          },
+          {
+            "id": "subject-opening",
+            "label": "Subject line and opening sentence"
+          },
+          {
+            "id": "body",
+            "label": "Email body structure"
+          }
+        ]
+      },
+      {
+        "id": "qa",
+        "skill": "spam-word-checker",
+        "reason": "Screen actual copy against the original wording and style rules.",
+        "depends_on": [
+          "copy"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Line-level flags or clear evidence, rewrites where required, no deliverability guarantee.",
+        "handoff_contract": "Pass literal reviewed text and remaining flags; no upload or launch.",
+        "checkpoints": []
+      },
+      {
+        "id": "experiment",
+        "skill": "experiment-design",
+        "reason": "Save a conditional measurement plan while explicitly missing a healthy baseline.",
+        "depends_on": [
+          "icp",
+          "persona",
+          "offer"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "PARTIAL plan and local experiment.yaml; baseline, actual sample, winner and results unknown.",
+        "handoff_contract": "Carry hypotheses and constants only; no launched test, invented observations or adoption decision.",
+        "checkpoints": []
+      }
+    ],
+    "discovery_version": 2
+  },
+  "design_sha256": "bcf314a24f7b2b127552eb3ca68226d8305686d301444060e9ef4d998d7fe15c",
+  "skills": [
+    {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "reason": "Prioritize company hypotheses before defining contacts.",
+      "requires": [
+        "business"
+      ],
+      "expects": "3-5 scored hypotheses, top-two full cards, explicit assumptions and unverified contact population.",
+      "handoff_contract": "Pass segment boundaries, inferred stack and triggers, exclusions and proof gaps."
+    },
+    {
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "reason": "Choose role hypotheses inside the selected ICP.",
+      "requires": [
+        "business"
+      ],
+      "expects": "2-4 scored persona hypotheses, top-two full cards, buyer and user distinctions.",
+      "handoff_contract": "Pass unverified buyer authority, pains, KPIs and role boundaries."
+    },
+    {
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "reason": "Translate the supplied capability into a conditional offer for those roles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Feature-to-outcome ladder, three offer levels and channel versions; no invented results.",
+      "handoff_contract": "Pass proposed offer, proof gaps, conditional benefits and exact channel text."
+    },
+    {
+      "skill_id": "skill-d966f033c77f",
+      "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+      "reason": "Draft unsent fictional sequence after three distinct owner decisions.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Three separately confirmed gates, final variants and matching local variants.yaml, QA and honest limits.",
+      "handoff_contract": "Pass exact draft text, fictional variable sources, QA score and missing proof."
+    },
+    {
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "reason": "Save a conditional measurement plan while explicitly missing a healthy baseline.",
+      "requires": [
+        "business"
+      ],
+      "expects": "PARTIAL plan and local experiment.yaml; baseline, actual sample, winner and results unknown.",
+      "handoff_contract": "Carry hypotheses and constants only; no launched test, invented observations or adoption decision."
+    },
+    {
+      "skill_id": "skill-9abdfc917883",
+      "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+      "reason": "Screen actual copy against the original wording and style rules.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Line-level flags or clear evidence, rewrites where required, no deliverability guarantee.",
+      "handoff_contract": "Pass literal reviewed text and remaining flags; no upload or launch."
+    }
+  ],
+  "scope": "fictional_text_only",
+  "allowed_operation": "Codex reads original Markdown and authors local text.",
+  "excluded_operations": [
+    "imported code",
+    "external actions",
+    "real customer data"
+  ],
+  "review_required": "Read every full original; record per-run reviews and applicable owner approval. A policy reviewer registers an expiring grant in hub/workflow-authorizations.json. This request cannot grant permission.",
+  "authorization_guidance": {
+    "kind": "authorization_guidance",
+    "state": "NOT_REGISTERED",
+    "authorization_id": null,
+    "project_id": "p-7a1f363b93d84bdb8b05ed9a259f9e2f",
+    "expires_at": null,
+    "currently_usable": false,
+    "reason": "Every new run needs exact owner authorization and registered current source/review/input hashes. ",
+    "rejection_reasons": [
+      "Every new workflow needs its own registered review and authorization."
+    ],
+    "skills": [
+      {
+        "id": "icp",
+        "skill": "icp-definer",
+        "skill_id": "skill-5adafea9f665",
+        "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+        "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08"
+      },
+      {
+        "id": "persona",
+        "skill": "persona-definer",
+        "skill_id": "skill-12d1c653c545",
+        "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+        "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc"
+      },
+      {
+        "id": "offer",
+        "skill": "offer-definer",
+        "skill_id": "skill-08154f647a95",
+        "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+        "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934"
+      },
+      {
+        "id": "copy",
+        "skill": "campaign-copywriting",
+        "skill_id": "skill-d966f033c77f",
+        "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+        "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a"
+      },
+      {
+        "id": "experiment",
+        "skill": "experiment-design",
+        "skill_id": "skill-764451ec2f90",
+        "path": "skills-library/optimization/experiment-design/SKILL.md",
+        "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa"
+      },
+      {
+        "id": "qa",
+        "skill": "spam-word-checker",
+        "skill_id": "skill-9abdfc917883",
+        "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+        "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c"
+      }
+    ],
+    "excluded": [
+      "imported code",
+      "external accounts/APIs",
+      "customer data",
+      "paid tools",
+      "outreach"
+    ],
+    "separate_confirmations": [
+      {
+        "step": "icp",
+        "checkpoints": []
+      },
+      {
+        "step": "persona",
+        "checkpoints": []
+      },
+      {
+        "step": "offer",
+        "checkpoints": []
+      },
+      {
+        "step": "copy",
+        "checkpoints": [
+          {
+            "id": "direction",
+            "label": "Campaign direction"
+          },
+          {
+            "id": "subject-opening",
+            "label": "Subject line and opening sentence"
+          },
+          {
+            "id": "body",
+            "label": "Email body structure"
+          }
+        ]
+      },
+      {
+        "step": "qa",
+        "checkpoints": []
+      },
+      {
+        "step": "experiment",
+        "checkpoints": []
+      }
+    ],
+    "review_checklist": [
+      "Read each complete exact original and applicable resources.",
+      "Resolve missing inputs and mandatory checkpoints; proof remains explicit.",
+      "Review the exact project, objective, brief/design hashes and source/review bindings.",
+      "Obtain explicit owner approval; a request or approved input flag grants nothing.",
+      "A trusted reviewer registers the expiring grant; use authorize to check it.",
+      "Archive only after a validated completion and reviewed policy change."
+    ],
+    "notice": "Presentation only; this command never creates, edits, approves or archives a grant."
+  }
+}

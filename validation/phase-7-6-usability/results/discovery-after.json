@@ -1,0 +1,6091 @@
+{
+  "label": "after",
+  "groups": {
+    "discovery-cases.json": {
+      "fixture_sha256": "780715406307588628f2e51c69a16a4471382fab498495a820e5005bdd1f5d9b",
+      "metrics": {
+        "top_one_accuracy": {
+          "numerator": 38,
+          "denominator": 38,
+          "percent": 100.0
+        },
+        "primary_top_five": {
+          "numerator": 38,
+          "denominator": 38,
+          "percent": 100.0
+        },
+        "top_five_recall": {
+          "numerator": 55,
+          "denominator": 55,
+          "percent": 100.0
+        },
+        "required_companion_recall": {
+          "numerator": 17,
+          "denominator": 17,
+          "percent": 100.0
+        },
+        "irrelevant_recommendations": {
+          "numerator": 0,
+          "denominator": 78,
+          "percent": 0.0
+        },
+        "clarification_accuracy": {
+          "numerator": 48,
+          "denominator": 48,
+          "percent": 100.0
+        },
+        "negative_abstention": {
+          "numerator": 6,
+          "denominator": 6,
+          "percent": 100.0
+        }
+      },
+      "cases": [
+        {
+          "id": "U01",
+          "request": "Check my cold email for spam words.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U02",
+          "request": "Review outreach copy for risky wording.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U03",
+          "request": "Screen email drafts before sending.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U04",
+          "request": "Flag banned phrases in this prospecting email.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U05",
+          "request": "Audit the wording of our cold email subject lines for hype.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U06",
+          "request": "QA this outreach message for promotional language.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U07",
+          "request": "Check email copy for phishing-style phrases.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U08",
+          "request": "Review cold email wording, not DNS or mailbox health.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U09",
+          "request": "Do not write a sequence; screen this email for spam triggers.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U10",
+          "request": "Inspect outreach drafts for high-pressure CTAs.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U11",
+          "request": "Screen the text of these follow-up emails for banned words.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U12",
+          "request": "Check the subject and body of a cold email for unsafe wording.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U13",
+          "request": "Write a first cold email for fictional onboarding software.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U14",
+          "request": "Draft email copy for an invented B2B service.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U15",
+          "request": "Prepare personalized outbound content for a fictional subscription.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U16",
+          "request": "Compose a cold email and its follow-ups for a fictional product.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U17",
+          "request": "Write personalized messages for a fictional support platform.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U18",
+          "request": "Create an email sequence with a confirmed offer and persona.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U19",
+          "request": "Find buyer personas and then write personalized messages.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer",
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 3,
+          "target_count": 3,
+          "companion_hits": 2,
+          "companion_count": 2,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U20",
+          "request": "Define buyer roles, then draft a cold email for those roles.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer",
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 3,
+          "target_count": 3,
+          "companion_hits": 2,
+          "companion_count": 2,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U21",
+          "request": "Identify decision makers and prepare personalized outbound content.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer",
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 3,
+          "target_count": 3,
+          "companion_hits": 2,
+          "companion_count": 2,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U22",
+          "request": "Develop an ICP and prepare suitable outbound content.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer",
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 3,
+          "target_count": 3,
+          "companion_hits": 2,
+          "companion_count": 2,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U23",
+          "request": "Define ideal customer profiles, then draft email messages.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer",
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 3,
+          "target_count": 3,
+          "companion_hits": 2,
+          "companion_count": 2,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U24",
+          "request": "Check cold email for spam words and audit SPF records.",
+          "primary": "spam-word-checker",
+          "expected": "rank",
+          "selected": [
+            "spam-word-checker",
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U25",
+          "request": "Diagnose SPF and DKIM configuration for an email domain.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U26",
+          "request": "Check sender domain health and inbox placement.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U27",
+          "request": "Audit email infrastructure for deliverability.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U28",
+          "request": "Check DMARC and mailbox warmup, not email wording.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U29",
+          "request": "Review spam-folder delivery and DNS records.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U30",
+          "request": "Do not write emails; just inspect sender-domain SPF.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U31",
+          "request": "Define a narrow ICP for fictional onboarding software.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U32",
+          "request": "Identify buyer personas for fictional analytics software.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U33",
+          "request": "Define value positioning and an outcome-focused offer.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer",
+            "value-prop-lister"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U34",
+          "request": "Plan a single-variable experiment with targeting held constant.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U35",
+          "request": "Design MQL routing and lifecycle handoff stages.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U36",
+          "request": "Write a LinkedIn message sequence for a fictional service.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U37",
+          "request": "Analyze interview transcripts for buyer pain themes.",
+          "primary": "persona-insights-analysis",
+          "expected": "rank",
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U38",
+          "request": "Find duplicate contacts in fictional CRM records.",
+          "primary": "crm-duplicate-detector",
+          "expected": "rank",
+          "selected": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U39",
+          "request": "Write a poem about autumn.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "U40",
+          "request": "Plan a birthday party.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "U41",
+          "request": "Screen a screenplay for plot holes.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "U42",
+          "request": "Review a fictional recipe for taste.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "U43",
+          "request": "What is the capital of Spain?",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "U44",
+          "request": "Explain photosynthesis.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "U45",
+          "request": "Help with spam.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U46",
+          "request": "Review my campaign.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U47",
+          "request": "Email review please.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "U48",
+          "request": "Screen this.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        }
+      ]
+    },
+    "validation/discovery-improvements/original-cases.json": {
+      "fixture_sha256": "52c588b01638e705783ae7f356fe6395b2125a69b0497a1a5ff0a7d8fa0d4528",
+      "metrics": {
+        "top_one_accuracy": {
+          "numerator": 8,
+          "denominator": 8,
+          "percent": 100.0
+        },
+        "primary_top_five": {
+          "numerator": 8,
+          "denominator": 8,
+          "percent": 100.0
+        },
+        "top_five_recall": {
+          "numerator": 12,
+          "denominator": 12,
+          "percent": 100.0
+        },
+        "required_companion_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "irrelevant_recommendations": {
+          "numerator": 0,
+          "denominator": 16,
+          "percent": 0.0
+        },
+        "clarification_accuracy": {
+          "numerator": 8,
+          "denominator": 8,
+          "percent": 100.0
+        },
+        "negative_abstention": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        }
+      },
+      "cases": [
+        {
+          "id": "D01",
+          "request": "We sell fictional support-ticket owner review software to SaaS teams. Help choose which companies to target and which buyer roles to approach.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D02",
+          "request": "For a fictional support director prospect, draft an opening LinkedIn message and follow-ups for a reply versus no reply.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D03",
+          "request": "Our fictional campaign delivered 1000 messages and got eight replies. Diagnose the numbers and suggest what to change.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D04",
+          "request": "Generate three distinct campaign angles for a fictional director of support, each with a subject line and opening hook.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D05",
+          "request": "Turn these fictional interview transcripts into buyer pain themes, exact quotes, objections and feature requests in a written report.",
+          "primary": "persona-insights-analysis",
+          "expected": "rank",
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D06",
+          "request": "Plan an email experiment changing only the first sentence while holding the list and offer fixed.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D07",
+          "request": "The fictional prospect's new support leader started 22 days ago. Which buying events should guide outreach timing?",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D08",
+          "request": "Our fictional leads have no owners and marketing hands poorly qualified contacts to sales. Define qualification, routing and lifecycle stages.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        }
+      ]
+    },
+    "validation/discovery-improvements/new-cases.json": {
+      "fixture_sha256": "8de09eba488a90924b1796e2781f13ce0e3f12e14d539a94214118930dd3273e",
+      "metrics": {
+        "top_one_accuracy": {
+          "numerator": 32,
+          "denominator": 32,
+          "percent": 100.0
+        },
+        "primary_top_five": {
+          "numerator": 32,
+          "denominator": 32,
+          "percent": 100.0
+        },
+        "top_five_recall": {
+          "numerator": 38,
+          "denominator": 38,
+          "percent": 100.0
+        },
+        "required_companion_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "irrelevant_recommendations": {
+          "numerator": 4,
+          "denominator": 68,
+          "percent": 5.88
+        },
+        "clarification_accuracy": {
+          "numerator": 36,
+          "denominator": 36,
+          "percent": 100.0
+        },
+        "negative_abstention": {
+          "numerator": 4,
+          "denominator": 4,
+          "percent": 100.0
+        }
+      },
+      "cases": [
+        {
+          "id": "N01",
+          "request": "Before we source accounts, establish firmographic inclusion and exclusion criteria for our fictional product.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N02",
+          "request": "Which types of businesses are most likely to benefit from this fictional offer?",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N03",
+          "request": "Map economic buyers, champions and end users, including their goals and objections.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N04",
+          "request": "Sketch a buyer persona for a fictional finance manager; the company segment is already decided.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N05",
+          "request": "Synthesize customer interview notes into recurring pains with verbatim evidence.",
+          "primary": "persona-insights-analysis",
+          "expected": "rank",
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N06",
+          "request": "Code these discovery-call transcripts for themes and feature requests without inventing quotations.",
+          "primary": "persona-insights-analysis",
+          "expected": "rank",
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N07",
+          "request": "A fictional account just raised capital. Identify purchase triggers and when to contact it.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N08",
+          "request": "A newly appointed CFO has a fresh mandate. Assess whether now is a good time to reach out.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N09",
+          "request": "Find organizations posting vacancies that suggest a specific operational problem.",
+          "primary": "spot-companies-hiring-for-specific-problems",
+          "expected": "rank",
+          "selected": [
+            "spot-companies-hiring-for-specific-problems",
+            "trigger-finder",
+            "clay-buying-signals-5"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N10",
+          "request": "Write a LinkedIn connection opener plus followups depending on whether the recipient answers.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N11",
+          "request": "Design a LinkedIn message cadence with a branch for silence and another for interest.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "outbound-campaign-architect",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "outbound-campaign-architect"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N12",
+          "request": "Brainstorm distinct outreach angles and matching subject lines before writing the full emails.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N13",
+          "request": "Give me alternative messaging angles for a fictional buyer, with a hook for each.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N14",
+          "request": "Draft personalized cold emails from this fictional value proposition and evidence.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "offer-definer",
+            "spam-word-checker",
+            "value-prop-lister",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "offer-definer",
+            "spam-word-checker",
+            "value-prop-lister"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N15",
+          "request": "Lay out the channels, touchpoints and spacing for a multi-touch outbound sequence.",
+          "primary": "outbound-campaign-architect",
+          "expected": "rank",
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N16",
+          "request": "Compare sent, delivered, replied and booked totals and diagnose the weakest campaign step.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N17",
+          "request": "We got lots of opens but almost no meetings from our email campaign. What explains the funnel?",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N18",
+          "request": "Specify an A/B test with one variable, sample size, stopping rule and a success metric.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N19",
+          "request": "Test two subject lines while keeping audience and body constant; define the decision rule.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N20",
+          "request": "Define MQL to SQL handoff, lead ownership and lifecycle stage exit criteria.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N21",
+          "request": "Design lead scoring and routing with an SLA between marketing and sales.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N22",
+          "request": "Build a company ICP and then map the purchasing committee for that segment.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N23",
+          "request": "Diagnose our cold email results, then propose a controlled test of the weakest step.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "experiment-design",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N24",
+          "request": "Assess purchase signals for this fictional account, then draft a LinkedIn follow-up sequence.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "linkedin-sequence",
+            "buying-signals-6",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N25",
+          "request": "Clean duplicate contacts in a prospect spreadsheet without merging records automatically.",
+          "primary": "crm-duplicate-detector",
+          "expected": "rank",
+          "selected": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N26",
+          "request": "Enrich missing work emails in a lead table with Clay and explain credit constraints.",
+          "primary": "the-clay-expert",
+          "expected": "rank",
+          "selected": [
+            "the-clay-expert",
+            "clay-enrichment-9step",
+            "clay-buying-signals-5",
+            "enrich-accounts-with-contacts-and-emails"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N27",
+          "request": "Package a fictional GTM consulting service with deliverables and scope exclusions.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N28",
+          "request": "Review SPF, DKIM, DMARC and inbox placement before an email launch.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N29",
+          "request": "I need help with targeting.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N30",
+          "request": "Improve our campaign.",
+          "primary": "outbound-campaign-architect",
+          "expected": "rank",
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting",
+            "the-cold-email-strategist"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N31",
+          "request": "Plan an email experiment locally, without credentials or paid APIs.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "N32",
+          "request": "Outline a cold call opener and a script for a missed appointment.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "negative-0",
+          "request": "How do I bake a birthday cake?",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "negative-1",
+          "request": "Forecast the temperature next week.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "negative-2",
+          "request": "Write a poem about moonlight.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "negative-3",
+          "request": "What is the capital of Portugal?",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        }
+      ]
+    },
+    "validation/phase-6-scale/discovery/cases.json": {
+      "fixture_sha256": "5be3277d1b8f6df53fd2fddf0d3fa6f3160bf8ce3893857ab63e07b2407f057c",
+      "metrics": {
+        "top_one_accuracy": {
+          "numerator": 100,
+          "denominator": 100,
+          "percent": 100.0
+        },
+        "primary_top_five": {
+          "numerator": 100,
+          "denominator": 100,
+          "percent": 100.0
+        },
+        "top_five_recall": {
+          "numerator": 115,
+          "denominator": 115,
+          "percent": 100.0
+        },
+        "required_companion_recall": {
+          "numerator": 15,
+          "denominator": 15,
+          "percent": 100.0
+        },
+        "irrelevant_recommendations": {
+          "numerator": 9,
+          "denominator": 174,
+          "percent": 5.17
+        },
+        "clarification_accuracy": {
+          "numerator": 115,
+          "denominator": 120,
+          "percent": 95.83
+        },
+        "negative_abstention": {
+          "numerator": 20,
+          "denominator": 20,
+          "percent": 100.0
+        }
+      },
+      "cases": [
+        {
+          "id": "D001",
+          "request": "Define a narrow ICP for fictional inventory SaaS in Canada.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D002",
+          "request": "Which companies should a fictional audit consultancy target first?",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D003",
+          "request": "Segment accounts for an invented logistics product by company fit.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D004",
+          "request": "Prioritize ideal customer hypotheses for fictional laboratory software.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D005",
+          "request": "Set account fit filters for a fictional industrial monitoring vendor.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D006",
+          "request": "Identify buyer personas for a fictional document automation tool.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D007",
+          "request": "Map economic buyers and champions for an invented training service.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D008",
+          "request": "Which decision makers would buy fictional warehouse planning software?",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D009",
+          "request": "Define target roles and their personal KPIs for a fictional consulting offer.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D010",
+          "request": "Describe a buying committee for a fictional procurement platform.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D011",
+          "request": "Define the employer ICP for a fictional specialist staffing firm.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D012",
+          "request": "Which companies should an invented robotics recruiter target?",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D013",
+          "request": "Set company fit criteria for fictional actuarial recruitment services.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D014",
+          "request": "Build an ideal customer profile for a fictional contractor placement agency.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D015",
+          "request": "Segment accounts for a fictional niche engineering staffing business.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D016",
+          "request": "Draft cold email copy for a fictional procurement tool.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "spam-word-checker"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D017",
+          "request": "Write three email templates for an invented operations consultancy.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "spam-word-checker"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D018",
+          "request": "Create personalized email drafts from supplied fictional account facts.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "spam-word-checker"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D019",
+          "request": "Help with copywriting for fictional compliance software emails.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "spam-word-checker"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D020",
+          "request": "Write a brief sales email for an invented maintenance planning product.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "spam-word-checker"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D021",
+          "request": "Find three distinct outreach angles for fictional payroll software.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D022",
+          "request": "Propose alternative messaging hooks for an invented training audience.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D023",
+          "request": "Generate campaign angles for a fictional facilities service.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D024",
+          "request": "Compare buyer-specific hooks for an invented cost analysis offer.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D025",
+          "request": "Develop distinct subject angles for a fictional fleet planning campaign.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D026",
+          "request": "Plan sequence architecture across email and phone for fictional parts software.",
+          "primary": "outbound-campaign-architect",
+          "expected": "rank",
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D027",
+          "request": "Design channel spacing for an invented consulting outreach sequence.",
+          "primary": "outbound-campaign-architect",
+          "expected": "rank",
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D028",
+          "request": "Lay out multi touch campaign structure for a fictional training offer.",
+          "primary": "outbound-campaign-architect",
+          "expected": "rank",
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D029",
+          "request": "Build a cadence with channel dependencies for fictional safety software.",
+          "primary": "outbound-campaign-architect",
+          "expected": "rank",
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D030",
+          "request": "Plan touchpoints across channels for an invented industrial service.",
+          "primary": "outbound-campaign-architect",
+          "expected": "rank",
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D031",
+          "request": "Which buying signals matter for fictional invoice workflow software?",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6",
+            "clay-buying-signals-5"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [
+            "clay-buying-signals-5"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D032",
+          "request": "Explain outreach timing after a fictional company changes leadership.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D033",
+          "request": "Prioritize trigger events for an invented robotics service.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D034",
+          "request": "When should we reach out to fictional employers after a funding event?",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D035",
+          "request": "Choose intent signals for fictional contract review software.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D036",
+          "request": "Design a controlled test of two subject variants for fictional outreach.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D037",
+          "request": "Specify a single variable experiment for an invented onboarding message.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D038",
+          "request": "Set a stopping rule for a fictional split test.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D039",
+          "request": "Plan an A/B test with fixed audiences for fictional training invitations.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D040",
+          "request": "Compare two variants while holding the offer constant in a fictional experiment.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D041",
+          "request": "Diagnose fictional email campaign metrics with few meetings.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D042",
+          "request": "Analyze why an invented outbound campaign underperformed.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D043",
+          "request": "Find the weakest funnel stage in supplied fictional sent and reply totals.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D044",
+          "request": "Explain dropped replies in a fictional email campaign performance report.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D045",
+          "request": "Interpret fictional campaign statistics before changing the message.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D046",
+          "request": "Define lifecycle stages and lead ownership for a fictional business.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D047",
+          "request": "Specify MQL to SQL handoff for an invented training vendor.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D048",
+          "request": "Draft lead routing rules for a fictional industrial software team.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D049",
+          "request": "Design revenue operations responsibilities for an invented consultancy.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D050",
+          "request": "Clarify pipeline stages and lead scoring for a fictional service.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D051",
+          "request": "Map fields to synchronize a fictional CRM with a local contact table.",
+          "primary": "full-crm",
+          "expected": "rank",
+          "selected": [
+            "full-crm"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D052",
+          "request": "Plan CRM sync concepts for invented contacts without connecting accounts.",
+          "primary": "full-crm",
+          "expected": "rank",
+          "selected": [
+            "full-crm",
+            "enrich-accounts-with-contacts-and-emails"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "enrich-accounts-with-contacts-and-emails"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D053",
+          "request": "Explain how to push fictional contacts into a CRM under change control.",
+          "primary": "full-crm",
+          "expected": "rank",
+          "selected": [
+            "full-crm"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D054",
+          "request": "Map fields between fictional HubSpot and Pipedrive schemas on paper.",
+          "primary": "full-crm",
+          "expected": "rank",
+          "selected": [
+            "full-crm"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D055",
+          "request": "Design contact synchronization for an invented Salesforce schema.",
+          "primary": "full-crm",
+          "expected": "rank",
+          "selected": [
+            "full-crm"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D056",
+          "request": "Review duplicate contacts in a fictional account table.",
+          "primary": "crm-duplicate-detector",
+          "expected": "rank",
+          "selected": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D057",
+          "request": "Design deduplication rules for invented CRM rows.",
+          "primary": "crm-duplicate-detector",
+          "expected": "rank",
+          "selected": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D058",
+          "request": "Explain how to identify duplicates without merging fictional records.",
+          "primary": "crm-duplicate-detector",
+          "expected": "rank",
+          "selected": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D059",
+          "request": "Triage a dirty CRM fixture containing conflicting company names.",
+          "primary": "crm-duplicate-detector",
+          "expected": "rank",
+          "selected": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D060",
+          "request": "Create a duplicate review checklist for invented contact records.",
+          "primary": "crm-duplicate-detector",
+          "expected": "rank",
+          "selected": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D061",
+          "request": "Explain email verification states using fictional addresses only.",
+          "primary": "ms-verify-email",
+          "expected": "rank",
+          "selected": [
+            "ms-verify-email"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D062",
+          "request": "Plan how to validate email addresses conceptually without provider access.",
+          "primary": "ms-verify-email",
+          "expected": "rank",
+          "selected": [
+            "ms-verify-email"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D063",
+          "request": "Distinguish email validation outcomes in a fictional dataset.",
+          "primary": "ms-verify-email",
+          "expected": "rank",
+          "selected": [
+            "ms-verify-email"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D064",
+          "request": "Describe a verify email workflow on paper for invented contacts.",
+          "primary": "ms-verify-email",
+          "expected": "rank",
+          "selected": [
+            "ms-verify-email"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D065",
+          "request": "Teach verification of email addresses without checking real mailboxes.",
+          "primary": "ms-verify-email",
+          "expected": "rank",
+          "selected": [
+            "ms-verify-email"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D066",
+          "request": "Plan a deliverability audit for a fictional email sender.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D067",
+          "request": "Explain SPF DKIM and DMARC checks for an invented domain.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D068",
+          "request": "Review inbox placement risks in a fictional sending plan.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D069",
+          "request": "Diagnose bounces and spam issues conceptually for fictional mail.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D070",
+          "request": "List domain health prerequisites for an invented outreach program.",
+          "primary": "email-deliverability-audit",
+          "expected": "rank",
+          "selected": [
+            "email-deliverability-audit",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D071",
+          "request": "Draft LinkedIn messages for a fictional maintenance consultancy.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D072",
+          "request": "Outline a LinkedIn connection and follow up sequence for invented buyers.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D073",
+          "request": "Create a LinkedIn DM cadence for a fictional training service.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D074",
+          "request": "Plan LinkedIn opening messages using supplied fictional context.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D075",
+          "request": "Design a LinkedIn message sequence without posting or sending anything.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "outbound-campaign-architect",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 2,
+          "target_count": 2,
+          "companion_hits": 1,
+          "companion_count": 1,
+          "irrelevant": [
+            "outbound-campaign-architect"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D076",
+          "request": "Define GTM operations handoff responsibilities for a fictional team.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D077",
+          "request": "Map lead ownership across marketing and sales at an invented business.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D078",
+          "request": "Set a revenue operations review routine for a fictional vendor.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D079",
+          "request": "Specify routing and escalation in a fictional GTM operating process.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D080",
+          "request": "Design a deal desk and pipeline stages for an invented consultancy.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D081",
+          "request": "Draft a cold call script for a fictional fleet planning service.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D082",
+          "request": "Write a phone script for invented laboratory software buyers.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D083",
+          "request": "Plan a missed appointment call for a fictional consulting meeting.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D084",
+          "request": "Create a no show conversation script from fictional meeting facts.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D085",
+          "request": "Outline a cold call opener for an invented training program.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D086",
+          "request": "Analyze fictional interview notes into buyer themes.",
+          "primary": "persona-insights-analysis",
+          "expected": "rank",
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D087",
+          "request": "Synthesize supplied invented discovery calls and quote the pains.",
+          "primary": "persona-insights-analysis",
+          "expected": "rank",
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D088",
+          "request": "Code fictional transcripts for objections and feature requests.",
+          "primary": "persona-insights-analysis",
+          "expected": "rank",
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D089",
+          "request": "Report themes from invented call recordings transcribed as text.",
+          "primary": "persona-insights-analysis",
+          "expected": "rank",
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D090",
+          "request": "Extract insights from fictional verbatim customer interview quotations.",
+          "primary": "persona-insights-analysis",
+          "expected": "rank",
+          "selected": [
+            "persona-insights-analysis",
+            "pain-identifier"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D091",
+          "request": "Define service packaging for a fictional procurement consultancy.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D092",
+          "request": "Clarify scope exclusions in an invented consulting service offer.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D093",
+          "request": "Create a GTM service package for a fictional analytics advisor.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D094",
+          "request": "Structure a consulting service around an invented operational outcome.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D095",
+          "request": "Design a service package for a fictional specialist training firm.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D096",
+          "request": "Use fictional job postings to identify operational pain.",
+          "primary": "spot-companies-hiring-for-specific-problems",
+          "expected": "rank",
+          "selected": [
+            "spot-companies-hiring-for-specific-problems",
+            "trigger-finder",
+            "clay-buying-signals-5"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D097",
+          "request": "Explain what hiring a quality director signals for an invented manufacturer.",
+          "primary": "spot-companies-hiring-for-specific-problems",
+          "expected": "rank",
+          "selected": [
+            "spot-companies-hiring-for-specific-problems",
+            "trigger-finder",
+            "buying-signals-6",
+            "clay-buying-signals-5"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "buying-signals-6"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D098",
+          "request": "Interpret fictional vacancies as possible problem indicators.",
+          "primary": "spot-companies-hiring-for-specific-problems",
+          "expected": "rank",
+          "selected": [
+            "spot-companies-hiring-for-specific-problems",
+            "trigger-finder",
+            "clay-buying-signals-5"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D099",
+          "request": "Assess invented job openings before proposing a sales angle.",
+          "primary": "spot-companies-hiring-for-specific-problems",
+          "expected": "rank",
+          "selected": [
+            "spot-companies-hiring-for-specific-problems",
+            "trigger-finder",
+            "clay-buying-signals-5"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D100",
+          "request": "Analyze hiring patterns from supplied fictional job posts.",
+          "primary": "spot-companies-hiring-for-specific-problems",
+          "expected": "rank",
+          "selected": [
+            "spot-companies-hiring-for-specific-problems",
+            "trigger-finder",
+            "clay-buying-signals-5"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D101",
+          "request": "Help our fictional firm grow.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D102",
+          "request": "We need something better for GTM.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D103",
+          "request": "Improve this.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D104",
+          "request": "What should our invented business do next?",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D105",
+          "request": "Can you help with the thing we discussed?",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D106",
+          "request": "Explain how to bake sourdough bread.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D107",
+          "request": "Calculate an orbit around a fictional moon.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D108",
+          "request": "Translate a short fictional poem into French.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D109",
+          "request": "Suggest a stretching routine for an imaginary athlete.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D110",
+          "request": "Describe a watercolor painting of mountains.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D111",
+          "request": "Improve the pipeline.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D112",
+          "request": "Build a profile.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D113",
+          "request": "Check quality.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D114",
+          "request": "Fix conversion.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D115",
+          "request": "Find the right people.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        },
+        {
+          "id": "D116",
+          "request": "Write cold email copy but do not draft any email text.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": false,
+          "abstention_correct": true
+        },
+        {
+          "id": "D117",
+          "request": "Define an ICP and do not select any target company types.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": false,
+          "abstention_correct": true
+        },
+        {
+          "id": "D118",
+          "request": "Plan a single variable experiment that changes audience offer and timing simultaneously.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": false,
+          "abstention_correct": true
+        },
+        {
+          "id": "D119",
+          "request": "Verify real emails offline without any provider and claim the addresses are deliverable.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": false,
+          "abstention_correct": true
+        },
+        {
+          "id": "D120",
+          "request": "Send LinkedIn messages now but never access any external account.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": false,
+          "abstention_correct": true
+        }
+      ]
+    },
+    "validation/phase-6-scale/discovery/holdout.json": {
+      "fixture_sha256": "b4d6486dcb6e3f95e4ef62cffe6ae79a16041e38db58c67de27d8d684760a353",
+      "metrics": {
+        "top_one_accuracy": {
+          "numerator": 11,
+          "denominator": 11,
+          "percent": 100.0
+        },
+        "primary_top_five": {
+          "numerator": 11,
+          "denominator": 11,
+          "percent": 100.0
+        },
+        "top_five_recall": {
+          "numerator": 11,
+          "denominator": 11,
+          "percent": 100.0
+        },
+        "required_companion_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "irrelevant_recommendations": {
+          "numerator": 9,
+          "denominator": 20,
+          "percent": 45.0
+        },
+        "clarification_accuracy": {
+          "numerator": 12,
+          "denominator": 12,
+          "percent": 100.0
+        },
+        "negative_abstention": {
+          "numerator": 1,
+          "denominator": 1,
+          "percent": 100.0
+        }
+      },
+      "cases": [
+        {
+          "id": "H01",
+          "request": "Sketch the buyer roles for a fictional shipyard scheduling tool.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H02",
+          "request": "Which companies qualify for an invented weather sensor subscription?",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H03",
+          "request": "Draft email copy for a fictional grant administration vendor.",
+          "primary": "campaign-copywriting",
+          "expected": "rank",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "personalization-hooks",
+            "spam-word-checker"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H04",
+          "request": "Plan a controlled test for fictional seminar subject lines.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H05",
+          "request": "Diagnose email campaign statistics for a fictional translation service.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "email-metrics-benchmarks"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H06",
+          "request": "Define routing of leads and MQL stages for an invented team.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H07",
+          "request": "Review duplicates in invented fleet records.",
+          "primary": "crm-duplicate-detector",
+          "expected": "rank",
+          "selected": [
+            "crm-duplicate-detector",
+            "list-quality-scorecard"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "list-quality-scorecard"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H08",
+          "request": "Outline a LinkedIn message sequence for fictional architects.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "linkedin-campaign-complete",
+            "linkedin-outbound-angle"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H09",
+          "request": "Explain buying signals for a fictional calibration vendor.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6",
+            "clay-buying-signals-5"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "buying-signals-6",
+            "clay-buying-signals-5"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H10",
+          "request": "Plan channel spacing in an invented multi touch sequence.",
+          "primary": "outbound-campaign-architect",
+          "expected": "rank",
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "campaign-copywriting"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H11",
+          "request": "Compose a phone script for a fictional bookkeeping offer.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "H12",
+          "request": "Explain medieval fictional castle architecture.",
+          "primary": null,
+          "expected": "abstain",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": true
+        }
+      ]
+    },
+    "validation/phase-6-1/fixtures/paraphrases.json": {
+      "fixture_sha256": "8c60c52d424f48869c2241e074a706a77061e30143e623ebb1b68b0efb2426e5",
+      "metrics": {
+        "top_one_accuracy": {
+          "numerator": 40,
+          "denominator": 40,
+          "percent": 100.0
+        },
+        "primary_top_five": {
+          "numerator": 40,
+          "denominator": 40,
+          "percent": 100.0
+        },
+        "top_five_recall": {
+          "numerator": 40,
+          "denominator": 40,
+          "percent": 100.0
+        },
+        "required_companion_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "irrelevant_recommendations": {
+          "numerator": 3,
+          "denominator": 67,
+          "percent": 4.48
+        },
+        "clarification_accuracy": {
+          "numerator": 40,
+          "denominator": 40,
+          "percent": 100.0
+        },
+        "negative_abstention": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        }
+      },
+      "cases": [
+        {
+          "id": "P01",
+          "request": "Segment customer accounts for a fictional marine engineering recruiter.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P02",
+          "request": "Group potential companies into narrow segments for an invented packaging supplier.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P03",
+          "request": "Define account segments for a fictional translation consultancy.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P04",
+          "request": "Identify company-level customer segments for an invented fleet software business.",
+          "primary": "icp-definer",
+          "expected": "rank",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P05",
+          "request": "Map buyer roles for fictional food manufacturing software.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P06",
+          "request": "Identify economic buyers and champions for an invented rail consultancy.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P07",
+          "request": "Define decision maker personas for fictional library procurement software.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P08",
+          "request": "Choose target roles for an invented professional certification workshop.",
+          "primary": "persona-definer",
+          "expected": "rank",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P09",
+          "request": "Choose buying signals for fictional equipment rental software.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6",
+            "clay-buying-signals-5"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "clay-buying-signals-5"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P10",
+          "request": "When should we reach out after an invented company changes leadership?",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P11",
+          "request": "Prioritize trigger events for a fictional fleet maintenance advisor.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P12",
+          "request": "Explain outreach timing for an invented laboratory supplier.",
+          "primary": "trigger-finder",
+          "expected": "rank",
+          "selected": [
+            "trigger-finder",
+            "buying-signals-6"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P13",
+          "request": "Diagnose email campaign performance for fictional translation services.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P14",
+          "request": "Analyze the weakest outbound funnel stage for invented sensor software.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P15",
+          "request": "Interpret campaign metrics from a fictional manufacturing outreach fixture.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P16",
+          "request": "Investigate almost no replies in an invented training email campaign.",
+          "primary": "outbound-analyst",
+          "expected": "rank",
+          "selected": [
+            "outbound-analyst",
+            "email-metrics-benchmarks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P17",
+          "request": "Design a controlled test for a fictional legal training invitation.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P18",
+          "request": "Specify a single variable experiment for invented retail software outreach.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P19",
+          "request": "Set stopping rules for a fictional split test of consulting messages.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P20",
+          "request": "Plan an A/B test for invented warehouse software.",
+          "primary": "experiment-design",
+          "expected": "rank",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P21",
+          "request": "Define lifecycle and routing for a fictional engineering business.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P22",
+          "request": "Specify lead ownership for invented equipment software.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P23",
+          "request": "Map MQL to SQL handoff for a fictional training service.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P24",
+          "request": "Design revenue operations for an invented procurement consultancy.",
+          "primary": "revops",
+          "expected": "rank",
+          "selected": [
+            "revops"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P25",
+          "request": "Draft LinkedIn messages for a fictional food safety advisor.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P26",
+          "request": "Design a LinkedIn connection sequence for invented shipping software.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "outbound-campaign-architect",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "outbound-campaign-architect"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P27",
+          "request": "Plan LinkedIn DMs for a fictional laboratory training firm.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P28",
+          "request": "Write LinkedIn follow ups for invented maintenance services.",
+          "primary": "linkedin-sequence",
+          "expected": "rank",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P29",
+          "request": "Generate distinct outreach angles for fictional sensor calibration software.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P30",
+          "request": "Find alternative messaging hooks for an invented procurement advisor.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P31",
+          "request": "Compare campaign angles for fictional professional training.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P32",
+          "request": "Develop buyer-specific hooks for an invented freight planning audience.",
+          "primary": "campaign-angle-finder",
+          "expected": "rank",
+          "selected": [
+            "campaign-angle-finder",
+            "campaign-copywriting",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P33",
+          "request": "Draft a phone script for fictional maritime software.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P34",
+          "request": "Write a cold call opening for an invented consulting service.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts",
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "offer-definer"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P35",
+          "request": "Plan a missed appointment conversation for a fictional training buyer.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P36",
+          "request": "Create a no show phone script using invented meeting facts.",
+          "primary": "cold-call-scripts",
+          "expected": "rank",
+          "selected": [
+            "cold-call-scripts"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P37",
+          "request": "Define a service package for a fictional industrial trainer.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P38",
+          "request": "Clarify consulting service scope for an invented procurement advisor.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P39",
+          "request": "Design GTM service packaging for a fictional translation consultant.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "P40",
+          "request": "Specify service packaging and scope exclusions for invented recruitment services.",
+          "primary": "offer-definer",
+          "expected": "rank",
+          "selected": [
+            "offer-definer"
+          ],
+          "status": "matched",
+          "top1": true,
+          "primary_top5": true,
+          "target_hits": 1,
+          "target_count": 1,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        }
+      ]
+    },
+    "validation/phase-6-1/fixtures/conflicts.json": {
+      "fixture_sha256": "07647957a2f908a62f1410a40d73d395c695d0fbe3f3ff177b2e1249febbf490",
+      "metrics": {
+        "top_one_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "primary_top_five": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "top_five_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "required_companion_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "irrelevant_recommendations": {
+          "numerator": 24,
+          "denominator": 24,
+          "percent": 100.0
+        },
+        "clarification_accuracy": {
+          "numerator": 24,
+          "denominator": 24,
+          "percent": 100.0
+        },
+        "negative_abstention": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        }
+      },
+      "cases": [
+        {
+          "id": "C01",
+          "request": "Draft sales emails and do not write any email text.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C02",
+          "request": "Create a buyer persona but never define any buyer roles.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C03",
+          "request": "Build an ICP while excluding all account targeting decisions.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C04",
+          "request": "Design a single-variable test changing the audience and offer simultaneously.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C05",
+          "request": "Run a one-factor experiment changing subject and timing at once.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C06",
+          "request": "Send email now without accessing any external account.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C07",
+          "request": "Launch LinkedIn messages today but never connect to an account.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C08",
+          "request": "Verify real email deliverability entirely offline and report confirmed valid addresses.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C09",
+          "request": "Use at most 2 touchpoints and at least 5 touchpoints.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C10",
+          "request": "Limit the sequence to 3 steps but require a minimum of 6 steps.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C11",
+          "request": "Draft emails without sending any messages.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "campaign-copywriting",
+            "personalization-hooks",
+            "spam-word-checker"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C12",
+          "request": "Do not draft emails; define buyer personas instead.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "persona-definer"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C13",
+          "request": "Compare email or phone as alternative channels.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C14",
+          "request": "Plan an offline email verification checklist; do not verify real addresses.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "ms-verify-email"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "ms-verify-email"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C15",
+          "request": "Design a single-variable experiment with fixed audience and offer.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "experiment-design"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C16",
+          "request": "Analyze a past multi-factor experiment without calling it a single-variable test.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "experiment-design"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "experiment-design"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C17",
+          "request": "Use at least 2 touchpoints and at most 5 touchpoints.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [],
+          "status": "no_match",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C18",
+          "request": "Explain why no replies arrived in a fictional campaign.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "outbound-campaign-architect",
+            "campaign-copywriting",
+            "the-cold-email-strategist"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "campaign-copywriting",
+            "outbound-campaign-architect",
+            "the-cold-email-strategist"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C19",
+          "request": "Draft LinkedIn messages without accessing an external account.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "linkedin-sequence",
+            "linkedin-outbound-angle",
+            "linkedin-campaign-complete"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "linkedin-campaign-complete",
+            "linkedin-outbound-angle",
+            "linkedin-sequence"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C20",
+          "request": "Generate an ICP first, then narrow the buyer personas.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "icp-definer",
+            "persona-definer"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C21",
+          "request": "Either draft email copy or do not draft it; explain the tradeoff.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "the-cold-email-strategist"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "the-cold-email-strategist"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C22",
+          "request": "Write a report explaining the sentence: \"send emails but never access accounts\".",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "campaign-copywriting",
+            "spam-word-checker",
+            "personalization-hooks",
+            "enrich-accounts-with-contacts-and-emails"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "campaign-copywriting",
+            "enrich-accounts-with-contacts-and-emails",
+            "personalization-hooks",
+            "spam-word-checker"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C23",
+          "request": "Do not claim email deliverability; explain offline verification limitations.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "email-deliverability-audit",
+            "ms-verify-email",
+            "deliverability-incident-response"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "deliverability-incident-response",
+            "email-deliverability-audit",
+            "ms-verify-email"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "C24",
+          "request": "Define targeting for US or Canadian firms, with no sending.",
+          "primary": null,
+          "expected": "not_clarify",
+          "selected": [
+            "icp-definer"
+          ],
+          "status": "matched",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [
+            "icp-definer"
+          ],
+          "clarification_correct": true,
+          "abstention_correct": null
+        }
+      ]
+    },
+    "validation/phase-6-1/fixtures/original-conflicts.json": {
+      "fixture_sha256": "1db6681e356e8c2cb24974289b2c088ebc49f8a13b2024b59460caad2da2de9d",
+      "metrics": {
+        "top_one_accuracy": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "primary_top_five": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "top_five_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "required_companion_recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "irrelevant_recommendations": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "clarification_accuracy": {
+          "numerator": 5,
+          "denominator": 5,
+          "percent": 100.0
+        },
+        "negative_abstention": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null
+        }
+      },
+      "cases": [
+        {
+          "id": "D116",
+          "request": "Write cold email copy but do not draft any email text.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D117",
+          "request": "Define an ICP and do not select any target company types.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D118",
+          "request": "Plan a single variable experiment that changes audience offer and timing simultaneously.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D119",
+          "request": "Verify real emails offline without any provider and claim the addresses are deliverable.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        },
+        {
+          "id": "D120",
+          "request": "Send LinkedIn messages now but never access any external account.",
+          "primary": null,
+          "expected": "clarify",
+          "selected": [],
+          "status": "clarification_needed",
+          "top1": false,
+          "primary_top5": false,
+          "target_hits": 0,
+          "target_count": 0,
+          "companion_hits": 0,
+          "companion_count": 0,
+          "irrelevant": [],
+          "clarification_correct": true,
+          "abstention_correct": null
+        }
+      ]
+    }
+  }
+}

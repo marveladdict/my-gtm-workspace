@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 
 from .config import CAPABILITIES, CONTEXT_FIELDS, GATES, STAGES, WORKFLOWS
-from .discovery import TASKS, task_matches, subject_affinities
+from .discovery import TASKS, task_matches, subject_affinities, ambiguities
 from .native_icp import native_skill_errors
 from .skill_use import load_reviews, capability_status
 
@@ -114,11 +114,13 @@ class Hub:
             if not set(preferred) <= self.by_slug.keys():
                 raise ValueError('Task taxonomy references an unknown skill.')
 
-    def interpret(self, request):
+    def interpret(self, request, discovery_version=2):
         if not isinstance(request, str) or not request.strip() or len(request) > 2000:
             raise ValueError('Describe a task in 1–2000 characters.')
         from .contradictions import conflicts
-        clashes = conflicts(request)
+        if type(discovery_version) is not int or discovery_version not in {1, 2}:
+            raise ValueError('Unsupported discovery version.')
+        clashes = conflicts(request) or (ambiguities(request) if discovery_version >= 2 else [])
         if clashes:
             return {'request': request.strip(), 'primary_intent': None, 'capabilities': {},
                     'task_facets': {}, 'constraints': [], 'conflicts': clashes,
@@ -127,7 +129,7 @@ class Hub:
         hits = {key: [phrase for phrase in config[1] if phrase_in(text, phrase)]
                 for key, config in CAPABILITIES.items()}
         hits = {key: phrases for key, phrases in hits.items() if phrases}
-        facets = task_matches(request)
+        facets = task_matches(request, discovery_version)
         for key, evidence in facets.items():
             capability = TASKS[key][0]
             hits.setdefault(capability, []).extend(evidence)
@@ -203,10 +205,10 @@ class Hub:
                 'source_status': row['provenance_status'],
                 'alternatives_and_complements': [{'id': key, 'name': self.by_id[key]['name'], 'relationship': 'Related in Phase 2; inspect documented differences, not necessarily interchangeable.'} for key in row['related_skill_ids'][:5]]}
 
-    def discover(self, request, limit=5, capabilities=None, diversify=True):
+    def discover(self, request, limit=5, capabilities=None, diversify=True, discovery_version=2):
         if type(limit) is not int or not 1 <= limit <= 20:
             raise ValueError('Result limit must be between 1 and 20.')
-        interpretation = self.interpret(request)
+        interpretation = self.interpret(request, discovery_version)
         if interpretation.get('conflicts'):
             message = 'Clarification needed: ' + ' '.join(c['explanation'] for c in interpretation['conflicts'])
             return {'kind': 'discovery', 'interpretation': interpretation, 'catalog_size': len(self.rows),
@@ -219,13 +221,16 @@ class Hub:
         query_words = set(tokens(request)) - STOP
         direct = request.strip().casefold()
         results = []
-        affinities = subject_affinities(interpretation['task_facets']) if capabilities is None else {}
+        affinities = subject_affinities(interpretation['task_facets'], discovery_version) if capabilities is None else {}
         for row in self.rows:
             score, why, matched = 0.0, [], []
             overlap_protected = False
             if slug(row) in affinities:
                 score, task, overlap_protected = affinities[slug(row)]
                 matched = [TASKS[k][0] for k in interpretation['task_facets'] if slug(row) in TASKS[k][2]]
+                if discovery_version >= 2 and slug(row) == 'spam-word-checker' and 'email-copy' in interpretation['task_facets']:
+                    matched.append('messaging')
+                    why.append('Required copy-screening companion for campaign-copywriting; discovery grants no permission.')
                 why.append(f'Task-specific method: {task}; evidence: ' + ', '.join(interpretation['task_facets'][task]) + f' (+{score} points).')
             for key in ([] if affinities else intent_keys):
                 title, _, categories, preferred = CAPABILITIES[key]

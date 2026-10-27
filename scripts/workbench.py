@@ -24,18 +24,50 @@ def render(result):
         return result
     if isinstance(result, list):
         return '\n'.join(f'{r["project_id"]}  {r["status"]}  {r.get("objective", r.get("error", ""))}' for r in result) or 'No saved projects. Use start.'
+    if result.get('kind') == 'authorization_guidance':
+        return '\n'.join(['Authorization: ' + result['state'], 'Project: ' + result['project_id'],
+            'Grant: ' + str(result['authorization_id'] or 'not registered'),
+            'Expires: ' + str(result['expires_at'] or 'a trusted reviewer must register a future expiry'),
+            result['reason'], 'Excluded: ' + ', '.join(result['excluded']),
+            *[s['skill'] + ' — SHA-256 ' + s['source_sha256'] for s in result['skills']],
+            'Separate confirmations: ' + json.dumps(result['separate_confirmations']),
+            *['Review: ' + item for item in result['review_checklist']], result['notice']])
+    if result.get('kind') == 'approval_request_not_authority':
+        return '\n'.join(['Approval request saved; this is NOT authority.', 'Project: ' + result['run_id'],
+            'Brief SHA-256: ' + result['brief_sha256'], 'Design SHA-256: ' + result['design_sha256'],
+            *[s['path'] + ' — SHA-256 ' + s['source_sha256'] for s in result['skills']],
+            result['review_required'], 'Use authorization PROJECT for the review checklist; --json retains the complete packet.'])
     if 'project_id' in result:
         lines = [f'Project: {result["project_id"]}', f'Status: {result["status"]}', result['objective'],
                  f'Saved revision: {result["revision"]}; recorded steps: {result["completed_steps"]}',
                  'Directory: ' + result['directory'], 'Next: ' + result['next_action']]
         lines.extend('Needs: ' + m for m in result['missing_information'])
+        if 'software_readiness' in result:
+            lines += ['Software: ' + result['software_readiness']['state'],
+                      'Method: ' + result['method_readiness']['state'],
+                      'Evidence: ' + ', '.join(k + '=' + v['status'] for k,v in result['evidence_readiness'].items()),
+                      'Commercial effectiveness: ' + result['commercial_readiness'],
+                      'External integrations: ' + result['external_integrations'],
+                      'Authorization: ' + result['authorization_guidance']['state']]
+            for pending in result['method_readiness']['checkpoints']:
+                lines.append('Decision: ' + pending['step'] + '/' + pending['checkpoint'] + ' — ' + pending['label'] + ' (' + pending['status'] + ')')
+                if pending['request']:
+                    lines.append('  Request: ' + pending['request']['path'] + ' SHA-256 ' + pending['request']['sha256'])
+            for correction in result['corrections']:
+                lines.append('Correction ' + correction['id'] + ': ' + correction['corrected'] + '; downstream review=' + str(correction['downstream_review_required']) + '; reauthorization=' + str(correction['reauthorization_required']))
         for clash in result['plan'].get('conflicts', []):
             lines.append('Clarify: ' + clash['explanation'])
         for spec in result['plan']['steps']:
             lines.append(f'{spec["id"]}: {spec["skill"]} | {spec["readiness"]} | {spec["execution_status"]} | after: {", ".join(spec["depends_on"]) or "brief"}')
-            lines.extend(['  Why: ' + spec['reason'], '  Expected: ' + spec['expects'],
-                          '  Contract: ' + spec['handoff_contract'],
-                          '  Permission: ' + spec['authorization'].get('reason', spec['authorization']['status'])])
+            if spec['id'] in result.get('artifact_paths', {}):
+                lines.append('  Output: ' + result['artifact_paths'][spec['id']])
+        if result.get('export_directory'):
+            lines.append('Final export: ' + result['export_directory'])
+        if result.get('approval_request'):
+            lines.append('Approval packet: ' + result['approval_request'])
+        if 'recommendations' in result:
+            lines.append('Recommendations (not authorized): ' + ', '.join(r['slug'] for r in result['recommendations']['results']))
+            lines.append('Next planning edit: setup PROJECT --draft FILE (reviewable design, never approval).')
         return '\n'.join(lines)
     if 'results' in result:
         lines = ['Discovery: ' + result['status']]
@@ -64,10 +96,25 @@ def main(argv=None):
     start.add_argument('--fictional', action='store_true')
     listing = sub.add_parser('list', help='List saved IDs and next-state summaries.')
     listing.add_argument('--json', action='store_true', default=argparse.SUPPRESS)
-    for command in ('resume', 'review', 'plan', 'discover', 'clarify', 'info', 'add-step', 'approval-request', 'authorize', 'begin', 'record', 'synthesis', 'finalize', 'report', 'export', 'validate', 'seal-run'):
+    for command in ('resume', 'review', 'plan', 'overview', 'setup', 'checkpoint', 'answer', 'correct', 'authorization', 'discover', 'clarify', 'info', 'add-step', 'approval-request', 'authorize', 'begin', 'record', 'synthesis', 'finalize', 'report', 'export', 'validate', 'seal-run'):
         child = sub.add_parser(command)
         child.add_argument('--json', action='store_true', default=argparse.SUPPRESS)
         child.add_argument('project')
+        if command == 'setup':
+            child.add_argument('--draft', required=True, help='Reviewed JSON workflow_draft_not_authority; selection still uses real discovery.')
+        if command == 'checkpoint':
+            child.add_argument('step'); child.add_argument('checkpoint_id')
+            child.add_argument('--request', required=True); child.add_argument('--by', required=True)
+            child.add_argument('--retry', action='store_true')
+        if command == 'answer':
+            child.add_argument('step'); child.add_argument('checkpoint_id')
+            child.add_argument('--request-hash', required=True); child.add_argument('--response', required=True)
+            child.add_argument('--decision', choices=['approved','rejected'], required=True)
+            child.add_argument('--by', required=True); child.add_argument('--evidence-id', required=True)
+        if command == 'correct':
+            child.add_argument('step'); child.add_argument('correction_id')
+            for name in ('artifact','sha256','original','corrected','reason','by'):child.add_argument('--'+name, required=True)
+            child.add_argument('--kind', choices=['annotation','assumption'], default='annotation')
         if command == 'discover':
             child.add_argument('--query')
         if command == 'clarify':
@@ -89,6 +136,7 @@ def main(argv=None):
         if command in ('begin', 'record'):
             child.add_argument('step')
         if command == 'record':
+            child.add_argument('--ack-correction', action='append', default=[])
             child.add_argument('--artifact', action='append', default=[], help='Additional filename within the step inbox; saved and hashed.')
             child.add_argument('--evaluation', required=True)
             child.add_argument('--method', action='append', default=[], help='REQUIREMENT::literal output excerpt; repeat for original requirements.')
@@ -114,6 +162,18 @@ def main(argv=None):
             result = workbench.list()
         elif command in ('resume', 'review', 'plan'):
             result = workbench.status(args.project)
+        elif command == 'setup':
+            result = workbench.setup(args.project, json.loads(Path(args.draft).read_text(encoding='utf-8')))
+        elif command == 'checkpoint':
+            result = workbench.checkpoint(args.project, step=args.step, checkpoint=args.checkpoint_id,
+                request=args.request, by=args.by, retry=args.retry)
+        elif command == 'answer':
+            result = workbench.answer(args.project, step=args.step, checkpoint=args.checkpoint_id,
+                request_hash=args.request_hash,response=args.response,decision=args.decision,by=args.by,evidence_id=args.evidence_id)
+        elif command == 'correct':
+            result = workbench.correct(args.project, correction_id=args.correction_id,step=args.step,
+                artifact=args.artifact,expected_hash=args.sha256,original=args.original,corrected=args.corrected,
+                reason=args.reason,by=args.by,kind=args.kind)
         elif command == 'discover':
             result = workbench.discover(args.project, args.query)
         elif command == 'clarify':
@@ -133,7 +193,8 @@ def main(argv=None):
         elif command == 'record':
             methods = [{'requirement': k, 'output_excerpt': v} for k, v in pairs(args.method, '--method').items()]
             result = workbench.record(args.project, args.step, evaluation=args.evaluation, methods=methods,
-                    uses=pairs(args.uses, '--uses'), status=args.status, incomplete=args.incomplete, artifacts=args.artifact)
+                    uses=pairs(args.uses, '--uses'), status=args.status, incomplete=args.incomplete, artifacts=args.artifact,
+                    ack_corrections=args.ack_correction)
         elif command == 'finalize':
             result = workbench.finalize(args.project, synthesis=args.synthesis, uses=pairs(args.uses, '--uses'))
         elif command == 'seal-run':

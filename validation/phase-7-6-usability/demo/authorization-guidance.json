@@ -1,0 +1,111 @@
+{
+  "kind": "authorization_guidance",
+  "state": "NOT_REGISTERED",
+  "authorization_id": null,
+  "project_id": "p-7a1f363b93d84bdb8b05ed9a259f9e2f",
+  "expires_at": null,
+  "currently_usable": false,
+  "reason": "Every new run needs exact owner authorization and registered current source/review/input hashes. ",
+  "rejection_reasons": [
+    "Every new workflow needs its own registered review and authorization."
+  ],
+  "skills": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08"
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc"
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934"
+    },
+    {
+      "id": "copy",
+      "skill": "campaign-copywriting",
+      "skill_id": "skill-d966f033c77f",
+      "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a"
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa"
+    },
+    {
+      "id": "qa",
+      "skill": "spam-word-checker",
+      "skill_id": "skill-9abdfc917883",
+      "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c"
+    }
+  ],
+  "excluded": [
+    "imported code",
+    "external accounts/APIs",
+    "customer data",
+    "paid tools",
+    "outreach"
+  ],
+  "separate_confirmations": [
+    {
+      "step": "icp",
+      "checkpoints": []
+    },
+    {
+      "step": "persona",
+      "checkpoints": []
+    },
+    {
+      "step": "offer",
+      "checkpoints": []
+    },
+    {
+      "step": "copy",
+      "checkpoints": [
+        {
+          "id": "direction",
+          "label": "Campaign direction"
+        },
+        {
+          "id": "subject-opening",
+          "label": "Subject line and opening sentence"
+        },
+        {
+          "id": "body",
+          "label": "Email body structure"
+        }
+      ]
+    },
+    {
+      "step": "qa",
+      "checkpoints": []
+    },
+    {
+      "step": "experiment",
+      "checkpoints": []
+    }
+  ],
+  "review_checklist": [
+    "Read each complete exact original and applicable resources.",
+    "Resolve missing inputs and mandatory checkpoints; proof remains explicit.",
+    "Review the exact project, objective, brief/design hashes and source/review bindings.",
+    "Obtain explicit owner approval; a request or approved input flag grants nothing.",
+    "A trusted reviewer registers the expiring grant; use authorize to check it.",
+    "Archive only after a validated completion and reviewed policy change."
+  ],
+  "notice": "Presentation only; this command never creates, edits, approves or archives a grant."
+}

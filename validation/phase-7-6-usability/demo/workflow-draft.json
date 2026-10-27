@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "kind": "workflow_draft_not_authority",
+  "queries": [
+    "Define an ICP and buyer personas",
+    "Frame an offer and value proposition for outreach",
+    "Write cold email copy and check drafts for spam words",
+    "Design a single-variable experiment"
+  ],
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Prioritize company hypotheses before defining contacts.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "3-5 scored hypotheses, top-two full cards, explicit assumptions and unverified contact population.",
+      "handoff_contract": "Pass segment boundaries, inferred stack and triggers, exclusions and proof gaps."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Choose role hypotheses inside the selected ICP.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "2-4 scored persona hypotheses, top-two full cards, buyer and user distinctions.",
+      "handoff_contract": "Pass unverified buyer authority, pains, KPIs and role boundaries."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Translate the supplied capability into a conditional offer for those roles.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Feature-to-outcome ladder, three offer levels and channel versions; no invented results.",
+      "handoff_contract": "Pass proposed offer, proof gaps, conditional benefits and exact channel text."
+    },
+    {
+      "id": "copy",
+      "skill": "campaign-copywriting",
+      "reason": "Draft unsent fictional sequence after three distinct owner decisions.",
+      "depends_on": [
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Three separately confirmed gates, final variants and matching local variants.yaml, QA and honest limits.",
+      "handoff_contract": "Pass exact draft text, fictional variable sources, QA score and missing proof."
+    },
+    {
+      "id": "qa",
+      "skill": "spam-word-checker",
+      "reason": "Screen actual copy against the original wording and style rules.",
+      "depends_on": [
+        "copy"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Line-level flags or clear evidence, rewrites where required, no deliverability guarantee.",
+      "handoff_contract": "Pass literal reviewed text and remaining flags; no upload or launch."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Save a conditional measurement plan while explicitly missing a healthy baseline.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "PARTIAL plan and local experiment.yaml; baseline, actual sample, winner and results unknown.",
+      "handoff_contract": "Carry hypotheses and constants only; no launched test, invented observations or adoption decision."
+    }
+  ],
+  "evidence": {
+    "customer_proof": {
+      "status": "MISSING",
+      "note": "Owner supplied no paying customers; no customer proof supplied."
+    },
+    "campaign_baseline": {
+      "status": "MISSING",
+      "note": "Owner explicitly disallows fabricated campaign baseline; none supplied."
+    },
+    "contact_population": {
+      "status": "UNKNOWN",
+      "note": "No list research or measured contact population supplied or authorized."
+    },
+    "product_compatibility": {
+      "status": "UNKNOWN",
+      "note": "No supplied external integration or technical product compatibility evidence."
+    }
+  }
+}

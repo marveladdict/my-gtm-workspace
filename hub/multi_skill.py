@@ -68,12 +68,16 @@ def prepare(hub, request, brief=None, design=None, *, authorization_id=None, run
         raise ValueError('Brief and design must be JSON objects.')
     if 'steps' in design and not isinstance(design['steps'], list):
         raise ValueError('Design steps must be a list.')
-    raw = [{'query': request, 'result': hub.discover(request, limit=20)}]
+    version = design.get('discovery_version', 1)
+    if type(version) is not int or version not in {1, 2}:
+        raise ValueError('Unsupported discovery version in workflow design.')
+    # Unversioned historical designs retain their exact retrieval semantics.
+    raw = [{'query': request, 'result': hub.discover(request, limit=20, discovery_version=version)}]
     queries = design.get('queries', [])
     if not isinstance(queries, list) or len(queries) > 20:
         raise ValueError('Use at most 20 deliverable queries.')
     for query in queries:
-        raw.append({'query': query, 'result': hub.discover(query, limit=20)})
+        raw.append({'query': query, 'result': hub.discover(query, limit=20, discovery_version=version)})
     candidates = {r['id']: r for d in raw for r in d['result']['results']}
     result = {'schema_version': 1, 'kind': 'multi_skill_plan', 'objective': request,
               'operator': 'Codex', 'notice': NOTICE, 'discovery': raw,
@@ -92,6 +96,12 @@ def prepare(hub, request, brief=None, design=None, *, authorization_id=None, run
         row = hub.by_id.get(spec['skill']) or hub.by_slug.get(spec['skill'])
         if row is None:
             raise ValueError('Unknown skill: ' + spec['skill'])
+        if version >= 2:
+            from .workbench_guidance import COPY_HASH, COPY_CHECKPOINTS
+            if (Path(row['path']).parent.name == 'campaign-copywriting'
+                    and row['content_hash']['value'] == COPY_HASH
+                    and spec.get('checkpoints', [])[:3] != COPY_CHECKPOINTS):
+                raise ValueError('Version-2 copy plans must retain the three original confirmations.')
         if row['id'] not in candidates:
             raise ValueError('Selected skill was not returned by real discovery: ' + spec['skill'])
         if row['id'] in seen_skills:
@@ -201,6 +211,8 @@ def check_run(hub, run_dir, minimum=4):
                 raise ValueError('Application identity/selection mismatch: ' + key)
         if record['review'] != historical_reviews[spec['skill_id']]['decision']:
             raise ValueError('Application review is stale.')
+        from .workbench_guidance import validate_record_metadata
+        validate_record_metadata(root, spec, record, receipt.get('run_id'), hub)
         if record.get('status') not in {'PASS', 'PARTIAL', 'FAIL', 'BLOCKED'}:
             raise ValueError('Invalid application status.')
         if not isinstance(record.get('actual_execution'), str) or not record['actual_execution'].strip():

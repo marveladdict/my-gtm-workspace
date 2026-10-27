@@ -1,0 +1,49 @@
+test_discovery_is_not_permission (test_workbench_usability.Discovery76Tests.test_discovery_is_not_permission) ... ok
+test_frozen_new_cases_keep_expected_primaries_companions_and_clarifications (test_workbench_usability.Discovery76Tests.test_frozen_new_cases_keep_expected_primaries_companions_and_clarifications) ... ok
+test_legacy_discovery_replay_is_explicit_and_unchanged (test_workbench_usability.Discovery76Tests.test_legacy_discovery_replay_is_explicit_and_unchanged) ... ok
+test_assumption_change_flags_and_blocks_frozen_downstream (test_workbench_usability.UsabilityTests.test_assumption_change_flags_and_blocks_frozen_downstream) ... ok
+test_authorization_guidance_lists_sources_expiry_exclusions_and_checklist (test_workbench_usability.UsabilityTests.test_authorization_guidance_lists_sources_expiry_exclusions_and_checklist) ... ok
+test_checkpoint_identity_and_order (test_workbench_usability.UsabilityTests.test_checkpoint_identity_and_order) ... ok
+test_checkpoint_needs_current_run_authority_and_begin (test_workbench_usability.UsabilityTests.test_checkpoint_needs_current_run_authority_and_begin) ... ok
+test_copy_original_gate_definitions_are_bound_to_design (test_workbench_usability.UsabilityTests.test_copy_original_gate_definitions_are_bound_to_design) ... ok
+test_correction_cannot_amend_input_design_or_owner_response (test_workbench_usability.UsabilityTests.test_correction_cannot_amend_input_design_or_owner_response) ... ok
+test_correction_preserves_original_and_is_attributable (test_workbench_usability.UsabilityTests.test_correction_preserves_original_and_is_attributable) ... ok
+test_correction_tamper_and_ref_hash_mismatch_are_rejected (test_workbench_usability.UsabilityTests.test_correction_tamper_and_ref_hash_mismatch_are_rejected) ... ok
+test_correction_wrong_hash_path_scope_or_anchor_rejected (test_workbench_usability.UsabilityTests.test_correction_wrong_hash_path_scope_or_anchor_rejected) ... ok
+test_cross_project_confirmation_cannot_use_other_request (test_workbench_usability.UsabilityTests.test_cross_project_confirmation_cannot_use_other_request) ... ok
+test_decision_label_without_response_artifact_cannot_approve_a_gate (test_workbench_usability.UsabilityTests.test_decision_label_without_response_artifact_cannot_approve_a_gate) ... ERROR
+test_downstream_annotation_requires_explicit_record_ack (test_workbench_usability.UsabilityTests.test_downstream_annotation_requires_explicit_record_ack) ... ok
+test_duplicate_corrections_rejected (test_workbench_usability.UsabilityTests.test_duplicate_corrections_rejected) ... ok
+test_exact_owner_response_preserved_and_not_reused (test_workbench_usability.UsabilityTests.test_exact_owner_response_preserved_and_not_reused) ... ok
+test_expired_and_archived_grants_cannot_record_confirmations (test_workbench_usability.UsabilityTests.test_expired_and_archived_grants_cannot_record_confirmations) ... ok
+test_forged_draft_fields_are_rejected_without_mutation (test_workbench_usability.UsabilityTests.test_forged_draft_fields_are_rejected_without_mutation) ... ok
+test_generic_business_text_does_not_infer_evidence (test_workbench_usability.UsabilityTests.test_generic_business_text_does_not_infer_evidence) ... ok
+test_guided_setup_saves_one_revision_and_real_discovery (test_workbench_usability.UsabilityTests.test_guided_setup_saves_one_revision_and_real_discovery) ... ok
+test_invalid_graph_setup_is_atomic (test_workbench_usability.UsabilityTests.test_invalid_graph_setup_is_atomic) ... ok
+test_legacy_project_is_read_only_with_unknown_checkpoint_metadata (test_workbench_usability.UsabilityTests.test_legacy_project_is_read_only_with_unknown_checkpoint_metadata) ... ok
+test_missing_or_corrupt_confirmation_artifact_fails_closed (test_workbench_usability.UsabilityTests.test_missing_or_corrupt_confirmation_artifact_fails_closed) ... ok
+test_overview_and_setup_never_dispatch_external_operations (test_workbench_usability.UsabilityTests.test_overview_and_setup_never_dispatch_external_operations) ... ok
+test_pending_checkpoint_visible_in_fresh_process_and_resume (test_workbench_usability.UsabilityTests.test_pending_checkpoint_visible_in_fresh_process_and_resume) ... ok
+test_post_final_correction_does_not_rewrite_sealed_run_or_export (test_workbench_usability.UsabilityTests.test_post_final_correction_does_not_rewrite_sealed_run_or_export) ... ok
+test_record_blocked_until_all_three_gates (test_workbench_usability.UsabilityTests.test_record_blocked_until_all_three_gates) ... ok
+test_rejected_question_retry_is_append_only (test_workbench_usability.UsabilityTests.test_rejected_question_retry_is_append_only) ... ok
+test_sealed_run_cannot_drop_mandatory_confirmation_evidence (test_workbench_usability.UsabilityTests.test_sealed_run_cannot_drop_mandatory_confirmation_evidence) ... ok
+test_software_readiness_never_means_evidence_or_commercial_proof (test_workbench_usability.UsabilityTests.test_software_readiness_never_means_evidence_or_commercial_proof) ... ok
+test_synthesis_requires_current_correction_snapshot_and_literal_notice (test_workbench_usability.UsabilityTests.test_synthesis_requires_current_correction_snapshot_and_literal_notice) ... ok
+test_unrelated_selection_cannot_bypass_discovery (test_workbench_usability.UsabilityTests.test_unrelated_selection_cannot_bypass_discovery) ... ok
+test_wrong_correction_reference_hash_is_rejected (test_workbench_usability.UsabilityTests.test_wrong_correction_reference_hash_is_rejected) ... ok
+test_wrong_hash_or_other_checkpoint_response_rejected (test_workbench_usability.UsabilityTests.test_wrong_hash_or_other_checkpoint_response_rejected) ... ok
+
+======================================================================
+ERROR: test_decision_label_without_response_artifact_cannot_approve_a_gate (test_workbench_usability.UsabilityTests.test_decision_label_without_response_artifact_cannot_approve_a_gate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench_usability.py", line 189, in test_decision_label_without_response_artifact_cannot_approve_a_gate
+    path.write_bytes(original);path.unlink()
+    ^^^^
+NameError: name 'path' is not defined. Did you mean: 'Path'?
+
+----------------------------------------------------------------------
+Ran 35 tests in 25.741s
+
+FAILED (errors=1)
