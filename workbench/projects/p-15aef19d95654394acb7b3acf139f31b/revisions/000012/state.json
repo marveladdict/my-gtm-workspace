@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+  "status": "IN_PROGRESS",
+  "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+  "brief": {
+    "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+    "business": "AuditSprout is an invented evidence-request SaaS for US B2B software teams, 40–150 employees, preparing their first annual security audit. Price hypothesis $12000/year. No customers or verified results. The product assigns evidence owners, tracks deadlines and exports a review checklist. No audit or certification guarantee.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Prioritize narrow company hypotheses.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Map users, champions and budget owners.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original persona-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Develop positioning and initial channel messages.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original offer-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "angles",
+      "skill": "campaign-angle-finder",
+      "reason": "Compare pain-led outreach angles.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original campaign-angle-finder required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Define measurement and a single-variable experiment.",
+      "depends_on": [
+        "angles"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ],
+  "queries": [
+    "Define ICP for fictional SaaS.",
+    "Define buyer personas.",
+    "Frame our offer as an outcome value proposition.",
+    "Find campaign angles for outbound email.",
+    "Design a controlled experiment."
+  ],
+  "records": {
+    "icp": {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "reason": "Prioritize narrow company hypotheses.",
+      "step": "icp",
+      "review": {
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+        "reviewer": "Codex, same model as application; not independent",
+        "reviewed_on": "2026-10-25T09:53:54.525091+00:00",
+        "review_document": "validation/phase-7-workbench/reviews/p-15aef19d95654394acb7b3acf139f31b.json"
+      },
+      "status": "PASS",
+      "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+      "method_requirements_followed": [
+        {
+          "requirement": "supplied intake and assumptions",
+          "output_excerpt": "no customers or verified results"
+        },
+        {
+          "requirement": "three scored hypotheses",
+          "output_excerpt": "17/20"
+        },
+        {
+          "requirement": "top two full cards",
+          "output_excerpt": "## ICP 2"
+        },
+        {
+          "requirement": "narrowing and specificity check",
+          "output_excerpt": "500–5,000"
+        }
+      ],
+      "evaluation_findings": [
+        "Same-model qualitative review: supplied brief preserved, required method structure and arithmetic checked; hypotheses and missing proof remain explicit. No independent semantic or commercial validation."
+      ],
+      "incomplete_requirements": [],
+      "handoffs": [],
+      "input": {
+        "path": "revisions/000010/input.json",
+        "sha256": "fa253d9456801967e88a880283cab4b53bfdf6aac8d38ad26d240c5ca279400f"
+      },
+      "output": {
+        "path": "revisions/000010/output.md",
+        "sha256": "8d08eff85f827665150b7676e70cf9dc21c4e64864782cf8d320568158bb30da"
+      },
+      "additional_artifacts": []
+    },
+    "persona": {
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "reason": "Map users, champions and budget owners.",
+      "step": "persona",
+      "review": {
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+        "reviewer": "Codex, same model as application; not independent",
+        "reviewed_on": "2026-10-25T09:53:54.525150+00:00",
+        "review_document": "validation/phase-7-workbench/reviews/p-15aef19d95654394acb7b3acf139f31b.json"
+      },
+      "status": "PASS",
+      "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+      "method_requirements_followed": [
+        {
+          "requirement": "input and price heuristic",
+          "output_excerpt": "heuristic"
+        },
+        {
+          "requirement": "three role hypotheses and scores",
+          "output_excerpt": "13/20"
+        },
+        {
+          "requirement": "top-two full persona cards",
+          "output_excerpt": "## Persona 2"
+        },
+        {
+          "requirement": "narrowness test without contact-count fabrication",
+          "output_excerpt": "500–5,000"
+        }
+      ],
+      "evaluation_findings": [
+        "Same-model review: hypotheses, authority and missing proof remain labeled; original required structure and denominator arithmetic checked. No external validity inferred."
+      ],
+      "incomplete_requirements": [],
+      "handoffs": [
+        {
+          "producer": "icp",
+          "consumer": "persona",
+          "source_artifact": "revisions/000010/output.md",
+          "source_sha256": "8d08eff85f827665150b7676e70cf9dc21c4e64864782cf8d320568158bb30da",
+          "source_excerpt": "# AuditSprout — ICP hypotheses\n\nOriginal method: `skills-library/gtm-strategy/icp-definer/SKILL.md`.\nFictional input: evidence-owner assignment, deadlines and checklist export; US software teams, 40–150 staff; $12,000/year price hypothesis; no customers or verified results. No website is needed because a product description is supplied.\n\nAll targeting filters, stack suggestions, authority, trigger relevance and scores below are [ASSUMPTION]. Scores are model judgments, not research. Proof and contact counts remain unknown.\n\n## Three hypotheses and ranking\n\n| Hypothesis | Firmographics and stack hypothesis | Trigger; buyer and KPI | Pain | Budget | Reach | Timing | Total |\n|---|---|---|---:|---:|---:|---:|---:|\n| First-audit owner | US B2B SaaS, 60–100 staff, [ASSUMPTION] Series A/B, shared documents and ticketing | First annual audit evidence deadline; Director of Security; overdue evidence requests | 5 | 4 | 3 | 5 | 17/20 |\n| Compliance coordinator | US B2B SaaS, 100–150 staff, [ASSUMPTION] Series B, spreadsheet checklist and issue tracker | First annual audit with several department owners; Compliance Manager; requests accepted by internal reviewer | 4 | 4 | 3 | 4 | 15/20 |\n| Founder-led readiness | US B2B SaaS, 40–59 staff, [ASSUMPTION] Seed/A, shared drive | First audit with no dedicated security leader; CTO; engineering interruptions | 4 | 2 | 3 | 3 | 12/20 |\n\n## ICP 1 — First-audit owner\n\nScore: 17/20 (Pain 5, Budget 4, Reach 3, Timing 5), all [ASSUMPTION].\n\nFirmographics: US B2B subscription software, 60–100 employees, assumed Series A/B. Stage is a hypothesis, not an exclusion if otherwise qualified.\nTechnographics: [ASSUMPTION] a shared document checklist plus ticketing; no claim of verified integrations.\nTrigger: first annual audit evidence window approaching; [ASSUMPTION] ten or more internal owners need coordination. Verify the deadline in an authorized future conversation.\nBuyer: Director of Security as champion; CFO/CTO budget approval remains unknown. KPI: number of overdue evidence requests, measured weekly.\nCore pain: unresolved ownership forces repeated reminders and leaves the champion uncertain about reviewer readiness.\nFeature mapping: assign named owners; track deadlines; export checklist for internal review. This does not certify an audit.\nMessaging angle: make each evidence request accountable before the review deadline.\nProof hook: a prospect-approved before/after overdue-request count would be relevant. No such proof exists; do not claim improvement.\nList filters: Director/Head of Security titles, 60–100 staff, US headquarters, B2B SaaS, first-audit timing signal, document/checklist workflow hypothesis. Funding and stack require verification.\n\n## ICP 2 — Compliance coordinator\n\nScore: 15/20 (Pain 4, Budget 4, Reach 3, Timing 4), all [ASSUMPTION].\n\nFirmographics: US B2B SaaS, 100–150 staff, assumed Series B.\nTechnographics: [ASSUMPTION] a spreadsheet checklist and issue tracker; no claim about any named vendor.\nTrigger: several departments collecting evidence for a first annual audit.\nBuyer: Compliance Manager champion; Director of Security or finance sponsor [ASSUMPTION]. KPI: percentage of requests accepted by the internal reviewer on the first pass.\nCore pain: unclear ownership creates escalations and makes the manager appear unprepared.\nFeature mapping: named assignments and exportable checklist support coordination; export completeness is not evidence validity.\nMessaging angle: bring scattered evidence ownership into one review queue.\nProof hook: reviewer acceptance and rework logs would be useful. They are unavailable.\nList filters: Compliance Manager/GRC Manager, 100–150 staff, US, B2B SaaS, first annual audit, multiple evidence owners. Verify the role and need rather than treating a title as authority.\n\n## Narrowing and specificity check\n\nStart with ICP 1 and ICP 2 as a secondary hypothesis. Do not target all SaaS. First-audit trigger + company range + named coordinator role narrows the test. Whether 500–5,000 matching contacts exist is UNKNOWN: no LinkedIn/Apollo search or count was performed. If too few are later observed, expand title variants before broadening company types; if too many, tighten the audit window. A budget discussion must validate the $12,000 assumption before prioritizing accounts.\n\nHandoff decision: Prioritize US 60–100-person B2B SaaS preparing its first annual audit; treat evidence ownership as the leading pain hypothesis.\n",
+          "consumer_excerpt": "Prioritize US 60–100-person B2B SaaS preparing its first annual audit",
+          "data_used": "Full upstream output preserved in actual input.",
+          "transformation": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+          "omissions": "No external verification.",
+          "uncertainties": [
+            "Fictional assumptions and same-model evaluation; no market proof."
+          ]
+        }
+      ],
+      "input": {
+        "path": "revisions/000012/input.json",
+        "sha256": "f9b9ee289f6608a388375ed8357eb7d8f8d43df447657381f67e2aee6502c27a"
+      },
+      "output": {
+        "path": "revisions/000012/output.md",
+        "sha256": "a699542a1a85068ad1a87e40acdbfda83fc70cd4f269ab3f2974a92c64d0f296"
+      },
+      "additional_artifacts": []
+    }
+  },
+  "started": {
+    "icp": {
+      "input": "revisions/000009/input.json",
+      "instructions": "revisions/000009/CODEX.md"
+    },
+    "persona": {
+      "input": "revisions/000011/input.json",
+      "instructions": "revisions/000011/CODEX.md"
+    }
+  },
+  "files": {
+    "revisions/000002/plan.json": "8ad1e70e308db13e0805fed3d094a7d2cdf8b351977091196063ee727e6f6f79",
+    "revisions/000003/plan.json": "1398b6e059c0b9605d09fbe6506fc566b280a1ae9c75d9379181096616283f5e",
+    "revisions/000004/plan.json": "a73a59d34c99cd7f3ed16bcb55b88243d05134840113ac0458cd269620dffca7",
+    "revisions/000005/plan.json": "d7df8458f140706b2211b4b110b328657d59b9c2d9e5dc3f9be5e8c8653de5f3",
+    "revisions/000006/plan.json": "5448d6a879e27beccca150f8ee7342edb5d63d5f33de9a3c862ce6f0b7c73d07",
+    "revisions/000007/approval-request.json": "51140312d0bec3602a0d06ca61b0a262ffbbe2ba3ec25165c66c66a0e0d00b7c",
+    "revisions/000008/plan.json": "bb36150261b0807152a146978b25ed952702634b2b64375c66d87ea1e5976b71",
+    "revisions/000009/input.json": "fa253d9456801967e88a880283cab4b53bfdf6aac8d38ad26d240c5ca279400f",
+    "revisions/000009/CODEX.md": "02250926724d0ed82c68dd4c2166e34d3297083e76c092b62089053b12c7c7c7",
+    "revisions/000010/input.json": "fa253d9456801967e88a880283cab4b53bfdf6aac8d38ad26d240c5ca279400f",
+    "revisions/000010/output.md": "8d08eff85f827665150b7676e70cf9dc21c4e64864782cf8d320568158bb30da",
+    "revisions/000010/record.json": "f890c85a0a3610615423758885d9f4c6dcff2f88abef5c501d9d4fc530596d08",
+    "revisions/000011/input.json": "6ae730357b32f6bf9c3a70d42c468d21e26bb0d3e34013d30a05e783fd5a5e90",
+    "revisions/000011/CODEX.md": "8a5a9358999ada8d9ff23487e4033421dfd1e9d574c21a76029bd2cbbf6f4776",
+    "revisions/000012/input.json": "f9b9ee289f6608a388375ed8357eb7d8f8d43df447657381f67e2aee6502c27a",
+    "revisions/000012/output.md": "a699542a1a85068ad1a87e40acdbfda83fc70cd4f269ab3f2974a92c64d0f296",
+    "revisions/000012/record.json": "c25cf74ec666e75c7dd0fa5b0962285468b3ea594b627c3182a3493009d4c239"
+  },
+  "authorization_id": "phase7-a-text",
+  "final": null,
+  "revision": 12,
+  "previous_sha256": "e712882b6977ebaa8891129f06f14dbe4dc1de40a433a6c6aaacd6b1aac28854",
+  "event": "step_recorded:persona",
+  "updated_at": "2026-10-25T09:58:46.106181+00:00",
+  "plan_ref": "revisions/000008/plan.json",
+  "approval_ref": "revisions/000007/approval-request.json",
+  "record_refs": {
+    "icp": "revisions/000010/record.json",
+    "persona": "revisions/000012/record.json"
+  }
+}

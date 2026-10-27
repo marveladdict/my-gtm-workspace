@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "project_id": "p-0994a6d5debf4fba96f06c170e68871e",
+  "status": "AWAITING_AUTHORIZATION",
+  "objective": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+  "brief": {
+    "objective": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+    "business": "Fictional QueueFern training campaign. Synthetic prior cohort: 1000 attempted, 950 delivered, 30 replies, 5 positive replies, 2 meetings. Synthetic current cohort: 1000 attempted, 900 delivered, 18 replies, 3 positive replies, 1 meeting. Segments and copy changed together; cohorts are not randomized. Offers target operations directors at 50–200 person logistics firms; no live messages or logs exist.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "steps": [
+    {
+      "id": "diagnosis",
+      "skill": "outbound-analyst",
+      "reason": "Separate delivery, targeting and message hypotheses.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original outbound-analyst required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "metrics",
+      "skill": "email-metrics-benchmarks",
+      "reason": "Reconcile denominators and avoid unsupported benchmark conclusions.",
+      "depends_on": [
+        "diagnosis"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original email-metrics-benchmarks required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Hold audience, delivery and offer constant while testing one opener.",
+      "depends_on": [
+        "diagnosis",
+        "metrics"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ],
+  "queries": [
+    "Analyze an underperforming outbound campaign.",
+    "Interpret email campaign metrics and benchmarks.",
+    "Design a controlled experiment."
+  ],
+  "records": {},
+  "started": {},
+  "files": {
+    "revisions/000002/plan.json": "5b6541b43612050d86360c472beb969b61d81a16ad07ab71c8ad68d82a713bda",
+    "revisions/000003/plan.json": "cc7579cde50f4a34979e60b718f1d3a5c29bfa2e866e6135caf7c257024847bf",
+    "revisions/000004/plan.json": "669ca5a7ff858b6d5f98aea3a3a54f5eba8f32476b3181604866435977eb8865",
+    "revisions/000005/approval-request.json": "4c9338596c0a425b7e43fa6cec3d1a8213c08f8d5f272b0f8b71533f1bb4903a"
+  },
+  "authorization_id": null,
+  "final": null,
+  "revision": 5,
+  "previous_sha256": "ca5c9ae1fd9b07b4c9fa39c2b10bace38c40532ebf8f69c2d317cc763d6f257e",
+  "event": "approval_requested",
+  "updated_at": "2026-10-25T09:50:19.506518+00:00",
+  "plan_ref": "revisions/000004/plan.json",
+  "approval_ref": "revisions/000005/approval-request.json"
+}

@@ -1,0 +1,57 @@
+{
+  "skill_id": "skill-e56a2de19d92",
+  "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+  "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+  "reason": "Separate delivery, targeting and message hypotheses.",
+  "step": "diagnosis",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+    "reviewer": "Codex, same model as application; not independent",
+    "reviewed_on": "2026-10-25T09:53:54.581237+00:00",
+    "review_document": "validation/phase-7-workbench/reviews/p-0994a6d5debf4fba96f06c170e68871e.json"
+  },
+  "status": "PASS",
+  "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+  "method_requirements_followed": [
+    {
+      "requirement": "delivery diagnosis",
+      "output_excerpt": "current 900/1,000 = 90%"
+    },
+    {
+      "requirement": "reply benchmark and denominator",
+      "output_excerpt": "current 18/1,000 = 1.8%"
+    },
+    {
+      "requirement": "PRR versus meetings",
+      "output_excerpt": "current 3/1,000 = 0.3%"
+    },
+    {
+      "requirement": "bounded root causes",
+      "output_excerpt": "Both segment and copy changed"
+    },
+    {
+      "requirement": "concrete fixes",
+      "output_excerpt": "freeze targeting/offer/infrastructure"
+    }
+  ],
+  "evaluation_findings": [
+    "Same-model qualitative review: supplied brief preserved, required method structure and arithmetic checked; hypotheses and missing proof remain explicit. No independent semantic or commercial validation."
+  ],
+  "incomplete_requirements": [],
+  "handoffs": [],
+  "input": {
+    "path": "revisions/000008/input.json",
+    "sha256": "b45b2b1e9afd6d146792a4386bf7c204deb8252e56b31a7adc0c2a2c2cb10553"
+  },
+  "output": {
+    "path": "revisions/000008/output.md",
+    "sha256": "dc07bfc0b8b4a1820d01ebce2395ea6944ba349058a1966fc65fb108f20d7fbf"
+  },
+  "additional_artifacts": []
+}

@@ -1,0 +1,68 @@
+test_approval_packet_does_not_mutate_registry (test_workbench.WorkbenchTests.test_approval_packet_does_not_mutate_registry) ... ok
+test_busy_project_fails_without_overwrite (test_workbench.WorkbenchTests.test_busy_project_fails_without_overwrite) ... ok
+test_changed_input_invalidates_authorization (test_workbench.WorkbenchTests.test_changed_input_invalidates_authorization) ... ok
+test_constraints_are_included_in_conflict_review (test_workbench.WorkbenchTests.test_constraints_are_included_in_conflict_review) ... ok
+test_contradiction_stops_recommendations_and_begin (test_workbench.WorkbenchTests.test_contradiction_stops_recommendations_and_begin) ... ok
+test_corrupted_pointer_and_state_are_rejected (test_workbench.WorkbenchTests.test_corrupted_pointer_and_state_are_rejected) ... ok
+test_cross_project_output_reference_rejected (test_workbench.WorkbenchTests.test_cross_project_output_reference_rejected) ... ok
+test_deliverable_and_run_export_tamper_rejected (test_workbench.WorkbenchTests.test_deliverable_and_run_export_tamper_rejected) ... ok
+test_existing_discovery_is_called (test_workbench.WorkbenchTests.test_existing_discovery_is_called) ... ok
+test_expiry_is_rechecked_when_recording (test_workbench.WorkbenchTests.test_expiry_is_rechecked_when_recording) ... ok
+test_export_before_completion_does_not_hide_later_deliverable (test_workbench.WorkbenchTests.test_export_before_completion_does_not_hide_later_deliverable) ... ok
+test_final_strategy_requires_actual_applications (test_workbench.WorkbenchTests.test_final_strategy_requires_actual_applications) ... ok
+test_handoffs_use_actual_outputs_and_validate_final (test_workbench.WorkbenchTests.test_handoffs_use_actual_outputs_and_validate_final) ... ok
+test_intake_rejects_empty_and_long_requests (test_workbench.WorkbenchTests.test_intake_rejects_empty_and_long_requests) ... ok
+test_invalid_downstream_binding_rejected (test_workbench.WorkbenchTests.test_invalid_downstream_binding_rejected) ... ok
+test_invalid_graph_and_unrelated_skill_fail_without_saving (test_workbench.WorkbenchTests.test_invalid_graph_and_unrelated_skill_fail_without_saving) ... ok
+test_invalid_state_transition_rejected (test_workbench.WorkbenchTests.test_invalid_state_transition_rejected) ... ok
+test_missing_artifact_and_method_excerpt_are_rejected (test_workbench.WorkbenchTests.test_missing_artifact_and_method_excerpt_are_rejected) ... ok
+test_missing_business_and_fictional_scope (test_workbench.WorkbenchTests.test_missing_business_and_fictional_scope) ... ERROR
+test_no_self_approval_from_brief_or_cli_id (test_workbench.WorkbenchTests.test_no_self_approval_from_brief_or_cli_id) ... ok
+test_partial_evaluation_visible_in_export (test_workbench.WorkbenchTests.test_partial_evaluation_visible_in_export) ... ok
+test_path_traversal_and_symlinks_rejected (test_workbench.WorkbenchTests.test_path_traversal_and_symlinks_rejected) ... ok
+test_plain_english_start_and_uniqueness (test_workbench.WorkbenchTests.test_plain_english_start_and_uniqueness) ... ok
+test_project_artifact_tampering_and_deletion_fail (test_workbench.WorkbenchTests.test_project_artifact_tampering_and_deletion_fail) ... ok
+test_record_and_resume_preserve_actual_artifacts (test_workbench.WorkbenchTests.test_record_and_resume_preserve_actual_artifacts) ... ok
+test_record_cannot_overwrite_or_precede_begin (test_workbench.WorkbenchTests.test_record_cannot_overwrite_or_precede_begin) ... ERROR
+test_repeated_resume_begin_export_and_finalize_are_idempotent (test_workbench.WorkbenchTests.test_repeated_resume_begin_export_and_finalize_are_idempotent) ... ok
+test_required_inputs_and_dependency_order (test_workbench.WorkbenchTests.test_required_inputs_and_dependency_order) ... ok
+test_started_run_inputs_are_immutable (test_workbench.WorkbenchTests.test_started_run_inputs_are_immutable) ... ok
+test_state_vocabulary_and_list_reports_corruption (test_workbench.WorkbenchTests.test_state_vocabulary_and_list_reports_corruption) ... ok
+test_unknown_project_friendly_cli_error (test_workbench.WorkbenchTests.test_unknown_project_friendly_cli_error) ... ok
+test_valid_grant_and_exact_codex_handoff (test_workbench.WorkbenchTests.test_valid_grant_and_exact_codex_handoff) ... ok
+
+======================================================================
+ERROR: test_missing_business_and_fictional_scope (test_workbench.WorkbenchTests.test_missing_business_and_fictional_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 88, in test_missing_business_and_fictional_scope
+    self.w.update(p, 'info', key='fictional', value='true')
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 280, in update
+    state = self.commit(folder, state, action, {'plan.json': encoded(plan)})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 131, in commit
+    raise ValueError('Invalid state transition.')
+ValueError: Invalid state transition.
+
+======================================================================
+ERROR: test_record_cannot_overwrite_or_precede_begin (test_workbench.WorkbenchTests.test_record_cannot_overwrite_or_precede_begin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 217, in test_record_cannot_overwrite_or_precede_begin
+    self.record()
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 67, in record
+    self.output(step, body)
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 63, in output
+    (self.w.folder(self.project) / f'inbox/{step}/output.md').write_text(body)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpalkspusw/workbench/projects/p-b81c9e2a80ef4cc78484acc4746c636a/inbox/icp/output.md'
+
+----------------------------------------------------------------------
+Ran 32 tests in 18.975s
+
+FAILED (errors=2)

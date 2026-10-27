@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+  "status": "AWAITING_AUTHORIZATION",
+  "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+  "brief": {
+    "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+    "business": "AuditSprout is an invented evidence-request SaaS for US B2B software teams, 40–150 employees, preparing their first annual security audit. Price hypothesis $12000/year. No customers or verified results. The product assigns evidence owners, tracks deadlines and exports a review checklist. No audit or certification guarantee.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Prioritize narrow company hypotheses.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ],
+  "queries": [
+    "Define ICP for fictional SaaS."
+  ],
+  "records": {},
+  "started": {},
+  "files": {
+    "revisions/000002/plan.json": "8ad1e70e308db13e0805fed3d094a7d2cdf8b351977091196063ee727e6f6f79"
+  },
+  "authorization_id": null,
+  "final": null,
+  "revision": 2,
+  "previous_sha256": "f7cdaf59ec8e61dd3f0f6e15dc7404eb60aa87059b57cf96557be29ed64151d8",
+  "event": "add-step",
+  "updated_at": "2026-10-25T09:50:14.648049+00:00",
+  "plan_ref": "revisions/000002/plan.json"
+}

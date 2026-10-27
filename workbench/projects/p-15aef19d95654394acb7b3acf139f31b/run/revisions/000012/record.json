@@ -1,0 +1,68 @@
+{
+  "skill_id": "skill-12d1c653c545",
+  "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+  "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+  "reason": "Map users, champions and budget owners.",
+  "step": "persona",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+    "reviewer": "Codex, same model as application; not independent",
+    "reviewed_on": "2026-10-25T09:53:54.525150+00:00",
+    "review_document": "validation/phase-7-workbench/reviews/p-15aef19d95654394acb7b3acf139f31b.json"
+  },
+  "status": "PASS",
+  "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+  "method_requirements_followed": [
+    {
+      "requirement": "input and price heuristic",
+      "output_excerpt": "heuristic"
+    },
+    {
+      "requirement": "three role hypotheses and scores",
+      "output_excerpt": "13/20"
+    },
+    {
+      "requirement": "top-two full persona cards",
+      "output_excerpt": "## Persona 2"
+    },
+    {
+      "requirement": "narrowness test without contact-count fabrication",
+      "output_excerpt": "500–5,000"
+    }
+  ],
+  "evaluation_findings": [
+    "Same-model review: hypotheses, authority and missing proof remain labeled; original required structure and denominator arithmetic checked. No external validity inferred."
+  ],
+  "incomplete_requirements": [],
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "persona",
+      "source_artifact": "revisions/000010/output.md",
+      "source_sha256": "8d08eff85f827665150b7676e70cf9dc21c4e64864782cf8d320568158bb30da",
+      "source_excerpt": "# AuditSprout — ICP hypotheses\n\nOriginal method: `skills-library/gtm-strategy/icp-definer/SKILL.md`.\nFictional input: evidence-owner assignment, deadlines and checklist export; US software teams, 40–150 staff; $12,000/year price hypothesis; no customers or verified results. No website is needed because a product description is supplied.\n\nAll targeting filters, stack suggestions, authority, trigger relevance and scores below are [ASSUMPTION]. Scores are model judgments, not research. Proof and contact counts remain unknown.\n\n## Three hypotheses and ranking\n\n| Hypothesis | Firmographics and stack hypothesis | Trigger; buyer and KPI | Pain | Budget | Reach | Timing | Total |\n|---|---|---|---:|---:|---:|---:|---:|\n| First-audit owner | US B2B SaaS, 60–100 staff, [ASSUMPTION] Series A/B, shared documents and ticketing | First annual audit evidence deadline; Director of Security; overdue evidence requests | 5 | 4 | 3 | 5 | 17/20 |\n| Compliance coordinator | US B2B SaaS, 100–150 staff, [ASSUMPTION] Series B, spreadsheet checklist and issue tracker | First annual audit with several department owners; Compliance Manager; requests accepted by internal reviewer | 4 | 4 | 3 | 4 | 15/20 |\n| Founder-led readiness | US B2B SaaS, 40–59 staff, [ASSUMPTION] Seed/A, shared drive | First audit with no dedicated security leader; CTO; engineering interruptions | 4 | 2 | 3 | 3 | 12/20 |\n\n## ICP 1 — First-audit owner\n\nScore: 17/20 (Pain 5, Budget 4, Reach 3, Timing 5), all [ASSUMPTION].\n\nFirmographics: US B2B subscription software, 60–100 employees, assumed Series A/B. Stage is a hypothesis, not an exclusion if otherwise qualified.\nTechnographics: [ASSUMPTION] a shared document checklist plus ticketing; no claim of verified integrations.\nTrigger: first annual audit evidence window approaching; [ASSUMPTION] ten or more internal owners need coordination. Verify the deadline in an authorized future conversation.\nBuyer: Director of Security as champion; CFO/CTO budget approval remains unknown. KPI: number of overdue evidence requests, measured weekly.\nCore pain: unresolved ownership forces repeated reminders and leaves the champion uncertain about reviewer readiness.\nFeature mapping: assign named owners; track deadlines; export checklist for internal review. This does not certify an audit.\nMessaging angle: make each evidence request accountable before the review deadline.\nProof hook: a prospect-approved before/after overdue-request count would be relevant. No such proof exists; do not claim improvement.\nList filters: Director/Head of Security titles, 60–100 staff, US headquarters, B2B SaaS, first-audit timing signal, document/checklist workflow hypothesis. Funding and stack require verification.\n\n## ICP 2 — Compliance coordinator\n\nScore: 15/20 (Pain 4, Budget 4, Reach 3, Timing 4), all [ASSUMPTION].\n\nFirmographics: US B2B SaaS, 100–150 staff, assumed Series B.\nTechnographics: [ASSUMPTION] a spreadsheet checklist and issue tracker; no claim about any named vendor.\nTrigger: several departments collecting evidence for a first annual audit.\nBuyer: Compliance Manager champion; Director of Security or finance sponsor [ASSUMPTION]. KPI: percentage of requests accepted by the internal reviewer on the first pass.\nCore pain: unclear ownership creates escalations and makes the manager appear unprepared.\nFeature mapping: named assignments and exportable checklist support coordination; export completeness is not evidence validity.\nMessaging angle: bring scattered evidence ownership into one review queue.\nProof hook: reviewer acceptance and rework logs would be useful. They are unavailable.\nList filters: Compliance Manager/GRC Manager, 100–150 staff, US, B2B SaaS, first annual audit, multiple evidence owners. Verify the role and need rather than treating a title as authority.\n\n## Narrowing and specificity check\n\nStart with ICP 1 and ICP 2 as a secondary hypothesis. Do not target all SaaS. First-audit trigger + company range + named coordinator role narrows the test. Whether 500–5,000 matching contacts exist is UNKNOWN: no LinkedIn/Apollo search or count was performed. If too few are later observed, expand title variants before broadening company types; if too many, tighten the audit window. A budget discussion must validate the $12,000 assumption before prioritizing accounts.\n\nHandoff decision: Prioritize US 60–100-person B2B SaaS preparing its first annual audit; treat evidence ownership as the leading pain hypothesis.\n",
+      "consumer_excerpt": "Prioritize US 60–100-person B2B SaaS preparing its first annual audit",
+      "data_used": "Full upstream output preserved in actual input.",
+      "transformation": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "omissions": "No external verification.",
+      "uncertainties": [
+        "Fictional assumptions and same-model evaluation; no market proof."
+      ]
+    }
+  ],
+  "input": {
+    "path": "revisions/000012/input.json",
+    "sha256": "f9b9ee289f6608a388375ed8357eb7d8f8d43df447657381f67e2aee6502c27a"
+  },
+  "output": {
+    "path": "revisions/000012/output.md",
+    "sha256": "a699542a1a85068ad1a87e40acdbfda83fc70cd4f269ab3f2974a92c64d0f296"
+  },
+  "additional_artifacts": []
+}

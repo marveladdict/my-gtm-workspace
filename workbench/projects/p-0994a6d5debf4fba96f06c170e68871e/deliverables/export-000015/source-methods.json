@@ -1,0 +1,169 @@
+{
+  "steps": [
+    {
+      "id": "diagnosis",
+      "skill": "outbound-analyst",
+      "reason": "Separate delivery, targeting and message hypotheses.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original outbound-analyst required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-e56a2de19d92",
+      "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+      "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+      "review": {
+        "skill_id": "skill-e56a2de19d92",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "User-supplied fictional campaign metrics/context"
+        ],
+        "optional_external": false,
+        "evidence_lines": [
+          14,
+          27,
+          169,
+          188
+        ],
+        "notes": "The diagnostic rules, benchmark tables, and output format are all inline. Treat numerical benchmark and causal statements as unverified source assertions, not independently established research.",
+        "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+        "skill_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+          "reviewer": "Codex, same model as application; not independent",
+          "reviewed_on": "2026-10-25T09:53:54.581237+00:00",
+          "review_document": "validation/phase-7-workbench/reviews/p-0994a6d5debf4fba96f06c170e68871e.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase7-c-text",
+        "run_id": "p-0994a6d5debf4fba96f06c170e68871e"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "metrics",
+      "skill": "email-metrics-benchmarks",
+      "reason": "Reconcile denominators and avoid unsupported benchmark conclusions.",
+      "depends_on": [
+        "diagnosis"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original email-metrics-benchmarks required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-57cadf8fc40a",
+      "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+      "source_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+      "review": {
+        "skill_id": "skill-57cadf8fc40a",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          11,
+          13,
+          20,
+          22,
+          46,
+          95,
+          118
+        ],
+        "notes": "The metrics, diagnostic framework, and copy checklist are present for supplied fictional campaign figures. Numerical benchmarks are source assertions rather than verified evidence or promised results; verification services are optional.",
+        "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+        "skill_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+          "reviewer": "Codex, same model as application; not independent",
+          "reviewed_on": "2026-10-25T09:53:54.581277+00:00",
+          "review_document": "validation/phase-7-workbench/reviews/p-0994a6d5debf4fba96f06c170e68871e.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase7-c-text",
+        "run_id": "p-0994a6d5debf4fba96f06c170e68871e"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Hold audience, delivery and offer constant while testing one opener.",
+      "depends_on": [
+        "diagnosis",
+        "metrics"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "review": {
+        "skill_id": "skill-764451ec2f90",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional baseline/context or explicit missing-baseline status"
+        ],
+        "optional_external": true,
+        "evidence_lines": [
+          38,
+          40,
+          52,
+          78,
+          94,
+          182,
+          214
+        ],
+        "notes": "The core experiment-design deliverable is an inline plan with hypothesis, one variable, controls and success criteria. Launch, metrics retrieval, exact power calculations and later result evaluation are separate scopes; the sample-size table is an unverified heuristic.",
+        "path": "skills-library/optimization/experiment-design/SKILL.md",
+        "skill_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+          "reviewer": "Codex, same model as application; not independent",
+          "reviewed_on": "2026-10-25T09:53:54.581305+00:00",
+          "review_document": "validation/phase-7-workbench/reviews/p-0994a6d5debf4fba96f06c170e68871e.json"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase7-c-text",
+        "run_id": "p-0994a6d5debf4fba96f06c170e68871e"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    }
+  ]
+}

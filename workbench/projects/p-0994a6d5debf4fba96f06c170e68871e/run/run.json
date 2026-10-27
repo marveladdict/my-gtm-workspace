@@ -1,0 +1,28 @@
+{
+  "operator": "Codex",
+  "external_actions": [],
+  "imported_code_executed": false,
+  "status": "PARTIAL",
+  "applications": [
+    {
+      "step": "diagnosis",
+      "record": "revisions/000008/record.json"
+    },
+    {
+      "step": "metrics",
+      "record": "revisions/000010/record.json"
+    },
+    {
+      "step": "experiment",
+      "record": "revisions/000012/record.json"
+    }
+  ],
+  "final_deliverable": {
+    "path": "revisions/000014/strategy.md",
+    "sha256": "0b5ed00603141536f8172e4cd127d361f6e92110afc91133adaf35725430d7e5"
+  },
+  "synthesis_input": {
+    "path": "revisions/000014/synthesis-input.json",
+    "sha256": "6d94cefb14a37ea0ba72cfcde7bc562d1d5999efedcd09fbf9ff21e178684643"
+  }
+}

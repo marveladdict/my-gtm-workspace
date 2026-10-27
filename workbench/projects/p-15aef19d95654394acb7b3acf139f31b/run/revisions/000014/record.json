@@ -1,0 +1,82 @@
+{
+  "skill_id": "skill-08154f647a95",
+  "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+  "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+  "reason": "Develop positioning and initial channel messages.",
+  "step": "offer",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+    "reviewer": "Codex, same model as application; not independent",
+    "reviewed_on": "2026-10-25T09:53:54.525174+00:00",
+    "review_document": "validation/phase-7-workbench/reviews/p-15aef19d95654394acb7b3acf139f31b.json"
+  },
+  "status": "PASS",
+  "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+  "method_requirements_followed": [
+    {
+      "requirement": "feature-outcome ladder",
+      "output_excerpt": "Feature → capability → benefit → outcome"
+    },
+    {
+      "requirement": "three offer levels",
+      "output_excerpt": "## Level 3"
+    },
+    {
+      "requirement": "channel drafts and quality review",
+      "output_excerpt": "under 80 characters"
+    },
+    {
+      "requirement": "proof not fabricated",
+      "output_excerpt": "Customer metrics: NONE"
+    }
+  ],
+  "evaluation_findings": [
+    "Same-model review: original fictional-text structure applied, source assumptions and proof limits retained. The pain analysis is hypothetical and does not assert observed account research; no pain exceeds the outreach threshold."
+  ],
+  "incomplete_requirements": [],
+  "handoffs": [
+    {
+      "producer": "icp",
+      "consumer": "offer",
+      "source_artifact": "revisions/000010/output.md",
+      "source_sha256": "8d08eff85f827665150b7676e70cf9dc21c4e64864782cf8d320568158bb30da",
+      "source_excerpt": "# AuditSprout — ICP hypotheses\n\nOriginal method: `skills-library/gtm-strategy/icp-definer/SKILL.md`.\nFictional input: evidence-owner assignment, deadlines and checklist export; US software teams, 40–150 staff; $12,000/year price hypothesis; no customers or verified results. No website is needed because a product description is supplied.\n\nAll targeting filters, stack suggestions, authority, trigger relevance and scores below are [ASSUMPTION]. Scores are model judgments, not research. Proof and contact counts remain unknown.\n\n## Three hypotheses and ranking\n\n| Hypothesis | Firmographics and stack hypothesis | Trigger; buyer and KPI | Pain | Budget | Reach | Timing | Total |\n|---|---|---|---:|---:|---:|---:|---:|\n| First-audit owner | US B2B SaaS, 60–100 staff, [ASSUMPTION] Series A/B, shared documents and ticketing | First annual audit evidence deadline; Director of Security; overdue evidence requests | 5 | 4 | 3 | 5 | 17/20 |\n| Compliance coordinator | US B2B SaaS, 100–150 staff, [ASSUMPTION] Series B, spreadsheet checklist and issue tracker | First annual audit with several department owners; Compliance Manager; requests accepted by internal reviewer | 4 | 4 | 3 | 4 | 15/20 |\n| Founder-led readiness | US B2B SaaS, 40–59 staff, [ASSUMPTION] Seed/A, shared drive | First audit with no dedicated security leader; CTO; engineering interruptions | 4 | 2 | 3 | 3 | 12/20 |\n\n## ICP 1 — First-audit owner\n\nScore: 17/20 (Pain 5, Budget 4, Reach 3, Timing 5), all [ASSUMPTION].\n\nFirmographics: US B2B subscription software, 60–100 employees, assumed Series A/B. Stage is a hypothesis, not an exclusion if otherwise qualified.\nTechnographics: [ASSUMPTION] a shared document checklist plus ticketing; no claim of verified integrations.\nTrigger: first annual audit evidence window approaching; [ASSUMPTION] ten or more internal owners need coordination. Verify the deadline in an authorized future conversation.\nBuyer: Director of Security as champion; CFO/CTO budget approval remains unknown. KPI: number of overdue evidence requests, measured weekly.\nCore pain: unresolved ownership forces repeated reminders and leaves the champion uncertain about reviewer readiness.\nFeature mapping: assign named owners; track deadlines; export checklist for internal review. This does not certify an audit.\nMessaging angle: make each evidence request accountable before the review deadline.\nProof hook: a prospect-approved before/after overdue-request count would be relevant. No such proof exists; do not claim improvement.\nList filters: Director/Head of Security titles, 60–100 staff, US headquarters, B2B SaaS, first-audit timing signal, document/checklist workflow hypothesis. Funding and stack require verification.\n\n## ICP 2 — Compliance coordinator\n\nScore: 15/20 (Pain 4, Budget 4, Reach 3, Timing 4), all [ASSUMPTION].\n\nFirmographics: US B2B SaaS, 100–150 staff, assumed Series B.\nTechnographics: [ASSUMPTION] a spreadsheet checklist and issue tracker; no claim about any named vendor.\nTrigger: several departments collecting evidence for a first annual audit.\nBuyer: Compliance Manager champion; Director of Security or finance sponsor [ASSUMPTION]. KPI: percentage of requests accepted by the internal reviewer on the first pass.\nCore pain: unclear ownership creates escalations and makes the manager appear unprepared.\nFeature mapping: named assignments and exportable checklist support coordination; export completeness is not evidence validity.\nMessaging angle: bring scattered evidence ownership into one review queue.\nProof hook: reviewer acceptance and rework logs would be useful. They are unavailable.\nList filters: Compliance Manager/GRC Manager, 100–150 staff, US, B2B SaaS, first annual audit, multiple evidence owners. Verify the role and need rather than treating a title as authority.\n\n## Narrowing and specificity check\n\nStart with ICP 1 and ICP 2 as a secondary hypothesis. Do not target all SaaS. First-audit trigger + company range + named coordinator role narrows the test. Whether 500–5,000 matching contacts exist is UNKNOWN: no LinkedIn/Apollo search or count was performed. If too few are later observed, expand title variants before broadening company types; if too many, tighten the audit window. A budget discussion must validate the $12,000 assumption before prioritizing accounts.\n\nHandoff decision: Prioritize US 60–100-person B2B SaaS preparing its first annual audit; treat evidence ownership as the leading pain hypothesis.\n",
+      "consumer_excerpt": "Prioritize US 60–100-person B2B SaaS",
+      "data_used": "Full upstream output preserved in actual input.",
+      "transformation": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "omissions": "No external verification.",
+      "uncertainties": [
+        "Fictional assumptions and same-model evaluation; no market proof."
+      ]
+    },
+    {
+      "producer": "persona",
+      "consumer": "offer",
+      "source_artifact": "revisions/000012/output.md",
+      "source_sha256": "a699542a1a85068ad1a87e40acdbfda83fc70cd4f269ab3f2974a92c64d0f296",
+      "source_excerpt": "# AuditSprout — buyer personas\n\nOriginal: `skills-library/gtm-strategy/persona-definer/SKILL.md`.\nActual upstream: first-audit ICP cards. Product, $12,000/year price hypothesis and no existing users are supplied. Day-to-day compliance/security users and contract approvers below are [ASSUMPTION]. The original $5–50K→Director seniority mapping is a heuristic, not verified buying authority.\n\nPrioritize US 60–100-person B2B SaaS preparing its first annual audit; treat evidence ownership as the leading pain hypothesis.\n\n## Three role hypotheses\n\nAll titles, team sizes, reporting lines, channels, triggers and scores are [ASSUMPTION].\n\n| Role | Team; reports to; decision role | Personal pain; KPI; channel | Pain | Power | Reach | Timing | Total |\n|---|---|---|---:|---:|---:|---:|---:|\n| Director of Security | 1–3 security staff; CTO; champion with budget influence | Chasing evidence makes them look unprepared; overdue requests; email | 5 | 4 | 3 | 5 | 17/20 |\n| Compliance Manager | 0–2 coordinators; security director; operational champion | Reopening incomplete requests; reviewer first-pass acceptance; email/LinkedIn | 5 | 3 | 3 | 4 | 15/20 |\n| CTO | 10–30 engineering staff; CEO; potential economic buyer | Audit interruptions consume engineering focus; unplanned engineering hours; email | 3 | 5 | 2 | 3 | 13/20 |\n\n## Persona 1 — Director of Security\n\nScore: 17/20 (Pain 5, Power 4, Reach 3, Timing 5), subjective [ASSUMPTION].\nTitles: Director of Security, Head of Security; add Security Lead only if duties and approval path fit.\nSeniority/team: director, 1–3 people [ASSUMPTION]; reports to CTO.\nDaily frustrations: repeated reminders, unresolved ownership, having to explain an incomplete queue to leadership. Promotion/credibility concern: being accountable for a deadline without control over other departments.\nPersonal KPIs: overdue evidence requests; aging of unowned requests. These are proposed measures, not a verified job description.\nDecision role: champion; $12,000 approval and procurement authority UNKNOWN. Confirm whether CTO/finance signs.\nTrigger: first annual audit evidence collection begins.\nMessaging hook: eliminate ambiguous request ownership so you can report what is ready for review.\nProof needed: a permissioned request-aging comparison or peer reference. None exists; use a product walk-through without improvement claims.\nChannel/timing/tone: brief, concrete email at the start of evidence collection; business-day timing is untested. LinkedIn is a possible follow-up channel, not an authorized action.\nFilters: stated title variants + primary ICP + first-audit signal; validate responsibilities and timing rather than inferring them from a title.\n\n## Persona 2 — Compliance Manager\n\nScore: 15/20 (Pain 5, Power 3, Reach 3, Timing 4), subjective [ASSUMPTION].\nTitles: Compliance Manager, GRC Manager, Security Compliance Manager.\nSeniority/team: manager, 0–2 coordinators; reports to Director/Head of Security [ASSUMPTION].\nDaily frustrations: duplicate requests, incomplete evidence, manually reconciling owners. Career concern: appearing disorganized when reviewers reopen work.\nPersonal KPIs: first-pass internal reviewer acceptance; count of reopened requests.\nDecision role: operational champion; approver and budget UNKNOWN.\nTrigger: multiple departments start submitting evidence for a first annual audit.\nMessaging hook: eliminate scattered ownership so you can hand the reviewer a traceable request queue.\nProof needed: a sample workflow showing owner, due date and review status. No customer result is available.\nChannel/timing/tone: concise email with a request-queue example before an internal review meeting; follow-up preferences require confirmation.\nFilters: exact titles, 60–150-person US B2B SaaS, multi-owner first audit. No scraped profiles or contact list.\n\n## Narrowness check\n\nThe 500–5,000-contact criterion remains UNKNOWN. If a later authorized count is too low, expand title variants before loosening the company/trigger definition; if too high, tighten the first-audit window. Test the champion/approver split in discovery. Never infer purchase authority from price alone.\n\nHandoff decision: Lead with the Director of Security's overdue-request problem; treat the Compliance Manager as a possible champion and confirm who signs.\n",
+      "consumer_excerpt": "Lead with the Director of Security's overdue-request problem",
+      "data_used": "Full upstream output preserved in actual input.",
+      "transformation": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence.",
+      "omissions": "No external verification.",
+      "uncertainties": [
+        "Fictional assumptions and same-model evaluation; no market proof."
+      ]
+    }
+  ],
+  "input": {
+    "path": "revisions/000014/input.json",
+    "sha256": "b9f6cead7dad1596fd0ba35db80733ebc2f31d6068886d61c2bf99ab37472b95"
+  },
+  "output": {
+    "path": "revisions/000014/output.md",
+    "sha256": "71be2680b61d50d7f65acf1b809c099bba67e7095e5443c0bab350f747a34db2"
+  },
+  "additional_artifacts": []
+}

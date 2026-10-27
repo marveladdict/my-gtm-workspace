@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+  "status": "IN_PROGRESS",
+  "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+  "brief": {
+    "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout.",
+    "business": "AuditSprout is an invented evidence-request SaaS for US B2B software teams, 40–150 employees, preparing their first annual security audit. Price hypothesis $12000/year. No customers or verified results. The product assigns evidence owners, tracks deadlines and exports a review checklist. No audit or certification guarantee.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Prioritize narrow company hypotheses.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Map users, champions and budget owners.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original persona-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Develop positioning and initial channel messages.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original offer-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "angles",
+      "skill": "campaign-angle-finder",
+      "reason": "Compare pain-led outreach angles.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original campaign-angle-finder required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Define measurement and a single-variable experiment.",
+      "depends_on": [
+        "angles"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ],
+  "queries": [
+    "Define ICP for fictional SaaS.",
+    "Define buyer personas.",
+    "Frame our offer as an outcome value proposition.",
+    "Find campaign angles for outbound email.",
+    "Design a controlled experiment."
+  ],
+  "records": {
+    "icp": {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "reason": "Prioritize narrow company hypotheses.",
+      "step": "icp",
+      "review": {
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+        "reviewer": "Codex, same model as application; not independent",
+        "reviewed_on": "2026-10-25T09:53:54.525091+00:00",
+        "review_document": "validation/phase-7-workbench/reviews/p-15aef19d95654394acb7b3acf139f31b.json"
+      },
+      "status": "PASS",
+      "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+      "method_requirements_followed": [
+        {
+          "requirement": "supplied intake and assumptions",
+          "output_excerpt": "no customers or verified results"
+        },
+        {
+          "requirement": "three scored hypotheses",
+          "output_excerpt": "17/20"
+        },
+        {
+          "requirement": "top two full cards",
+          "output_excerpt": "## ICP 2"
+        },
+        {
+          "requirement": "narrowing and specificity check",
+          "output_excerpt": "500–5,000"
+        }
+      ],
+      "evaluation_findings": [
+        "Same-model qualitative review: supplied brief preserved, required method structure and arithmetic checked; hypotheses and missing proof remain explicit. No independent semantic or commercial validation."
+      ],
+      "incomplete_requirements": [],
+      "handoffs": [],
+      "input": {
+        "path": "revisions/000010/input.json",
+        "sha256": "fa253d9456801967e88a880283cab4b53bfdf6aac8d38ad26d240c5ca279400f"
+      },
+      "output": {
+        "path": "revisions/000010/output.md",
+        "sha256": "8d08eff85f827665150b7676e70cf9dc21c4e64864782cf8d320568158bb30da"
+      },
+      "additional_artifacts": []
+    }
+  },
+  "started": {
+    "icp": {
+      "input": "revisions/000009/input.json",
+      "instructions": "revisions/000009/CODEX.md"
+    }
+  },
+  "files": {
+    "revisions/000002/plan.json": "8ad1e70e308db13e0805fed3d094a7d2cdf8b351977091196063ee727e6f6f79",
+    "revisions/000003/plan.json": "1398b6e059c0b9605d09fbe6506fc566b280a1ae9c75d9379181096616283f5e",
+    "revisions/000004/plan.json": "a73a59d34c99cd7f3ed16bcb55b88243d05134840113ac0458cd269620dffca7",
+    "revisions/000005/plan.json": "d7df8458f140706b2211b4b110b328657d59b9c2d9e5dc3f9be5e8c8653de5f3",
+    "revisions/000006/plan.json": "5448d6a879e27beccca150f8ee7342edb5d63d5f33de9a3c862ce6f0b7c73d07",
+    "revisions/000007/approval-request.json": "51140312d0bec3602a0d06ca61b0a262ffbbe2ba3ec25165c66c66a0e0d00b7c",
+    "revisions/000008/plan.json": "bb36150261b0807152a146978b25ed952702634b2b64375c66d87ea1e5976b71",
+    "revisions/000009/input.json": "fa253d9456801967e88a880283cab4b53bfdf6aac8d38ad26d240c5ca279400f",
+    "revisions/000009/CODEX.md": "02250926724d0ed82c68dd4c2166e34d3297083e76c092b62089053b12c7c7c7",
+    "revisions/000010/input.json": "fa253d9456801967e88a880283cab4b53bfdf6aac8d38ad26d240c5ca279400f",
+    "revisions/000010/output.md": "8d08eff85f827665150b7676e70cf9dc21c4e64864782cf8d320568158bb30da",
+    "revisions/000010/record.json": "f890c85a0a3610615423758885d9f4c6dcff2f88abef5c501d9d4fc530596d08"
+  },
+  "authorization_id": "phase7-a-text",
+  "final": null,
+  "revision": 10,
+  "previous_sha256": "7c2e7da0257de216830c5ed0c2be95bbf8b7bfe5c1cd99ab7a8c8d0056ff031a",
+  "event": "step_recorded:icp",
+  "updated_at": "2026-10-25T09:56:43.341799+00:00",
+  "plan_ref": "revisions/000008/plan.json",
+  "approval_ref": "revisions/000007/approval-request.json",
+  "record_refs": {
+    "icp": "revisions/000010/record.json"
+  }
+}

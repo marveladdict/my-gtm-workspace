@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "approval_request_not_authority",
+  "run_id": "p-0994a6d5debf4fba96f06c170e68871e",
+  "run_directory": "workbench/projects/p-0994a6d5debf4fba96f06c170e68871e/run",
+  "objective": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+  "objective_sha256": "281084193d987c6ac810c7b21f593b441769253520688aeec120969e91e932c9",
+  "brief": {
+    "objective": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+    "business": "Fictional QueueFern training campaign. Synthetic prior cohort: 1000 attempted, 950 delivered, 30 replies, 5 positive replies, 2 meetings. Synthetic current cohort: 1000 attempted, 900 delivered, 18 replies, 3 positive replies, 1 meeting. Segments and copy changed together; cohorts are not randomized. Offers target operations directors at 50–200 person logistics firms; no live messages or logs exist.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "brief_sha256": "5fe816d6c33228aa16fe920678c18fb1b8b29437175fb7e23535d18a55b0c6e7",
+  "design": {
+    "queries": [
+      "Analyze an underperforming outbound campaign.",
+      "Interpret email campaign metrics and benchmarks.",
+      "Design a controlled experiment."
+    ],
+    "steps": [
+      {
+        "id": "diagnosis",
+        "skill": "outbound-analyst",
+        "reason": "Separate delivery, targeting and message hypotheses.",
+        "depends_on": [],
+        "requires": [
+          "business"
+        ],
+        "expects": "Original outbound-analyst required output with labeled assumptions and proof gaps.",
+        "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+      },
+      {
+        "id": "metrics",
+        "skill": "email-metrics-benchmarks",
+        "reason": "Reconcile denominators and avoid unsupported benchmark conclusions.",
+        "depends_on": [
+          "diagnosis"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Original email-metrics-benchmarks required output with labeled assumptions and proof gaps.",
+        "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+      },
+      {
+        "id": "experiment",
+        "skill": "experiment-design",
+        "reason": "Hold audience, delivery and offer constant while testing one opener.",
+        "depends_on": [
+          "diagnosis",
+          "metrics"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+        "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+      }
+    ]
+  },
+  "design_sha256": "05b8d3e2801501265828f7e22827e71218659904e76c7cfda590b49fbe9fa7a8",
+  "skills": [
+    {
+      "skill_id": "skill-e56a2de19d92",
+      "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+      "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+      "reason": "Separate delivery, targeting and message hypotheses.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original outbound-analyst required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "skill_id": "skill-57cadf8fc40a",
+      "path": "skills-library/sdr-tools/email-metrics-benchmarks/SKILL.md",
+      "source_sha256": "a8385f4559af8edda321e5ca6129b9150d60726234928c865f0e3b97b498e3ff",
+      "reason": "Reconcile denominators and avoid unsupported benchmark conclusions.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original email-metrics-benchmarks required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "reason": "Hold audience, delivery and offer constant while testing one opener.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ],
+  "scope": "fictional_text_only",
+  "allowed_operation": "Codex reads original Markdown and authors local text.",
+  "excluded_operations": [
+    "imported code",
+    "external actions",
+    "real customer data"
+  ],
+  "review_required": "Read every full original; record per-run reviews and applicable owner approval. A policy reviewer registers an expiring grant in hub/workflow-authorizations.json. This request cannot grant permission."
+}

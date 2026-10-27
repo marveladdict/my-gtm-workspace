@@ -1,0 +1,29 @@
+experiment:
+  name: queuefern-opener-only
+  hypothesis: "A coordination-pain opener improves positive replies for a fixed cohort."
+  type: copy-only
+  variable: first sentence only
+  constants: [audience, list eligibility, offer, subject, remaining body, CTA, sequence, infrastructure, schedule]
+success_criteria:
+  positive_reply_rate_target: 0.006
+  baseline: 0.003
+  minimum_sends_per_arm: 10000
+  measurement_date: 2026-11-23
+arms:
+  control:
+    smartlead_campaign_id: null
+    description: "Proposed control must be reconciled with actual baseline copy."
+  variant:
+    smartlead_campaign_id: null
+    description: "Only first sentence changes."
+results:
+  control_positive_reply_rate: null
+  variant_positive_reply_rate: null
+  winner: null
+  confidence: null
+  decision: null
+execution:
+  status: blocked
+  reasons: [no external authorization, no verified infrastructure, actual control copy missing, sample and window not observed]
+  timezone: America/Los_Angeles
+  proposed_start_date: 2026-11-02

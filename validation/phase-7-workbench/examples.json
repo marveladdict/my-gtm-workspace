@@ -1,0 +1,17 @@
+[
+  {
+    "scenario": "A",
+    "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+    "objective": "Develop an ICP, buyer personas, positioning, outbound messaging and measurement plan for fictional B2B SaaS launch AuditSprout."
+  },
+  {
+    "scenario": "B",
+    "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+    "objective": "Define market segments, buyer pain points, a service offer and acquisition messaging for fictional professional services firm CedarQuay Compliance."
+  },
+  {
+    "scenario": "C",
+    "project_id": "p-0994a6d5debf4fba96f06c170e68871e",
+    "objective": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment."
+  }
+]

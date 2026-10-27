@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+  "status": "IN_PROGRESS",
+  "objective": "Define market segments, buyer pain points, a service offer and acquisition messaging for fictional professional services firm CedarQuay Compliance.",
+  "brief": {
+    "objective": "Define market segments, buyer pain points, a service offer and acquisition messaging for fictional professional services firm CedarQuay Compliance.",
+    "business": "CedarQuay is an invented cybersecurity consulting service for US regional accounting firms, 30–100 staff, preparing a client security questionnaire. Proposed fixed-price $9000 four-week assessment, excluding remediation, certification and penetration testing. Buyer hypothesis managing partner; champion operations director. No customer outcomes or social proof exist.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Compare service-market account segments.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original icp-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Distinguish managing partner authority from operations champion.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original persona-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "pain",
+      "skill": "pain-identifier",
+      "reason": "Translate questionnaire friction into a ranked pain inventory.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original pain-identifier required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Package a bounded paid assessment and draft acquisition messages.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "pain"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original offer-definer required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "value",
+      "skill": "value-prop-lister",
+      "reason": "Audit claims and channel messaging against fictional source material.",
+      "depends_on": [
+        "offer",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original value-prop-lister required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ],
+  "queries": [
+    "Define market segments and ICP.",
+    "Define buyer personas.",
+    "Identify buyer pain points.",
+    "Define service offer and value proposition.",
+    "List and categorize our value propositions."
+  ],
+  "records": {},
+  "started": {
+    "icp": {
+      "input": "revisions/000009/input.json",
+      "instructions": "revisions/000009/CODEX.md"
+    }
+  },
+  "files": {
+    "revisions/000002/plan.json": "687b00ae1da495ecc93bee989dcce6e4759eaef13ea58313c2e4e946142c7096",
+    "revisions/000003/plan.json": "1bdb3ae06d600d88f3c14d4c5e4169e30cbd8e2a75fba5404d204d046fa18a24",
+    "revisions/000004/plan.json": "3a80a7d2b3213ea23f2a983310d7649f12b44f2808b8d1d4f9b3474ff32ec34a",
+    "revisions/000005/plan.json": "44e7ded62e46eee40a065419f3be3e9d8bf3998bc842b650c36081e48b639825",
+    "revisions/000006/plan.json": "4cfd65c07c6d052e4b989244e6ce4c8339c5284e6601cd97d8ddbc991078ebec",
+    "revisions/000007/approval-request.json": "267065744034ea2ba28f8367997a1f915b3b98ecb770dc2ecc4363f198dad8a8",
+    "revisions/000008/plan.json": "9981dfee57a5d3fb0dd35b278293bb91f1fd02b7aebd8dc0245981f91b496016",
+    "revisions/000009/input.json": "3e1bcf0bf97fc526dff3d02849b9a31937d7199d67be61737e6645a7554df92a",
+    "revisions/000009/CODEX.md": "8fe40c107810c765a5c1b90deb511f9373aeefd9df1d33d690c5508da3a59211"
+  },
+  "authorization_id": "phase7-b-text",
+  "final": null,
+  "revision": 9,
+  "previous_sha256": "1debba10932c15d21e13cd1630ff08b11e9da63a0e0a4bd55254f77c827f44c4",
+  "event": "step_started:icp",
+  "updated_at": "2026-10-25T09:54:19.517590+00:00",
+  "plan_ref": "revisions/000008/plan.json",
+  "approval_ref": "revisions/000007/approval-request.json"
+}

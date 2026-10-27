@@ -1,0 +1,36 @@
+{
+  "operator": "Codex",
+  "external_actions": [],
+  "imported_code_executed": false,
+  "status": "PASS",
+  "applications": [
+    {
+      "step": "icp",
+      "record": "revisions/000010/record.json"
+    },
+    {
+      "step": "persona",
+      "record": "revisions/000012/record.json"
+    },
+    {
+      "step": "pain",
+      "record": "revisions/000014/record.json"
+    },
+    {
+      "step": "offer",
+      "record": "revisions/000016/record.json"
+    },
+    {
+      "step": "value",
+      "record": "revisions/000018/record.json"
+    }
+  ],
+  "final_deliverable": {
+    "path": "revisions/000020/strategy.md",
+    "sha256": "1d1347408c9382d482fdbb7c8664a1e7ffd8ac6a5895c3d40286c8d5b0042101"
+  },
+  "synthesis_input": {
+    "path": "revisions/000020/synthesis-input.json",
+    "sha256": "970f093a6e79c7caf45789de66ceb3ada7c107422dbb48b11b55a5aceb2dae29"
+  }
+}

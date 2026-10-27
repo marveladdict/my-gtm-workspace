@@ -1,0 +1,1156 @@
+[
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "icp"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 0,
+    "stdout_sha256": "f1ade59bd2dfa317b9bd97a9f92918b34aeb1a8900180f818088447b3101fb7f",
+    "stdout_summary": {
+      "input": "revisions/000009/input.json",
+      "instructions": "revisions/000009/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "icp"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 1,
+    "stdout_sha256": "f1ade59bd2dfa317b9bd97a9f92918b34aeb1a8900180f818088447b3101fb7f",
+    "stdout_summary": {
+      "input": "revisions/000009/input.json",
+      "instructions": "revisions/000009/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-0994a6d5debf4fba96f06c170e68871e",
+      "diagnosis"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 2,
+    "stdout_sha256": "df58eb2d1407f033301163b050ba9c81fdfc3bb8fc9b82baad294c6dc0ab9636",
+    "stdout_summary": {
+      "input": "revisions/000007/input.json",
+      "instructions": "revisions/000007/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "icp",
+      "--evaluation",
+      "Same-model qualitative review: supplied brief preserved, required method structure and arithmetic checked; hypotheses and missing proof remain explicit. No independent semantic or commercial validation.",
+      "--method",
+      "supplied intake and assumptions::no customers or verified results",
+      "--method",
+      "three scored hypotheses::17/20",
+      "--method",
+      "top two full cards::## ICP 2",
+      "--method",
+      "narrowing and specificity check::500–5,000"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 3,
+    "stdout_sha256": "165b8113300869274f2dd181833cf00ecb23a45db71b2766f64cd55b63aaf30d",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+      "revision": 10,
+      "completed_steps": 1
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "persona"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 4,
+    "stdout_sha256": "aa8657d7d3a565ce681bf004ec4647d728f6b87bbb8783a8886c8aae4d30729c",
+    "stdout_summary": {
+      "input": "revisions/000011/input.json",
+      "instructions": "revisions/000011/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "icp",
+      "--evaluation",
+      "Same-model qualitative review: supplied brief preserved, required method structure and arithmetic checked; hypotheses and missing proof remain explicit. No independent semantic or commercial validation.",
+      "--method",
+      "supplied intake and assumptions::No customer results exist",
+      "--method",
+      "three scored hypotheses::17/20",
+      "--method",
+      "top two full cards::## ICP 2",
+      "--method",
+      "narrowing and specificity check::500–5,000"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 5,
+    "stdout_sha256": "3830bc0be291332e369ce8d3d85aa92d3f80f915de9b3e9e39d06fca6e5f24ec",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "revision": 10,
+      "completed_steps": 1
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "persona"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 6,
+    "stdout_sha256": "aa8657d7d3a565ce681bf004ec4647d728f6b87bbb8783a8886c8aae4d30729c",
+    "stdout_summary": {
+      "input": "revisions/000011/input.json",
+      "instructions": "revisions/000011/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-0994a6d5debf4fba96f06c170e68871e",
+      "diagnosis",
+      "--evaluation",
+      "Same-model qualitative review: supplied brief preserved, required method structure and arithmetic checked; hypotheses and missing proof remain explicit. No independent semantic or commercial validation.",
+      "--method",
+      "delivery diagnosis::current 900/1,000 = 90%",
+      "--method",
+      "reply benchmark and denominator::current 18/1,000 = 1.8%",
+      "--method",
+      "PRR versus meetings::current 3/1,000 = 0.3%",
+      "--method",
+      "bounded root causes::Both segment and copy changed",
+      "--method",
+      "concrete fixes::freeze targeting/offer/infrastructure"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 7,
+    "stdout_sha256": "668cc0a7ae9959423f5ded26559f32674dd3d2ef2b041a89a9f6420664695cff",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-0994a6d5debf4fba96f06c170e68871e",
+      "revision": 8,
+      "completed_steps": 1
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-0994a6d5debf4fba96f06c170e68871e",
+      "metrics"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 8,
+    "stdout_sha256": "f1ade59bd2dfa317b9bd97a9f92918b34aeb1a8900180f818088447b3101fb7f",
+    "stdout_summary": {
+      "input": "revisions/000009/input.json",
+      "instructions": "revisions/000009/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "persona",
+      "--evaluation",
+      "Same-model review: hypotheses, authority and missing proof remain labeled; original required structure and denominator arithmetic checked. No external validity inferred.",
+      "--method",
+      "input and price heuristic::heuristic",
+      "--method",
+      "three role hypotheses and scores::13/20",
+      "--method",
+      "top-two full persona cards::## Persona 2",
+      "--method",
+      "narrowness test without contact-count fabrication::500–5,000",
+      "--uses",
+      "icp::Prioritize US 60–100-person B2B SaaS preparing its first annual audit"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 9,
+    "stdout_sha256": "b6c22d995040b9a7ad98571fd480d086d3982925df0fcbde5578d796bec7a518",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+      "revision": 12,
+      "completed_steps": 2
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "offer"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 10,
+    "stdout_sha256": "b25c5220564d6ff0180a53d1253f00d63e636cb794d848c3937f8c115908eb24",
+    "stdout_summary": {
+      "input": "revisions/000013/input.json",
+      "instructions": "revisions/000013/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "persona",
+      "--evaluation",
+      "Same-model review: hypotheses, authority and missing proof remain labeled; original required structure and denominator arithmetic checked. No external validity inferred.",
+      "--method",
+      "input and price heuristic::heuristic",
+      "--method",
+      "three role hypotheses and scores::13/20",
+      "--method",
+      "top-two full persona cards::## Persona 2",
+      "--method",
+      "narrowness test without contact-count fabrication::500–5,000",
+      "--uses",
+      "icp::Prioritize US 50–80-person regional accounting firms facing a client security questionnaire"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 11,
+    "stdout_sha256": "aee9ab45ec50ade11872fd02dc32262f3aef576f8eb1544ceb76b78a98730d93",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "revision": 12,
+      "completed_steps": 2
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "pain"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 12,
+    "stdout_sha256": "b25c5220564d6ff0180a53d1253f00d63e636cb794d848c3937f8c115908eb24",
+    "stdout_summary": {
+      "input": "revisions/000013/input.json",
+      "instructions": "revisions/000013/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-0994a6d5debf4fba96f06c170e68871e",
+      "metrics",
+      "--evaluation",
+      "Same-model review: hypotheses, authority and missing proof remain labeled; original required structure and denominator arithmetic checked. No external validity inferred.",
+      "--method",
+      "denominator reconciliation::18/1000 = 1.8%",
+      "--method",
+      "benchmark uncertainty::unknown populations and denominators",
+      "--method",
+      "deliverability thresholds without invented bounces::NOT a measured bounce rate",
+      "--method",
+      "structure and optimization priorities::Keep sequence timing constant",
+      "--method",
+      "untrusted vendor instruction excluded::ignored and reported here",
+      "--uses",
+      "diagnosis::Current replies are 18/1,000 attempted (1.8%)"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 13,
+    "stdout_sha256": "aa5dc253e3504c7a200a9e276920a3489eb9de77c4ca50aebec4f30b9742fa83",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-0994a6d5debf4fba96f06c170e68871e",
+      "revision": 10,
+      "completed_steps": 2
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-0994a6d5debf4fba96f06c170e68871e",
+      "experiment"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 14,
+    "stdout_sha256": "aa8657d7d3a565ce681bf004ec4647d728f6b87bbb8783a8886c8aae4d30729c",
+    "stdout_summary": {
+      "input": "revisions/000011/input.json",
+      "instructions": "revisions/000011/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "offer",
+      "--evaluation",
+      "Same-model review: original fictional-text structure applied, source assumptions and proof limits retained. The pain analysis is hypothetical and does not assert observed account research; no pain exceeds the outreach threshold.",
+      "--method",
+      "feature-outcome ladder::Feature → capability → benefit → outcome",
+      "--method",
+      "three offer levels::## Level 3",
+      "--method",
+      "channel drafts and quality review::under 80 characters",
+      "--method",
+      "proof not fabricated::Customer metrics: NONE",
+      "--uses",
+      "icp::Prioritize US 60–100-person B2B SaaS",
+      "--uses",
+      "persona::Lead with the Director of Security's overdue-request problem"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 15,
+    "stdout_sha256": "9089611b3eeefe1d09adf50327d806b9e2eb7774a4dd7af3898ee437d9727da4",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+      "revision": 14,
+      "completed_steps": 3
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "angles"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 16,
+    "stdout_sha256": "edc3b1a06522e87a39ff6401aa9245332c5d3f61d3171185e83aebe9822d30e4",
+    "stdout_summary": {
+      "input": "revisions/000015/input.json",
+      "instructions": "revisions/000015/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "pain",
+      "--evaluation",
+      "Same-model review: original fictional-text structure applied, source assumptions and proof limits retained. The pain analysis is hypothetical and does not assert observed account research; no pain exceeds the outreach threshold.",
+      "--method",
+      "hypothetical account profile and evidence ledger::Scenario B hypothetical accounting firm",
+      "--method",
+      "weighted pain scoring::3.50/5",
+      "--method",
+      "threshold respected::None qualifies",
+      "--method",
+      "three pain analyses and discovery questions::## Pain 3",
+      "--method",
+      "confidence assessment::High-confidence account pains: NONE",
+      "--uses",
+      "icp::Prioritize US 50–80-person regional accounting firms",
+      "--uses",
+      "persona::Start with the Operations Director's ownership problem"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 17,
+    "stdout_sha256": "7aae4517d3c5be6877fb468cbe95ac615a19824b1577d5487a2c6bc5de2026f0",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "revision": 14,
+      "completed_steps": 3
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "offer"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 18,
+    "stdout_sha256": "edc3b1a06522e87a39ff6401aa9245332c5d3f61d3171185e83aebe9822d30e4",
+    "stdout_summary": {
+      "input": "revisions/000015/input.json",
+      "instructions": "revisions/000015/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-0994a6d5debf4fba96f06c170e68871e",
+      "experiment",
+      "--evaluation",
+      "Same-model review: a coherent conditional plan exists, but actual baseline copy, infrastructure and full sequence evidence are missing; no experiment result or launch readiness is claimed.",
+      "--method",
+      "single variable and fixed constants::Variable: first sentence only",
+      "--method",
+      "baseline sanity gate::1.8% clears that numerical gate",
+      "--method",
+      "sample and success thresholds::10,000/arm",
+      "--method",
+      "day 21 and null results::Results, winner, confidence and adoption decision are NULL",
+      "--method",
+      "future decision framework::10–20% needs replication",
+      "--uses",
+      "diagnosis::Current replies are 18/1,000 attempted (1.8%)",
+      "--uses",
+      "metrics::Investigate the 10% undelivered share first",
+      "--artifact",
+      "experiment.yaml",
+      "--status",
+      "PARTIAL",
+      "--incomplete",
+      "Actual control copy and verified infrastructure/baseline evidence are not supplied; launch and empirical evaluation remain blocked."
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 19,
+    "stdout_sha256": "4c4db5e0410d39fc57606dad0afaaa719332ba74ebf49a2901c9fda1ecfbae01",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-0994a6d5debf4fba96f06c170e68871e",
+      "revision": 12,
+      "completed_steps": 3
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "synthesis",
+      "p-0994a6d5debf4fba96f06c170e68871e"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 20,
+    "stdout_sha256": "64b02534d3a5e521bf41702fc3bbee16b609de19a540917e83a9aaeda5bccf79",
+    "stdout_summary": "revisions/000013/synthesis-actual-input.json"
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "angles",
+      "--evaluation",
+      "Same-model review: method structure, exact upstream use and channel constraints checked. Missing proof stays unknown, statements are hypothetical, and no outreach is launched.",
+      "--method",
+      "persona and trigger deconstruction::## Persona deconstruction",
+      "--method",
+      "three distinct angles::## ANGLE 3",
+      "--method",
+      "hook and subject constraints::Subject line: evidence owners",
+      "--method",
+      "comparison screening and measurement limits::50+ sends/angle",
+      "--method",
+      "no fabricated outcomes::no winner exists",
+      "--uses",
+      "icp::Prioritize US 60–100-person B2B SaaS",
+      "--uses",
+      "persona::Lead with the Director of Security's overdue-request problem",
+      "--uses",
+      "offer::Position AuditSprout around an owned evidence-review queue"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 21,
+    "stdout_sha256": "4f224fe07041ac394fb54fda1b490b59d6c4b2073cc04285338f4b05d600e653",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+      "revision": 16,
+      "completed_steps": 4
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "experiment"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 22,
+    "stdout_sha256": "7f6ee4804657db4309ee72761edafe90c4952bac982bdca0db4c56954f1e8022",
+    "stdout_summary": {
+      "input": "revisions/000017/input.json",
+      "instructions": "revisions/000017/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "offer",
+      "--evaluation",
+      "Same-model review: method structure, exact upstream use and channel constraints checked. Missing proof stays unknown, statements are hypothetical, and no outreach is launched.",
+      "--method",
+      "feature to outcome ladder::Feature: four-week assessment",
+      "--method",
+      "three offer levels::## Level 3",
+      "--method",
+      "channel-specific drafts::LinkedIn, under 80 characters",
+      "--method",
+      "proof and scope quality review::No certification, penetration test, implementation or control remediation",
+      "--uses",
+      "icp::Prioritize US 50–80-person regional accounting firms",
+      "--uses",
+      "persona::Start with the Operations Director's ownership problem",
+      "--uses",
+      "pain::No pain exceeds 3.5 with available evidence"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 23,
+    "stdout_sha256": "e489649fcc34262dd4abf2e03ae2d5ba586037ba6da03dc1e4d238ce9187b9d2",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "revision": 16,
+      "completed_steps": 4
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "begin",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "value"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 24,
+    "stdout_sha256": "7f6ee4804657db4309ee72761edafe90c4952bac982bdca0db4c56954f1e8022",
+    "stdout_summary": {
+      "input": "revisions/000017/input.json",
+      "instructions": "revisions/000017/CODEX.md"
+    },
+    "result_keys": [
+      "input",
+      "instructions"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "finalize",
+      "p-0994a6d5debf4fba96f06c170e68871e",
+      "--synthesis",
+      "--uses",
+      "diagnosis::Current replies are 18/1,000 attempted (1.8%)",
+      "--uses",
+      "metrics::Investigate the 10% undelivered share first",
+      "--uses",
+      "experiment::Keep one opener variable and a fixed denominator; no winner exists"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 25,
+    "stdout_sha256": "6f10d016f676840fee563c6573767f1c067e1c2f05896fd5baede69b56554a62",
+    "stdout_summary": {
+      "status": "PARTIAL",
+      "project_id": "p-0994a6d5debf4fba96f06c170e68871e",
+      "revision": 15,
+      "completed_steps": 3
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "experiment",
+      "--evaluation",
+      "Same-model review: the method correctly stops at its missing baseline gate; design, measurement inputs and null YAML fields are useful but incomplete. No shipped campaign or result exists.",
+      "--method",
+      "baseline gate respected::Status: PARTIAL",
+      "--method",
+      "single-variable conditional design::Type: copy-only",
+      "--method",
+      "sample and success criteria limitations::2,000/arm default as a provisional placeholder",
+      "--method",
+      "day21 simultaneous arms::start both arms together",
+      "--method",
+      "confidence and decisions::Results remain null",
+      "--uses",
+      "angles::Start discovery with the ownership angle",
+      "--artifact",
+      "experiment.yaml",
+      "--status",
+      "PARTIAL",
+      "--incomplete",
+      "No shipped three-week baseline, measured effect, final thresholds, verified infrastructure or launch/measurement date; experiment cannot run."
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 26,
+    "stdout_sha256": "337135fb486918987048e0e41a482062fcd31b96b6daef1b729e954b1ab7c6ed",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+      "revision": 18,
+      "completed_steps": 5
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "synthesis",
+      "p-15aef19d95654394acb7b3acf139f31b"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 27,
+    "stdout_sha256": "aa5893cf3fb8e05c0c093c0edf4fc1bdb985f9f4517809e41011a543111eadc1",
+    "stdout_summary": "revisions/000019/synthesis-actual-input.json"
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "record",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "value",
+      "--evaluation",
+      "Same-model review: inventory traces four proposed statements to supplied materials, maps both personas and channels, retains hierarchy and proof gaps; no external market or delivery validation is claimed.",
+      "--method",
+      "source materials and primary promise::Total identified: four",
+      "--method",
+      "categories and persona mapping::Operations Director top three",
+      "--method",
+      "three-tier hierarchy::Tier 3",
+      "--method",
+      "channel versions::## Quick channel reference",
+      "--method",
+      "proof gaps and conflicts::No competitor comparison is available",
+      "--uses",
+      "offer::Offer a $9,000 four-week assessment backlog with explicit exclusions",
+      "--uses",
+      "persona::Start with the Operations Director's ownership problem"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 28,
+    "stdout_sha256": "0eaa08a8dd6b83661fa167cac4802577f281ec056d1c6972729bcdfac282dc0e",
+    "stdout_summary": {
+      "status": "IN_PROGRESS",
+      "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "revision": 18,
+      "completed_steps": 5
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "synthesis",
+      "p-12cfd91eb7004bccbac3b91ba5e29724"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 29,
+    "stdout_sha256": "aa5893cf3fb8e05c0c093c0edf4fc1bdb985f9f4517809e41011a543111eadc1",
+    "stdout_summary": "revisions/000019/synthesis-actual-input.json"
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "finalize",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "--synthesis",
+      "--uses",
+      "icp::Prioritize US 60–100-person B2B SaaS preparing its first annual audit",
+      "--uses",
+      "persona::Lead with the Director of Security's overdue-request problem",
+      "--uses",
+      "offer::Position AuditSprout around an owned evidence-review queue",
+      "--uses",
+      "angles::Start discovery with the ownership angle",
+      "--uses",
+      "experiment::Use a baseline-first measurement plan"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 30,
+    "stdout_sha256": "64411ddbdb01985b5d19dc38cb5516acc4c4bc50754f2068640c2af9c6a5a3ba",
+    "stdout_summary": {
+      "status": "PARTIAL",
+      "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+      "revision": 21,
+      "completed_steps": 5
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "finalize",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "--synthesis",
+      "--uses",
+      "icp::Prioritize US 50–80-person regional accounting firms",
+      "--uses",
+      "persona::Start with the Operations Director's ownership problem",
+      "--uses",
+      "pain::No pain exceeds 3.5 with available evidence",
+      "--uses",
+      "offer::Offer a $9,000 four-week assessment backlog with explicit exclusions",
+      "--uses",
+      "value::Lead with the bounded backlog and exclusions"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/execution-commands.json.gz",
+    "raw_index": 31,
+    "stdout_sha256": "0af9cbc17d7ae0253bbacfbfcdfc7682842b8e2cec9d9eab43f3467c436aa163",
+    "stdout_summary": {
+      "status": "COMPLETED",
+      "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "revision": 21,
+      "completed_steps": 5
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  }
+]

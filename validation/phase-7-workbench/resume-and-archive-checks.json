@@ -1,0 +1,236 @@
+[
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "resume",
+      "p-15aef19d95654394acb7b3acf139f31b"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/resume-and-archive-checks.json.gz",
+    "raw_index": 0,
+    "stdout_sha256": "1f5e6b24193be6f8653d91f6961722eeff407705c7ba481a294e2c724c3350f7",
+    "stdout_summary": {
+      "status": "PARTIAL",
+      "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+      "revision": 21,
+      "completed_steps": 5
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "validate",
+      "p-15aef19d95654394acb7b3acf139f31b"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/resume-and-archive-checks.json.gz",
+    "raw_index": 1,
+    "stdout_sha256": "fa4960a66c9356ae8c9b0d1c51b9cfa746e11640d690161dd9c7a0b7eb8a2eb0",
+    "stdout_summary": {
+      "status": "PASS",
+      "revision": 21
+    },
+    "result_keys": [
+      "status",
+      "revision",
+      "records",
+      "execution",
+      "workflow"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "begin",
+      "p-15aef19d95654394acb7b3acf139f31b",
+      "icp"
+    ],
+    "returncode": 2,
+    "expected_returncode": 2,
+    "stderr": "Workbench error: Run is not ready for Codex. Use resume to see missing information, resources or authorization.\nUse resume PROJECT for the next action; use --help for command syntax.\n",
+    "raw_capture": "logs/resume-and-archive-checks.json.gz",
+    "raw_index": 2,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_summary": ""
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "resume",
+      "p-12cfd91eb7004bccbac3b91ba5e29724"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/resume-and-archive-checks.json.gz",
+    "raw_index": 3,
+    "stdout_sha256": "38b18424ff218ead72abc7bdaa5a1b36151294b490e2f519bf728c730014f513",
+    "stdout_summary": {
+      "status": "COMPLETED",
+      "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "revision": 21,
+      "completed_steps": 5
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "validate",
+      "p-12cfd91eb7004bccbac3b91ba5e29724"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/resume-and-archive-checks.json.gz",
+    "raw_index": 4,
+    "stdout_sha256": "a0dd7d9cae622be4bd8dc547c9d459ed00fda1f20d540b5141c8fcb165cbea7c",
+    "stdout_summary": {
+      "status": "PASS",
+      "revision": 21
+    },
+    "result_keys": [
+      "status",
+      "revision",
+      "records",
+      "execution",
+      "workflow"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "begin",
+      "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "icp"
+    ],
+    "returncode": 2,
+    "expected_returncode": 2,
+    "stderr": "Workbench error: Run is not ready for Codex. Use resume to see missing information, resources or authorization.\nUse resume PROJECT for the next action; use --help for command syntax.\n",
+    "raw_capture": "logs/resume-and-archive-checks.json.gz",
+    "raw_index": 5,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_summary": ""
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "resume",
+      "p-0994a6d5debf4fba96f06c170e68871e"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/resume-and-archive-checks.json.gz",
+    "raw_index": 6,
+    "stdout_sha256": "ec29d91d8833bc7006d3d7d4e2f14576f3bf83b83de5e261c961c70882321adf",
+    "stdout_summary": {
+      "status": "PARTIAL",
+      "project_id": "p-0994a6d5debf4fba96f06c170e68871e",
+      "revision": 15,
+      "completed_steps": 3
+    },
+    "result_keys": [
+      "project_id",
+      "status",
+      "saved_status",
+      "revision",
+      "objective",
+      "missing_information",
+      "plan",
+      "completed_steps",
+      "directory",
+      "final",
+      "notice",
+      "next_action"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "--json",
+      "validate",
+      "p-0994a6d5debf4fba96f06c170e68871e"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "raw_capture": "logs/resume-and-archive-checks.json.gz",
+    "raw_index": 7,
+    "stdout_sha256": "039aa0144f6f5ad5d1530382bc124ced3385c6584946317bd411f1bea7cb5672",
+    "stdout_summary": {
+      "status": "PASS",
+      "revision": 15
+    },
+    "result_keys": [
+      "status",
+      "revision",
+      "records",
+      "execution",
+      "workflow"
+    ]
+  },
+  {
+    "argv": [
+      "python3",
+      "-B",
+      "scripts/workbench.py",
+      "begin",
+      "p-0994a6d5debf4fba96f06c170e68871e",
+      "diagnosis"
+    ],
+    "returncode": 2,
+    "expected_returncode": 2,
+    "stderr": "Workbench error: Run is not ready for Codex. Use resume to see missing information, resources or authorization.\nUse resume PROJECT for the next action; use --help for command syntax.\n",
+    "raw_capture": "logs/resume-and-archive-checks.json.gz",
+    "raw_index": 8,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_summary": ""
+  }
+]

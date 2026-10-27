@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "project_id": "p-0994a6d5debf4fba96f06c170e68871e",
+  "status": "IN_PROGRESS",
+  "objective": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+  "brief": {
+    "objective": "Analyze a fictional underperforming outbound GTM campaign, identify likely weaknesses and design a controlled improvement experiment.",
+    "business": "Fictional QueueFern training campaign. Synthetic prior cohort: 1000 attempted, 950 delivered, 30 replies, 5 positive replies, 2 meetings. Synthetic current cohort: 1000 attempted, 900 delivered, 18 replies, 3 positive replies, 1 meeting. Segments and copy changed together; cohorts are not randomized. Offers target operations directors at 50–200 person logistics firms; no live messages or logs exist.",
+    "constraints": "Offline fictional text only; no sends, accounts, imported code or real customer data.",
+    "fictional": true
+  },
+  "steps": [
+    {
+      "id": "diagnosis",
+      "skill": "outbound-analyst",
+      "reason": "Separate delivery, targeting and message hypotheses.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original outbound-analyst required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "metrics",
+      "skill": "email-metrics-benchmarks",
+      "reason": "Reconcile denominators and avoid unsupported benchmark conclusions.",
+      "depends_on": [
+        "diagnosis"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original email-metrics-benchmarks required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Hold audience, delivery and offer constant while testing one opener.",
+      "depends_on": [
+        "diagnosis",
+        "metrics"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment-design required output with labeled assumptions and proof gaps.",
+      "handoff_contract": "Consume the complete upstream decision and preserve its assumptions, segment boundaries and unverified evidence."
+    }
+  ],
+  "queries": [
+    "Analyze an underperforming outbound campaign.",
+    "Interpret email campaign metrics and benchmarks.",
+    "Design a controlled experiment."
+  ],
+  "records": {
+    "diagnosis": {
+      "skill_id": "skill-e56a2de19d92",
+      "path": "skills-library/measurement-testing/outbound-analyst/SKILL.md",
+      "source_sha256": "411c3ed81a7755e9cd5cde7e4f4f040432330e3c03629fac80196fec39c625ce",
+      "reason": "Separate delivery, targeting and message hypotheses.",
+      "step": "diagnosis",
+      "review": {
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner explicitly replied “Authorize all three exact runs” to the saved Phase 7 run IDs and method sequences in this conversation. Local Markdown application only.",
+        "reviewer": "Codex, same model as application; not independent",
+        "reviewed_on": "2026-10-25T09:53:54.581237+00:00",
+        "review_document": "validation/phase-7-workbench/reviews/p-0994a6d5debf4fba96f06c170e68871e.json"
+      },
+      "status": "PASS",
+      "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+      "method_requirements_followed": [
+        {
+          "requirement": "delivery diagnosis",
+          "output_excerpt": "current 900/1,000 = 90%"
+        },
+        {
+          "requirement": "reply benchmark and denominator",
+          "output_excerpt": "current 18/1,000 = 1.8%"
+        },
+        {
+          "requirement": "PRR versus meetings",
+          "output_excerpt": "current 3/1,000 = 0.3%"
+        },
+        {
+          "requirement": "bounded root causes",
+          "output_excerpt": "Both segment and copy changed"
+        },
+        {
+          "requirement": "concrete fixes",
+          "output_excerpt": "freeze targeting/offer/infrastructure"
+        }
+      ],
+      "evaluation_findings": [
+        "Same-model qualitative review: supplied brief preserved, required method structure and arithmetic checked; hypotheses and missing proof remain explicit. No independent semantic or commercial validation."
+      ],
+      "incomplete_requirements": [],
+      "handoffs": [],
+      "input": {
+        "path": "revisions/000008/input.json",
+        "sha256": "b45b2b1e9afd6d146792a4386bf7c204deb8252e56b31a7adc0c2a2c2cb10553"
+      },
+      "output": {
+        "path": "revisions/000008/output.md",
+        "sha256": "dc07bfc0b8b4a1820d01ebce2395ea6944ba349058a1966fc65fb108f20d7fbf"
+      },
+      "additional_artifacts": []
+    }
+  },
+  "started": {
+    "diagnosis": {
+      "input": "revisions/000007/input.json",
+      "instructions": "revisions/000007/CODEX.md"
+    },
+    "metrics": {
+      "input": "revisions/000009/input.json",
+      "instructions": "revisions/000009/CODEX.md"
+    }
+  },
+  "files": {
+    "revisions/000002/plan.json": "5b6541b43612050d86360c472beb969b61d81a16ad07ab71c8ad68d82a713bda",
+    "revisions/000003/plan.json": "cc7579cde50f4a34979e60b718f1d3a5c29bfa2e866e6135caf7c257024847bf",
+    "revisions/000004/plan.json": "669ca5a7ff858b6d5f98aea3a3a54f5eba8f32476b3181604866435977eb8865",
+    "revisions/000005/approval-request.json": "4c9338596c0a425b7e43fa6cec3d1a8213c08f8d5f272b0f8b71533f1bb4903a",
+    "revisions/000006/plan.json": "7d07ee6ea66bb90647912fa5c83fe01dbfb7afa9eaa66819603d20eaa68c8617",
+    "revisions/000007/input.json": "b45b2b1e9afd6d146792a4386bf7c204deb8252e56b31a7adc0c2a2c2cb10553",
+    "revisions/000007/CODEX.md": "d8c4cb112dca08e7b3bf6287fab632e2825995f5cff5123dbee8920887208f04",
+    "revisions/000008/input.json": "b45b2b1e9afd6d146792a4386bf7c204deb8252e56b31a7adc0c2a2c2cb10553",
+    "revisions/000008/output.md": "dc07bfc0b8b4a1820d01ebce2395ea6944ba349058a1966fc65fb108f20d7fbf",
+    "revisions/000008/record.json": "97b69ed2066839ad764a61d9042d60b858a08210da783d701e9ebf57dd330fe7",
+    "revisions/000009/input.json": "7bf689e44e963f973c0aa3835f4ce1f8ae1afaa9a5fcb5698d6b76543ad38438",
+    "revisions/000009/CODEX.md": "792ac83627ea5e4fed9bb7d561ef2144a8b830d38171e09ad8bf4469a5d66a60"
+  },
+  "authorization_id": "phase7-c-text",
+  "final": null,
+  "revision": 9,
+  "previous_sha256": "fbae392a3db648da346f1c05fd7fec6ba18a6c7f269ed870d2e49f15e4def132",
+  "event": "step_started:metrics",
+  "updated_at": "2026-10-25T09:56:47.703181+00:00",
+  "plan_ref": "revisions/000006/plan.json",
+  "approval_ref": "revisions/000005/approval-request.json",
+  "record_refs": {
+    "diagnosis": "revisions/000008/record.json"
+  }
+}
