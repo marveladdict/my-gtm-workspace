@@ -18,6 +18,7 @@ from .engine import Hub
 from .contradictions import conflicts
 from .multi_skill import prepare, ordered, digest, local_file, check_run
 from .skill_use import document_hash, require_run_capability
+from . import workbench_guidance as guidance
 
 STATES = {'PLANNED', 'NEEDS_INFORMATION', 'AWAITING_AUTHORIZATION', 'READY_FOR_CODEX',
           'IN_PROGRESS', 'COMPLETED', 'PARTIAL', 'BLOCKED', 'FAILED'}
@@ -156,6 +157,7 @@ class Workbench:
             raise ValueError('Corrupted project fields.')
         for step in state['steps']:
             token(step['id'])
+        guidance.validate_metadata(folder, state, self.hub)
         return state
 
     def commit(self, folder, state, event, files=None):
@@ -209,14 +211,18 @@ class Workbench:
         state = {'schema_version': 1, 'project_id': project, 'status': 'PLANNED',
                  'objective': objective, 'brief': {'objective': objective, 'business': business,
                  'constraints': constraints, 'fictional': fictional}, 'steps': [], 'queries': [],
-                 'records': {}, 'started': {}, 'files': {}, 'authorization_id': None, 'final': None}
+                 'records': {}, 'started': {}, 'files': {}, 'authorization_id': None, 'final': None,
+                 'discovery_version': 2, 'guidance_version': 1, 'checkpoint_log': [], 'corrections': []}
         with self.locked(folder):
             state['status'] = self.derive(state, self.plan(project, state))
             state = self.commit(folder, state, 'project_created')
         return self.status(project)
 
     def design(self, state):
-        return {'queries': state['queries'], 'steps': state['steps']}
+        design = {'queries': state['queries'], 'steps': state['steps']}
+        if 'discovery_version' in state:
+            design['discovery_version'] = state['discovery_version']
+        return design
 
     def plan(self, project, state):
         clashes = conflicts(state['objective'] + '\n' + state['brief'].get('constraints', ''))
@@ -265,7 +271,7 @@ class Workbench:
             record = state['records'].get(spec['id'])
             spec['execution_status'] = record['status'] if record else ('IN_PROGRESS' if spec['id'] in state['started'] else 'PLANNED')
             spec['dependencies_ready'] = all(state['records'].get(d, {}).get('status') == 'PASS' for d in spec['depends_on'])
-        return {'project_id': project, 'status': current, 'saved_status': state['status'],
+        result = {'project_id': project, 'status': current, 'saved_status': state['status'],
                 'revision': state['revision'], 'objective': state['objective'], 'missing_information': missing,
                 'plan': plan, 'completed_steps': len(state['records']), 'directory': str(self.folder(project)),
                 'final': state['final'], 'notice': plan['notice'],
@@ -278,6 +284,35 @@ class Workbench:
                     'PARTIAL': 'Read recorded incomplete requirements and deliverables/summary.md.',
                     'BLOCKED': 'Read missing inputs and each step authorization/resource reason. No original method may start.',
                     'FAILED': 'Inspect failed evaluation. Keep this evidence; start a revised project.'}[current]}
+        result.update(guidance.guidance(self, project, state, plan))
+        result['authorization_guidance'] = guidance.authorization(self, project, state, plan)
+        pending = next((p for p in result['method_readiness']['checkpoints'] if p['method_started']), None)
+        if pending:
+            result['next_action'] = (('Awaiting your confirmation: ' if pending['status'] == 'AWAITING_OWNER'
+                                     else 'Prepare the original-method decision request: ')
+                                    + pending['step'] + ' — ' + pending['label'])
+        result['artifact_paths'] = {s: str(self.folder(project) / r['output']['path']) for s, r in state['records'].items()}
+        result['export_directory'] = str(self.folder(project) / state['export_directory']) if state.get('export_directory') else None
+        return result
+
+    def overview(self, project):
+        return guidance.overview(self, project)
+
+    def setup(self, project, draft):
+        return guidance.setup(self, project, draft)
+
+    def checkpoint(self, project, **values):
+        return guidance.request_checkpoint(self, project, **values)
+
+    def answer(self, project, **values):
+        return guidance.answer_checkpoint(self, project, **values)
+
+    def correct(self, project, **values):
+        return guidance.correct(self, project, **values)
+
+    def authorization(self, project):
+        state = self.load(project)
+        return guidance.authorization(self, project, state, self.plan(project, state))
 
     def editable(self, state):
         if state['started'] or state['records'] or state['final']:
@@ -302,7 +337,8 @@ class Workbench:
                     value = True
                 state['brief'][key] = value
             elif action == 'add-step':
-                spec = values['spec']
+                spec = (guidance.normalize_step(self, values['spec']) if state.get('guidance_version')
+                        else values['spec'])
                 token(spec['id'])
                 if any(s['id'] == spec['id'] for s in state['steps']):
                     raise ValueError('Step already exists; choose another ID or create a revised project.')
@@ -327,7 +363,8 @@ class Workbench:
         clashes = conflicts(state['objective'] + '\n' + state['brief'].get('constraints', ''))
         if clashes:
             return {'status': 'clarification_needed', 'conflicts': clashes, 'results': []}
-        return self.hub.discover(query or state['objective'], limit=20)
+        return self.hub.discover(query or state['objective'], limit=20,
+                                 discovery_version=state.get('discovery_version', 1))
 
     def approval_request(self, project):
         folder = self.folder(project)
@@ -346,6 +383,8 @@ class Workbench:
                       'scope': 'fictional_text_only', 'allowed_operation': 'Codex reads original Markdown and authors local text.',
                       'excluded_operations': ['imported code', 'external actions', 'real customer data'],
                       'review_required': 'Read every full original; record per-run reviews and applicable owner approval. A policy reviewer registers an expiring grant in hub/workflow-authorizations.json. This request cannot grant permission.'}
+            if state.get('guidance_version'):
+                packet['authorization_guidance'] = guidance.authorization(self, project, state, plan)
             state['approval_ref'] = self.ref(state, 'approval-request.json')
             state['status'] = self.derive(state, plan)
             self.commit(folder, state, 'approval_requested', {'approval-request.json': encoded(packet)})
@@ -359,7 +398,7 @@ class Workbench:
             plan = self.plan(project, state)
             if plan['status'] != 'ready_for_codex':
                 reasons = [s['authorization']['reason'] for s in plan['steps'] if 'reason' in s['authorization']]
-                raise PermissionError('Authorization not usable: ' + '; '.join(reasons or plan['missing_information']))
+                raise PermissionError('Authorization not usable: ' + '; '.join(dict.fromkeys(reasons or plan['missing_information'])))
             state['status'] = self.derive(state, plan)
             state['plan_ref'] = self.ref(state, 'plan.json')
             self.commit(folder, state, 'registered_authorization_checked', {'plan.json': encoded(plan)})
@@ -378,6 +417,7 @@ class Workbench:
                      brief=state['brief'], design=self.design(state))
         if any(state['records'].get(d, {}).get('status') != 'PASS' for d in spec['depends_on']):
             raise ValueError('Upstream steps must PASS before this step can start; partial handoffs require a new reviewed plan.')
+        guidance.check_correction_review(self.folder(project), state, step)
         return spec, review
 
     def begin(self, project, step):
@@ -394,6 +434,9 @@ class Workbench:
                         for d in spec['depends_on']}
             inputs = {'brief': state['brief'], 'brief_sha256': hashlib.sha256(encoded(state['brief'])).hexdigest(),
                       'upstream_outputs': upstream, 'handoffs': []}
+            corrections = guidance.applicable_corrections(folder, state, step)
+            if corrections:
+                inputs['corrections'] = corrections
             prompt = (f'# Codex work order: {step}\n\nRun: {project}\nObjective: {state["objective"]}\n\n'
                       f'Original: {spec["path"]}\nSHA-256: {spec["source_sha256"]}\n'
                       f'Review: {document_hash(review)}\nAuthorization: {state["authorization_id"]}\n\n'
@@ -403,6 +446,10 @@ class Workbench:
                       f'4. Expected output: {spec["expects"]}\nHandoff contract: {spec["handoff_contract"]}\n'
                       f'5. Save your actual output to inbox/{step}/output.md within this project. Use record with evaluation, method evidence and downstream use excerpts.\n'
                       '6. Record PARTIAL/BLOCKED/FAIL when requirements remain incomplete. Python records and validates; it performs no reasoning.\n')
+            if spec.get('checkpoints'):
+                prompt += '\nRequired separate owner confirmations, in order: ' + ', '.join(g['id'] + ': ' + g['label'] for g in spec['checkpoints']) + '. Use checkpoint/answer; record is blocked until all are approved.\n'
+            if corrections:
+                prompt += '\nRead append-only corrections in the saved input. Explicitly acknowledge each with record --ack-correction ID; original outputs are not rewritten.\n'
             state['started'][step] = {'input': self.ref(state, 'input.json'), 'instructions': self.ref(state, 'CODEX.md')}
             state['status'] = 'IN_PROGRESS'
             no_links(folder / 'inbox' / step)
@@ -410,7 +457,7 @@ class Workbench:
             self.commit(folder, state, 'step_started:' + step, {'input.json': encoded(inputs), 'CODEX.md': prompt})
             return state['started'][step]
 
-    def record(self, project, step, *, evaluation, methods, uses=None, status='PASS', incomplete=None, artifacts=None):
+    def record(self, project, step, *, evaluation, methods, uses=None, status='PASS', incomplete=None, artifacts=None, ack_corrections=None):
         folder = self.folder(project)
         with self.locked(folder):
             state = self.load(project)
@@ -419,6 +466,10 @@ class Workbench:
                 raise ValueError('Step is already recorded; evidence is immutable.')
             if step not in state['started']:
                 raise ValueError('Use begin before authoring and recording a step.')
+            guidance.require_confirmations(state, step)
+            corrections = guidance.applicable_corrections(folder, state, step)
+            if set(ack_corrections or []) != {c['id'] for c in corrections}:
+                raise ValueError('Acknowledge every applicable correction with --ack-correction ID; no unknown IDs.')
             if status not in {'PASS', 'PARTIAL', 'BLOCKED', 'FAIL'}:
                 raise ValueError('Evaluation status must be PASS, PARTIAL, BLOCKED or FAIL.')
             if (status == 'PASS' and incomplete) or (status != 'PASS' and not incomplete):
@@ -445,6 +496,8 @@ class Workbench:
                     'transformation': spec['handoff_contract'], 'omissions': 'No external verification.',
                     'uncertainties': ['Fictional assumptions and same-model evaluation; no market proof.']})
             inputs['handoffs'] = handoffs
+            if corrections:
+                inputs['corrections'] = corrections
             record = {k: spec[k] for k in ('skill_id', 'path', 'source_sha256', 'reason')}
             record.update(step=step, review=review['decision'], status=status,
                 actual_execution='Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.',
@@ -452,6 +505,9 @@ class Workbench:
                 incomplete_requirements=incomplete or [], handoffs=handoffs,
                 input={'path': self.ref(state, 'input.json'), 'sha256': hashlib.sha256(encoded(inputs)).hexdigest()},
                 output={'path': self.ref(state, 'output.md'), 'sha256': hashlib.sha256(output.encode()).hexdigest()})
+            if state.get('guidance_version'):
+                record['checkpoints'] = [e for e in state['checkpoint_log'] if e['step'] == step]
+                record['corrections_acknowledged'] = [c['id'] for c in corrections]
             state['records'][step] = record
             saved_files = {'input.json': encoded(inputs), 'output.md': output}
             record['additional_artifacts'] = []
@@ -476,10 +532,15 @@ class Workbench:
             if not state['steps'] or set(state['records']) != {s['id'] for s in state['steps']}:
                 raise ValueError('Record every method before preparing final synthesis.')
             if state.get('synthesis_started'):
-                return state['synthesis_started']
+                saved = load_json(local_file(folder, state['synthesis_started']))
+                if saved.get('corrections', []) == guidance.correction_values(folder, state):
+                    return state['synthesis_started']
             for spec in self.plan(project, state)['steps']:
                 self.authorized_step(project, state, spec['id'])
+            guidance.check_correction_review(folder, state)
             inputs = {'brief': state['brief'], 'outputs': {s: local_file(folder, r['output']['path']).read_text() for s, r in state['records'].items()}}
+            if state.get('corrections'):
+                inputs['corrections'] = guidance.correction_values(folder, state)
             state['synthesis_started'] = self.ref(state, 'synthesis-actual-input.json')
             no_links(folder / 'inbox' / 'final')
             (folder / 'inbox' / 'final').mkdir(parents=True, exist_ok=True)
@@ -499,6 +560,7 @@ class Workbench:
                 raise ValueError('No final strategy: every planned method must have an actual recorded output. Use report for a blocked planning summary.')
             for spec in plan['steps']:
                 self.authorized_step(project, state, spec['id'])
+            guidance.check_correction_review(folder, state)
             chunks = ['# GTM strategy — collected Codex method outputs\n\n'
                       'Fictional working deliverable. This export assembles actual outputs; it is not an independently reasoned synthesis.\n\n'
                       + state['objective']]
@@ -512,12 +574,21 @@ class Workbench:
                     'source_excerpt': body, 'consumer_excerpt': body, 'data_used': 'Entire actual output.',
                     'transformation': 'Verbatim assembly with source headings; no model synthesis claimed.',
                     'omissions': 'No independent market verification.', 'uncertainties': ['Fictional assumptions.']})
+            corrections = guidance.correction_values(folder, state)
+            if corrections:
+                chunks.append('\n## Append-only correction notes (original outputs preserved)\n' +
+                              '\n'.join(c['id'] + ': ' + c['corrected'] + ' — ' + c['reason'] for c in corrections))
             strategy = '\n'.join(chunks) + '\n'
             if synthesis:
                 if not state.get('synthesis_started'):
                     raise ValueError('Use synthesis first to preserve actual synthesis inputs.')
+                if load_json(local_file(folder, state['synthesis_started'])).get('corrections', []) != corrections:
+                    raise ValueError('Corrections changed after synthesis preparation; use synthesis again to save the new input.')
                 strategy = local_file(folder, 'inbox/final/strategy.md').read_text(encoding='utf-8')
                 text(strategy, 'Codex strategy', 400000)
+                for correction in guidance.correction_values(folder, state):
+                    if correction['id'] not in strategy or correction['corrected'] not in strategy:
+                        raise ValueError('Final synthesis must explicitly retain correction ID and corrected information: ' + correction['id'])
                 if set(uses or {}) != set(state['records']):
                     raise ValueError('Final synthesis needs --uses STEP::EXCERPT for every output.')
                 for contribution in contributions:
@@ -553,7 +624,21 @@ class Workbench:
         state = self.load(project)
         for step, record in state['records'].items():
             lines.extend([f'\nEvaluation {step}: ' + '; '.join(record['evaluation_findings']),
-                          'Incomplete: ' + '; '.join(record['incomplete_requirements'])])
+                          ('Incomplete: ' + '; '.join(record['incomplete_requirements'])).rstrip()])
+        details = guidance.guidance(self, project, state, status['plan'])
+        lines += ['\nReadiness: software=' + details['software_readiness']['state'] + '; commercial=UNVERIFIED',
+                  'Checkpoint metadata: ' + details['method_readiness']['checkpoint_metadata'],
+                  'Pending decisions: ' + json.dumps(details['method_readiness']['checkpoints'], ensure_ascii=False),
+                  'Explicit evidence declarations: ' + json.dumps(details['evidence_readiness'], ensure_ascii=False),
+                  'Authorization: ' + guidance.authorization(self, project, state, status['plan'])['state']]
+        for step, path in status['artifact_paths'].items():
+            lines.append('Actual output ' + step + ': ' + path)
+        lines.append('Final export: ' + (status['export_directory'] or 'not created'))
+        for c in details['corrections']:
+            lines += ['Correction ' + c['id'] + ' by ' + c['by'] + ': ' + c['reason'],
+                      'Original preserved: ' + c['artifact'] + ' SHA-256 ' + c['original_sha256'],
+                      'Originally: ' + c['original'], 'Corrected information (operator assertion): ' + c['corrected'],
+                      'Downstream review: ' + str(c['downstream_review_required']) + '; reauthorization: ' + str(c['reauthorization_required'])]
         lines.append('\nLimitations: bounded keyword discovery/conflict detection; no autonomous model execution, external integrations, independent quality assurance or commercial proof.')
         return '\n\n'.join(lines) + '\n'
 
@@ -592,6 +677,8 @@ class Workbench:
             try:
                 (staging / 'summary.md').write_text(self.report(project))
                 (staging / 'source-methods.json').write_bytes(encoded({'steps': self.plan(project, state)['steps']}))
+                if state.get('corrections'):
+                    (staging / 'corrections.json').write_bytes(encoded({'corrections': guidance.correction_values(folder, state)}))
                 if state['final']:
                     (staging / 'strategy.md').write_bytes(local_file(folder, state['final']['path']).read_bytes())
                     supporting = staging / 'supporting'
@@ -629,7 +716,10 @@ class Workbench:
             # input/output hashes, handoffs, method excerpts and final contributions.
             with tempfile.TemporaryDirectory(prefix='workbench-check-') as scratch:
                 target = Path(scratch) / 'run'
-                self.materialize(project, state, target)
+                # Post-final annotations are supplements, not edits to a sealed
+                # historical run. Validate the original finalization snapshot.
+                sealed = load_json(local_file(folder, str(Path(state['final']['path']).parent / 'state.json')))
+                self.materialize(project, sealed, target)
                 # Active grants bind the exact run directory. Validation uses an
                 # existing immutable run export there; no active run is relocated.
                 registered_run = folder / 'run'

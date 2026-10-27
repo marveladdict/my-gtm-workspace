@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "project_id": "p-7a1f363b93d84bdb8b05ed9a259f9e2f",
+  "status": "PLANNED",
+  "objective": "Define an ICP, buyer personas and value positioning; then write personalized cold email copy, screen its wording for spam, and design a conditional single-variable experiment.",
+  "brief": {
+    "objective": "Define an ICP, buyer personas and value positioning; then write personalized cold email copy, screen its wording for spam, and design a conditional single-variable experiment.",
+    "business": "HarborMint Analytics is a fictional B2B subscription platform that organizes customer onboarding delays into operational themes. Target market: US B2B software companies. Proposed price: 9000 dollars annually. Stage: no paying customers.",
+    "constraints": "Fictional text only; offline Markdown reasoning and local draft artifacts only. No real company research, live customer data, outbound messaging, paid tools, imported code execution, external APIs or integrations. No fabricated customer proof or campaign baseline. Preserve all original Campaign Copywriting confirmations separately. Missing experiment baseline and results must remain PARTIAL. Engineering GitHub publication is separately authorized, outside imported-method scope.",
+    "fictional": true
+  },
+  "steps": [],
+  "queries": [],
+  "records": {},
+  "started": {},
+  "files": {},
+  "authorization_id": null,
+  "final": null,
+  "discovery_version": 2,
+  "guidance_version": 1,
+  "checkpoint_log": [],
+  "corrections": [],
+  "revision": 1,
+  "previous_sha256": null,
+  "event": "project_created",
+  "updated_at": "2026-10-27T11:59:06.507880+00:00"
+}

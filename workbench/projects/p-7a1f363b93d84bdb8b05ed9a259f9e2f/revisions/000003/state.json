@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "project_id": "p-7a1f363b93d84bdb8b05ed9a259f9e2f",
+  "status": "AWAITING_AUTHORIZATION",
+  "objective": "Define an ICP, buyer personas and value positioning; then write personalized cold email copy, screen its wording for spam, and design a conditional single-variable experiment.",
+  "brief": {
+    "objective": "Define an ICP, buyer personas and value positioning; then write personalized cold email copy, screen its wording for spam, and design a conditional single-variable experiment.",
+    "business": "HarborMint Analytics is a fictional B2B subscription platform that organizes customer onboarding delays into operational themes. Target market: US B2B software companies. Proposed price: 9000 dollars annually. Stage: no paying customers.",
+    "constraints": "Fictional text only; offline Markdown reasoning and local draft artifacts only. No real company research, live customer data, outbound messaging, paid tools, imported code execution, external APIs or integrations. No fabricated customer proof or campaign baseline. Preserve all original Campaign Copywriting confirmations separately. Missing experiment baseline and results must remain PARTIAL. Engineering GitHub publication is separately authorized, outside imported-method scope.",
+    "fictional": true,
+    "evidence_declarations": {
+      "customer_proof": {
+        "status": "MISSING",
+        "note": "Owner supplied no paying customers; no customer proof supplied."
+      },
+      "campaign_baseline": {
+        "status": "MISSING",
+        "note": "Owner explicitly disallows fabricated campaign baseline; none supplied."
+      },
+      "contact_population": {
+        "status": "UNKNOWN",
+        "note": "No list research or measured contact population supplied or authorized."
+      },
+      "product_compatibility": {
+        "status": "UNKNOWN",
+        "note": "No supplied external integration or technical product compatibility evidence."
+      }
+    }
+  },
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Prioritize company hypotheses before defining contacts.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "3-5 scored hypotheses, top-two full cards, explicit assumptions and unverified contact population.",
+      "handoff_contract": "Pass segment boundaries, inferred stack and triggers, exclusions and proof gaps.",
+      "checkpoints": []
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Choose role hypotheses inside the selected ICP.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "2-4 scored persona hypotheses, top-two full cards, buyer and user distinctions.",
+      "handoff_contract": "Pass unverified buyer authority, pains, KPIs and role boundaries.",
+      "checkpoints": []
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Translate the supplied capability into a conditional offer for those roles.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Feature-to-outcome ladder, three offer levels and channel versions; no invented results.",
+      "handoff_contract": "Pass proposed offer, proof gaps, conditional benefits and exact channel text.",
+      "checkpoints": []
+    },
+    {
+      "id": "copy",
+      "skill": "campaign-copywriting",
+      "reason": "Draft unsent fictional sequence after three distinct owner decisions.",
+      "depends_on": [
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Three separately confirmed gates, final variants and matching local variants.yaml, QA and honest limits.",
+      "handoff_contract": "Pass exact draft text, fictional variable sources, QA score and missing proof.",
+      "checkpoints": [
+        {
+          "id": "direction",
+          "label": "Campaign direction"
+        },
+        {
+          "id": "subject-opening",
+          "label": "Subject line and opening sentence"
+        },
+        {
+          "id": "body",
+          "label": "Email body structure"
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "skill": "spam-word-checker",
+      "reason": "Screen actual copy against the original wording and style rules.",
+      "depends_on": [
+        "copy"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Line-level flags or clear evidence, rewrites where required, no deliverability guarantee.",
+      "handoff_contract": "Pass literal reviewed text and remaining flags; no upload or launch.",
+      "checkpoints": []
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Save a conditional measurement plan while explicitly missing a healthy baseline.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "PARTIAL plan and local experiment.yaml; baseline, actual sample, winner and results unknown.",
+      "handoff_contract": "Carry hypotheses and constants only; no launched test, invented observations or adoption decision.",
+      "checkpoints": []
+    }
+  ],
+  "queries": [
+    "Define an ICP and buyer personas",
+    "Frame an offer and value proposition for outreach",
+    "Write cold email copy and check drafts for spam words",
+    "Design a single-variable experiment"
+  ],
+  "records": {},
+  "started": {},
+  "files": {
+    "revisions/000002/plan.json": "553e4bb8c97428966b1a6063d77828c556cbc9441b81fefef27539a0f0176bd6",
+    "revisions/000002/workflow-draft.json": "e3327e0493d38ac09e4dd2ea4a6cec930637826e9f14671a404ca90e736e45e5",
+    "revisions/000003/approval-request.json": "0c4b01e4c25336bb87ae2f09a6167dda962b174c3292bed7cd5e9f9c5671ffde"
+  },
+  "authorization_id": null,
+  "final": null,
+  "discovery_version": 2,
+  "guidance_version": 1,
+  "checkpoint_log": [],
+  "corrections": [],
+  "revision": 3,
+  "previous_sha256": "0fe69fe04cf4c62aa516db6c59899b85abea652223db5afc2c573dffb3a7edfc",
+  "event": "approval_requested",
+  "updated_at": "2026-10-27T11:59:07.147942+00:00",
+  "plan_ref": "revisions/000002/plan.json",
+  "approval_ref": "revisions/000003/approval-request.json"
+}

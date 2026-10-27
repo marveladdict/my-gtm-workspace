@@ -87,10 +87,34 @@ Do not interpret 'no replies' as negating a request to diagnose performance.
     return None
 
 
-def task_matches(request):
+def ambiguities(request):
+    """A few deliberately bounded underspecified requests; never infer consent."""
+    value = normalized(request)
+    if re.fullmatch(r'(?:help (?:me )?with )?spam(?: review)?', value) or value in {
+            'check spam', 'email review please', 'email review', 'review my campaign', 'screen this'}:
+        return [{'kind': 'ambiguous_task', 'explanation':
+                 'Clarify the task: review draft wording, diagnose delivery/metrics, or write content?'}]
+    return []
+
+
+NEW_TASKS = {
+    'copy-screening': ('messaging', [
+        r'\b(?:emails?|outreach|copy|subject|prospecting|follow up|messages?)\b',
+        r'\b(?:check|review|screen|flag|audit|qa|inspect)\b',
+        r'\b(?:spam|banned|risky|wording|words?|phrases?|hype|promotional|phishing|pressure|unsafe|before sending)\b'],
+        ['spam-word-checker']),
+    'offer-framing': ('offer', [r'\b(?:positioning|value positioning|value proposition|outcome focused offer|frame (?:my |an? )?offer)\b'],
+        ['offer-definer', 'value-prop-lister']),
+}
+TASKS.update(NEW_TASKS)
+
+
+def task_matches(request, discovery_version=2):
     text = normalized(request)
     matched = {}
     for key, (_, groups, _) in TASKS.items():
+        if discovery_version == 1 and key in NEW_TASKS:
+            continue
         evidence = [requested_match(pattern, text) for pattern in groups]
         if all(evidence):
             matched[key] = [item.group() for item in evidence]
@@ -105,23 +129,50 @@ def task_matches(request):
         matched.pop('email-copy', None)
     if 'clay-workflow' in matched:
         matched.pop('account-enrichment', None)
+    if discovery_version >= 2:
+        # Writing and wording review are different jobs. A draft mentioned as
+        # the object of a review is not a request to create another draft.
+        writing = re.search(r'\b(?:write|draft|compose|prepare|create)\b.{0,65}\b(?:email|emails|copy|personalized messages|personalised messages|outbound content|email sequence)\b', text)
+        negated = re.search(r'\b(?:do not|don t|never)\s+(?:write|draft|compose|create)\b', text)
+        if writing and not negated and 'linkedin-messages' not in matched:
+            matched['email-copy'] = [writing.group()]
+        elif negated or 'copy-screening' in matched:
+            matched.pop('email-copy', None)
+        if 'copy-screening' in matched and not re.search(
+                r'\b(?:spf|dkim|dmarc|dns|mailbox|sender domain|domain health|inbox placement|spam folder)\b', text):
+            matched.pop('sender-health', None)
+        # Explicitly negated infrastructure context must not become a task.
+        if re.search(r'\bnot (?:dns|mailbox health|email infrastructure)\b', text) and not re.search(r'\baudit spf\b', text):
+            matched.pop('sender-health', None)
+        if 'copy-screening' in matched and re.search(r'\bspam triggers?\b', text) and not re.search(
+                r'\b(?:buying|funding|hiring|leadership)\b', text):
+            matched.pop('event-timing', None)
+        if writing and re.search(r'\b(?:confirmed|fixed|already defined)\b.{0,35}\bpersona\b', text) and not re.search(
+                r'\b(?:define|find|identify)\b.{0,20}\b(?:persona|buyer roles)\b', text):
+            matched.pop('buyer-roles', None)
+        if 'controlled-test' in matched and re.search(
+                r'\b(?:targeting|icp|audience|list)\s+(?:is\s+)?(?:held\s+)?(?:fixed|constant|unchanged)\b', text):
+            matched.pop('company-fit', None)
+        if 'sender-health' in matched and re.search(r'\b(?:spf|dkim|dmarc|dns)\b', text) and not re.search(
+                r'\b(?:metrics|statistics|reply rate|replies|meetings|sent|delivered)\b', text):
+            matched.pop('campaign-diagnosis', None)
     return matched
 
 
-def subject_affinities(matches):
+def subject_affinities(matches, discovery_version=2):
     """Keep independently requested tasks; do not add scores for repeated synonyms.
 
 One primary method per task receives a relevance tier; complements stay below
 that tier even with long metadata. Diagnostic/signal work precedes drafting;
 company fit precedes roles. Explicit coordinated tasks remain independently ranked.
 """
-    priority = ['campaign-diagnosis', 'revenue-process', 'interview-insights',
+    priority = ['copy-screening', 'campaign-diagnosis', 'revenue-process', 'interview-insights',
                 'controlled-test', 'hiring-problems', 'event-timing', 'company-fit',
                 'buyer-roles', 'linkedin-messages', 'linkedin-angle', 'campaign-angles',
                 'duplicate-data', 'sender-health', 'phone-script', 'email-copy',
                 'sequence-architecture', 'clay-workflow', 'account-enrichment',
                 'service-offer', 'email-verification', 'social-content',
-                'paid-campaign', 'crm-sync']
+                'paid-campaign', 'crm-sync', 'offer-framing']
     affinities = {}
     for order, task in enumerate(sorted(matches, key=priority.index)):
         _, _, preferred = TASKS[task]
@@ -131,4 +182,6 @@ company fit precedes roles. Explicit coordinated tasks remain independently rank
             # cap all associations rather than summing repeated synonym hits.
             if name not in affinities or points > affinities[name][0]:
                 affinities[name] = (points, task, rank == 0 or name in COMPLEMENTS.get(task, set()))
+    if discovery_version >= 2 and 'email-copy' in matches and 'spam-word-checker' not in affinities:
+        affinities['spam-word-checker'] = (75, 'email-copy', True)
     return affinities

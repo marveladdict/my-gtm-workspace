@@ -1,0 +1,702 @@
+{
+  "discovery-cases.json": {
+    "before": {
+      "top_one_accuracy": {
+        "numerator": 22,
+        "denominator": 38,
+        "percent": 57.89
+      },
+      "primary_top_five": {
+        "numerator": 24,
+        "denominator": 38,
+        "percent": 63.16
+      },
+      "top_five_recall": {
+        "numerator": 27,
+        "denominator": 55,
+        "percent": 49.09
+      },
+      "required_companion_recall": {
+        "numerator": 3,
+        "denominator": 17,
+        "percent": 17.65
+      },
+      "irrelevant_recommendations": {
+        "numerator": 56,
+        "denominator": 102,
+        "percent": 54.9
+      },
+      "clarification_accuracy": {
+        "numerator": 44,
+        "denominator": 48,
+        "percent": 91.67
+      },
+      "negative_abstention": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      }
+    },
+    "after": {
+      "top_one_accuracy": {
+        "numerator": 38,
+        "denominator": 38,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 38,
+        "denominator": 38,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 55,
+        "denominator": 55,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 17,
+        "denominator": 17,
+        "percent": 100.0
+      },
+      "irrelevant_recommendations": {
+        "numerator": 0,
+        "denominator": 78,
+        "percent": 0.0
+      },
+      "clarification_accuracy": {
+        "numerator": 48,
+        "denominator": 48,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      }
+    },
+    "rank_or_clarification_regressions": [],
+    "added_outside_frozen_relevance_whitelist": []
+  },
+  "validation/discovery-improvements/original-cases.json": {
+    "before": {
+      "top_one_accuracy": {
+        "numerator": 8,
+        "denominator": 8,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 8,
+        "denominator": 8,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 12,
+        "denominator": 12,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 0,
+        "denominator": 16,
+        "percent": 0.0
+      },
+      "clarification_accuracy": {
+        "numerator": 8,
+        "denominator": 8,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "after": {
+      "top_one_accuracy": {
+        "numerator": 8,
+        "denominator": 8,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 8,
+        "denominator": 8,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 12,
+        "denominator": 12,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 0,
+        "denominator": 16,
+        "percent": 0.0
+      },
+      "clarification_accuracy": {
+        "numerator": 8,
+        "denominator": 8,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "rank_or_clarification_regressions": [],
+    "added_outside_frozen_relevance_whitelist": []
+  },
+  "validation/discovery-improvements/new-cases.json": {
+    "before": {
+      "top_one_accuracy": {
+        "numerator": 32,
+        "denominator": 32,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 32,
+        "denominator": 32,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 38,
+        "denominator": 38,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 1,
+        "denominator": 65,
+        "percent": 1.54
+      },
+      "clarification_accuracy": {
+        "numerator": 36,
+        "denominator": 36,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 4,
+        "denominator": 4,
+        "percent": 100.0
+      }
+    },
+    "after": {
+      "top_one_accuracy": {
+        "numerator": 32,
+        "denominator": 32,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 32,
+        "denominator": 32,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 38,
+        "denominator": 38,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 4,
+        "denominator": 68,
+        "percent": 5.88
+      },
+      "clarification_accuracy": {
+        "numerator": 36,
+        "denominator": 36,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 4,
+        "denominator": 4,
+        "percent": 100.0
+      }
+    },
+    "rank_or_clarification_regressions": [],
+    "added_outside_frozen_relevance_whitelist": [
+      {
+        "id": "N14",
+        "added": [
+          "offer-definer",
+          "spam-word-checker",
+          "value-prop-lister"
+        ],
+        "request": "Draft personalized cold emails from this fictional value proposition and evidence."
+      }
+    ]
+  },
+  "validation/phase-6-scale/discovery/cases.json": {
+    "before": {
+      "top_one_accuracy": {
+        "numerator": 100,
+        "denominator": 100,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 100,
+        "denominator": 100,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 115,
+        "denominator": 115,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 15,
+        "denominator": 15,
+        "percent": 100.0
+      },
+      "irrelevant_recommendations": {
+        "numerator": 4,
+        "denominator": 169,
+        "percent": 2.37
+      },
+      "clarification_accuracy": {
+        "numerator": 115,
+        "denominator": 120,
+        "percent": 95.83
+      },
+      "negative_abstention": {
+        "numerator": 20,
+        "denominator": 20,
+        "percent": 100.0
+      }
+    },
+    "after": {
+      "top_one_accuracy": {
+        "numerator": 100,
+        "denominator": 100,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 100,
+        "denominator": 100,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 115,
+        "denominator": 115,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 15,
+        "denominator": 15,
+        "percent": 100.0
+      },
+      "irrelevant_recommendations": {
+        "numerator": 9,
+        "denominator": 174,
+        "percent": 5.17
+      },
+      "clarification_accuracy": {
+        "numerator": 115,
+        "denominator": 120,
+        "percent": 95.83
+      },
+      "negative_abstention": {
+        "numerator": 20,
+        "denominator": 20,
+        "percent": 100.0
+      }
+    },
+    "rank_or_clarification_regressions": [],
+    "added_outside_frozen_relevance_whitelist": [
+      {
+        "id": "D016",
+        "added": [
+          "spam-word-checker"
+        ],
+        "request": "Draft cold email copy for a fictional procurement tool."
+      },
+      {
+        "id": "D017",
+        "added": [
+          "spam-word-checker"
+        ],
+        "request": "Write three email templates for an invented operations consultancy."
+      },
+      {
+        "id": "D018",
+        "added": [
+          "spam-word-checker"
+        ],
+        "request": "Create personalized email drafts from supplied fictional account facts."
+      },
+      {
+        "id": "D019",
+        "added": [
+          "spam-word-checker"
+        ],
+        "request": "Help with copywriting for fictional compliance software emails."
+      },
+      {
+        "id": "D020",
+        "added": [
+          "spam-word-checker"
+        ],
+        "request": "Write a brief sales email for an invented maintenance planning product."
+      }
+    ]
+  },
+  "validation/phase-6-scale/discovery/holdout.json": {
+    "before": {
+      "top_one_accuracy": {
+        "numerator": 11,
+        "denominator": 11,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 11,
+        "denominator": 11,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 11,
+        "denominator": 11,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 8,
+        "denominator": 19,
+        "percent": 42.11
+      },
+      "clarification_accuracy": {
+        "numerator": 12,
+        "denominator": 12,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 1,
+        "denominator": 1,
+        "percent": 100.0
+      }
+    },
+    "after": {
+      "top_one_accuracy": {
+        "numerator": 11,
+        "denominator": 11,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 11,
+        "denominator": 11,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 11,
+        "denominator": 11,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 9,
+        "denominator": 20,
+        "percent": 45.0
+      },
+      "clarification_accuracy": {
+        "numerator": 12,
+        "denominator": 12,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 1,
+        "denominator": 1,
+        "percent": 100.0
+      }
+    },
+    "rank_or_clarification_regressions": [],
+    "added_outside_frozen_relevance_whitelist": [
+      {
+        "id": "H03",
+        "added": [
+          "spam-word-checker"
+        ],
+        "request": "Draft email copy for a fictional grant administration vendor."
+      }
+    ]
+  },
+  "validation/phase-6-1/fixtures/paraphrases.json": {
+    "before": {
+      "top_one_accuracy": {
+        "numerator": 40,
+        "denominator": 40,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 40,
+        "denominator": 40,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 40,
+        "denominator": 40,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 3,
+        "denominator": 67,
+        "percent": 4.48
+      },
+      "clarification_accuracy": {
+        "numerator": 40,
+        "denominator": 40,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "after": {
+      "top_one_accuracy": {
+        "numerator": 40,
+        "denominator": 40,
+        "percent": 100.0
+      },
+      "primary_top_five": {
+        "numerator": 40,
+        "denominator": 40,
+        "percent": 100.0
+      },
+      "top_five_recall": {
+        "numerator": 40,
+        "denominator": 40,
+        "percent": 100.0
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 3,
+        "denominator": 67,
+        "percent": 4.48
+      },
+      "clarification_accuracy": {
+        "numerator": 40,
+        "denominator": 40,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "rank_or_clarification_regressions": [],
+    "added_outside_frozen_relevance_whitelist": []
+  },
+  "validation/phase-6-1/fixtures/conflicts.json": {
+    "before": {
+      "top_one_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "primary_top_five": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "top_five_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 23,
+        "denominator": 23,
+        "percent": 100.0
+      },
+      "clarification_accuracy": {
+        "numerator": 24,
+        "denominator": 24,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "after": {
+      "top_one_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "primary_top_five": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "top_five_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 24,
+        "denominator": 24,
+        "percent": 100.0
+      },
+      "clarification_accuracy": {
+        "numerator": 24,
+        "denominator": 24,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "rank_or_clarification_regressions": [],
+    "added_outside_frozen_relevance_whitelist": [
+      {
+        "id": "C11",
+        "added": [
+          "spam-word-checker"
+        ],
+        "request": "Draft emails without sending any messages."
+      },
+      {
+        "id": "C21",
+        "added": [
+          "the-cold-email-strategist"
+        ],
+        "request": "Either draft email copy or do not draft it; explain the tradeoff."
+      },
+      {
+        "id": "C22",
+        "added": [
+          "spam-word-checker"
+        ],
+        "request": "Write a report explaining the sentence: \"send emails but never access accounts\"."
+      }
+    ]
+  },
+  "validation/phase-6-1/fixtures/original-conflicts.json": {
+    "before": {
+      "top_one_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "primary_top_five": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "top_five_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "clarification_accuracy": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "after": {
+      "top_one_accuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "primary_top_five": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "top_five_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "required_companion_recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "irrelevant_recommendations": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "clarification_accuracy": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "negative_abstention": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      }
+    },
+    "rank_or_clarification_regressions": [],
+    "added_outside_frozen_relevance_whitelist": []
+  }
+}

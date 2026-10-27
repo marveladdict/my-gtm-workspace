@@ -1,0 +1,39 @@
+{
+  "definitions": {
+    "workflow": "Successful state-changing workflow commands, including required grant rechecks and saved method inputs.",
+    "discovery": "Standalone discover CLI calls only. Internal queries are disclosed separately.",
+    "deliberate_test": "Actual expected-rejection calls.",
+    "inspection": "Help, review, resume/overview, validation and planning export."
+  },
+  "phase75_full": {
+    "calls": 59,
+    "categories": {
+      "inspection": 12,
+      "workflow": 31,
+      "discovery": 10,
+      "deliberate_test": 6
+    }
+  },
+  "phase75_preapproval": {
+    "receipt_indices": [
+      1,
+      31
+    ],
+    "calls": 31,
+    "categories": {
+      "inspection": 6,
+      "workflow": 12,
+      "discovery": 10,
+      "deliberate_test": 3
+    }
+  },
+  "phase76_preapproval": {
+    "calls": 6,
+    "categories": {
+      "workflow": 3,
+      "inspection": 2,
+      "deliberate_test": 1
+    }
+  },
+  "limits": "Six versus seven selected skills and incomplete new journey. No full-journey or causal percentage reduction claimed. Earlier 31-call prefix includes extra exploration and three rejection probes; new six include one. Internal setup saves four explicit query strings and invokes existing discovery, never a competing selector. Authoring, source reads and test API fixtures are excluded consistently."
+}

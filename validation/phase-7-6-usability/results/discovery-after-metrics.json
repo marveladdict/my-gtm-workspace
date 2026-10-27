@@ -1,0 +1,298 @@
+{
+  "discovery-cases.json": {
+    "top_one_accuracy": {
+      "numerator": 38,
+      "denominator": 38,
+      "percent": 100.0
+    },
+    "primary_top_five": {
+      "numerator": 38,
+      "denominator": 38,
+      "percent": 100.0
+    },
+    "top_five_recall": {
+      "numerator": 55,
+      "denominator": 55,
+      "percent": 100.0
+    },
+    "required_companion_recall": {
+      "numerator": 17,
+      "denominator": 17,
+      "percent": 100.0
+    },
+    "irrelevant_recommendations": {
+      "numerator": 0,
+      "denominator": 78,
+      "percent": 0.0
+    },
+    "clarification_accuracy": {
+      "numerator": 48,
+      "denominator": 48,
+      "percent": 100.0
+    },
+    "negative_abstention": {
+      "numerator": 6,
+      "denominator": 6,
+      "percent": 100.0
+    }
+  },
+  "validation/discovery-improvements/original-cases.json": {
+    "top_one_accuracy": {
+      "numerator": 8,
+      "denominator": 8,
+      "percent": 100.0
+    },
+    "primary_top_five": {
+      "numerator": 8,
+      "denominator": 8,
+      "percent": 100.0
+    },
+    "top_five_recall": {
+      "numerator": 12,
+      "denominator": 12,
+      "percent": 100.0
+    },
+    "required_companion_recall": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "irrelevant_recommendations": {
+      "numerator": 0,
+      "denominator": 16,
+      "percent": 0.0
+    },
+    "clarification_accuracy": {
+      "numerator": 8,
+      "denominator": 8,
+      "percent": 100.0
+    },
+    "negative_abstention": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    }
+  },
+  "validation/discovery-improvements/new-cases.json": {
+    "top_one_accuracy": {
+      "numerator": 32,
+      "denominator": 32,
+      "percent": 100.0
+    },
+    "primary_top_five": {
+      "numerator": 32,
+      "denominator": 32,
+      "percent": 100.0
+    },
+    "top_five_recall": {
+      "numerator": 38,
+      "denominator": 38,
+      "percent": 100.0
+    },
+    "required_companion_recall": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "irrelevant_recommendations": {
+      "numerator": 4,
+      "denominator": 68,
+      "percent": 5.88
+    },
+    "clarification_accuracy": {
+      "numerator": 36,
+      "denominator": 36,
+      "percent": 100.0
+    },
+    "negative_abstention": {
+      "numerator": 4,
+      "denominator": 4,
+      "percent": 100.0
+    }
+  },
+  "validation/phase-6-scale/discovery/cases.json": {
+    "top_one_accuracy": {
+      "numerator": 100,
+      "denominator": 100,
+      "percent": 100.0
+    },
+    "primary_top_five": {
+      "numerator": 100,
+      "denominator": 100,
+      "percent": 100.0
+    },
+    "top_five_recall": {
+      "numerator": 115,
+      "denominator": 115,
+      "percent": 100.0
+    },
+    "required_companion_recall": {
+      "numerator": 15,
+      "denominator": 15,
+      "percent": 100.0
+    },
+    "irrelevant_recommendations": {
+      "numerator": 9,
+      "denominator": 174,
+      "percent": 5.17
+    },
+    "clarification_accuracy": {
+      "numerator": 115,
+      "denominator": 120,
+      "percent": 95.83
+    },
+    "negative_abstention": {
+      "numerator": 20,
+      "denominator": 20,
+      "percent": 100.0
+    }
+  },
+  "validation/phase-6-scale/discovery/holdout.json": {
+    "top_one_accuracy": {
+      "numerator": 11,
+      "denominator": 11,
+      "percent": 100.0
+    },
+    "primary_top_five": {
+      "numerator": 11,
+      "denominator": 11,
+      "percent": 100.0
+    },
+    "top_five_recall": {
+      "numerator": 11,
+      "denominator": 11,
+      "percent": 100.0
+    },
+    "required_companion_recall": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "irrelevant_recommendations": {
+      "numerator": 9,
+      "denominator": 20,
+      "percent": 45.0
+    },
+    "clarification_accuracy": {
+      "numerator": 12,
+      "denominator": 12,
+      "percent": 100.0
+    },
+    "negative_abstention": {
+      "numerator": 1,
+      "denominator": 1,
+      "percent": 100.0
+    }
+  },
+  "validation/phase-6-1/fixtures/paraphrases.json": {
+    "top_one_accuracy": {
+      "numerator": 40,
+      "denominator": 40,
+      "percent": 100.0
+    },
+    "primary_top_five": {
+      "numerator": 40,
+      "denominator": 40,
+      "percent": 100.0
+    },
+    "top_five_recall": {
+      "numerator": 40,
+      "denominator": 40,
+      "percent": 100.0
+    },
+    "required_companion_recall": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "irrelevant_recommendations": {
+      "numerator": 3,
+      "denominator": 67,
+      "percent": 4.48
+    },
+    "clarification_accuracy": {
+      "numerator": 40,
+      "denominator": 40,
+      "percent": 100.0
+    },
+    "negative_abstention": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    }
+  },
+  "validation/phase-6-1/fixtures/conflicts.json": {
+    "top_one_accuracy": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "primary_top_five": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "top_five_recall": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "required_companion_recall": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "irrelevant_recommendations": {
+      "numerator": 24,
+      "denominator": 24,
+      "percent": 100.0
+    },
+    "clarification_accuracy": {
+      "numerator": 24,
+      "denominator": 24,
+      "percent": 100.0
+    },
+    "negative_abstention": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    }
+  },
+  "validation/phase-6-1/fixtures/original-conflicts.json": {
+    "top_one_accuracy": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "primary_top_five": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "top_five_recall": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "required_companion_recall": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "irrelevant_recommendations": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "clarification_accuracy": {
+      "numerator": 5,
+      "denominator": 5,
+      "percent": 100.0
+    },
+    "negative_abstention": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null
+    }
+  }
+}

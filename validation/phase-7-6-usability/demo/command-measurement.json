@@ -1,0 +1,22 @@
+{
+  "actual_cli_calls": 6,
+  "categories": {
+    "workflow": 3,
+    "inspection": 2,
+    "deliberate_test": 1
+  },
+  "commands": {
+    "start": 1,
+    "overview": 2,
+    "setup": 1,
+    "approval-request": 1,
+    "begin": 1
+  },
+  "internal_planning_queries": [
+    "Define an ICP and buyer personas",
+    "Frame an offer and value proposition for outreach",
+    "Write cold email copy and check drafts for spam words",
+    "Design a single-variable experiment"
+  ],
+  "notice": "Preauthorization only. Separate-process overview is the resume demonstration. Internal discovery queries are not separate CLI calls; no full-journey reduction claim."
+}

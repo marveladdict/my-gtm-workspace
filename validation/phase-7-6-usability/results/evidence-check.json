@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "engineering_tests": 246,
+  "new_tests": 35,
+  "unchanged_imports": 158,
+  "prior_protected_files_unchanged": 1602,
+  "phase76_inventory_files": 89,
+  "frozen_discovery_cases": 48,
+  "actual_cli_calls": 6,
+  "new_project": "p-7a1f363b93d84bdb8b05ed9a259f9e2f",
+  "project_validation": {
+    "status": "PASS",
+    "revision": 3,
+    "records": 0,
+    "execution": "none"
+  },
+  "demonstration": "AWAITING_AUTHORIZATION; zero imported applications",
+  "overall_phase76": "PARTIAL",
+  "historical_limits": "Phase75 direct code-pin FAIL; frozen reproduction/current project PASS. Older controller PARTIAL; no outcomes rewritten."
+}

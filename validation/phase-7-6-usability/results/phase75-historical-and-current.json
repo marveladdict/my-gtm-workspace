@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "pinned_commit": "4124294954af240772fc0147343f69fa17e7166e",
+  "historical_reproducibility": {
+    "exit_code": 0,
+    "result": {
+      "status": "PASS",
+      "project_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+      "project_status": "PARTIAL",
+      "applications": 7,
+      "intermediate_handoffs": 14,
+      "final_contributions": 7,
+      "owner_decisions": 4,
+      "workbench_cli_invocations": 59,
+      "expected_cli_rejections": 6,
+      "protected_files_unchanged": 188,
+      "all_preexisting_grants_preserved": true,
+      "new_grant": "archived",
+      "archive_files_byte_verified": 206,
+      "copy_source_score": 81,
+      "experiment_status": "PARTIAL",
+      "historical_audit_status": "PARTIAL",
+      "notice": "Validates evidence bindings and selected text properties, not independent reasoning, market truth, campaign effectiveness, rights or shipping readiness."
+    },
+    "stderr": ""
+  },
+  "current_project_compatibility": {
+    "status": "PASS",
+    "revision": 30,
+    "records": 7,
+    "execution": "operator-submitted Codex evidence",
+    "workflow": {
+      "status": "PASS",
+      "applications": 7,
+      "handoffs": 14,
+      "final_contributions": 7,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "icp": "PASS",
+        "persona": "PASS",
+        "offer": "PASS",
+        "angles": "PASS",
+        "copy": "PASS",
+        "experiment": "PARTIAL",
+        "qa": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    }
+  },
+  "prior_protected_files_unchanged": 1602,
+  "direct_original_checker": "Current-tree FAIL is expected: its unchanged historical Hub-code pins differ from this engineering phase. It is not reported as a current PASS.",
+  "notice": "No historical outcome, checker, source, approval or project was rewritten. Pinned-code reproducibility and current-project compatibility are different claims."
+}

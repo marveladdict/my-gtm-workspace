@@ -1,0 +1,10 @@
+{
+  "project_id": "p-d4679c7419ce4bddb64bca4335ad5bc0",
+  "step": "copy",
+  "checkpoint": "subject-opening",
+  "label": "Subject line and opening sentence",
+  "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+  "request": "Fixture question subject-opening",
+  "by": "fixture operator",
+  "created_at": "2026-10-27T12:05:13.280933+00:00"
+}

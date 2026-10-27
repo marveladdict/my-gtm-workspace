@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "exit_code": 0,
+  "tests": 246,
+  "seconds": 120.808,
+  "previous_tests": 211,
+  "new_tests": 35,
+  "failed": 0,
+  "notice": "Full actual subprocess log; software tests do not establish imported-method quality or commercial evidence."
+}

@@ -1,0 +1,705 @@
+{
+  "notice": "SOFTWARE FIXTURE ONLY. Tiny fixture strings test correction storage, not an imported method application.",
+  "original_sha256_before": "328f8c7f66de07475ac664312e296f5344dd121d4b7f4be36212d57ad039c2ec",
+  "original_sha256_after": "328f8c7f66de07475ac664312e296f5344dd121d4b7f4be36212d57ad039c2ec",
+  "original_unchanged": true,
+  "already_started_input_unchanged": true,
+  "status": {
+    "project_id": "p-33cb745c2768445db8272b6be13c33cc",
+    "status": "IN_PROGRESS",
+    "saved_status": "IN_PROGRESS",
+    "revision": 7,
+    "objective": "Define an ICP and buyer personas, then write email copy.",
+    "missing_information": [],
+    "plan": {
+      "schema_version": 1,
+      "kind": "multi_skill_plan",
+      "objective": "Define an ICP and buyer personas, then write email copy.",
+      "operator": "Codex",
+      "notice": "Python discovers, checks dependencies and validates saved evidence. Codex must separately read each complete original and author its output. No model, imported code, service, send or CRM operation is dispatched.",
+      "discovery": [
+        {
+          "query": "Define an ICP and buyer personas, then write email copy.",
+          "result": {
+            "kind": "discovery",
+            "interpretation": {
+              "request": "Define an ICP and buyer personas, then write email copy.",
+              "primary_intent": "icp",
+              "capabilities": {
+                "icp": [
+                  "icp",
+                  "icp"
+                ],
+                "persona": [
+                  "personas"
+                ],
+                "messaging": [
+                  "write email copy"
+                ]
+              },
+              "task_facets": {
+                "company-fit": [
+                  "icp"
+                ],
+                "buyer-roles": [
+                  "personas"
+                ],
+                "email-copy": [
+                  "write email copy"
+                ]
+              },
+              "constraints": [],
+              "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+            },
+            "catalog_size": 158,
+            "status": "matched",
+            "results": [
+              {
+                "id": "skill-5adafea9f665",
+                "slug": "icp-definer",
+                "name": "icp-definer",
+                "category": "gtm-strategy",
+                "description": "Define and prioritize narrow Ideal Customer Profiles (ICPs) for outbound targeting. Use when asked \"who should we target\", \"define ICP\", \"best customers for X\", \"outbound targeting\", \"who gets most value\", \"segment customers\", \"narrow audience\", \"prioritize accounts\", \"who should we reach out to\", or \"build me an outbound ICP\". Always use this skill before building any list or writing any outreach.",
+                "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+                "quality": "requires_review",
+                "resource_type": "skill_instructions",
+                "compatibility": "external_runtime_required",
+                "activation_status": "inactive",
+                "readiness": "Reviewed fictional-text Markdown application in Codex is approved; code/tools and external actions are not approved.",
+                "instruction_use": {
+                  "classification": "local_complete",
+                  "reasoning_scope": "complete",
+                  "required_resources": [],
+                  "notes": "Full standalone ICP instructions specify intake, 3\u20135 hypotheses, four 1\u20135 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+                  "capabilities": {
+                    "instruction_application": "approved",
+                    "local_tools": "requires_explicit_authorization",
+                    "external_actions": "requires_explicit_authorization"
+                  }
+                },
+                "inputs_evidence": [
+                  {
+                    "line": 19,
+                    "text": "## Step 1 \u2014 Gather inputs"
+                  },
+                  {
+                    "line": 21,
+                    "text": "Ask for in a single message:"
+                  },
+                  {
+                    "line": 93,
+                    "text": "If truly blocked (no product info): ask for website URL or 2-3 best existing customers \u2014 those always reveal the real ICP faster than any framework."
+                  }
+                ],
+                "dependencies": {
+                  "service_mentions": [
+                    "HubSpot",
+                    "Salesforce"
+                  ],
+                  "environment_variable_names": [],
+                  "mcp_tools": [],
+                  "missing_companions": [],
+                  "unresolved_paths": [],
+                  "unresolved_skill_or_route_references": [],
+                  "runtime_tool_evidence": [],
+                  "connection_status": "Not connected by this hub; mentions may be optional or examples."
+                },
+                "license_status": "needs_review",
+                "source_status": "unknown",
+                "alternatives_and_complements": [
+                  {
+                    "id": "skill-12d1c653c545",
+                    "name": "persona-definer",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  },
+                  {
+                    "id": "skill-49c12448cc30",
+                    "name": "icp-onboarding",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  },
+                  {
+                    "id": "skill-63e4d8e872ec",
+                    "name": "icp-prompt-builder",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  }
+                ],
+                "score": 147.189,
+                "matched_capabilities": [
+                  "icp"
+                ],
+                "why": [
+                  "Task-specific method: company-fit; evidence: icp (+140 points).",
+                  "Metadata evidence: icp (BM25 relevance, capped at 18 points).",
+                  "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+                ],
+                "overlap_protected": true
+              },
+              {
+                "id": "skill-12d1c653c545",
+                "slug": "persona-definer",
+                "name": "persona-definer",
+                "category": "gtm-strategy",
+                "description": "Identify and prioritize buyer personas at the contact level for outbound targeting. Use when asked \"who should I email\", \"define buyer persona\", \"what role to target\", \"who is the decision maker\", \"who has this pain\", \"which title to reach out to\", \"should I target VPs or Directors\", or \"contact-level targeting\". Use AFTER ICP is defined (ICP = which companies, Persona = which person at those companies).",
+                "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+                "quality": "requires_review",
+                "resource_type": "skill_instructions",
+                "compatibility": "compatible_unverified",
+                "activation_status": "inactive",
+                "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+                "instruction_use": {
+                  "classification": "local_complete",
+                  "reasoning_scope": "complete",
+                  "required_resources": [],
+                  "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+                  "capabilities": {
+                    "instruction_application": "review_required",
+                    "local_tools": "requires_explicit_authorization",
+                    "external_actions": "requires_explicit_authorization"
+                  }
+                },
+                "inputs_evidence": [
+                  {
+                    "line": 19,
+                    "text": "## Step 1 \u2014 Gather inputs"
+                  }
+                ],
+                "dependencies": {
+                  "service_mentions": [],
+                  "environment_variable_names": [],
+                  "mcp_tools": [],
+                  "missing_companions": [],
+                  "unresolved_paths": [],
+                  "unresolved_skill_or_route_references": [],
+                  "runtime_tool_evidence": [],
+                  "connection_status": "Not connected by this hub; mentions may be optional or examples."
+                },
+                "license_status": "needs_review",
+                "source_status": "unknown",
+                "alternatives_and_complements": [
+                  {
+                    "id": "skill-49c12448cc30",
+                    "name": "icp-onboarding",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  },
+                  {
+                    "id": "skill-5adafea9f665",
+                    "name": "icp-definer",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  },
+                  {
+                    "id": "skill-63e4d8e872ec",
+                    "name": "icp-prompt-builder",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  }
+                ],
+                "score": 133.667,
+                "matched_capabilities": [
+                  "persona"
+                ],
+                "why": [
+                  "Task-specific method: buyer-roles; evidence: personas (+118 points).",
+                  "Metadata evidence: buyer, email, icp, personas (BM25 relevance, capped at 18 points).",
+                  "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+                ],
+                "overlap_protected": true
+              },
+              {
+                "id": "skill-d966f033c77f",
+                "slug": "campaign-copywriting",
+                "name": "campaign-copywriting",
+                "category": "copywriting",
+                "description": "Creates cold email copy through a stepwise confirmation process. Use when writing email campaigns, given a campaign strategy document, website, or client context. Confirms direction at each step before outputting final copy.",
+                "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+                "quality": "complete_reference",
+                "resource_type": "skill_instructions",
+                "compatibility": "adaptation_required",
+                "activation_status": "inactive",
+                "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+                "instruction_use": {
+                  "classification": "local_complete",
+                  "reasoning_scope": "complete",
+                  "required_resources": [],
+                  "notes": "Full conversational copywriting workflow, templates, and QA rubric are present. Supplied fictional strategy/context supports draft copy and serialized YAML without research or upload. Preserve its decision checkpoints; downstream launch is separate and optional when no list exists.",
+                  "capabilities": {
+                    "instruction_application": "review_required",
+                    "local_tools": "requires_explicit_authorization",
+                    "external_actions": "requires_explicit_authorization"
+                  }
+                },
+                "inputs_evidence": [
+                  {
+                    "line": 24,
+                    "text": "## Input Sources"
+                  },
+                  {
+                    "line": 573,
+                    "text": "Input: Our capabilities are:"
+                  },
+                  {
+                    "line": 885,
+                    "text": "3. **Generate more on request** - If they ask for more ideas, provide them"
+                  }
+                ],
+                "dependencies": {
+                  "service_mentions": [
+                    "Smartlead",
+                    "Prospeo",
+                    "lemlist"
+                  ],
+                  "environment_variable_names": [],
+                  "mcp_tools": [],
+                  "missing_companions": [],
+                  "unresolved_paths": [],
+                  "unresolved_skill_or_route_references": [
+                    "campaign-strategy",
+                    "disco-like",
+                    "prospeo-full-export"
+                  ],
+                  "runtime_tool_evidence": [],
+                  "connection_status": "Not connected by this hub; mentions may be optional or examples."
+                },
+                "license_status": "needs_review",
+                "source_status": "unknown",
+                "alternatives_and_complements": [
+                  {
+                    "id": "skill-036098fe26fc",
+                    "name": "sdr-outbound-rules",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  },
+                  {
+                    "id": "skill-12f281253d9f",
+                    "name": "cold-call-scripts",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  },
+                  {
+                    "id": "skill-f21e330a0c98",
+                    "name": "linkedin-sequence",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  }
+                ],
+                "score": 108.756,
+                "matched_capabilities": [
+                  "messaging"
+                ],
+                "why": [
+                  "Task-specific method: email-copy; evidence: write email copy (+96 points).",
+                  "Metadata evidence: copy, email (BM25 relevance, capped at 18 points).",
+                  "Documentation adjustment +3: complete_reference; no execution approval implied.",
+                  "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+                ],
+                "overlap_protected": true
+              },
+              {
+                "id": "skill-9abdfc917883",
+                "slug": "spam-word-checker",
+                "name": "spam-word-checker",
+                "category": "deliverability",
+                "description": "Always-on spam and deliverability guardrails for cold email copy. Apply these rules whenever writing, reviewing, or QA-ing subject lines, openers, follow-ups, CTAs, or any cold outreach copy. Trigger on phrases like \"check this for spam\", \"spam word check\", \"deliverability review\", \"QA this copy\", \"flag banned words\", \"check subject line\", \"is this safe to send\", \"scan for spam triggers\", or any time cold email copy is being generated or reviewed. Also trigger automatically as a background rule whenever the campaign-copywriting or cold-email-copywriting skill is active -- these guardrails apply to EVERY piece of outbound copy generated, even if the user does not explicitly ask for a check.",
+                "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+                "quality": "requires_review",
+                "resource_type": "skill_instructions",
+                "compatibility": "external_runtime_required",
+                "activation_status": "inactive",
+                "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+                "instruction_use": {
+                  "classification": "local_complete",
+                  "reasoning_scope": "complete",
+                  "required_resources": [],
+                  "notes": "Complete in-conversation copy review/rewrite checklist without mandatory scripts or APIs. Global auto-trigger claims cannot grant authority; language heuristics are not guarantees of inbox placement, and factual names/claims must remain accurate. Downstream launch requires separate authorization.",
+                  "capabilities": {
+                    "instruction_application": "review_required",
+                    "local_tools": "requires_explicit_authorization",
+                    "external_actions": "requires_explicit_authorization"
+                  }
+                },
+                "inputs_evidence": [
+                  {
+                    "line": 11,
+                    "text": "the user does not explicitly ask for a check."
+                  }
+                ],
+                "dependencies": {
+                  "service_mentions": [
+                    "Smartlead"
+                  ],
+                  "environment_variable_names": [],
+                  "mcp_tools": [],
+                  "missing_companions": [],
+                  "unresolved_paths": [],
+                  "unresolved_skill_or_route_references": [],
+                  "runtime_tool_evidence": [],
+                  "connection_status": "Not connected by this hub; mentions may be optional or examples."
+                },
+                "license_status": "needs_review",
+                "source_status": "unknown",
+                "alternatives_and_complements": [],
+                "score": 84.458,
+                "matched_capabilities": [
+                  "messaging"
+                ],
+                "why": [
+                  "Required copy-screening companion for campaign-copywriting; discovery grants no permission.",
+                  "Task-specific method: email-copy; evidence: write email copy (+75 points).",
+                  "Metadata evidence: copy, email (BM25 relevance, capped at 18 points).",
+                  "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+                ],
+                "overlap_protected": true
+              },
+              {
+                "id": "skill-617dd9832808",
+                "slug": "personalization-hooks",
+                "name": "personalization-hooks",
+                "category": "personalization",
+                "description": "Personalization Hooks to Relevance - Strong Hook vs Lite Hook patterns with examples. Use when connecting research to messaging, choosing hook strength, or crafting personalized opening lines.",
+                "path": "skills-library/personalization/personalization-hooks/SKILL.md",
+                "quality": "requires_review",
+                "resource_type": "skill_instructions",
+                "compatibility": "adaptation_required",
+                "activation_status": "inactive",
+                "readiness": "Individual Markdown-use review required; code/tools and external actions are not approved.",
+                "instruction_use": {
+                  "classification": "local_complete",
+                  "reasoning_scope": "complete",
+                  "required_resources": [
+                    "Supplied fictional quotes/themes and approved claims"
+                  ],
+                  "notes": "Strong/lite hook selection and drafting patterns are inline and work on pasted fictional content. ColdIQ is a sourcing option; never invent evidence or copy the unverified customer-outcome numbers in examples.",
+                  "capabilities": {
+                    "instruction_application": "review_required",
+                    "local_tools": "requires_explicit_authorization",
+                    "external_actions": "requires_explicit_authorization"
+                  }
+                },
+                "inputs_evidence": [],
+                "dependencies": {
+                  "service_mentions": [
+                    "ColdIQ"
+                  ],
+                  "environment_variable_names": [
+                    "COLDIQ_API_KEY"
+                  ],
+                  "mcp_tools": [
+                    "mcp__coldiq__*",
+                    "mcp__coldiq__enrich_person",
+                    "mcp__coldiq__extract_post_engagement",
+                    "mcp__coldiq__fetch_page_content",
+                    "mcp__coldiq__find_emails",
+                    "mcp__coldiq__find_signals",
+                    "mcp__coldiq__verify_email"
+                  ],
+                  "missing_companions": [],
+                  "unresolved_paths": [],
+                  "unresolved_skill_or_route_references": [],
+                  "runtime_tool_evidence": [],
+                  "connection_status": "Not connected by this hub; mentions may be optional or examples."
+                },
+                "license_status": "needs_review",
+                "source_status": "unknown",
+                "alternatives_and_complements": [
+                  {
+                    "id": "skill-050a26e40d7e",
+                    "name": "personalization-subagent-pattern",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  },
+                  {
+                    "id": "skill-43c94893feae",
+                    "name": "personalization-6-buckets",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  },
+                  {
+                    "id": "skill-afe2977a350f",
+                    "name": "linkedin-outbound-angle",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  },
+                  {
+                    "id": "skill-eba3a03625ba",
+                    "name": "FULL OUTREACH",
+                    "relationship": "Related in Phase 2; inspect documented differences, not necessarily interchangeable."
+                  }
+                ],
+                "score": 59,
+                "matched_capabilities": [
+                  "messaging"
+                ],
+                "why": [
+                  "Task-specific method: email-copy; evidence: write email copy (+55 points).",
+                  "Current-hash usability review: local_complete (+4); scope complete. No execution approval implied."
+                ],
+                "overlap_protected": false
+              }
+            ],
+            "deferred_overlaps": [
+              {
+                "id": "skill-036098fe26fc",
+                "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+              },
+              {
+                "id": "skill-63e4d8e872ec",
+                "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+              },
+              {
+                "id": "skill-49c12448cc30",
+                "reason": "Functional overlap; shown as a related alternative rather than a redundant top recommendation."
+              }
+            ],
+            "next_action": "Review the inactive references and their evidence.",
+            "safety": {
+              "mode": "planning_only",
+              "imported_skills_executed": false,
+              "external_actions": false,
+              "activation_performed": false,
+              "accounts_connected_by_hub": false,
+              "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+            }
+          }
+        }
+      ],
+      "external_actions": [],
+      "steps": [
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "reason": "Software fixture selection only.",
+          "depends_on": [],
+          "requires": [
+            "business"
+          ],
+          "expects": "Tiny software fixture text.",
+          "handoff_contract": "Carry the fixture text, not a GTM claim.",
+          "checkpoints": [],
+          "skill_id": "skill-5adafea9f665",
+          "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+          "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+          "review": {
+            "skill_id": "skill-5adafea9f665",
+            "classification": "local_complete",
+            "reasoning_scope": "complete",
+            "required_resources": [],
+            "optional_external": false,
+            "evidence_lines": [
+              19,
+              31,
+              46,
+              61,
+              89,
+              99
+            ],
+            "notes": "Full standalone ICP instructions specify intake, 3\u20135 hypotheses, four 1\u20135 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+            "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+            "skill_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+            "instruction_application": {
+              "decision": "approved",
+              "full_text_review": true,
+              "compatibility": "direct_markdown",
+              "safety": "reviewed_text_only",
+              "scope": "fictional_text_only",
+              "rights": "no_express_private_use_restriction_identified",
+              "authorization": "TEMPORARY SOFTWARE FIXTURE ONLY; no genuine owner permission or method execution.",
+              "reviewer": "software fixture",
+              "reviewed_on": "2026-10-27",
+              "review_document": "fixture-reviews.json"
+            }
+          },
+          "readiness": "READY_FOR_CODEX",
+          "authorization": {
+            "status": "approved",
+            "authorization_id": "unit-only",
+            "run_id": "p-33cb745c2768445db8272b6be13c33cc"
+          },
+          "missing_inputs": [],
+          "execution_status": "PASS",
+          "dependencies_ready": true
+        },
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "reason": "Software fixture selection only.",
+          "depends_on": [
+            "icp"
+          ],
+          "requires": [
+            "business"
+          ],
+          "expects": "Tiny software fixture text.",
+          "handoff_contract": "Carry the fixture text, not a GTM claim.",
+          "checkpoints": [],
+          "skill_id": "skill-12d1c653c545",
+          "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+          "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+          "review": {
+            "skill_id": "skill-12d1c653c545",
+            "classification": "local_complete",
+            "reasoning_scope": "complete",
+            "required_resources": [],
+            "optional_external": false,
+            "evidence_lines": [
+              19,
+              35,
+              50,
+              63,
+              100
+            ],
+            "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+            "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+            "skill_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+            "instruction_application": {
+              "decision": "approved",
+              "full_text_review": true,
+              "compatibility": "direct_markdown",
+              "safety": "reviewed_text_only",
+              "scope": "fictional_text_only",
+              "rights": "no_express_private_use_restriction_identified",
+              "authorization": "TEMPORARY SOFTWARE FIXTURE ONLY; no genuine owner permission or method execution.",
+              "reviewer": "software fixture",
+              "reviewed_on": "2026-10-27",
+              "review_document": "fixture-reviews.json"
+            }
+          },
+          "readiness": "READY_FOR_CODEX",
+          "authorization": {
+            "status": "approved",
+            "authorization_id": "unit-only",
+            "run_id": "p-33cb745c2768445db8272b6be13c33cc"
+          },
+          "missing_inputs": [],
+          "execution_status": "IN_PROGRESS",
+          "dependencies_ready": true
+        }
+      ],
+      "missing_information": [],
+      "status": "ready_for_codex"
+    },
+    "completed_steps": 1,
+    "directory": "/tmp/tmpd50oaw4d/workbench/projects/p-33cb745c2768445db8272b6be13c33cc",
+    "final": null,
+    "notice": "Python discovers, checks dependencies and validates saved evidence. Codex must separately read each complete original and author its output. No model, imported code, service, send or CRM operation is dispatched.",
+    "next_action": "Resume unfinished steps with begin, record Codex output, then finalize.",
+    "software_readiness": {
+      "state": "ready_for_codex",
+      "authorized_operations_available": true
+    },
+    "method_readiness": {
+      "state": "DECLARED_CHECKS_ONLY; ORIGINAL_REQUIREMENTS_UNVERIFIED",
+      "declared_missing_inputs": [],
+      "checkpoints": [],
+      "checkpoint_metadata": "RECORDED",
+      "original_requirements": "Original-method completeness still requires full-text human/Codex review; metadata is not semantic validation."
+    },
+    "evidence_readiness": {
+      "customer_proof": {
+        "status": "MISSING",
+        "note": "Fixture explicitly has no proof."
+      },
+      "campaign_baseline": {
+        "status": "UNKNOWN",
+        "note": "Not explicitly recorded; not inferred from business text."
+      },
+      "contact_population": {
+        "status": "UNKNOWN",
+        "note": "Not explicitly recorded; not inferred from business text."
+      },
+      "product_compatibility": {
+        "status": "UNKNOWN",
+        "note": "Not explicitly recorded; not inferred from business text."
+      }
+    },
+    "commercial_readiness": "UNVERIFIED",
+    "external_integrations": "NOT_EXECUTED_BY_WORKBENCH",
+    "corrections": [
+      {
+        "id": "length-note",
+        "project_id": "p-33cb745c2768445db8272b6be13c33cc",
+        "step": "icp",
+        "artifact": "revisions/000005/output.md",
+        "original_sha256": "328f8c7f66de07475ac664312e296f5344dd121d4b7f4be36212d57ad039c2ec",
+        "original": "Fixture length: 80 characters.",
+        "corrected": "Fixture length: 82 characters.",
+        "reason": "Fixture annotation preserves a counting error.",
+        "by": "fixture reviewer",
+        "kind": "annotation",
+        "affected_started_steps": [
+          "persona"
+        ],
+        "downstream_review_required": true,
+        "reauthorization_required": false,
+        "created_at": "2026-10-27T12:05:14.590709+00:00",
+        "notice": "Append-only operator assertion. Original bytes, approved scope, design and recorded inputs are unchanged."
+      }
+    ],
+    "authorization_guidance": {
+      "kind": "authorization_guidance",
+      "state": "ACTIVE",
+      "authorization_id": "unit-only",
+      "project_id": "p-33cb745c2768445db8272b6be13c33cc",
+      "expires_at": "2026-10-27T13:05:13.627049+00:00",
+      "currently_usable": true,
+      "reason": "Every new run needs exact owner authorization and registered current source/review/input hashes. ",
+      "rejection_reasons": [],
+      "skills": [
+        {
+          "id": "icp",
+          "skill": "icp-definer",
+          "skill_id": "skill-5adafea9f665",
+          "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+          "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08"
+        },
+        {
+          "id": "persona",
+          "skill": "persona-definer",
+          "skill_id": "skill-12d1c653c545",
+          "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+          "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc"
+        }
+      ],
+      "excluded": [
+        "imported code",
+        "external accounts/APIs",
+        "customer data",
+        "paid tools",
+        "outreach"
+      ],
+      "separate_confirmations": [
+        {
+          "step": "icp",
+          "checkpoints": []
+        },
+        {
+          "step": "persona",
+          "checkpoints": []
+        }
+      ],
+      "review_checklist": [
+        "Read each complete exact original and applicable resources.",
+        "Resolve missing inputs and mandatory checkpoints; proof remains explicit.",
+        "Review the exact project, objective, brief/design hashes and source/review bindings.",
+        "Obtain explicit owner approval; a request or approved input flag grants nothing.",
+        "A trusted reviewer registers the expiring grant; use authorize to check it.",
+        "Archive only after a validated completion and reviewed policy change."
+      ],
+      "notice": "Presentation only; this command never creates, edits, approves or archives a grant."
+    },
+    "artifact_paths": {
+      "icp": "/tmp/tmpd50oaw4d/workbench/projects/p-33cb745c2768445db8272b6be13c33cc/revisions/000005/output.md"
+    },
+    "export_directory": null
+  },
+  "correction": {
+    "id": "length-note",
+    "project_id": "p-33cb745c2768445db8272b6be13c33cc",
+    "step": "icp",
+    "artifact": "revisions/000005/output.md",
+    "original_sha256": "328f8c7f66de07475ac664312e296f5344dd121d4b7f4be36212d57ad039c2ec",
+    "original": "Fixture length: 80 characters.",
+    "corrected": "Fixture length: 82 characters.",
+    "reason": "Fixture annotation preserves a counting error.",
+    "by": "fixture reviewer",
+    "kind": "annotation",
+    "affected_started_steps": [
+      "persona"
+    ],
+    "downstream_review_required": true,
+    "reauthorization_required": false,
+    "created_at": "2026-10-27T12:05:14.590709+00:00",
+    "notice": "Append-only operator assertion. Original bytes, approved scope, design and recorded inputs are unchanged."
+  }
+}
