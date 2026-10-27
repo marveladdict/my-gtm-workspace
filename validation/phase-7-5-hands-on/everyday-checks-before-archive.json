@@ -1,0 +1,29 @@
+[
+  {
+    "check": "real_workbench_commit_rejects_PARTIAL_to_PLANNED",
+    "status": "PASS",
+    "error": "Invalid state transition."
+  },
+  {
+    "check": "existing_active_grant_rejects_new_application_after_expiry",
+    "status": "PASS",
+    "error": "Active run authorization is stale or lacks a valid expiry."
+  },
+  {
+    "check": "expired_grant_cannot_start_a_different_project",
+    "status": "PASS",
+    "error": "Active run authorization is stale or lacks a valid expiry."
+  },
+  {
+    "check": "rejected_operations_leave_all_project_bytes_and_paths_unchanged",
+    "status": "PASS",
+    "files": 206
+  },
+  {
+    "check": "direct_read_of_export_and_access_to_all_intermediate_artifacts",
+    "status": "PASS",
+    "export_directory": "workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/deliverables/export-000030",
+    "strategy_sha256": "03cf5b2753e0ad65a25bb57209a2149de2771bb90c0ff02915fc077b731df9c0",
+    "recorded_methods": 7
+  }
+]

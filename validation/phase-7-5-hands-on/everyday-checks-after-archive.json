@@ -1,0 +1,43 @@
+[
+  {
+    "check": "archived_grant_rejects_instruction_application",
+    "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+    "status": "PASS",
+    "error": "Run authorization is revoked, invalid or out of scope."
+  },
+  {
+    "check": "archived_grant_rejects_instruction_application",
+    "run_id": "different-project-not-created",
+    "status": "PASS",
+    "error": "Run authorization is revoked, invalid or out of scope."
+  },
+  {
+    "check": "fresh_process_resume_and_historical_validation_after_archive",
+    "status": "PASS",
+    "project_status": "PARTIAL",
+    "validation": {
+      "status": "PASS",
+      "revision": 30,
+      "records": 7,
+      "execution": "operator-submitted Codex evidence",
+      "workflow": {
+        "status": "PASS",
+        "applications": 7,
+        "handoffs": 14,
+        "final_contributions": 7,
+        "authorization": "historical_validation_only; no new skill application authorized",
+        "application_statuses": {
+          "icp": "PASS",
+          "persona": "PASS",
+          "offer": "PASS",
+          "angles": "PASS",
+          "copy": "PASS",
+          "experiment": "PARTIAL",
+          "qa": "PASS"
+        },
+        "semantic_evaluation": "same_model_only",
+        "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+      }
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "kind": "validation",
+  "status": "passed",
+  "skills": 158,
+  "tracks": 5,
+  "checks": [
+    "Phase 2 validator",
+    "catalog integrity and installation snapshot",
+    "158 current-hash skill-use reviews",
+    "separate instruction/tool/external capabilities",
+    "taxonomy/learning references",
+    "nine-stage fictional demo",
+    "legacy code-adapter gate"
+  ],
+  "not_verified": [
+    "runtime execution",
+    "external connectivity",
+    "source authenticity",
+    "licensing"
+  ]
+}

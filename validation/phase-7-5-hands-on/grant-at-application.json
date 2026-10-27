@@ -1,0 +1,63 @@
+{
+  "authorization_id": "phase75-signalharbor-text",
+  "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+  "state": "active",
+  "capabilities": [
+    "instruction_application",
+    "historical_validation"
+  ],
+  "scope": "fictional_text_only",
+  "expires_at": "2026-10-29T08:58:04.890254+00:00",
+  "run_directory": "workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/run",
+  "objective_sha256": "a8fd4663982716565993a66157b231f178e3be4163ba170555e5fa294e99e873",
+  "brief_sha256": "726a46191674a8979fbf7d0bb22b43e4e7735b4b701743da7ed116154f083a06",
+  "design_sha256": "da22f7ccbb5c0e312599ac0a09738810c7576b201f020e9b9fa6c3b9cd30c400",
+  "review_evidence": {
+    "path": "validation/phase-7-5-hands-on/instruction-reviews.json",
+    "sha256": "6f229f7eb6db87ee3cea9907a090dea8f174b4211a4e30e53ba98b159a3e9579"
+  },
+  "skills": [
+    {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "review_sha256": "c4414fc3db6b0d0ae729e70ddb72e6bddcf0a9f6090a36fcbd9531a288ea08c2"
+    },
+    {
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "review_sha256": "a8ee08712d250657e2c61b7c3a847e75b6f9ccb95d8cd6c35302d12e34491632"
+    },
+    {
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "review_sha256": "f1a6b5f6b8318315349ed5fc251b078a67f712ee7343e3599a2c48284038b47e"
+    },
+    {
+      "skill_id": "skill-e9ded2106354",
+      "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+      "review_sha256": "ad1de945d2152f5e2727b322c85623b91879ec63ead1b0ea3df887f347481dea"
+    },
+    {
+      "skill_id": "skill-d966f033c77f",
+      "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+      "review_sha256": "c67436dc784f52d019bf186daf7f71798f634896c18fddf45a13a0f59283caa3"
+    },
+    {
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "review_sha256": "6d27276524e914dd5c75a0a4f6683297f5eeba2be731b26404561add88b23675"
+    },
+    {
+      "skill_id": "skill-9abdfc917883",
+      "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+      "review_sha256": "51622b7ced89527aa887eaf5073da420a378d747680e621b05db7a03f1895166"
+    }
+  ]
+}

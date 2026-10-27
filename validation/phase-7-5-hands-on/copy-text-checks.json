@@ -1,0 +1,50 @@
+{
+  "scope": "Original standard-library verification, not imported code. Lexical checks supplement Codex semantic review.",
+  "banned_entries_checked": 246,
+  "drafts": [
+    {
+      "draft_id": "email-1-a",
+      "template_word_count": 63,
+      "banned_hits": [],
+      "markdown_yaml_body_equal": true,
+      "sha256": "8d91609713441e14429ffb57756ee754982bd836eb9703020b416d0fbe4f30d3"
+    },
+    {
+      "draft_id": "email-1-b",
+      "template_word_count": 60,
+      "banned_hits": [],
+      "markdown_yaml_body_equal": true,
+      "sha256": "1115230be24d3d2f8d6cdc57a77bbb53c8bd28e4f049e8f90012d8ed44864a86"
+    },
+    {
+      "draft_id": "email-1-c",
+      "template_word_count": 60,
+      "banned_hits": [],
+      "markdown_yaml_body_equal": true,
+      "sha256": "8052503988b8dcc4ca5bc2a81cedff07fdc6a8b6f114de31d3aaee50831a6a9b"
+    },
+    {
+      "draft_id": "email-2",
+      "template_word_count": 60,
+      "banned_hits": [],
+      "markdown_yaml_body_equal": true,
+      "sha256": "81e369d6cc9c637b5df0a12af0a85a31229a221b7a7a3df09b0df1bfc07e8c59"
+    },
+    {
+      "draft_id": "email-3",
+      "template_word_count": 64,
+      "banned_hits": [],
+      "markdown_yaml_body_equal": true,
+      "sha256": "c5cf6fabcf4ea6b6e4bf51b709acfd60dcff462d91587b9e9b86263203d97d72"
+    },
+    {
+      "draft_id": "email-4",
+      "template_word_count": 55,
+      "banned_hits": [],
+      "markdown_yaml_body_equal": true,
+      "sha256": "2a5c5f555e350e004450c04bc9da077fea86c1bc6566b0a028dee619127b60c5"
+    }
+  ],
+  "rendered_examples": 3,
+  "three_owner_responses_bound_to_requests": true
+}

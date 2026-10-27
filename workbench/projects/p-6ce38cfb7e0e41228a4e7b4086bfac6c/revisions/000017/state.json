@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "project_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+  "status": "IN_PROGRESS",
+  "objective": "Develop an initial offline GTM strategy for fictional SignalHarbor: narrow ICPs, buyer personas and pain hypotheses, positioning and competitive differentiation hypotheses, three outbound messaging angles, unsent personalized email drafts, qualification questions, measurement and a conditional experiment plan.",
+  "brief": {
+    "objective": "Develop an initial offline GTM strategy for fictional SignalHarbor: narrow ICPs, buyer personas and pain hypotheses, positioning and competitive differentiation hypotheses, three outbound messaging angles, unsent personalized email drafts, qualification questions, measurement and a conditional experiment plan.",
+    "business": "SignalHarbor is a fictional early-stage B2B SaaS startup with no paying customers. Its platform helps medium-sized companies identify recurring customer-support problems and organize them into actionable insights. Target market: United States. Proposed annual price: $12,000, unvalidated. Resources: one founder, no dedicated sales team. GTM budget: $0. No customer interviews, competitor research, campaign results, paying users or validated proof have been supplied. Detailed capabilities, integrations, buyers, support volume, triggers and buying authority are unknown; any inferred attributes must be labeled [ASSUMPTION].",
+    "constraints": "Offline research over supplied fictional text and local Markdown only. Text deliverables only. No real company research, external accounts, paid APIs, scraping, outreach, imported code or live campaigns. No invented evidence, statistics, competitors or results. Preserve mandatory skill checkpoints. Missing proof/baseline stays unknown and incomplete requirements produce PARTIAL/BLOCKED. GitHub repository evidence delivery is separately authorized by the owner.",
+    "fictional": true,
+    "evidence_gaps": "No interviews, market statistics, customer proof, verified account signals, competitor comparisons, tested willingness to pay, approved recipient list or shipped campaign baseline. Product integrations, data access model, privacy/security posture and implementation effort are unknown. Invented example contacts must be explicitly fictional. Do not fill evidence gaps with invented observations.",
+    "method_boundaries": "Only the fictional text deliverable can PASS. Preserve copywriting direction, subject/opener and body confirmations as separate owner checkpoints; run approval does not answer them. Preserve experiment baseline, minimum sample, day-21 and outcome requirements; conditionally plan and record PARTIAL where missing. Save YAML text artifacts inside the isolated project inbox, with no uploads or sends. Source benchmarks and thresholds are unverified heuristics, not SignalHarbor results."
+  },
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "reason": "Select narrow company segments before writing messages.",
+      "depends_on": [],
+      "requires": [
+        "business"
+      ],
+      "expects": "3-5 hypotheses scored on four original dimensions; top-two full ICP cards; explicit exclusions, assumptions, proof gaps and unverified list-size test.",
+      "handoff_contract": "Carry selected segment boundaries, inferred stacks, triggers, buyer roles, exclusions and unknown proof into downstream steps."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "reason": "Identify end users, champions, economic buyers and approval roles at the proposed price.",
+      "depends_on": [
+        "icp"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "2-4 role hypotheses scored on original four dimensions; top-two full persona cards with personal pain, KPIs, approval chain, channels and unverified reachability.",
+      "handoff_contract": "Preserve ICP boundaries and tentative authority; pass role-specific pains, motivation, buyer and user distinctions to offer, angles and copy."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "reason": "Translate the supplied support-insight capability into a bounded outcome offer.",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Feature-capability-benefit-outcome ladder; three one-liners; explicit value proposition and full offer; three 5-7 word subjects, two-sentence opener, 80-character LinkedIn text; proof gaps; differentiation hypotheses against generic alternatives only.",
+      "handoff_contract": "Carry the stated capability, persona pain, proposed $12,000 price, untested outcomes and absence of proof; never promote desired results into promises."
+    },
+    {
+      "id": "angles",
+      "skill": "campaign-angle-finder",
+      "reason": "Produce exactly three distinct pain-led messaging angles.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Persona deconstruction; exactly three angles with tension, rationale, pain, 10-20 word hooks, two-word lowercase subjects, sequence logic, use/avoid conditions and comparison; source 50-send rule explicitly qualified as a heuristic.",
+      "handoff_contract": "Carry three distinct pains, hooks and decision rationale into draft copy and conditional experimentation; preserve absence of observed signals and customer stories."
+    },
+    {
+      "id": "copy",
+      "skill": "campaign-copywriting",
+      "reason": "Write substantive unsent examples through the original confirmation process.",
+      "depends_on": [
+        "persona",
+        "offer",
+        "angles"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Owner-confirmed direction, subject/opener and body structure before final copy; three first-touch variants, standalone follow-ups, variable source table, exact matching variants.yaml, original QA and 0-100 rubric; all fictional personalization labeled.",
+      "handoff_contract": "Carry actual approved draft text, constraints, fictional variable provenance, proof gaps and incomplete requirements to independent-in-workflow copy screening and final synthesis."
+    },
+    {
+      "id": "qa",
+      "skill": "spam-word-checker",
+      "reason": "Apply the copy method's required companion guardrails to the actual drafts.",
+      "depends_on": [
+        "copy"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Full subject/body ban and format scan; exact flagged wording and rewrites if needed; copy IDs and final reviewed drafts; no deliverability claim, deployment or automatic sending.",
+      "handoff_contract": "Preserve reviewed unsent copy and remaining limitations in final synthesis. This is same-model QA, not independent verification."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "reason": "Define measurement and a gated single-variable test while preserving the missing baseline stop.",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer",
+        "angles"
+      ],
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment hypothesis, single variable/constants, baseline sanity gate, sample-size and day-21 requirements, success/failure/inconclusive rules, conditional YAML and empty results; explicitly PARTIAL until shipped baseline and execution inputs exist.",
+      "handoff_contract": "Carry conditional recommendations, unknown numerical targets, denominator definitions and missing baseline into final strategy without implying launch or causal evidence."
+    }
+  ],
+  "queries": [
+    "Define and prioritize narrow ideal customer profiles for outbound targeting.",
+    "Define buyer personas and decision makers.",
+    "Define an outcome-focused offer and value proposition for outreach.",
+    "Generate three campaign messaging angles for a target persona.",
+    "Write cold email campaign copy with confirmation at each step.",
+    "spam-word-checker",
+    "Design a controlled single-variable cold email experiment."
+  ],
+  "records": {
+    "icp": {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "reason": "Select narrow company segments before writing messages.",
+      "step": "icp",
+      "review": {
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+        "reviewer": "Codex; same model as application, not independent",
+        "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+        "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+      },
+      "status": "PASS",
+      "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+      "method_requirements_followed": [
+        {
+          "requirement": "Hypotheses and four-dimension ranking",
+          "output_excerpt": "| 1 | A | 4 | 3 | 3 | 4 | 14 |"
+        },
+        {
+          "requirement": "Top-two full ICP cards",
+          "output_excerpt": "### ICP 2: fragmented product evidence"
+        },
+        {
+          "requirement": "Narrowing and original quality-bar assessment",
+          "output_excerpt": "a 500–5,000-contact population is UNVERIFIED."
+        }
+      ],
+      "evaluation_findings": [
+        "PASS for the approved fictional hypothesis-design scope: four scored hypotheses, two complete cards, exclusions and validation questions. All inferred scores/attributes are labeled; proof and population remain unknown. Same-model assessment does not establish actual market fit."
+      ],
+      "incomplete_requirements": [],
+      "handoffs": [],
+      "input": {
+        "path": "revisions/000015/input.json",
+        "sha256": "16696eca2d601451470b5c89a169e206360827fbf2f983524b1f9c21c8073d3b"
+      },
+      "output": {
+        "path": "revisions/000015/output.md",
+        "sha256": "3e4c471a757a1585786d1f4254ea1ead95f3fbcd3dcc71623d08e512dfbae660"
+      },
+      "additional_artifacts": []
+    },
+    "persona": {
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "reason": "Identify end users, champions, economic buyers and approval roles at the proposed price.",
+      "step": "persona",
+      "review": {
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+        "reviewer": "Codex; same model as application, not independent",
+        "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+        "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+      },
+      "status": "PASS",
+      "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+      "method_requirements_followed": [
+        {
+          "requirement": "Four role hypotheses scored on original dimensions",
+          "output_excerpt": "| Director of Customer Support |"
+        },
+        {
+          "requirement": "Two full persona cards",
+          "output_excerpt": "## Persona 2: Director of Product Operations"
+        },
+        {
+          "requirement": "Narrowness and approval-role checks",
+          "output_excerpt": "Original 500–5,000-contact test: UNVERIFIED."
+        }
+      ],
+      "evaluation_findings": [
+        "PASS for fictional persona hypothesis scope: four role hypotheses, explicit original dimension scores and two full cards. Known user/signer absence is preserved, authority and channel mapping remain assumptions, and list size is not claimed. Same-model review."
+      ],
+      "incomplete_requirements": [],
+      "handoffs": [
+        {
+          "producer": "icp",
+          "consumer": "persona",
+          "source_artifact": "revisions/000015/output.md",
+          "source_sha256": "3e4c471a757a1585786d1f4254ea1ead95f3fbcd3dcc71623d08e512dfbae660",
+          "source_excerpt": "# SignalHarbor: initial ICP hypotheses\n\nMethod: original ICP Definer, applied to the saved Workbench input for this exact fictional run. This is a hypothesis-selection exercise, not market research. No accounts, contacts, interviews or list counts were obtained.\n\n## 1. Intake and evidence boundary\n\nSupplied: software that identifies recurring customer-support problems and organizes actionable insights; United States; medium-sized buyers; proposed $12,000 annually; early-stage startup with no paying customers; one founder, no sales team, $0 GTM budget. There are no best-customer examples. Detailed integrations, delivery effort, security, data access and proven outcomes are unknown.\n\n[ASSUMPTION] Interpret medium-sized as 100–500 employees for initial hypothesis comparison, not a supplied definition or researched market boundary. Narrow the first segment to 100–250 so a founder can learn one support-to-product workflow before covering several industries. All firmographic subdivisions, stack patterns, events, role assignments, KPIs and scores below are [ASSUMPTION]. They are search criteria to test later, not observed characteristics.\n\n## 2. Four narrow hypotheses\n\n| Hypothesis | Firmographics | Technographics | Trigger to verify later | Buyer and primary KPI |\n|---|---|---|---|---|\n| A: support-to-product gap | US B2B workflow SaaS; 100–250 employees; bootstrapped or Series A/B; established support function | Existing ticket system plus manual spreadsheet/doc feedback summaries; no dedicated theme-analysis process | Support leader is preparing a recurring-issue review after repeated escalations | Director/Head of Customer Support; recurring-ticket share and escalation load |\n| B: fragmented product evidence | US B2B workflow SaaS; 250–500 employees; growth-stage/Series B/C | Ticket system and product backlog exist, but support themes are copied between them | Upcoming product-planning cycle with unresolved conflicting support requests | Director of Product Operations; evidence coverage of prioritization decisions |\n| C: repeated client-service incidents | US managed IT service providers; 100–250 employees; established owner-funded firms | Service ticketing and manual incident categorization | Service review reveals recurrence across multiple client accounts | Director of Service Delivery; repeat-incident rate |\n| D: repeated merchant-support contacts | US ecommerce brands; 100–300 employees; established privately held firms | Ticket system and order-management system; manual issue summaries | Product/order-policy change followed by repeated support categories | Head of Customer Experience; repeat-contact rate |\n\nAll events are hypothetical qualification conditions. There are no verified current events. Funding is a narrowing aid, not proof of budget. C needs client-specific service context; D may need order integrations the supplied product has not established. Those uncertainties reduce founder fit.\n\n## 3. Score and rank\n\nScores are subjective [ASSUMPTION], on the original 1–5 scale. Reachability means role identifiability in a future permitted process; it does not mean access to a list now. Timing assumes the stated trigger is later confirmed.\n\n| Rank | ICP | Pain | Budget | Reachability | Timing | Total /20 | Rationale |\n|---|---|---:|---:|---:|---:|---:|---|\n| 1 | A | 4 | 3 | 3 | 4 | 14 | Narrow functional pain and plausible director-level sponsor; willingness to pay unknown |\n| 2 | B | 4 | 3 | 2 | 3 | 12 | Direct link to product decisions, but more stakeholders and implementation scrutiny |\n| 3 | C | 3 | 2 | 3 | 3 | 11 | Repeat incidents fit, but different client workflow and uncertain budget |\n| 4 | D | 3 | 2 | 3 | 2 | 10 | Recurrence matters; order-specific integration and seasonality may dominate |\n\nDo not treat a one- or two-point difference as measured superiority. If the founder cannot support A's data workflow, rerank before any real targeting.\n\n## 4. Top-two full cards\n\n### ICP 1: support-to-product gap\n\n**Score:** 14/20 (Pain 4 | Budget 3 | Reach 3 | Timing 4), all [ASSUMPTION].\n\n**Firmographics:** [ASSUMPTION] US B2B workflow SaaS, 100–250 employees, bootstrapped or Series A/B, a named support leader and an existing product team. Employee/funding limits are proposed filters, not verified prevalence.\n\n**Technographics:** [ASSUMPTION] Ticket system plus spreadsheets/docs for issue summaries. Require a permitted way to provide suitable text to SignalHarbor; do not assume a native integration or automated ingestion.\n\n**Trigger events:** [ASSUMPTION] A scheduled recurring-issue review, repeated escalations of the same theme, or a newly assigned support leader with an explicit recurrence remit. Ask for confirmation; do not write “noticed” without supplied evidence.\n\n**Buyer:** [ASSUMPTION] Director of Customer Support, Head of Support or Director of Support Operations. Primary KPI hypothesis: recurring tickets as a share of support volume; escalation load is secondary. Budget authority is unknown; finance or a functional VP may approve $12,000.\n\n**Core pain:** [ASSUMPTION] The team repeatedly explains the same support issue but cannot turn scattered examples into a clear problem for product review. The leader carries the personal burden of defending that prioritization in meetings.\n\n**Feature mapping:** Supplied capability: detect recurring support problems and organize actionable insights. Proposed application: organize one recurring theme for a support/product discussion. No claimed routing, integration, automatic resolution or validated analysis accuracy.\n\n**Messaging angle:** [ASSUMPTION] Give recurring support issues a clear place in the product conversation.\n\n**Proof hook:** UNKNOWN. A future consented comparison could inspect theme accuracy, traceability and whether a product owner can act on the insight. No testimonial, resolution improvement or reduction percentage exists.\n\n**List-building filters, for later validation only:** titles above; 100–250 employees; US business; B2B workflow SaaS; bootstrapped or Series A/B where known; an existing ticketing workflow; observable support-operations hiring or a leader-assigned recurring-issue review. Missing funding information should remain unknown, not be invented. No list is built in this test.\n\n### ICP 2: fragmented product evidence\n\n**Score:** 12/20 (Pain 4 | Budget 3 | Reach 2 | Timing 3), all [ASSUMPTION].\n\n**Firmographics:** [ASSUMPTION] US B2B workflow SaaS, 250–500 employees, growth-stage/Series B/C, with separate support and product-operations roles. Prioritize only after learning from ICP 1, rather than running two founder sales motions together.\n\n**Technographics:** [ASSUMPTION] Ticket system, product backlog and manually maintained feedback document. Compatibility, permissions and text-export feasibility remain unknown.\n\n**Trigger events:** [ASSUMPTION] A product-planning cycle, an explicit request to prioritize recurring customer themes, or a newly assigned product-operations owner. There is no supplied evidence that any actual company has these events.\n\n**Buyer:** [ASSUMPTION] Director/Head of Product Operations; KPI hypothesis: share of prioritization decisions backed by support evidence. VP Product may own budget; Support is a necessary collaborator and possible champion.\n\n**Core pain:** [ASSUMPTION] Product cannot distinguish a recurring support pattern from the loudest isolated request. The operator spends review time reconciling inconsistent summaries and defending evidence quality.\n\n**Feature mapping:** Organize recurring support problems into actionable insight for prioritization. Traceability to ticket text and export to backlog are requirements to verify, not supplied features.\n\n**Messaging angle:** [ASSUMPTION] Separate recurring support themes from isolated requests before the next prioritization review.\n\n**Proof hook:** UNKNOWN. A future evaluation would compare independently labeled themes with SignalHarbor's output and check whether decision makers find it usable. No precision score or product-adoption result is claimed.\n\n**List-building filters, for later validation only:** Product Operations Director/Head titles; 250–500 employees; US B2B workflow SaaS; growth-stage/Series B/C where known; separate support/product teams; a recurring feedback-triage remit. Product-operations hiring is only a possible signal, not proof of need.\n\n## 5. Narrowing, exclusions and next validation\n\nStart with ICP 1. The role, workflow, employee band and recurrence-review trigger narrow “medium-sized companies” into a specific proposed buying situation. Avoid hard-coding an unsupported ticket-volume threshold: first ask whether recurrence is material enough to warrant action.\n\nExclude for initial founder focus: very small teams without a dedicated support function; buyers wanting automated ticket replies or a replacement helpdesk; data workflows SignalHarbor cannot support; lengthy mandatory certifications or custom integrations not available; no recurring-issue owner; and organizations unable to justify the proposed annual commitment. These are proposed qualification exclusions, not assertions about industries.\n\n**Original list-building test:** specificity is assessable on paper, but a 500–5,000-contact population is UNVERIFIED. No permitted list source was queried. Do not claim the size criterion passed empirically. If a later authorized count is too small, loosen funding/title variants before changing the underlying pain; if too large, narrow by workflow and verified trigger.\n\n**Validation questions:** What recurring issue has consumed attention repeatedly? Who organizes those examples? Who decides what happens next? What prevents use of the existing ticket system? What text can be shared safely? Who approves $12,000 and against what alternative? What evidence would make a paid evaluation worthwhile?\n\nFor the $0, one-founder scope, the immediate output is a focused hypothesis and discovery checklist. Future interviews, data handling, real account work and price validation require separate authorization. No market statistics, contact counts, buying intent or campaign effectiveness are inferred from these cards.\n",
+          "consumer_excerpt": "The ICP output prioritizes US B2B workflow SaaS with 100–250 employees, an existing support function and a support-to-product recurrence-review gap.",
+          "data_used": "Full upstream output preserved in actual input.",
+          "transformation": "Preserve ICP boundaries and tentative authority; pass role-specific pains, motivation, buyer and user distinctions to offer, angles and copy.",
+          "omissions": "No external verification.",
+          "uncertainties": [
+            "Fictional assumptions and same-model evaluation; no market proof."
+          ]
+        }
+      ],
+      "input": {
+        "path": "revisions/000017/input.json",
+        "sha256": "80966e628cf5724520b947b3515079cc73967055982c2c35e1779d5fa945902c"
+      },
+      "output": {
+        "path": "revisions/000017/output.md",
+        "sha256": "db260ec2905610fa609dca980d48145a3634c0c9187dc49fc9996e767391ebdd"
+      },
+      "additional_artifacts": []
+    }
+  },
+  "started": {
+    "icp": {
+      "input": "revisions/000014/input.json",
+      "instructions": "revisions/000014/CODEX.md"
+    },
+    "persona": {
+      "input": "revisions/000016/input.json",
+      "instructions": "revisions/000016/CODEX.md"
+    }
+  },
+  "files": {
+    "revisions/000002/plan.json": "33b79436adb7710c5807f8f0b4c3772497ea6f3674055c5e7505816a0695d205",
+    "revisions/000003/plan.json": "33b79436adb7710c5807f8f0b4c3772497ea6f3674055c5e7505816a0695d205",
+    "revisions/000004/plan.json": "52807532cb3349fe027e9a4d9f94acd003578513e7ffebdb9be9179d7cc39068",
+    "revisions/000005/plan.json": "fc920ca0226b4c3860d6972b95bfb82d5ee8e6c1d970717a46039d04ad36658b",
+    "revisions/000006/plan.json": "dac77ef5f2ad87db96fff162314bf1e690ea4747f568bc427ac1aab4468bdd7d",
+    "revisions/000007/plan.json": "33636bbf2e2e6eb50f3224136c1f23193f60d0dc5066310dc3ca0d377ada5c67",
+    "revisions/000008/plan.json": "243c960d489e27354dda8430363f90a6be53a7366797842294098a4882f2d44c",
+    "revisions/000009/plan.json": "64bd71dfd3e58f0761febbad0cd25a87d22919a2f5cd08adab8eb41d9f3108ca",
+    "revisions/000010/plan.json": "c7dc27feef4b8bbbbd95dde4c3b3b06fc1ec47d41ac064b5d0fafce28b129131",
+    "revisions/000011/approval-request.json": "28067ae31db91d5bd063e2e14673c035241e0d410d2900313e88b6bbe228e1e7",
+    "revisions/000013/plan.json": "22bc589b1e1bfe394aed08fd2897f9bfb8f04aab597b1f43b85b9325a1b2dcaa",
+    "revisions/000014/input.json": "16696eca2d601451470b5c89a169e206360827fbf2f983524b1f9c21c8073d3b",
+    "revisions/000014/CODEX.md": "5f56923d9c56ef24f5a5c2c8865a46e3fd96989138b7145dc4c6861db213d4ea",
+    "revisions/000015/input.json": "16696eca2d601451470b5c89a169e206360827fbf2f983524b1f9c21c8073d3b",
+    "revisions/000015/output.md": "3e4c471a757a1585786d1f4254ea1ead95f3fbcd3dcc71623d08e512dfbae660",
+    "revisions/000015/record.json": "f8fdc96b253cea58763dd3575540f6640a167743c68b88a1db7f9b28ba15e93b",
+    "revisions/000016/input.json": "94083e84e65ea4c7a046b2617e15cde52b2d8689b22b98340b580a663f24e780",
+    "revisions/000016/CODEX.md": "81cdc7803d0fc4803039d3d6699092836709d706be477d282c1c6e5ff7a6ec2f",
+    "revisions/000017/input.json": "80966e628cf5724520b947b3515079cc73967055982c2c35e1779d5fa945902c",
+    "revisions/000017/output.md": "db260ec2905610fa609dca980d48145a3634c0c9187dc49fc9996e767391ebdd",
+    "revisions/000017/record.json": "c7bb9f530d493375446ab7be16b8a018f7ed77430b1c790c92beeba4e2a7a49e"
+  },
+  "authorization_id": "phase75-signalharbor-text",
+  "final": null,
+  "revision": 17,
+  "previous_sha256": "c945623f2ae529f96e7f4ee885afc52c792de3b6c5b0ff02a3d829e613f3ee50",
+  "event": "step_recorded:persona",
+  "updated_at": "2026-10-27T09:01:12.851728+00:00",
+  "plan_ref": "revisions/000013/plan.json",
+  "approval_ref": "revisions/000011/approval-request.json",
+  "export_revision": 11,
+  "export_directory": "deliverables/export-000012",
+  "export_manifest": "eac56212eaf216fc2ca7e21050929c3203e0672b4f389807ddfb6293e37fd84d",
+  "record_refs": {
+    "icp": "revisions/000015/record.json",
+    "persona": "revisions/000017/record.json"
+  }
+}

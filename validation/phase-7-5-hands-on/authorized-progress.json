@@ -1,0 +1,85 @@
+{
+  "project_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+  "status": "IN_PROGRESS",
+  "recorded_methods": [
+    {
+      "step": "icp",
+      "status": "PASS",
+      "input": {
+        "path": "revisions/000015/input.json",
+        "sha256": "16696eca2d601451470b5c89a169e206360827fbf2f983524b1f9c21c8073d3b"
+      },
+      "output": {
+        "path": "revisions/000015/output.md",
+        "sha256": "3e4c471a757a1585786d1f4254ea1ead95f3fbcd3dcc71623d08e512dfbae660"
+      },
+      "handoffs": 0
+    },
+    {
+      "step": "persona",
+      "status": "PASS",
+      "input": {
+        "path": "revisions/000017/input.json",
+        "sha256": "80966e628cf5724520b947b3515079cc73967055982c2c35e1779d5fa945902c"
+      },
+      "output": {
+        "path": "revisions/000017/output.md",
+        "sha256": "db260ec2905610fa609dca980d48145a3634c0c9187dc49fc9996e767391ebdd"
+      },
+      "handoffs": 1
+    },
+    {
+      "step": "offer",
+      "status": "PASS",
+      "input": {
+        "path": "revisions/000019/input.json",
+        "sha256": "05b96e729a8497129525a2d02e5f4c7b6fddde39e749ae0652356989c31a9b4f"
+      },
+      "output": {
+        "path": "revisions/000019/output.md",
+        "sha256": "74775f63a31a079ef8a758f68ed312bf15e64db22b93a2312f9488e0a90fcf07"
+      },
+      "handoffs": 2
+    },
+    {
+      "step": "angles",
+      "status": "PASS",
+      "input": {
+        "path": "revisions/000021/input.json",
+        "sha256": "6df8f71001950109217ff04a4b58b282083f54610573f8d4ed044b7d60797f73"
+      },
+      "output": {
+        "path": "revisions/000021/output.md",
+        "sha256": "6d9b8f21cb77e8e836b380a79073e7c89ceb5c5108a137268d9d38ec9c83b4fe"
+      },
+      "handoffs": 3
+    },
+    {
+      "step": "experiment",
+      "status": "PARTIAL",
+      "input": {
+        "path": "revisions/000024/input.json",
+        "sha256": "b78d40948c35272e2dcf7b57707764939ffa1a615e94a76e9f79ca98b7bff241"
+      },
+      "output": {
+        "path": "revisions/000024/output.md",
+        "sha256": "c14da755ec228b6e8b11df93fd2857c4c02b9f216faeda40cf8bf46cecb51f33"
+      },
+      "handoffs": 4
+    }
+  ],
+  "actual_intermediate_handoffs": 10,
+  "final_contributions": 0,
+  "pending_checkpoint": 3,
+  "cli_validation": {
+    "status": "PASS",
+    "revision": 24,
+    "records": 5,
+    "execution": "operator-submitted Codex evidence"
+  },
+  "notice": "No final strategy or completion claimed. Owner approved copy direction and subject/opener. Body structure confirmation 3 is pending; copy and QA remain unfinished; experiment is PARTIAL.",
+  "copy_confirmations_approved": [
+    1,
+    2
+  ]
+}

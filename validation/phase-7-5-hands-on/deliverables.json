@@ -1,0 +1,12 @@
+{
+  "project_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+  "status": "PARTIAL",
+  "canonical_directory": "workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+  "workbench_export": "workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/deliverables/export-000030",
+  "readable_strategy": "signalharbor-gtm-strategy.md",
+  "strategy_sha256": "03cf5b2753e0ad65a25bb57209a2149de2771bb90c0ff02915fc077b731df9c0",
+  "project_archive": "signalharbor-project.zip",
+  "archive_sha256": "4b3eabdf4578b73d864ef606c5c2ef0b70b31ab5e5e28524df47a1fccb256aef",
+  "archive_files": 206,
+  "notice": "The ZIP is a byte-preserving copy of the canonical saved project, including revisions, inbox supporting artifacts, sealed run and immutable deliverable exports. It is an audit export, not a new authorized run."
+}

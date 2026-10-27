@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "scripts/hub.py",
+    "validate",
+    "--json"
+  ],
+  "exit_code": 0
+}

@@ -1,0 +1,49 @@
+{
+  "skill_id": "skill-5adafea9f665",
+  "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+  "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+  "reason": "Select narrow company segments before writing messages.",
+  "step": "icp",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Owner explicitly approved exact project p-6ce38cfb7e0e41228a4e7b4086bfac6c for 48 hours in the current conversation. Exact message and request binding: validation/phase-7-5-hands-on/owner-approval.json. No tools, external actions, customer data or sending. Copy decisions remain separate.",
+    "reviewer": "Codex; same model as application, not independent",
+    "reviewed_on": "2026-10-27T08:58:04.890254+00:00",
+    "review_document": "validation/phase-7-5-hands-on/review-notes.md"
+  },
+  "status": "PASS",
+  "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+  "method_requirements_followed": [
+    {
+      "requirement": "Hypotheses and four-dimension ranking",
+      "output_excerpt": "| 1 | A | 4 | 3 | 3 | 4 | 14 |"
+    },
+    {
+      "requirement": "Top-two full ICP cards",
+      "output_excerpt": "### ICP 2: fragmented product evidence"
+    },
+    {
+      "requirement": "Narrowing and original quality-bar assessment",
+      "output_excerpt": "a 500–5,000-contact population is UNVERIFIED."
+    }
+  ],
+  "evaluation_findings": [
+    "PASS for the approved fictional hypothesis-design scope: four scored hypotheses, two complete cards, exclusions and validation questions. All inferred scores/attributes are labeled; proof and population remain unknown. Same-model assessment does not establish actual market fit."
+  ],
+  "incomplete_requirements": [],
+  "handoffs": [],
+  "input": {
+    "path": "revisions/000015/input.json",
+    "sha256": "16696eca2d601451470b5c89a169e206360827fbf2f983524b1f9c21c8073d3b"
+  },
+  "output": {
+    "path": "revisions/000015/output.md",
+    "sha256": "3e4c471a757a1585786d1f4254ea1ead95f3fbcd3dcc71623d08e512dfbae660"
+  },
+  "additional_artifacts": []
+}

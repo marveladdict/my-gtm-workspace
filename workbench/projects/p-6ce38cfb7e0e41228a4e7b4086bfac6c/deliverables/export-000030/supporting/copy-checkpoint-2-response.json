@@ -1,0 +1,11 @@
+{
+  "checkpoint": 2,
+  "status": "approved",
+  "selected_option": 1,
+  "subject": "repeat escalations",
+  "first_line": "{{first_name}}, could one clear recurring-issue summary help your next product discussion?",
+  "owner_response_verbatim": "I approve Option 1 — Whole offer, including the subject line “repeat escalations” and the proposed opening sentence.\n\nPlease proceed to Confirmation 3 of 3 for the email body structure. Do not send any emails.",
+  "source": "Owner message in current Codex conversation.",
+  "recorded_at": "2026-10-27T09:16:38.529641+00:00",
+  "request_sha256": "cb630bef653d47f1c91666837c02fad8756449aa5c3c17bb4515937c3ba329eb"
+}

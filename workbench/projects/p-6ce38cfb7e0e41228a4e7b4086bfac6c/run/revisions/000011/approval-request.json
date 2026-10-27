@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "kind": "approval_request_not_authority",
+  "run_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+  "run_directory": "workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/run",
+  "objective": "Develop an initial offline GTM strategy for fictional SignalHarbor: narrow ICPs, buyer personas and pain hypotheses, positioning and competitive differentiation hypotheses, three outbound messaging angles, unsent personalized email drafts, qualification questions, measurement and a conditional experiment plan.",
+  "objective_sha256": "a8fd4663982716565993a66157b231f178e3be4163ba170555e5fa294e99e873",
+  "brief": {
+    "objective": "Develop an initial offline GTM strategy for fictional SignalHarbor: narrow ICPs, buyer personas and pain hypotheses, positioning and competitive differentiation hypotheses, three outbound messaging angles, unsent personalized email drafts, qualification questions, measurement and a conditional experiment plan.",
+    "business": "SignalHarbor is a fictional early-stage B2B SaaS startup with no paying customers. Its platform helps medium-sized companies identify recurring customer-support problems and organize them into actionable insights. Target market: United States. Proposed annual price: $12,000, unvalidated. Resources: one founder, no dedicated sales team. GTM budget: $0. No customer interviews, competitor research, campaign results, paying users or validated proof have been supplied. Detailed capabilities, integrations, buyers, support volume, triggers and buying authority are unknown; any inferred attributes must be labeled [ASSUMPTION].",
+    "constraints": "Offline research over supplied fictional text and local Markdown only. Text deliverables only. No real company research, external accounts, paid APIs, scraping, outreach, imported code or live campaigns. No invented evidence, statistics, competitors or results. Preserve mandatory skill checkpoints. Missing proof/baseline stays unknown and incomplete requirements produce PARTIAL/BLOCKED. GitHub repository evidence delivery is separately authorized by the owner.",
+    "fictional": true,
+    "evidence_gaps": "No interviews, market statistics, customer proof, verified account signals, competitor comparisons, tested willingness to pay, approved recipient list or shipped campaign baseline. Product integrations, data access model, privacy/security posture and implementation effort are unknown. Invented example contacts must be explicitly fictional. Do not fill evidence gaps with invented observations.",
+    "method_boundaries": "Only the fictional text deliverable can PASS. Preserve copywriting direction, subject/opener and body confirmations as separate owner checkpoints; run approval does not answer them. Preserve experiment baseline, minimum sample, day-21 and outcome requirements; conditionally plan and record PARTIAL where missing. Save YAML text artifacts inside the isolated project inbox, with no uploads or sends. Source benchmarks and thresholds are unverified heuristics, not SignalHarbor results."
+  },
+  "brief_sha256": "726a46191674a8979fbf7d0bb22b43e4e7735b4b701743da7ed116154f083a06",
+  "design": {
+    "queries": [
+      "Define and prioritize narrow ideal customer profiles for outbound targeting.",
+      "Define buyer personas and decision makers.",
+      "Define an outcome-focused offer and value proposition for outreach.",
+      "Generate three campaign messaging angles for a target persona.",
+      "Write cold email campaign copy with confirmation at each step.",
+      "spam-word-checker",
+      "Design a controlled single-variable cold email experiment."
+    ],
+    "steps": [
+      {
+        "id": "icp",
+        "skill": "icp-definer",
+        "reason": "Select narrow company segments before writing messages.",
+        "depends_on": [],
+        "requires": [
+          "business"
+        ],
+        "expects": "3-5 hypotheses scored on four original dimensions; top-two full ICP cards; explicit exclusions, assumptions, proof gaps and unverified list-size test.",
+        "handoff_contract": "Carry selected segment boundaries, inferred stacks, triggers, buyer roles, exclusions and unknown proof into downstream steps."
+      },
+      {
+        "id": "persona",
+        "skill": "persona-definer",
+        "reason": "Identify end users, champions, economic buyers and approval roles at the proposed price.",
+        "depends_on": [
+          "icp"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "2-4 role hypotheses scored on original four dimensions; top-two full persona cards with personal pain, KPIs, approval chain, channels and unverified reachability.",
+        "handoff_contract": "Preserve ICP boundaries and tentative authority; pass role-specific pains, motivation, buyer and user distinctions to offer, angles and copy."
+      },
+      {
+        "id": "offer",
+        "skill": "offer-definer",
+        "reason": "Translate the supplied support-insight capability into a bounded outcome offer.",
+        "depends_on": [
+          "icp",
+          "persona"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Feature-capability-benefit-outcome ladder; three one-liners; explicit value proposition and full offer; three 5-7 word subjects, two-sentence opener, 80-character LinkedIn text; proof gaps; differentiation hypotheses against generic alternatives only.",
+        "handoff_contract": "Carry the stated capability, persona pain, proposed $12,000 price, untested outcomes and absence of proof; never promote desired results into promises."
+      },
+      {
+        "id": "angles",
+        "skill": "campaign-angle-finder",
+        "reason": "Produce exactly three distinct pain-led messaging angles.",
+        "depends_on": [
+          "icp",
+          "persona",
+          "offer"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Persona deconstruction; exactly three angles with tension, rationale, pain, 10-20 word hooks, two-word lowercase subjects, sequence logic, use/avoid conditions and comparison; source 50-send rule explicitly qualified as a heuristic.",
+        "handoff_contract": "Carry three distinct pains, hooks and decision rationale into draft copy and conditional experimentation; preserve absence of observed signals and customer stories."
+      },
+      {
+        "id": "copy",
+        "skill": "campaign-copywriting",
+        "reason": "Write substantive unsent examples through the original confirmation process.",
+        "depends_on": [
+          "persona",
+          "offer",
+          "angles"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Owner-confirmed direction, subject/opener and body structure before final copy; three first-touch variants, standalone follow-ups, variable source table, exact matching variants.yaml, original QA and 0-100 rubric; all fictional personalization labeled.",
+        "handoff_contract": "Carry actual approved draft text, constraints, fictional variable provenance, proof gaps and incomplete requirements to independent-in-workflow copy screening and final synthesis."
+      },
+      {
+        "id": "qa",
+        "skill": "spam-word-checker",
+        "reason": "Apply the copy method's required companion guardrails to the actual drafts.",
+        "depends_on": [
+          "copy"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Full subject/body ban and format scan; exact flagged wording and rewrites if needed; copy IDs and final reviewed drafts; no deliverability claim, deployment or automatic sending.",
+        "handoff_contract": "Preserve reviewed unsent copy and remaining limitations in final synthesis. This is same-model QA, not independent verification."
+      },
+      {
+        "id": "experiment",
+        "skill": "experiment-design",
+        "reason": "Define measurement and a gated single-variable test while preserving the missing baseline stop.",
+        "depends_on": [
+          "icp",
+          "persona",
+          "offer",
+          "angles"
+        ],
+        "requires": [
+          "business"
+        ],
+        "expects": "Original experiment hypothesis, single variable/constants, baseline sanity gate, sample-size and day-21 requirements, success/failure/inconclusive rules, conditional YAML and empty results; explicitly PARTIAL until shipped baseline and execution inputs exist.",
+        "handoff_contract": "Carry conditional recommendations, unknown numerical targets, denominator definitions and missing baseline into final strategy without implying launch or causal evidence."
+      }
+    ]
+  },
+  "design_sha256": "da22f7ccbb5c0e312599ac0a09738810c7576b201f020e9b9fa6c3b9cd30c400",
+  "skills": [
+    {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "reason": "Select narrow company segments before writing messages.",
+      "requires": [
+        "business"
+      ],
+      "expects": "3-5 hypotheses scored on four original dimensions; top-two full ICP cards; explicit exclusions, assumptions, proof gaps and unverified list-size test.",
+      "handoff_contract": "Carry selected segment boundaries, inferred stacks, triggers, buyer roles, exclusions and unknown proof into downstream steps."
+    },
+    {
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "reason": "Identify end users, champions, economic buyers and approval roles at the proposed price.",
+      "requires": [
+        "business"
+      ],
+      "expects": "2-4 role hypotheses scored on original four dimensions; top-two full persona cards with personal pain, KPIs, approval chain, channels and unverified reachability.",
+      "handoff_contract": "Preserve ICP boundaries and tentative authority; pass role-specific pains, motivation, buyer and user distinctions to offer, angles and copy."
+    },
+    {
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "reason": "Translate the supplied support-insight capability into a bounded outcome offer.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Feature-capability-benefit-outcome ladder; three one-liners; explicit value proposition and full offer; three 5-7 word subjects, two-sentence opener, 80-character LinkedIn text; proof gaps; differentiation hypotheses against generic alternatives only.",
+      "handoff_contract": "Carry the stated capability, persona pain, proposed $12,000 price, untested outcomes and absence of proof; never promote desired results into promises."
+    },
+    {
+      "skill_id": "skill-e9ded2106354",
+      "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+      "reason": "Produce exactly three distinct pain-led messaging angles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Persona deconstruction; exactly three angles with tension, rationale, pain, 10-20 word hooks, two-word lowercase subjects, sequence logic, use/avoid conditions and comparison; source 50-send rule explicitly qualified as a heuristic.",
+      "handoff_contract": "Carry three distinct pains, hooks and decision rationale into draft copy and conditional experimentation; preserve absence of observed signals and customer stories."
+    },
+    {
+      "skill_id": "skill-d966f033c77f",
+      "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+      "reason": "Write substantive unsent examples through the original confirmation process.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Owner-confirmed direction, subject/opener and body structure before final copy; three first-touch variants, standalone follow-ups, variable source table, exact matching variants.yaml, original QA and 0-100 rubric; all fictional personalization labeled.",
+      "handoff_contract": "Carry actual approved draft text, constraints, fictional variable provenance, proof gaps and incomplete requirements to independent-in-workflow copy screening and final synthesis."
+    },
+    {
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "reason": "Define measurement and a gated single-variable test while preserving the missing baseline stop.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original experiment hypothesis, single variable/constants, baseline sanity gate, sample-size and day-21 requirements, success/failure/inconclusive rules, conditional YAML and empty results; explicitly PARTIAL until shipped baseline and execution inputs exist.",
+      "handoff_contract": "Carry conditional recommendations, unknown numerical targets, denominator definitions and missing baseline into final strategy without implying launch or causal evidence."
+    },
+    {
+      "skill_id": "skill-9abdfc917883",
+      "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+      "reason": "Apply the copy method's required companion guardrails to the actual drafts.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Full subject/body ban and format scan; exact flagged wording and rewrites if needed; copy IDs and final reviewed drafts; no deliverability claim, deployment or automatic sending.",
+      "handoff_contract": "Preserve reviewed unsent copy and remaining limitations in final synthesis. This is same-model QA, not independent verification."
+    }
+  ],
+  "scope": "fictional_text_only",
+  "allowed_operation": "Codex reads original Markdown and authors local text.",
+  "excluded_operations": [
+    "imported code",
+    "external actions",
+    "real customer data"
+  ],
+  "review_required": "Read every full original; record per-run reviews and applicable owner approval. A policy reviewer registers an expiring grant in hub/workflow-authorizations.json. This request cannot grant permission."
+}

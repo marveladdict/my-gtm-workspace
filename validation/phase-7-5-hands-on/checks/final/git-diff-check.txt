@@ -1,0 +1,12 @@
+workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/deliverables/export-000030/summary.md:50: trailing whitespace.
++Incomplete: 
+workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/deliverables/export-000030/summary.md:55: trailing whitespace.
++Incomplete: 
+workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/deliverables/export-000030/summary.md:60: trailing whitespace.
++Incomplete: 
+workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/deliverables/export-000030/summary.md:65: trailing whitespace.
++Incomplete: 
+workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/deliverables/export-000030/summary.md:75: trailing whitespace.
++Incomplete: 
+workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c/deliverables/export-000030/summary.md:80: trailing whitespace.
++Incomplete: 
