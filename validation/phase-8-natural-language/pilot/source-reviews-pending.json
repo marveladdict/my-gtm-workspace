@@ -1,0 +1,108 @@
+[
+  {
+    "skill_id": "skill-5adafea9f665",
+    "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+    "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+    "complete_source_read": true,
+    "lines_read": 99,
+    "purpose": "Prioritize plausible company segments.",
+    "review_notes": "Full original reviewed: product, customers, price and geography are supplied. Generate 3\u20135 narrow hypotheses, four 1\u20135 scores and two full cards after approval. Missing size/stack/signals may only be labeled assumptions. Population test remains unverified.",
+    "required_resources": "Actual supplied brief and authorized upstream outputs; copy includes wording companion. No imported tool execution.",
+    "rights": "No express applicable private-interpretation restriction identified; provenance/license uncertainty remains. No legal clearance, installation, copying or redistribution permission claimed.",
+    "decision": {
+      "decision": "review_required",
+      "authorization": "PENDING explicit owner approval of exact Phase 8 packet; no grant registered.",
+      "scope": "fictional_text_only"
+    },
+    "checkpoints": []
+  },
+  {
+    "skill_id": "skill-12d1c653c545",
+    "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+    "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+    "complete_source_read": true,
+    "lines_read": 105,
+    "purpose": "Separate user, champion and buyer roles.",
+    "review_notes": "Full original reviewed: actual ICP must precede role hypotheses. Produce 2\u20134 specific roles and two full cards with source scores. Price is a heuristic, not proof of buying authority. Users and signer are unknown; never invent observed people.",
+    "required_resources": "Actual supplied brief and authorized upstream outputs; copy includes wording companion. No imported tool execution.",
+    "rights": "No express applicable private-interpretation restriction identified; provenance/license uncertainty remains. No legal clearance, installation, copying or redistribution permission claimed.",
+    "decision": {
+      "decision": "review_required",
+      "authorization": "PENDING explicit owner approval of exact Phase 8 packet; no grant registered.",
+      "scope": "fictional_text_only"
+    },
+    "checkpoints": []
+  },
+  {
+    "skill_id": "skill-08154f647a95",
+    "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+    "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+    "complete_source_read": true,
+    "lines_read": 129,
+    "purpose": "Frame supplied capabilities as a tentative value proposition.",
+    "review_notes": "Full original reviewed: extract capability and unknown outcomes; ladder, three offer levels, one-liners and channel versions. Product does not establish integrations, automation, savings, speed or proof. Do not invent numbers to satisfy examples. Full measurable/proven offer quality may remain incomplete.",
+    "required_resources": "Actual supplied brief and authorized upstream outputs; copy includes wording companion. No imported tool execution.",
+    "rights": "No express applicable private-interpretation restriction identified; provenance/license uncertainty remains. No legal clearance, installation, copying or redistribution permission claimed.",
+    "decision": {
+      "decision": "review_required",
+      "authorization": "PENDING explicit owner approval of exact Phase 8 packet; no grant registered.",
+      "scope": "fictional_text_only"
+    },
+    "checkpoints": []
+  },
+  {
+    "skill_id": "skill-e9ded2106354",
+    "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+    "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+    "complete_source_read": true,
+    "lines_read": 200,
+    "purpose": "Prepare distinct pain-led angles.",
+    "review_notes": "Full original reviewed: reuse actual persona/offer, exactly three distinct pain tensions, constrained hooks and two-word subjects. Missing triggers remain hypotheses. Source discard thresholds and hypothetical segment splits do not establish causal testing or authorize sends. No misleading silence promise.",
+    "required_resources": "Actual supplied brief and authorized upstream outputs; copy includes wording companion. No imported tool execution.",
+    "rights": "No express applicable private-interpretation restriction identified; provenance/license uncertainty remains. No legal clearance, installation, copying or redistribution permission claimed.",
+    "decision": {
+      "decision": "review_required",
+      "authorization": "PENDING explicit owner approval of exact Phase 8 packet; no grant registered.",
+      "scope": "fictional_text_only"
+    },
+    "checkpoints": []
+  },
+  {
+    "skill_id": "skill-d966f033c77f",
+    "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+    "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+    "complete_source_read": true,
+    "lines_read": 911,
+    "purpose": "Draft unsent fictional messages through separate original confirmations.",
+    "review_notes": "All 911 source lines reviewed across complete source reads. Three separate ordered confirmations precede final copy. Use supplied context without website research; no proof or AI personalization is available. Resolve em-dash conflict with hard no-em-dash rule. Rotate truthful value aspects; preserve original rubric and unmet shipping criteria. Local YAML is text only, no account/schedule activation.",
+    "required_resources": "Actual supplied brief and authorized upstream outputs; copy includes wording companion. No imported tool execution.",
+    "rights": "No express applicable private-interpretation restriction identified; provenance/license uncertainty remains. No legal clearance, installation, copying or redistribution permission claimed.",
+    "decision": {
+      "decision": "review_required",
+      "authorization": "PENDING explicit owner approval of exact Phase 8 packet; no grant registered.",
+      "scope": "fictional_text_only"
+    },
+    "checkpoints": [
+      "Campaign direction",
+      "Subject line and opening sentence",
+      "Body structure"
+    ]
+  },
+  {
+    "skill_id": "skill-9abdfc917883",
+    "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+    "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+    "complete_source_read": true,
+    "lines_read": 167,
+    "purpose": "Screen actual draft wording using the copy companion.",
+    "review_notes": "Full original reviewed: banned words, compounds, phrases, pressure/security categories, formatting, company handling and closeout semantics. Copy companion is included in the exact run scope and must inform every authorized draft. Later standalone record screens actual copy. Upload/spintax suggestions excluded; use the source wait path.",
+    "required_resources": "Actual supplied brief and authorized upstream outputs; copy includes wording companion. No imported tool execution.",
+    "rights": "No express applicable private-interpretation restriction identified; provenance/license uncertainty remains. No legal clearance, installation, copying or redistribution permission claimed.",
+    "decision": {
+      "decision": "review_required",
+      "authorization": "PENDING explicit owner approval of exact Phase 8 packet; no grant registered.",
+      "scope": "fictional_text_only"
+    },
+    "checkpoints": []
+  }
+]

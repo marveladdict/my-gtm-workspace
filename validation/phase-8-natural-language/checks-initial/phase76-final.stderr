@@ -1,0 +1,14 @@
+fatal: path 'hub/workflow-authorizations.json' exists on disk, but not in 'a0e867b0f40c561f5e417173908be0784887b715'
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/validation/phase-7-6-usability/final/check_evidence.py", line 82, in <module>
+    if __name__=='__main__':print(json.dumps(check(),indent=2))
+                                             ^^^^^^^
+  File "/workspace/my-gtm-workspace/validation/phase-7-6-usability/final/check_evidence.py", line 36, in check
+    registry=read(ROOT/'hub/workflow-authorizations.json');old=json.loads(subprocess.check_output(['git','show','a0e867b0f40c561f5e417173908be0784887b715:hub/workflow-authorizations.json'],cwd=ROOT,text=True))
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'show', 'a0e867b0f40c561f5e417173908be0784887b715:hub/workflow-authorizations.json']' returned non-zero exit status 128.

@@ -1,0 +1,222 @@
+{
+  "status": "PASS",
+  "protected_files_unchanged": 546,
+  "unchanged_imported_skills": 158,
+  "frozen_files": 20,
+  "workflows": {
+    "run-1": {
+      "status": "PASS",
+      "applications": 4,
+      "handoffs": 6,
+      "final_contributions": 4,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "icp": "PASS",
+        "persona": "PASS",
+        "offer": "PASS",
+        "triggers": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-2": {
+      "status": "PASS",
+      "applications": 4,
+      "handoffs": 6,
+      "final_contributions": 4,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "icp": "PASS",
+        "persona": "PASS",
+        "offer": "PASS",
+        "triggers": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-3": {
+      "status": "PASS",
+      "applications": 4,
+      "handoffs": 6,
+      "final_contributions": 4,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "icp": "PASS",
+        "persona": "PASS",
+        "offer": "PASS",
+        "triggers": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-4": {
+      "status": "PASS",
+      "applications": 4,
+      "handoffs": 6,
+      "final_contributions": 4,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "icp": "PASS",
+        "persona": "PASS",
+        "offer": "PASS",
+        "triggers": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-5": {
+      "status": "PASS",
+      "applications": 4,
+      "handoffs": 6,
+      "final_contributions": 4,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "icp": "PASS",
+        "persona": "PASS",
+        "offer": "PASS",
+        "triggers": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-6": {
+      "status": "PASS",
+      "applications": 4,
+      "handoffs": 6,
+      "final_contributions": 4,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "icp": "PASS",
+        "persona": "PASS",
+        "offer": "PASS",
+        "triggers": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-7": {
+      "status": "PASS",
+      "applications": 4,
+      "handoffs": 6,
+      "final_contributions": 4,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "icp": "PASS",
+        "persona": "PASS",
+        "offer": "PASS",
+        "triggers": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-8": {
+      "status": "PASS",
+      "applications": 4,
+      "handoffs": 6,
+      "final_contributions": 4,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "icp": "PASS",
+        "persona": "PASS",
+        "offer": "PASS",
+        "triggers": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    }
+  },
+  "content_checks": {
+    "run-1": {
+      "scored_hypotheses": 6,
+      "subject_words": [
+        7,
+        6,
+        6
+      ],
+      "linkedin_chars": 52,
+      "trigger_cards": 5,
+      "same_model_score": 28
+    },
+    "run-2": {
+      "scored_hypotheses": 6,
+      "subject_words": [
+        6,
+        6,
+        6
+      ],
+      "linkedin_chars": 60,
+      "trigger_cards": 5,
+      "same_model_score": 28
+    },
+    "run-3": {
+      "scored_hypotheses": 6,
+      "subject_words": [
+        6,
+        6,
+        6
+      ],
+      "linkedin_chars": 55,
+      "trigger_cards": 5,
+      "same_model_score": 29
+    },
+    "run-4": {
+      "scored_hypotheses": 6,
+      "subject_words": [
+        6,
+        6,
+        6
+      ],
+      "linkedin_chars": 59,
+      "trigger_cards": 5,
+      "same_model_score": 28
+    },
+    "run-5": {
+      "scored_hypotheses": 6,
+      "subject_words": [
+        6,
+        6,
+        6
+      ],
+      "linkedin_chars": 61,
+      "trigger_cards": 5,
+      "same_model_score": 29
+    },
+    "run-6": {
+      "scored_hypotheses": 6,
+      "subject_words": [
+        6,
+        6,
+        6
+      ],
+      "linkedin_chars": 60,
+      "trigger_cards": 5,
+      "same_model_score": 29
+    },
+    "run-7": {
+      "scored_hypotheses": 6,
+      "subject_words": [
+        6,
+        6,
+        6
+      ],
+      "linkedin_chars": 55,
+      "trigger_cards": 5,
+      "same_model_score": 29
+    },
+    "run-8": {
+      "scored_hypotheses": 6,
+      "subject_words": [
+        6,
+        6,
+        6
+      ],
+      "linkedin_chars": 68,
+      "trigger_cards": 5,
+      "same_model_score": 29
+    }
+  },
+  "skill_applications": 32,
+  "skill_handoffs": 48,
+  "final_contributions": 32,
+  "limits": "Hashes,full upstream snapshots,literal excerpts,arithmetic and formatting only. Semantic scores are same-model assessments; no independent or market validation."
+}

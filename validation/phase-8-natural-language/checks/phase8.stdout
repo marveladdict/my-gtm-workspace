@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "milestone": "PREAUTHORIZATION_ONLY",
+  "pilot_status": "AWAITING_AUTHORIZATION",
+  "protected_main_files": 2092,
+  "unchanged_imported_skills": 158,
+  "frozen_scenarios": 9,
+  "deterministic_probes": 9,
+  "actual_codex_pilots": 1,
+  "independent_fresh_chat_trials": 0,
+  "internal_workbench_cli_calls": 9,
+  "started_methods": 0,
+  "actual_applications": 0,
+  "actual_owner_approvals": 0,
+  "method_fidelity": "NOT_EVALUATED",
+  "deliverable_quality": "NOT_EVALUATED",
+  "commercial_effectiveness": "UNVERIFIED"
+}

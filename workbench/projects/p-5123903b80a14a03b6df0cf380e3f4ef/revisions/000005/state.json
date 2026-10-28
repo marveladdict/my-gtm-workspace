@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "project_id": "p-5123903b80a14a03b6df0cf380e3f4ef",
+  "status": "AWAITING_AUTHORIZATION",
+  "objective": "Help me figure out who should buy NorthstarFlow, who I should contact, what problems matter to them, and how I could approach them.",
+  "brief": {
+    "objective": "Help me figure out who should buy NorthstarFlow, who I should contact, what problems matter to them, and how I could approach them.",
+    "business": "NorthstarFlow is a fictional B2B SaaS platform for organizing sales-to-customer-success handoffs. Market: US software companies. Proposed annual price: $15,000, untested. Stage: no paying customers. Goal: develop an ICP, buyer personas, initial positioning, and a practical outbound strategy. No additional product capabilities or customer proof supplied.",
+    "constraints": "Fictional offline work only; no external accounts, paid APIs, real company research, or sending messages.",
+    "fictional": true
+  },
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "depends_on": [],
+      "reason": "Prioritize plausible company segments.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original scored hypotheses and top-two cards; label assumptions and unknown population.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "depends_on": [
+        "icp"
+      ],
+      "reason": "Separate user, champion and buyer roles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original role hypotheses and cards; buying authority remains unverified.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "reason": "Frame supplied capabilities as a tentative value proposition.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original ladder, one-liners and offer formats; no customer proof claims.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "angles",
+      "skill": "campaign-angle-finder",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "reason": "Prepare distinct pain-led angles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Three original angles with hook/subject constraints and assumptions.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "copy",
+      "skill": "campaign-copywriting",
+      "depends_on": [
+        "persona",
+        "offer",
+        "angles"
+      ],
+      "reason": "Draft unsent fictional messages through separate original confirmations.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Confirm direction, subject/opener and body separately; preserve actual owner responses; matching local YAML and original QA.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "qa",
+      "skill": "spam-word-checker",
+      "depends_on": [
+        "copy"
+      ],
+      "reason": "Screen actual draft wording using the copy companion.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original banned-word/format screening, exact flags and proposed rewrites; no inbox-placement claim.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    }
+  ],
+  "queries": [
+    "Define ideal customer profiles.",
+    "Define buyer personas.",
+    "Define a value proposition and offer.",
+    "Generate campaign messaging angles.",
+    "Write cold email copy.",
+    "Screen email drafts before sending."
+  ],
+  "records": {},
+  "started": {},
+  "files": {
+    "revisions/000002/plan.json": "9aa1c272e7b3b3ff22073419124753195ee455ccd345d8b42c001cb513d6e95a",
+    "revisions/000002/draft.json": "412822fd4b8c8867d0378e2faf69ab6a0432198b1c683462d508d2be335aaa42",
+    "revisions/000003/evidence.json": "184d5dc2109d68b1fe50970524c4fa0bd32a2c0292965dc8101a97bf0aae72b6",
+    "revisions/000004/evidence.json": "16c80aa59a22c08fac445dccff115d02ce5509562ad7e5bae1d8800cd01a4c01",
+    "revisions/000005/evidence.json": "046aaee1efa20e6a3ce91e43d0db95d144564610c06473fe476d127bac8e676e"
+  },
+  "authorization_id": null,
+  "final": null,
+  "usability_version": 1,
+  "revision": 5,
+  "previous_sha256": "e619b8b2a765f694c6a6af97f1aaf0d3065b3f76ae37e2f70fa0d4d8dc31c65c",
+  "event": "evidence_readiness_recorded",
+  "updated_at": "2026-10-28T21:01:32.686888+00:00",
+  "plan_ref": "revisions/000002/plan.json",
+  "evidence_readiness": {
+    "customer_proof": {
+      "status": "MISSING",
+      "note": "Owner supplied no paying customers; no proof supplied.",
+      "actor": "Codex operator from supplied brief"
+    },
+    "campaign_baseline": {
+      "status": "UNKNOWN",
+      "note": "No campaign baseline supplied; do not invent one.",
+      "actor": "Codex operator from supplied brief"
+    },
+    "contact_population": {
+      "status": "UNKNOWN",
+      "note": "No verified contact population supplied.",
+      "actor": "Codex operator from supplied brief"
+    }
+  }
+}

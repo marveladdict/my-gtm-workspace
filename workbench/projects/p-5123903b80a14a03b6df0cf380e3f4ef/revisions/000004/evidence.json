@@ -1,0 +1,6 @@
+{
+  "key": "campaign_baseline",
+  "status": "UNKNOWN",
+  "note": "No campaign baseline supplied; do not invent one.",
+  "actor": "Codex operator from supplied brief"
+}

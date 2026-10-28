@@ -1,5 +1,24 @@
 # Your first offline GTM project
 
+## Start with a conversation
+
+Open this repository in a fresh Codex chat and describe the fictional business and
+the GTM result you want. For example: “Help me identify likely buyers, their pains
+and an outbound approach for a fictional handoff SaaS. US software companies,
+proposed $15,000/year, no paying customers. Offline drafts only.”
+
+Codex reads the [operator guide](codex-workbench-operator.md), runs the existing
+Workbench internally, explains its proposed methods and asks only for missing
+information. You review the exact project authorization and later original-method
+confirmations in chat. You do not need to execute the commands below or edit JSON.
+To continue later, say “Resume my NorthstarFlow project.” Codex locates saved
+projects and reconstructs context from committed records; a new chat has no
+guaranteed memory of an earlier conversation.
+
+Read the [beginner guide](../validation/phase-8-natural-language/beginner-guide.md)
+for examples, deliverables and limits. The remaining sections are the operator's
+command reference.
+
 Run these commands from this repository. Python 3.10 or later is sufficient; there is nothing to install.
 
 ```bash
