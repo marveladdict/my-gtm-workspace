@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "cp-2": "Exact owner-approved subject/opener recorded and request-hash bound",
+  "cp-3": "Body structure requested; no response inferred",
+  "new_cli_calls": 5,
+  "cumulative_cli_calls": 32,
+  "owner_method_confirmations": 2,
+  "recorded_methods": 5,
+  "complete_journey": false,
+  "copy_and_final_strategy": "Not yet recorded",
+  "commercial_effectiveness": "UNVERIFIED"
+}

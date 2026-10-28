@@ -1,3 +1,8 @@
+> **Latest checkpoint:** cp-2 Option 1 is explicitly confirmed with the exact
+> subject and opener. [cp-3 body structure awaits approval](application-03/README.md).
+> The genuine journey has 32 CLI calls, two method confirmations, five recorded
+> methods and ten handoffs. No complete email, send or merge has occurred.
+
 > **Latest checkpoint:** cp-1 is explicitly confirmed for Repeated handoffs.
 > [cp-2 subject/opener options now await selection](application-02/README.md).
 > The recorded journey has 27 actual CLI calls; five methods and ten handoffs
