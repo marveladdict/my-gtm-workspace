@@ -1,0 +1,8 @@
+{
+  "text": "Approve cp-2 Option 1.\n\nSubject: onboarding delay themes\n\nOpener: “{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?”\n\nRecord this approval for checkpoint cp-2 and proceed to cp-3 for the email body structure.\n\nKeep all claims hypothetical. Do not send emails or merge PR #13.",
+  "actor": "Owner via actual message in this conversation; recorded verbatim by Codex",
+  "decision": "confirm",
+  "request_sha256": "259210f8c3ac1e777defed5d89b94fc12333bb7dc1f9ffb1ca1427625d20960c",
+  "checkpoint": "cp-2",
+  "recorded_at": "2026-10-28T16:17:41.154889+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "unit": "One actual Workbench CLI process for this project. Excludes source reads, GTM text authoring, policy review/registration/archival, repository tests, API-level read-only checks and Git delivery, consistently with Phase 7.5.",
+  "actual_total": 42,
+  "categories": {
+    "necessary": 27,
+    "discovery": 1,
+    "inspection": 14
+  },
+  "commands": {
+    "start": 1,
+    "overview": 1,
+    "prepare": 1,
+    "evidence": 1,
+    "approval-request": 1,
+    "resume": 5,
+    "validate": 6,
+    "authorize": 1,
+    "begin": 10,
+    "record": 7,
+    "checkpoint": 3,
+    "respond": 3,
+    "synthesis": 1,
+    "finalize": 1
+  },
+  "owner_decisions": {
+    "run_authorization": 1,
+    "separate_original_method_confirmations": 3
+  },
+  "reference_total": 59,
+  "reference_categories": {
+    "necessary": 28,
+    "discovery": 10,
+    "inspection": 15,
+    "deliberate_test": 6
+  },
+  "reference_successful_calls_without_deliberate_rejections": 53,
+  "current_successful_calls_without_deliberate_rejections": 42,
+  "scope_comparison": "Both produce seven original-method records, actual handoffs, three separate copy confirmations, a conditional PARTIAL experiment, synthesis and validated final export. Different fictional businesses, copy choices and inspection habits remain. New CLI checkpoint request/response recording adds six calls that were manual evidence work in Phase 7.5. The source review/authoring effort is not measured by CLI calls.",
+  "interpretation": "Observed total is 42 versus 59, or 42 versus 53 excluding the reference rejection checks. Nine fewer discovery calls account for nine of the eleven successful-call difference; necessary and inspection categories each fall by one. No generalized or strict like-for-like percentage reduction is claimed.",
+  "setup_comparison": "Five versus 24 CLI calls through the first approval request; unchanged from the engineering milestone. Batch draft still exposes/replays seven internal discovery queries; fewer CLI invocations do not mean one retrieval operation."
+}

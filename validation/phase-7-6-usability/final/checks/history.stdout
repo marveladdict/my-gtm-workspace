@@ -1,0 +1,57 @@
+{
+  "profile": "functional-v1",
+  "status": "PARTIAL",
+  "historical_reproducibility": {
+    "status": "PASS",
+    "checker_exit_code": 0,
+    "result": {
+      "status": "passed",
+      "individual_records": 42,
+      "status_counts": {
+        "PASS": 38,
+        "PARTIAL": 4
+      },
+      "protected_files_unchanged": 183,
+      "review_overlay_restored": true,
+      "artifact_properties": {
+        "sdr_rewrite_words": 66,
+        "linkedin_dm_word_counts": {
+          "MESSAGE 1 \u2014 after fixture acceptance": 50,
+          "MESSAGE 2A \u2014 within 24h of the supplied reply": 53,
+          "MESSAGE 2B \u2014 3\u20135 days later if no reply": 54
+        },
+        "campaign_angle_hook_lengths": [
+          14,
+          15,
+          15
+        ],
+        "campaign_angle_subjects": [
+          "handoff ownership",
+          "owner review",
+          "review evidence"
+        ],
+        "exact_prospect_utterances_present": 15,
+        "spintax_expansions_and_immutable_tokens": 8,
+        "discovery_raw_outputs_verified": 8
+      },
+      "notice": "Verifies evidence integrity and selected output properties, not semantic correctness, market truth, independent replication, licensing, native auto-discovery or external behavior."
+    },
+    "stderr": "",
+    "evidence_files": 170,
+    "protected_snapshot_files": 183,
+    "evidence_ref": "73d49eb743d3e7d4a2928668fb274b4208d2ff98",
+    "snapshot_ref": "90916149a6ca6a8d4c3db805a39bcc9c1e1e6c89"
+  },
+  "current_compatibility": {
+    "status": "PARTIAL",
+    "changed_historical_pins": [
+      "AGENTS.md",
+      "hub/engine.py",
+      "hub/skill_use.py",
+      "scripts/hub.py"
+    ],
+    "source_integrity_failures": [],
+    "meaning": "Historical success does not certify current software. Run current unit and evidence suites separately."
+  },
+  "authorization": "Historical audit only; no current skill permission."
+}

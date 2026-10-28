@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "workflow_deliverable_status": "PARTIAL",
+  "engineering_compatibility": "PARTIAL; two unchanged historical current-code checker failures",
+  "applications": 7,
+  "handoffs": 14,
+  "final_contributions": 7,
+  "separate_owner_method_confirmations": 3,
+  "actual_workbench_cli_calls": 42,
+  "canonical_project_files_verified": 217,
+  "unchanged_imported_skills": 158,
+  "source_copy_rubric": 63,
+  "shipping_bar_met": false,
+  "authorization": "archived, historical validation only; no new application authority",
+  "external_gtm_operations": "none",
+  "commercial_effectiveness": "UNVERIFIED"
+}

@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "scope": "Bounded lexical, format and byte equality checks, supplemented by same-model review. Not semantic truth, recipient relevance, shipping permission or inbox health.",
+  "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+  "templates": 6,
+  "rendered_examples": 3,
+  "yaml_markdown_body_identity": true,
+  "rows": [
+    {
+      "id": "first-A",
+      "rendered": false,
+      "words": 50,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-B",
+      "rendered": false,
+      "words": 54,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-C",
+      "rendered": false,
+      "words": 52,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "followup-2",
+      "rendered": false,
+      "words": 51,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "followup-3",
+      "rendered": false,
+      "words": 51,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "followup-4",
+      "rendered": false,
+      "words": 54,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-A",
+      "rendered": true,
+      "words": 51,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-B",
+      "rendered": true,
+      "words": 55,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-C",
+      "rendered": true,
+      "words": 53,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    }
+  ],
+  "weighted_rubric_total": 63,
+  "source_shipping_bar": 85,
+  "shipping_bar_met": false,
+  "stage": "Actual standalone QA after copy record and authorized QA begin",
+  "manual_findings": {
+    "standalone_and_compound_bans": "No listed banned token or obvious compound-root variant found in reviewed strings.",
+    "phrases_and_categories": "No listed short phrase, promotional pressure, security-warning or unrelated category language found.",
+    "formatting": "No em dashes, all-caps, repeated exclamation, greeting prefix, links or third-person company promotion.",
+    "company_names": "Only approved placeholders and explicitly fictional labels; no banned name-token rewrite needed.",
+    "closeout": "No silence-based stop promise. Exact approved resource question ends every body.",
+    "meaning": "All examples explicitly fictional and recipient relevance hypothetical; no real observation, savings, outcome, AI integration or proof asserted.",
+    "rewrites": "None required; no invented flags or fabricated before/after repair.",
+    "limitations": "Same-model review and bounded lexical checks. No inbox, sending, domain, list or market verification."
+  }
+}

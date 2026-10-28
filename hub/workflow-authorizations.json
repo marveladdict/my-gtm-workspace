@@ -891,9 +891,8 @@
     {
       "authorization_id": "phase76-harbormint-text",
       "run_id": "p-0200dbf56b154f6d8319a4a62835baad",
-      "state": "active",
+      "state": "archived",
       "capabilities": [
-        "instruction_application",
         "historical_validation"
       ],
       "scope": "fictional_text_only",
@@ -955,7 +954,9 @@
         "path": "validation/phase-7-6-usability/application-01/owner-approval.json",
         "sha256": "b4d78c2c47053093bb8108f5e53ad932bb584758e4e36ba7e58eac1ec755a5e3"
       },
-      "approval_packet_sha256": "0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a"
+      "approval_packet_sha256": "0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a",
+      "plan_sha256": "c51c3f64f9571bc1edc9e5b05a91416a5347ff02c9be2c060b3ab3b9faaec570",
+      "manifest_sha256": "d9ada4bf22842711524ac4b3a489bce328fffc5ea6346c3407f931df729e0a6e"
     }
   ]
 }

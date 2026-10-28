@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "revision": 28,
+  "records": 7,
+  "execution": "operator-submitted Codex evidence",
+  "workflow": {
+    "status": "PASS",
+    "applications": 7,
+    "handoffs": 14,
+    "final_contributions": 7,
+    "authorization": "historical_validation_only; no new skill application authorized",
+    "application_statuses": {
+      "icp": "PASS",
+      "persona": "PASS",
+      "offer": "PASS",
+      "angles": "PASS",
+      "copy": "PASS",
+      "experiment": "PARTIAL",
+      "qa": "PASS"
+    },
+    "semantic_evaluation": "same_model_only",
+    "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+  }
+}

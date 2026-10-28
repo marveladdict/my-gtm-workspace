@@ -1,3 +1,12 @@
+> **Final demonstration:** All seven methods and all three owner confirmations
+> are recorded. The strategy is sealed/exported as PARTIAL, with 14 handoffs,
+> seven final contributions and 42 actual CLI calls. The grant is archived;
+> no checkpoint remains pending. [Read the final strategy and evidence](final/README.md).
+> All 236 tests pass; two required historical current-code checkers still fail
+> as documented. No campaign, commercial validation, email send or merge occurred.
+>
+> Earlier checkpoint notices and reports below are preserved historical milestones.
+
 > **Latest checkpoint:** cp-2 Option 1 is explicitly confirmed with the exact
 > subject and opener. [cp-3 body structure awaits approval](application-03/README.md).
 > The genuine journey has 32 CLI calls, two method confirmations, five recorded

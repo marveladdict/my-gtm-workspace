@@ -1,0 +1,98 @@
+{
+  "project": "workbench/projects/p-0200dbf56b154f6d8319a4a62835baad",
+  "final_revision": {
+    "path": "revisions/000027/strategy.md",
+    "sha256": "e4373d8a89e12b30c8fba8de2a79a4f1e766338804597f52c87762beb12e3420"
+  },
+  "final_export": "workbench/projects/p-0200dbf56b154f6d8319a4a62835baad/deliverables/export-000028",
+  "sealed_run": "workbench/projects/p-0200dbf56b154f6d8319a4a62835baad/run",
+  "applications": {
+    "icp": {
+      "input": {
+        "path": "revisions/000007/input.json",
+        "sha256": "e6000b54b1a86afbaa5f7ac2bb707d9498061e33405e0093239f13958955e452"
+      },
+      "output": {
+        "path": "revisions/000007/output.md",
+        "sha256": "a99a9433a5533fc072d471df7a28538f62c69c11bd719f6034072cb32658a7f6"
+      },
+      "record": "revisions/000007/record.json",
+      "status": "PASS"
+    },
+    "persona": {
+      "input": {
+        "path": "revisions/000009/input.json",
+        "sha256": "ab65f099be70a730f738573aa74fab15b5a1737983ad028f5c444567080e3b25"
+      },
+      "output": {
+        "path": "revisions/000009/output.md",
+        "sha256": "c71c6d9664f9da9179cd7ef05a52b9cec8ebe6ac208bdf74414f67c6033301de"
+      },
+      "record": "revisions/000009/record.json",
+      "status": "PASS"
+    },
+    "offer": {
+      "input": {
+        "path": "revisions/000011/input.json",
+        "sha256": "200e599d108a5606b82b3ad4273967925ce486a3978a466d7e97a37150ed009a"
+      },
+      "output": {
+        "path": "revisions/000011/output.md",
+        "sha256": "3b4d1eb91f2196052477d0baa93abf844e7852ce84aa679263d822b266377707"
+      },
+      "record": "revisions/000011/record.json",
+      "status": "PASS"
+    },
+    "angles": {
+      "input": {
+        "path": "revisions/000013/input.json",
+        "sha256": "63cce4fed8023b0ef0422caaf8359c414cefb81aa809c0c209c9bd58355504ac"
+      },
+      "output": {
+        "path": "revisions/000013/output.md",
+        "sha256": "c39c89aea5001b9ae0c2fe88d41350b03d69e8ad89c1a331dcb53276ff028afb"
+      },
+      "record": "revisions/000013/record.json",
+      "status": "PASS"
+    },
+    "experiment": {
+      "input": {
+        "path": "revisions/000015/input.json",
+        "sha256": "3c69431c9e64f50b60c5b23a5e98944bb3c071961a2982f6e7f565a5c45ff6a5"
+      },
+      "output": {
+        "path": "revisions/000015/output.md",
+        "sha256": "c17f374e7e986b63a23e3fde878a68103fe065e6745d987998bcf0237fe7c9dc"
+      },
+      "record": "revisions/000015/record.json",
+      "status": "PARTIAL"
+    },
+    "copy": {
+      "input": {
+        "path": "revisions/000023/input.json",
+        "sha256": "bd6270d4a2af663487ae699716c727c38808de3343ea3edf665abc2117d63c5d"
+      },
+      "output": {
+        "path": "revisions/000023/output.md",
+        "sha256": "43712fffd8083a0adcb04760b0c4be0032c38d693f836a7f61cf4c7acdb3246f"
+      },
+      "record": "revisions/000023/record.json",
+      "status": "PASS"
+    },
+    "qa": {
+      "input": {
+        "path": "revisions/000025/input.json",
+        "sha256": "b575e07427853ab31b9af4211f69a527c68434823da33611f536e9f4a2b01e34"
+      },
+      "output": {
+        "path": "revisions/000025/output.md",
+        "sha256": "1018e2f980818e10968af20e1a73ccd51c3d68fda19f145fc49766e6faf3236e"
+      },
+      "record": "revisions/000025/record.json",
+      "status": "PASS"
+    }
+  },
+  "pending_checkpoint": null,
+  "grant_state": "archived; historical_validation only",
+  "corrections": []
+}

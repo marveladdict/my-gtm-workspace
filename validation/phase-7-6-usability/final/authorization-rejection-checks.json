@@ -1,0 +1,20 @@
+{
+  "archived_new_use": [
+    {
+      "run_id": "p-0200dbf56b154f6d8319a4a62835baad",
+      "denied": true,
+      "reason": "Run authorization is revoked, invalid or out of scope."
+    },
+    {
+      "run_id": "p-uncreated-cross-project",
+      "denied": true,
+      "reason": "Run authorization is revoked, invalid or out of scope."
+    }
+  ],
+  "expired_prearchive_projection": {
+    "denied": true,
+    "reason": "Active run authorization is stale or lacks a valid expiry.",
+    "scope": "Actual prearchive grant, isolated read-only registry projection and advanced test clock; no active registry mutation."
+  },
+  "historical_validation": "PASS"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "first-A",
+    "first_name": "Riley",
+    "company_name": "Fictional CedarQuay",
+    "subject": "onboarding delay themes",
+    "body": "Riley, would grouping recurring onboarding delays at Fictional CedarQuay into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional, showing how separate incident notes could share a handoff theme.\n\nWould a fictional example be useful?",
+    "provenance": "Both values are invented labels for this offline artifact, not a researched person or company."
+  },
+  {
+    "id": "first-B",
+    "first_name": "Riley",
+    "company_name": "Fictional CedarQuay",
+    "subject": "onboarding delay themes",
+    "body": "Riley, would grouping recurring onboarding delays at Fictional CedarQuay into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nA fictional example could place two separate incident notes under one handoff theme, with ambiguous notes left for your review.\n\nWould a fictional example be useful?",
+    "provenance": "Both values are invented labels for this offline artifact, not a researched person or company."
+  },
+  {
+    "id": "first-C",
+    "first_name": "Riley",
+    "company_name": "Fictional CedarQuay",
+    "subject": "onboarding delay themes",
+    "body": "Riley, would grouping recurring onboarding delays at Fictional CedarQuay into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional, with a suggested theme and an uncertain note your team could assess.\n\nWould a fictional example be useful?",
+    "provenance": "Both values are invented labels for this offline artifact, not a researched person or company."
+  }
+]
