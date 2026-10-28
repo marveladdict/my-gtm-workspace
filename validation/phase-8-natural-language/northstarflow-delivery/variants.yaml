@@ -1,0 +1,72 @@
+{
+  "name": "NorthstarFlow fictional expectations discussion",
+  "offline_only": true,
+  "execution_authorized": false,
+  "note": "Text artifact only. No inbox selection, recipients, account, launch, or active schedule. Cadence is illustrative.",
+  "sequences": [
+    {
+      "step": 1,
+      "delay_days": 0,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "handoff context",
+          "body": "{{first_name}}, how does your team make sure customer expectations carry over from Sales to Customer Success?\n\nWe organize commercial-to-customer-success handoffs with NorthstarFlow.\n\nFictional example: a customer expects a named onboarding contact. Your team could discuss whether that expectation was agreed before accepting the handoff.\n\nWould a fictional example be useful?"
+        },
+        {
+          "label": "B",
+          "subject": "handoff context",
+          "body": "{{first_name}}, how does your team make sure customer expectations carry over from Sales to Customer Success?\n\nWe organize commercial-to-customer-success handoffs with NorthstarFlow.\n\nFictional example: a customer expects a setup discussion before training. Your team could use that detail to discuss what was understood, rather than assume the expectation was agreed.\n\nWould a fictional example be useful?"
+        },
+        {
+          "label": "C",
+          "subject": "handoff context",
+          "body": "{{first_name}}, how does your team make sure customer expectations carry over from Sales to Customer Success?\n\nWe organize commercial-to-customer-success handoffs with NorthstarFlow.\n\nFictional example: a customer expects a written recap after onboarding. Your team could treat that expectation as a question to clarify, rather than as an agreed commitment.\n\nWould a fictional example be useful?"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "delay_days": 3,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "",
+          "body": "{{first_name}}, how does your team make sure customer expectations carry over from Sales to Customer Success?\n\nWe organize commercial-to-customer-success handoffs with NorthstarFlow.\n\nFictional example: a customer expects a named onboarding contact, but agreement is unclear. Your receiving team could discuss the difference between a request and a commitment without presuming either exists.\n\nWould a fictional example be useful?"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "delay_days": 4,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "handoff context",
+          "body": "{{first_name}}, how does your team make sure customer expectations carry over from Sales to Customer Success?\n\nWe organize commercial-to-customer-success handoffs with NorthstarFlow.\n\nFictional example: a customer expects training after a setup discussion. Your team could consider which parts were agreed and which need clarification before treating the sequence as a commitment.\n\nWould a fictional example be useful?"
+        },
+        {
+          "label": "B",
+          "subject": "handoff context",
+          "body": "{{first_name}}, how does your team make sure customer expectations carry over from Sales to Customer Success?\n\nWe organize commercial-to-customer-success handoffs with NorthstarFlow.\n\nFictional example: a customer expects a written recap after onboarding. Your team could discuss what the customer understood and what remains unconfirmed, without treating the illustration as a product demonstration.\n\nWould a fictional example be useful?"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "delay_days": 4,
+      "variants": [
+        {
+          "label": "A",
+          "subject": "",
+          "body": "{{first_name}}, how does your team make sure customer expectations carry over from Sales to Customer Success?\n\nWe organize commercial-to-customer-success handoffs with NorthstarFlow.\n\nFictional example: a customer expects a named onboarding contact. Your team could discuss that expectation using an invented handoff illustration, with no suggestion that it reflects your current process.\n\nWould a fictional example be useful?"
+        },
+        {
+          "label": "B",
+          "subject": "",
+          "body": "{{first_name}}, how does your team make sure customer expectations carry over from Sales to Customer Success?\n\nWe organize commercial-to-customer-success handoffs with NorthstarFlow.\n\nFictional example: a customer expects a setup discussion before training. Your team could use the invented scenario to discuss inherited expectations. It does not represent a customer result or a product demonstration.\n\nWould a fictional example be useful?"
+        }
+      ]
+    }
+  ]
+}
