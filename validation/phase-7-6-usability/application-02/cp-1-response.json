@@ -1,0 +1,21 @@
+{
+  "id": "cp-1",
+  "step": "copy",
+  "label": "Campaign Copywriting \u2014 Campaign direction",
+  "request": "# HarborMint campaign direction: owner decision 1 of 3\n\nTarget audience [ASSUMPTION]: Director/Head of Implementation at a 50\u2013150-person US workflow SaaS company. Implementation Operations Manager is a possible evaluator; signer, actual users and budget authority remain unknown.\n\nSupplied value proposition: HarborMint organizes customer onboarding delays into operational themes. Desired outcome [ASSUMPTION]: a human-reviewable theme summary for choosing what to investigate at an implementation discussion. No speed, accuracy, labor savings, financial return or customer outcome is proven.\n\nProof point: NONE supplied. No case study or measured result may be inserted. A clearly fictional example can illustrate the grouping idea later; it must not be presented as a customer story.\n\nChoose the campaign direction for the fictional, unsent drafts:\n\n1. Repeated handoffs (recommended): focus on recurring onboarding handoff delays being explained as separate incidents. This is closest to the supplied capability and working ICP; it does not claim that any particular company has this issue.\n2. Conflicting labels: focus on the difficulty of agreeing which delay descriptions belong in the same operational theme. Emphasize human review, without promising classification accuracy.\n3. Defensible explanations: focus on distinguishing a useful theme summary from an unsupported explanation when discussing onboarding with leadership. Do not imply known executive pressure or escalations.\n\nAI-generated company context would add unsupported details here, so the original personalization framework favors static copy. Possible variables are {{first_name}}, {{company_name}} and {{role_title}}, populated only from explicitly fictional examples or future separately authorized supplied data. No website/LinkedIn research or inferred real signals. No automatic send, no account, no integration and no imported-code use.\n\nDecision needed: select 1, 2 or 3, or request adjustments. This confirms campaign direction only. Subject/opening sentence and body structure will each be presented for separate approval before final copy. The existing 48-hour run authorization does not answer this checkpoint.\n\nOriginal requirement: Campaign Copywriting, Step 1: present the target audience, pain, value proposition, proof and available variables, then obtain approval on the overall approach before proceeding to subject lines.",
+  "actor": "Codex operator; actual source-method question, awaiting owner response",
+  "response": {
+    "text": "I approve Option 1 \u2014 Repeated handoffs for checkpoint cp-1.\n\nUse recurring onboarding delays being treated as separate incidents as the primary messaging direction for HarborMint Analytics.\n\nKeep all claims hypothetical and avoid inventing customer evidence, operational savings, or measured outcomes.\n\nRecord my approval for cp-1 and proceed to the next mandatory Campaign Copywriting checkpoint. Do not send any emails, and do not merge PR #13.",
+    "actor": "Owner via actual message in this conversation; recorded verbatim by Codex",
+    "decision": "confirm",
+    "request_sha256": "d06f7ac2a524aea9e1534a2d7c951ee6e7396e439d01f9591b18941e4a699640",
+    "checkpoint": "cp-1",
+    "recorded_at": "2026-10-28T11:01:45.884623+00:00"
+  },
+  "project_id": "p-0200dbf56b154f6d8319a4a62835baad",
+  "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+  "recorded_at": "2026-10-28T10:37:36.181541+00:00",
+  "request_sha256": "d06f7ac2a524aea9e1534a2d7c951ee6e7396e439d01f9591b18941e4a699640",
+  "path": "revisions/000017/checkpoint.json",
+  "response_path": "revisions/000018/response.json"
+}

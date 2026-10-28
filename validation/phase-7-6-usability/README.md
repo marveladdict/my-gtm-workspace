@@ -1,3 +1,8 @@
+> **Latest checkpoint:** cp-1 is explicitly confirmed for Repeated handoffs.
+> [cp-2 subject/opener options now await selection](application-02/README.md).
+> The recorded journey has 27 actual CLI calls; five methods and ten handoffs
+> remain recorded. No body, final copy, send or merge is authorized by cp-1.
+
 > **Authorized milestone update:** The owner approved the exact HarborMint packet.
 > All seven originals were fully reviewed and a 48-hour grant was registered.
 > Five methods are recorded (four fictional-artifact PASS, experiment PARTIAL),

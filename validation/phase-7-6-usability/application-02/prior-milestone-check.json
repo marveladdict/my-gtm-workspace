@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "milestone": "First original copy-direction checkpoint pending",
+  "owner_authorization": "active, exact packet and seven reviewed sources, 48 hours",
+  "applications_recorded": 5,
+  "application_statuses": {
+    "PASS": 4,
+    "PARTIAL": 1
+  },
+  "actual_handoffs": 10,
+  "actual_workbench_cli_calls_to_milestone": 22,
+  "current_method_confirmation": {
+    "id": "cp-2",
+    "label": "Campaign Copywriting \u2014 Subject line and opening sentence",
+    "request_sha256": "259210f8c3ac1e777defed5d89b94fc12333bb7dc1f9ffb1ca1427625d20960c"
+  },
+  "commercial_effectiveness": "UNVERIFIED",
+  "previous_grants_and_158_imports": "unchanged",
+  "full_journey": "Not complete; three original copy confirmations remain and QA/finalization have not run."
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "cp-1": "Owner confirmed Option 1; exact response bound to original request hash",
+  "cp-2": "Subject and opening sentence requested; no response inferred",
+  "new_cli_calls": 5,
+  "cumulative_cli_calls": 27,
+  "recorded_methods": 5,
+  "complete_journey": false,
+  "copy_and_final_strategy": "Not yet recorded",
+  "commercial_effectiveness": "UNVERIFIED"
+}
