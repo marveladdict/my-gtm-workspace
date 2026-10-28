@@ -1,0 +1,62 @@
+{
+  "scope": "Fictional unsent text; not an executable or validated campaign",
+  "approved_subject": "onboarding delay themes",
+  "approved_opener": "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?",
+  "approved_cta": "Would a fictional example be useful?",
+  "messages": [
+    {
+      "id": "first-A",
+      "step": 1,
+      "variant": "A",
+      "subject": "onboarding delay themes",
+      "body": "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional, showing how separate incident notes could share a handoff theme.\n\nWould a fictional example be useful?",
+      "word_count": 50,
+      "relative_day": 0
+    },
+    {
+      "id": "first-B",
+      "step": 1,
+      "variant": "B",
+      "subject": "onboarding delay themes",
+      "body": "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nA fictional example could place two separate incident notes under one handoff theme, with ambiguous notes left for your review.\n\nWould a fictional example be useful?",
+      "word_count": 54,
+      "relative_day": 0
+    },
+    {
+      "id": "first-C",
+      "step": 1,
+      "variant": "C",
+      "subject": "onboarding delay themes",
+      "body": "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional, with a suggested theme and an uncertain note your team could assess.\n\nWould a fictional example be useful?",
+      "word_count": 52,
+      "relative_day": 0
+    },
+    {
+      "id": "followup-2",
+      "step": 2,
+      "variant": "A",
+      "subject": "",
+      "body": "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThis fictional example would focus on recurring handoff notes, with a question about where each note belongs.\n\nWould a fictional example be useful?",
+      "word_count": 51,
+      "relative_day": 3
+    },
+    {
+      "id": "followup-3",
+      "step": 3,
+      "variant": "A",
+      "subject": "onboarding delay themes",
+      "body": "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional and include an ambiguous handoff note for your team to question.\n\nWould a fictional example be useful?",
+      "word_count": 51,
+      "relative_day": 7
+    },
+    {
+      "id": "followup-4",
+      "step": 4,
+      "variant": "A",
+      "subject": "onboarding delay themes",
+      "body": "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nA fictional example could give your team a shared starting point for discussing recurring handoffs, including ambiguities for your review.\n\nWould a fictional example be useful?",
+      "word_count": 54,
+      "relative_day": 11
+    }
+  ]
+}

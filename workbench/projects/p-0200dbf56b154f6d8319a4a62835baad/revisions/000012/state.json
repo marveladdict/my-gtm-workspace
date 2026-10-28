@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "project_id": "p-0200dbf56b154f6d8319a4a62835baad",
+  "status": "IN_PROGRESS",
+  "objective": "Define an ICP, buyer personas, an outcome-focused offer, three campaign angles, write cold email copy, screen outreach copy for risky wording, and design a conditional single-variable experiment for fictional HarborMint Analytics.",
+  "brief": {
+    "objective": "Define an ICP, buyer personas, an outcome-focused offer, three campaign angles, write cold email copy, screen outreach copy for risky wording, and design a conditional single-variable experiment for fictional HarborMint Analytics.",
+    "business": "HarborMint Analytics is a fictional B2B subscription platform organizing customer onboarding delays into operational themes. Target: US B2B software companies. Proposed price: $9,000 annually, untested. No paying customers. No proof, campaign baseline, or contact population supplied.",
+    "constraints": "Fictional offline text only. No company research, accounts, integrations, paid tools, sends or imported code. Missing proof stays unknown. Run approval never answers original method confirmations.",
+    "fictional": true
+  },
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "depends_on": [],
+      "reason": "Prioritize plausible company segments.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original scored hypotheses and top-two cards; label assumptions and unknown population.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "depends_on": [
+        "icp"
+      ],
+      "reason": "Separate user, champion and buyer roles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original role hypotheses and cards; buying authority remains unverified.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "reason": "Frame supplied capabilities as a tentative value proposition.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original ladder, one-liners and offer formats; no customer proof claims.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "angles",
+      "skill": "campaign-angle-finder",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "reason": "Prepare distinct pain-led angles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Three original angles with hook/subject constraints and assumptions.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "copy",
+      "skill": "campaign-copywriting",
+      "depends_on": [
+        "persona",
+        "offer",
+        "angles"
+      ],
+      "reason": "Draft unsent fictional messages through separate original confirmations.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Confirm direction, subject/opener and body separately; preserve actual owner responses; matching local YAML and original QA.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "qa",
+      "skill": "spam-word-checker",
+      "depends_on": [
+        "copy"
+      ],
+      "reason": "Screen actual draft wording using the copy companion.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original banned-word/format screening, exact flags and proposed rewrites; no inbox-placement claim.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer",
+        "angles"
+      ],
+      "reason": "Prepare measurement conditional on missing baseline and execution inputs.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original baseline/sample/stopping requirements; PARTIAL where absent; no invented results or launch.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    }
+  ],
+  "queries": [
+    "Define ideal customer profiles.",
+    "Define buyer personas.",
+    "Define a value proposition and offer.",
+    "Generate campaign messaging angles.",
+    "Write cold email copy.",
+    "Screen email drafts before sending.",
+    "Design a single-variable experiment."
+  ],
+  "records": {
+    "icp": {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "reason": "Prioritize plausible company segments.",
+      "step": "icp",
+      "review": {
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+        "reviewer": "Codex; same model as application, not independent",
+        "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+        "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+      },
+      "status": "PASS",
+      "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+      "method_requirements_followed": [
+        {
+          "requirement": "Input extraction",
+          "output_excerpt": "Proposed price: $9,000 annually, untested."
+        },
+        {
+          "requirement": "Four-dimension hypotheses",
+          "output_excerpt": "Totals are arithmetic, not empirical probabilities."
+        },
+        {
+          "requirement": "Two full cards",
+          "output_excerpt": "### ICP 2: Growing CS onboarding"
+        },
+        {
+          "requirement": "Original narrowness test boundary",
+          "output_excerpt": "The original 500–5,000-contact specificity test is NOT VERIFIED."
+        }
+      ],
+      "evaluation_findings": [
+        "PASS for the approved fictional hypothesis artifact: four scored hypotheses, two full cards and explicit unverified population/proof gates. Same-model reasoning; no operational list-test or market-validation claim."
+      ],
+      "incomplete_requirements": [],
+      "handoffs": [],
+      "input": {
+        "path": "revisions/000007/input.json",
+        "sha256": "e6000b54b1a86afbaa5f7ac2bb707d9498061e33405e0093239f13958955e452"
+      },
+      "output": {
+        "path": "revisions/000007/output.md",
+        "sha256": "a99a9433a5533fc072d471df7a28538f62c69c11bd719f6034072cb32658a7f6"
+      },
+      "additional_artifacts": []
+    },
+    "persona": {
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "reason": "Separate user, champion and buyer roles.",
+      "step": "persona",
+      "review": {
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+        "reviewer": "Codex; same model as application, not independent",
+        "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+        "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+      },
+      "status": "PASS",
+      "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+      "method_requirements_followed": [
+        {
+          "requirement": "Four role hypotheses",
+          "output_excerpt": "No score reflects measured propensity to respond."
+        },
+        {
+          "requirement": "Two complete persona cards",
+          "output_excerpt": "### Persona 2: Implementation Operations Manager"
+        },
+        {
+          "requirement": "Narrowness boundary",
+          "output_excerpt": "The original 500–5,000-person narrowness test is NOT VERIFIED."
+        }
+      ],
+      "evaluation_findings": [
+        "PASS for fictional persona development only: four scored role hypotheses, two full cards and explicit unknown authority/population. Source pricing heuristic is not factual buying-power verification; same-model review."
+      ],
+      "incomplete_requirements": [],
+      "handoffs": [
+        {
+          "producer": "icp",
+          "consumer": "persona",
+          "source_artifact": "revisions/000007/output.md",
+          "source_sha256": "a99a9433a5533fc072d471df7a28538f62c69c11bd719f6034072cb32658a7f6",
+          "source_excerpt": "# HarborMint Analytics: ICP hypotheses\n\nScope: fictional offline hypothesis development using the original ICP Definer. No real companies, contacts, market statistics, research or campaigns were used. PASS can describe this hypothesis artifact only; population, demand and fit are unverified.\n\n## 1. Intake\n\nSupplied product: a B2B subscription platform organizing customer onboarding delays into operational themes. Supplied geography/industry: US B2B software companies. Proposed price: $9,000 annually, untested. Existing paying customers: none. No customer proof, baseline or contact population is supplied. Company-size/stage limits, observed triggers, actual users, signer and stack are unknown; inferred choices below are labeled [ASSUMPTION]. No website is required because the product description is supplied.\n\n## 2. Four narrow company hypotheses\n\nAll filters, roles, KPIs and scores in this section are [ASSUMPTION], proposed for later validation rather than observed account facts.\n\n| Hypothesis | Firmographics / stage | Stack hypothesis | Trigger to verify later | Buyer / primary KPI hypothesis | Pain | Budget | Reach | Timing | Total |\n|---|---|---|---|---|---:|---:|---:|---:|---:|\n| A. Repeat implementation handoffs | US workflow SaaS, 50–150 employees, post-seed/Series A or equivalent operating maturity | CRM plus onboarding tracker; delay reasons scattered between them | Hiring an implementation lead while several implementations await cross-team handoffs | Director of Implementation; time to first agreed customer milestone | 5 | 3 | 3 | 3 | 14 |\n| B. Growing customer-success onboarding | US vertical B2B SaaS, 150–300 employees, Series B or equivalent established CS team | CRM, customer-success platform and shared onboarding notes | Newly appointed CS leader reviewing delayed launches | Director of Customer Success; onboarding completion against agreed dates | 4 | 3 | 3 | 3 | 13 |\n| C. Founder-led onboarding | US early SaaS, 10–30 employees, seed/bootstrapped | Shared spreadsheet and email notes | Founder delegates the first onboarding role | Founder/Head of CS; founder time spent on implementations | 4 | 1 | 3 | 2 | 10 |\n| D. Enterprise implementation portfolio | US B2B software, 500–1,000 employees, mature/private or public | Multiple delivery/CS systems and internal reporting | Operations review across product lines | VP Customer Operations; portfolio milestone adherence | 4 | 4 | 2 | 2 | 12 |\n\nTotals are arithmetic, not empirical probabilities. Budget scores reflect uncertainty about a $9,000 purchase, not verified authority or willingness to pay. Reach scores describe plausible title/filter identifiability, not a contact count. Timing scores are hypothetical: no trigger has actually been observed.\n\n## 3. Top-two full cards\n\n### ICP 1: Repeat implementation handoffs\n\nScore [ASSUMPTION]: 14/20 (Pain 5 | Budget 3 | Reach 3 | Timing 3).\n\nFirmographics [ASSUMPTION]: US workflow SaaS, 50–150 employees; post-seed/Series A or comparable maturity with a distinct implementation function. Funding is a proposed narrowing option, not a required known fact about any company.\n\nTechnographics [ASSUMPTION]: a CRM and separate onboarding tracker with delay notes held in multiple places. These are screening hypotheses, not HarborMint integrations or observed installations. No API access or automated synchronization is assumed.\n\nTrigger [ASSUMPTION]: implementation-lead hiring plus recurring cross-team milestone handoffs. Later interviews would need to establish whether those events coincide with actual pain. A hiring announcement alone would not establish buying intent.\n\nBuyer [ASSUMPTION]: Director of Implementation; measured on time to the first agreed customer milestone. Day-to-day user may be an implementation manager. Budget signer and procurement/security requirements remain unknown.\n\nCore pain [ASSUMPTION]: repeated explanations of delayed onboarding, with no agreed view of which operational themes recur. Personal consequence: the director must explain slippage without a defensible pattern summary.\n\nFeature mapping: the supplied capability organizes delay descriptions into operational themes. Desired outcome [ASSUMPTION]: an agreed discussion of recurring causes before choosing interventions. No reduction in delay, labor, churn or cost has been demonstrated.\n\nMessaging angle [ASSUMPTION]: make recurring onboarding delay themes easier to discuss at an implementation review.\n\nProof hook needed: a measured before/after example showing theme accuracy, reviewer agreement and whether an intervention changes milestone timing. Actual proof: UNKNOWN; no customer example or result exists in this brief.\n\nList-building filters [ASSUMPTION]: titles Director/Head of Implementation, Implementation Operations Lead; 50–150 employees; US workflow software; proposed post-seed/Series A or equivalent maturity; CRM plus onboarding tracker; implementation/CS operations hiring. Exclude agencies, consumer-only software and accounts requiring capabilities not supplied here. Verify every filter later; do not source contacts now.\n\n### ICP 2: Growing CS onboarding\n\nScore [ASSUMPTION]: 13/20 (Pain 4 | Budget 3 | Reach 3 | Timing 3).\n\nFirmographics [ASSUMPTION]: US vertical B2B SaaS, 150–300 employees, Series B or comparable maturity, with a dedicated customer-success onboarding owner.\n\nTechnographics [ASSUMPTION]: CRM, CS platform and shared onboarding notes. No named vendor, installed system or HarborMint connector is verified.\n\nTrigger [ASSUMPTION]: a new CS leader initiates a review of customer launch delays. Leadership change is a conditional screening signal, not an observed event or proof of demand.\n\nBuyer [ASSUMPTION]: Director of Customer Success; personally measured on completion against agreed onboarding dates. CS operations may evaluate themes. A VP CS might approve spend, but the actual signer is UNKNOWN.\n\nCore pain [ASSUMPTION]: executives see late launches while CS teams describe isolated incidents. The director needs a repeatable explanation of patterns without conflating a theme with a proven root cause.\n\nFeature mapping: organize delay descriptions into operational themes. Desired outcome [ASSUMPTION]: a common basis for deciding which cross-team issue deserves investigation. No retention, revenue or acceleration promise is supported.\n\nMessaging angle [ASSUMPTION]: distinguish repeated onboarding themes from one-off exceptions before an operations discussion.\n\nProof hook needed: human-reviewed accuracy/relevance examples and agreement on which themes merit action. Actual proof: UNKNOWN.\n\nList-building filters [ASSUMPTION]: Director/Head of Customer Success, CS Operations Director; US vertical software; 150–300 employees; dedicated onboarding function; proposed Series B/equivalent maturity; CS platform plus CRM; leadership/CS-ops hiring. Exclude organizations without a repeatable onboarding process or with requirements for unprovided integrations/security assurances.\n\n## 4. Narrowness and next step\n\nUse ICP 1 as the working downstream hypothesis, retaining ICP 2 as a distinct alternative. This is an operator recommendation for fictional planning, not an owner-approved campaign direction.\n\nThe original 500–5,000-contact specificity test is NOT VERIFIED. Actual matching company/contact counts are UNKNOWN; no list was built or queried. If a later authorized count is too small, expand title synonyms or equivalent operating maturity before widening industry. If too large, add a verified handoff trigger and implementation owner. Do not claim this profile passes the population test.\n\nCustomer proof: UNKNOWN. Campaign baseline: MISSING. Contact population: UNKNOWN. Commercial effectiveness: UNVERIFIED. External integrations: NOT EXECUTED.\n",
+          "consumer_excerpt": "The recorded ICP supplies the working segment: US workflow SaaS, 50–150 employees, with repeat implementation handoffs.",
+          "data_used": "Full upstream output preserved in actual input.",
+          "transformation": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+          "omissions": "No external verification.",
+          "uncertainties": [
+            "Fictional assumptions and same-model evaluation; no market proof."
+          ]
+        }
+      ],
+      "input": {
+        "path": "revisions/000009/input.json",
+        "sha256": "ab65f099be70a730f738573aa74fab15b5a1737983ad028f5c444567080e3b25"
+      },
+      "output": {
+        "path": "revisions/000009/output.md",
+        "sha256": "c71c6d9664f9da9179cd7ef05a52b9cec8ebe6ac208bdf74414f67c6033301de"
+      },
+      "additional_artifacts": []
+    },
+    "offer": {
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "reason": "Frame supplied capabilities as a tentative value proposition.",
+      "step": "offer",
+      "review": {
+        "decision": "approved",
+        "full_text_review": true,
+        "compatibility": "direct_markdown",
+        "safety": "reviewed_text_only",
+        "scope": "fictional_text_only",
+        "rights": "no_express_private_use_restriction_identified",
+        "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+        "reviewer": "Codex; same model as application, not independent",
+        "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+        "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+      },
+      "status": "PASS",
+      "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+      "method_requirements_followed": [
+        {
+          "requirement": "Feature through outcome",
+          "output_excerpt": "A theme is not a verified cause or evidence that the intervention will work."
+        },
+        {
+          "requirement": "Three offer levels",
+          "output_excerpt": "Level 3, full offer [ASSUMPTION]:"
+        },
+        {
+          "requirement": "Channel-specific formats",
+          "output_excerpt": "LinkedIn (80 chars): Which recurring onboarding delays deserve your next implementation group review?"
+        }
+      ],
+      "evaluation_findings": [
+        "PASS for tentative fictional offer framing: ladder, three one-liners, full proposition, channel formats and transparent unknown proof/speed/ROI. Exact subject, two-sentence opener and 80-character message checks pass; no effectiveness or ready-to-send claim."
+      ],
+      "incomplete_requirements": [],
+      "handoffs": [
+        {
+          "producer": "icp",
+          "consumer": "offer",
+          "source_artifact": "revisions/000007/output.md",
+          "source_sha256": "a99a9433a5533fc072d471df7a28538f62c69c11bd719f6034072cb32658a7f6",
+          "source_excerpt": "# HarborMint Analytics: ICP hypotheses\n\nScope: fictional offline hypothesis development using the original ICP Definer. No real companies, contacts, market statistics, research or campaigns were used. PASS can describe this hypothesis artifact only; population, demand and fit are unverified.\n\n## 1. Intake\n\nSupplied product: a B2B subscription platform organizing customer onboarding delays into operational themes. Supplied geography/industry: US B2B software companies. Proposed price: $9,000 annually, untested. Existing paying customers: none. No customer proof, baseline or contact population is supplied. Company-size/stage limits, observed triggers, actual users, signer and stack are unknown; inferred choices below are labeled [ASSUMPTION]. No website is required because the product description is supplied.\n\n## 2. Four narrow company hypotheses\n\nAll filters, roles, KPIs and scores in this section are [ASSUMPTION], proposed for later validation rather than observed account facts.\n\n| Hypothesis | Firmographics / stage | Stack hypothesis | Trigger to verify later | Buyer / primary KPI hypothesis | Pain | Budget | Reach | Timing | Total |\n|---|---|---|---|---|---:|---:|---:|---:|---:|\n| A. Repeat implementation handoffs | US workflow SaaS, 50–150 employees, post-seed/Series A or equivalent operating maturity | CRM plus onboarding tracker; delay reasons scattered between them | Hiring an implementation lead while several implementations await cross-team handoffs | Director of Implementation; time to first agreed customer milestone | 5 | 3 | 3 | 3 | 14 |\n| B. Growing customer-success onboarding | US vertical B2B SaaS, 150–300 employees, Series B or equivalent established CS team | CRM, customer-success platform and shared onboarding notes | Newly appointed CS leader reviewing delayed launches | Director of Customer Success; onboarding completion against agreed dates | 4 | 3 | 3 | 3 | 13 |\n| C. Founder-led onboarding | US early SaaS, 10–30 employees, seed/bootstrapped | Shared spreadsheet and email notes | Founder delegates the first onboarding role | Founder/Head of CS; founder time spent on implementations | 4 | 1 | 3 | 2 | 10 |\n| D. Enterprise implementation portfolio | US B2B software, 500–1,000 employees, mature/private or public | Multiple delivery/CS systems and internal reporting | Operations review across product lines | VP Customer Operations; portfolio milestone adherence | 4 | 4 | 2 | 2 | 12 |\n\nTotals are arithmetic, not empirical probabilities. Budget scores reflect uncertainty about a $9,000 purchase, not verified authority or willingness to pay. Reach scores describe plausible title/filter identifiability, not a contact count. Timing scores are hypothetical: no trigger has actually been observed.\n\n## 3. Top-two full cards\n\n### ICP 1: Repeat implementation handoffs\n\nScore [ASSUMPTION]: 14/20 (Pain 5 | Budget 3 | Reach 3 | Timing 3).\n\nFirmographics [ASSUMPTION]: US workflow SaaS, 50–150 employees; post-seed/Series A or comparable maturity with a distinct implementation function. Funding is a proposed narrowing option, not a required known fact about any company.\n\nTechnographics [ASSUMPTION]: a CRM and separate onboarding tracker with delay notes held in multiple places. These are screening hypotheses, not HarborMint integrations or observed installations. No API access or automated synchronization is assumed.\n\nTrigger [ASSUMPTION]: implementation-lead hiring plus recurring cross-team milestone handoffs. Later interviews would need to establish whether those events coincide with actual pain. A hiring announcement alone would not establish buying intent.\n\nBuyer [ASSUMPTION]: Director of Implementation; measured on time to the first agreed customer milestone. Day-to-day user may be an implementation manager. Budget signer and procurement/security requirements remain unknown.\n\nCore pain [ASSUMPTION]: repeated explanations of delayed onboarding, with no agreed view of which operational themes recur. Personal consequence: the director must explain slippage without a defensible pattern summary.\n\nFeature mapping: the supplied capability organizes delay descriptions into operational themes. Desired outcome [ASSUMPTION]: an agreed discussion of recurring causes before choosing interventions. No reduction in delay, labor, churn or cost has been demonstrated.\n\nMessaging angle [ASSUMPTION]: make recurring onboarding delay themes easier to discuss at an implementation review.\n\nProof hook needed: a measured before/after example showing theme accuracy, reviewer agreement and whether an intervention changes milestone timing. Actual proof: UNKNOWN; no customer example or result exists in this brief.\n\nList-building filters [ASSUMPTION]: titles Director/Head of Implementation, Implementation Operations Lead; 50–150 employees; US workflow software; proposed post-seed/Series A or equivalent maturity; CRM plus onboarding tracker; implementation/CS operations hiring. Exclude agencies, consumer-only software and accounts requiring capabilities not supplied here. Verify every filter later; do not source contacts now.\n\n### ICP 2: Growing CS onboarding\n\nScore [ASSUMPTION]: 13/20 (Pain 4 | Budget 3 | Reach 3 | Timing 3).\n\nFirmographics [ASSUMPTION]: US vertical B2B SaaS, 150–300 employees, Series B or comparable maturity, with a dedicated customer-success onboarding owner.\n\nTechnographics [ASSUMPTION]: CRM, CS platform and shared onboarding notes. No named vendor, installed system or HarborMint connector is verified.\n\nTrigger [ASSUMPTION]: a new CS leader initiates a review of customer launch delays. Leadership change is a conditional screening signal, not an observed event or proof of demand.\n\nBuyer [ASSUMPTION]: Director of Customer Success; personally measured on completion against agreed onboarding dates. CS operations may evaluate themes. A VP CS might approve spend, but the actual signer is UNKNOWN.\n\nCore pain [ASSUMPTION]: executives see late launches while CS teams describe isolated incidents. The director needs a repeatable explanation of patterns without conflating a theme with a proven root cause.\n\nFeature mapping: organize delay descriptions into operational themes. Desired outcome [ASSUMPTION]: a common basis for deciding which cross-team issue deserves investigation. No retention, revenue or acceleration promise is supported.\n\nMessaging angle [ASSUMPTION]: distinguish repeated onboarding themes from one-off exceptions before an operations discussion.\n\nProof hook needed: human-reviewed accuracy/relevance examples and agreement on which themes merit action. Actual proof: UNKNOWN.\n\nList-building filters [ASSUMPTION]: Director/Head of Customer Success, CS Operations Director; US vertical software; 150–300 employees; dedicated onboarding function; proposed Series B/equivalent maturity; CS platform plus CRM; leadership/CS-ops hiring. Exclude organizations without a repeatable onboarding process or with requirements for unprovided integrations/security assurances.\n\n## 4. Narrowness and next step\n\nUse ICP 1 as the working downstream hypothesis, retaining ICP 2 as a distinct alternative. This is an operator recommendation for fictional planning, not an owner-approved campaign direction.\n\nThe original 500–5,000-contact specificity test is NOT VERIFIED. Actual matching company/contact counts are UNKNOWN; no list was built or queried. If a later authorized count is too small, expand title synonyms or equivalent operating maturity before widening industry. If too large, add a verified handoff trigger and implementation owner. Do not claim this profile passes the population test.\n\nCustomer proof: UNKNOWN. Campaign baseline: MISSING. Contact population: UNKNOWN. Commercial effectiveness: UNVERIFIED. External integrations: NOT EXECUTED.\n",
+          "consumer_excerpt": "The recorded ICP prioritizes US workflow SaaS with 50–150 employees and repeat implementation handoffs; those filters are assumptions, not researched accounts.",
+          "data_used": "Full upstream output preserved in actual input.",
+          "transformation": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+          "omissions": "No external verification.",
+          "uncertainties": [
+            "Fictional assumptions and same-model evaluation; no market proof."
+          ]
+        },
+        {
+          "producer": "persona",
+          "consumer": "offer",
+          "source_artifact": "revisions/000009/output.md",
+          "source_sha256": "c71c6d9664f9da9179cd7ef05a52b9cec8ebe6ac208bdf74414f67c6033301de",
+          "source_excerpt": "# HarborMint: buyer-persona hypotheses\n\nFictional offline application of Persona Definer. Role characteristics, scores, budget influence, channels and buying behavior below are [ASSUMPTION], not researched people or known customers. No contacts, account data or interviews were accessed.\n\n## 1. Actual intake and upstream use\n\nThe recorded ICP supplies the working segment: US workflow SaaS, 50–150 employees, with repeat implementation handoffs. Its proposed Director of Implementation and milestone KPI are hypotheses. The second ICP remains US vertical SaaS, 150–300 employees, with a CS onboarding owner; no contact population was verified.\n\nSupplied product: organizes customer onboarding delays into operational themes. Proposed annual price: $9,000, untested. Actual day-to-day users: UNKNOWN. Actual signer: UNKNOWN. No paying customers are supplied. The source's $5–50K/year-to-Director mapping is a heuristic, not evidence of spending authority. These inputs are sufficient for provisional personas, not an asserted buying committee.\n\n## 2. Four role hypotheses\n\nAll rows and scores are [ASSUMPTION].\n\n| Role / exact title | Seniority, team and reporting hypothesis | Personal frustration / KPI | Decision role and channel hypothesis | Pain | Power | Reach | Timing | Total |\n|---|---|---|---|---:|---:|---:|---:|---:|\n| Director/Head of Implementation | Director; 3–8 implementation staff; reports to VP CS/COO | Explaining repeated slippage; first agreed milestone timing | Champion, possibly delegated buyer; email first, LinkedIn for title validation later | 5 | 3 | 3 | 3 | 14 |\n| Implementation Operations Manager / Onboarding Operations Manager | Manager; 0–3 analysts/coordinators; reports to Director of Implementation | Rebuilding delay explanations; completeness of milestone reason records | Evaluator/day-to-day user; email or relevant operations community | 4 | 2 | 3 | 3 | 12 |\n| VP Customer Success | VP; 10–25 CS/implementation staff; reports to CEO/COO | Escalations without coherent explanation; onboarding commitments | Potential approver, actual authority unknown; concise email, internal champion referral | 3 | 4 | 2 | 2 | 11 |\n| Product Operations Manager | Manager; 0–4 operations staff; reports to Product leadership | Anecdotes arriving without themes; triage of cross-team onboarding friction | Influencer, not assumed budget owner; email or operations community | 3 | 2 | 3 | 2 | 10 |\n\nNo score reflects measured propensity to respond. Timing assumes a future verified implementation review/hiring trigger; no such event is observed here. Team-size ranges and reporting structures are fictional filters, not staffing statistics.\n\n## 3. Top-two persona cards\n\n### Persona 1: Director of Implementation\n\nScore [ASSUMPTION]: 14/20 (Pain 5 | Power 3 | Reach 3 | Timing 3).\n\nTitles [ASSUMPTION]: Director of Implementation, Head of Implementation, Director of Customer Onboarding. Seniority/team [ASSUMPTION]: director managing 3–8 implementation staff. Reports to [ASSUMPTION]: VP Customer Success or COO. Exact structures must be established before a real targeting decision.\n\nPersonal pains [ASSUMPTION]: reconstructing why milestones slipped before a leadership review; receiving conflicting cross-team explanations; repeating incident summaries instead of discussing recurring themes. Career/bonus concern [ASSUMPTION]: accountability for dates without agreement on which recurring issue to investigate.\n\nPersonal KPIs [ASSUMPTION]: time to first agreed customer milestone, proportion completing against agreed dates, and escalation explanation quality. No actual values or impact are supplied.\n\nDecision role [ASSUMPTION]: champion who can sponsor evaluation. $9,000 annual pricing may fit delegated spend, but authority is UNKNOWN. Proposed approval chain: director demonstrates relevance, VP/COO considers budget, security/procurement determines acceptability. None of these approvals is established by the model.\n\nBuying trigger [ASSUMPTION]: a recurring handoff issue surfaces during a milestone review, or an implementation lead is hired. No trigger, job posting or review has been researched.\n\nMessaging hook [ASSUMPTION]: organize recurring onboarding delay themes so your next implementation discussion can focus on what to investigate.\n\nProof needed: role-specific human review of theme accuracy and usefulness, followed by a measured intervention if later authorized. Proof supplied: NONE; do not invent a peer testimonial or faster-onboarding result.\n\nChannel/timing/tone [ASSUMPTION]: brief email first; LinkedIn only for later separately authorized title research; outreach timing only after a verified relevant operational event; plain peer language and a low-effort question. No outreach is authorized now.\n\nList filters [ASSUMPTION]: the original ICP 1 company boundaries plus the three title variants, director/head seniority, implementation-lead hiring or an explicitly reported handoff-review need. No named people or contact list.\n\n### Persona 2: Implementation Operations Manager\n\nScore [ASSUMPTION]: 12/20 (Pain 4 | Power 2 | Reach 3 | Timing 3).\n\nTitles [ASSUMPTION]: Implementation Operations Manager, Onboarding Operations Manager, Customer Onboarding Operations Lead. Seniority/team [ASSUMPTION]: manager or senior individual contributor with 0–3 analysts/coordinators. Reports to [ASSUMPTION]: Director of Implementation.\n\nPersonal pains [ASSUMPTION]: classifying inconsistent delay notes repeatedly, reconciling reasons across teams, and being asked for an explanation that the records do not support. Career concern [ASSUMPTION]: trusted reporting and defensible interpretations; repetitive task: rebuilding the same theme summary before a review.\n\nPersonal KPIs [ASSUMPTION]: delay-reason completeness, reviewer agreement on theme assignment, and regularity of review preparation. No quantified time-saving or quality result is known.\n\nDecision role [ASSUMPTION]: evaluator and possible daily user, not economic buyer. Proposed chain: demonstrate representative examples to the director, then escalate budget and data-handling review to actual authorized approvers. Their identities and policies remain UNKNOWN.\n\nBuying trigger [ASSUMPTION]: a requested cross-team summary exposes inconsistent delay labels. No event has been observed.\n\nMessaging hook [ASSUMPTION]: turn recurring delay descriptions into themes your implementation team can check together, without claiming the theme proves a root cause.\n\nProof needed: transparent example inputs and human-checkable groupings, including errors and ambiguous cases. No customer proof or guaranteed accuracy is available.\n\nChannel/timing/tone [ASSUMPTION]: concise email or an appropriate operations community only after separate external authorization; most relevant before a scheduled internal implementation review; specific, practical and explicit about uncertainty.\n\nList filters [ASSUMPTION]: ICP 1 boundaries plus manager/lead title variants; responsibility for onboarding reporting rather than general project management; future verified review/process signal. No research was performed.\n\n## 4. Narrowness and downstream recommendation\n\nUse Director of Implementation as the working champion hypothesis and Implementation Operations Manager as the evaluator hypothesis. Keep signer, actual users, verified authority and procurement requirements unknown. This is an operator recommendation, not owner confirmation of campaign direction.\n\nThe original 500–5,000-person narrowness test is NOT VERIFIED. Matching population is UNKNOWN. If a later authorized count is sparse, expand title synonyms before widening the company scope; if excessive, add a verified handoff-review responsibility. Do not infer reachability from a job title alone.\n\nNo market validation, contact count, customer proof or campaign result is claimed.\n",
+          "consumer_excerpt": "The recorded persona output recommends a Director of Implementation champion and an Implementation Operations Manager evaluator, with the actual signer unknown.",
+          "data_used": "Full upstream output preserved in actual input.",
+          "transformation": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+          "omissions": "No external verification.",
+          "uncertainties": [
+            "Fictional assumptions and same-model evaluation; no market proof."
+          ]
+        }
+      ],
+      "input": {
+        "path": "revisions/000011/input.json",
+        "sha256": "200e599d108a5606b82b3ad4273967925ce486a3978a466d7e97a37150ed009a"
+      },
+      "output": {
+        "path": "revisions/000011/output.md",
+        "sha256": "3b4d1eb91f2196052477d0baa93abf844e7852ce84aa679263d822b266377707"
+      },
+      "additional_artifacts": []
+    }
+  },
+  "started": {
+    "icp": {
+      "input": "revisions/000006/input.json",
+      "instructions": "revisions/000006/CODEX.md"
+    },
+    "persona": {
+      "input": "revisions/000008/input.json",
+      "instructions": "revisions/000008/CODEX.md"
+    },
+    "offer": {
+      "input": "revisions/000010/input.json",
+      "instructions": "revisions/000010/CODEX.md"
+    },
+    "angles": {
+      "input": "revisions/000012/input.json",
+      "instructions": "revisions/000012/CODEX.md"
+    }
+  },
+  "files": {
+    "revisions/000002/plan.json": "b25756db6afcd020a94aab52e9f3edff7d5fe58a5be497173ab8e6dc66903db6",
+    "revisions/000002/draft.json": "efe89b94dfa983c4ee3c328826093d6d13adbd56aa666169f0e74ad17dbffb76",
+    "revisions/000003/evidence.json": "d003392fcebfa33a90bdbba3c9fcfdd5d73063e40fe5d1a8547126a87dbb9dab",
+    "revisions/000004/approval-request.json": "0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a",
+    "revisions/000005/plan.json": "c51c3f64f9571bc1edc9e5b05a91416a5347ff02c9be2c060b3ab3b9faaec570",
+    "revisions/000006/input.json": "e6000b54b1a86afbaa5f7ac2bb707d9498061e33405e0093239f13958955e452",
+    "revisions/000006/CODEX.md": "e0ab189f7fd3588c7d7416ccb2b942c0da0f97f22844fa6bc8e2e422497a2463",
+    "revisions/000007/input.json": "e6000b54b1a86afbaa5f7ac2bb707d9498061e33405e0093239f13958955e452",
+    "revisions/000007/output.md": "a99a9433a5533fc072d471df7a28538f62c69c11bd719f6034072cb32658a7f6",
+    "revisions/000007/record.json": "e81d2959dfd1c5508c284c1d8a1ca42d0eb5629ce39c8fc8b0b5d5823ae99cfd",
+    "revisions/000008/input.json": "92d5c6698dc63c1e2bd670911a09864bff24cdc8571638e80e48bac177c1208f",
+    "revisions/000008/CODEX.md": "da34b14abdbe55bb03653b33535bdde599d872157f9131529b0f79aed55e2611",
+    "revisions/000009/input.json": "ab65f099be70a730f738573aa74fab15b5a1737983ad028f5c444567080e3b25",
+    "revisions/000009/output.md": "c71c6d9664f9da9179cd7ef05a52b9cec8ebe6ac208bdf74414f67c6033301de",
+    "revisions/000009/record.json": "467849c52a3ae6c92aabb4475170a75da674ddfb9924fe49a5a0d6620d1599fa",
+    "revisions/000010/input.json": "ba4562c12ffc99639eb25bb2d6e50a23c02cc8b614e54d3f501a9f12e5dc1398",
+    "revisions/000010/CODEX.md": "1f6ad81d523c8d9defd28a1d988d10f9cd5c99875bf1e968dd6508485d879340",
+    "revisions/000011/input.json": "200e599d108a5606b82b3ad4273967925ce486a3978a466d7e97a37150ed009a",
+    "revisions/000011/output.md": "3b4d1eb91f2196052477d0baa93abf844e7852ce84aa679263d822b266377707",
+    "revisions/000011/record.json": "abd96405df6ee1cc884dff35a6300bd2ac17f4a564aaef1b0e0ccfa53852d890",
+    "revisions/000012/input.json": "9f34fb1a5b5e16bb996bc363db59fd384fa92d344a9a5902f603455a8b318048",
+    "revisions/000012/CODEX.md": "d6513bbff9ea4dfddb406987623f308d38b64b83b6d4b1de96595e294284b633"
+  },
+  "authorization_id": "phase76-harbormint-text",
+  "final": null,
+  "usability_version": 1,
+  "revision": 12,
+  "previous_sha256": "ee70136e9d3a0cdbfc074b211e9228e4a97f2486a2823a499455652f109b643b",
+  "event": "step_started:angles",
+  "updated_at": "2026-10-28T10:34:15.735409+00:00",
+  "plan_ref": "revisions/000005/plan.json",
+  "evidence_readiness": {
+    "campaign_baseline": {
+      "status": "MISSING",
+      "note": "No shipped campaign baseline was supplied by the fictional brief.",
+      "actor": "Codex operator, based on supplied fictional brief"
+    }
+  },
+  "approval_ref": "revisions/000004/approval-request.json",
+  "record_refs": {
+    "icp": "revisions/000007/record.json",
+    "persona": "revisions/000009/record.json",
+    "offer": "revisions/000011/record.json"
+  }
+}

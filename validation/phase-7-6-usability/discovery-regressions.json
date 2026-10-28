@@ -1,0 +1,6822 @@
+[
+  {
+    "fixture": "validation/discovery-improvements/original-cases.json",
+    "sha256": "52c588b01638e705783ae7f356fe6395b2125a69b0497a1a5ff0a7d8fa0d4528",
+    "cases": 8,
+    "top_one_before": 8,
+    "top_one_after": 8,
+    "regressions": [],
+    "results": [
+      {
+        "id": "D01",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer",
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer",
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D02",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D03",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D04",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D05",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D06",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D07",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D08",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      }
+    ]
+  },
+  {
+    "fixture": "validation/discovery-improvements/new-cases.json",
+    "sha256": "8de09eba488a90924b1796e2781f13ce0e3f12e14d539a94214118930dd3273e",
+    "cases": 32,
+    "top_one_before": 32,
+    "top_one_after": 32,
+    "regressions": [],
+    "results": [
+      {
+        "id": "N01",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N02",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N03",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N04",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N05",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N06",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N07",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N08",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N09",
+        "versions": {
+          "1": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N10",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N11",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "outbound-campaign-architect",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "outbound-campaign-architect"
+            ]
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "outbound-campaign-architect",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "outbound-campaign-architect"
+            ]
+          }
+        }
+      },
+      {
+        "id": "N12",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N13",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N14",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "spam-word-checker"
+            ]
+          }
+        }
+      },
+      {
+        "id": "N15",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N16",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N17",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N18",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N19",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N20",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N21",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N22",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer",
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer",
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N23",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "experiment-design",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "experiment-design",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N24",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "linkedin-sequence",
+              "buying-signals-6",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "linkedin-sequence",
+              "buying-signals-6",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N25",
+        "versions": {
+          "1": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N26",
+        "versions": {
+          "1": {
+            "selected": [
+              "the-clay-expert",
+              "clay-enrichment-9step",
+              "clay-buying-signals-5",
+              "enrich-accounts-with-contacts-and-emails"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "the-clay-expert",
+              "clay-enrichment-9step",
+              "clay-buying-signals-5",
+              "enrich-accounts-with-contacts-and-emails"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N27",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N28",
+        "versions": {
+          "1": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N29",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N30",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting",
+              "the-cold-email-strategist"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting",
+              "the-cold-email-strategist"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N31",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "N32",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      }
+    ]
+  },
+  {
+    "fixture": "validation/phase-6-scale/discovery/cases.json",
+    "sha256": "5be3277d1b8f6df53fd2fddf0d3fa6f3160bf8ce3893857ab63e07b2407f057c",
+    "cases": 120,
+    "top_one_before": 100,
+    "top_one_after": 100,
+    "regressions": [],
+    "results": [
+      {
+        "id": "D001",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D002",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D003",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D004",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D005",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D006",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D007",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D008",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D009",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D010",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D011",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D012",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D013",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D014",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D015",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D016",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "spam-word-checker"
+            ]
+          }
+        }
+      },
+      {
+        "id": "D017",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "spam-word-checker"
+            ]
+          }
+        }
+      },
+      {
+        "id": "D018",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "spam-word-checker"
+            ]
+          }
+        }
+      },
+      {
+        "id": "D019",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "spam-word-checker"
+            ]
+          }
+        }
+      },
+      {
+        "id": "D020",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "spam-word-checker"
+            ]
+          }
+        }
+      },
+      {
+        "id": "D021",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D022",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D023",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D024",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D025",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D026",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D027",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D028",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D029",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D030",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D031",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "clay-buying-signals-5"
+            ]
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "clay-buying-signals-5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "D032",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D033",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D034",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D035",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D036",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D037",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D038",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D039",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D040",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D041",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D042",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D043",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D044",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D045",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D046",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D047",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D048",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D049",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D050",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D051",
+        "versions": {
+          "1": {
+            "selected": [
+              "full-crm"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "full-crm"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D052",
+        "versions": {
+          "1": {
+            "selected": [
+              "full-crm",
+              "enrich-accounts-with-contacts-and-emails"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "enrich-accounts-with-contacts-and-emails"
+            ]
+          },
+          "2": {
+            "selected": [
+              "full-crm",
+              "enrich-accounts-with-contacts-and-emails"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "enrich-accounts-with-contacts-and-emails"
+            ]
+          }
+        }
+      },
+      {
+        "id": "D053",
+        "versions": {
+          "1": {
+            "selected": [
+              "full-crm"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "full-crm"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D054",
+        "versions": {
+          "1": {
+            "selected": [
+              "full-crm"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "full-crm"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D055",
+        "versions": {
+          "1": {
+            "selected": [
+              "full-crm"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "full-crm"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D056",
+        "versions": {
+          "1": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D057",
+        "versions": {
+          "1": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D058",
+        "versions": {
+          "1": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D059",
+        "versions": {
+          "1": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D060",
+        "versions": {
+          "1": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D061",
+        "versions": {
+          "1": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D062",
+        "versions": {
+          "1": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D063",
+        "versions": {
+          "1": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D064",
+        "versions": {
+          "1": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D065",
+        "versions": {
+          "1": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D066",
+        "versions": {
+          "1": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D067",
+        "versions": {
+          "1": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D068",
+        "versions": {
+          "1": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D069",
+        "versions": {
+          "1": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D070",
+        "versions": {
+          "1": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "email-deliverability-audit",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D071",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D072",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D073",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D074",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D075",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "outbound-campaign-architect",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "outbound-campaign-architect"
+            ]
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "outbound-campaign-architect",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "outbound-campaign-architect"
+            ]
+          }
+        }
+      },
+      {
+        "id": "D076",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D077",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D078",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D079",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D080",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D081",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D082",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D083",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D084",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D085",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D086",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D087",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D088",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D089",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D090",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-insights-analysis",
+              "pain-identifier"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D091",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D092",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D093",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D094",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D095",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D096",
+        "versions": {
+          "1": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D097",
+        "versions": {
+          "1": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "buying-signals-6"
+            ]
+          },
+          "2": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "buying-signals-6"
+            ]
+          }
+        }
+      },
+      {
+        "id": "D098",
+        "versions": {
+          "1": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D099",
+        "versions": {
+          "1": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D100",
+        "versions": {
+          "1": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "spot-companies-hiring-for-specific-problems",
+              "trigger-finder",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D101",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D102",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D103",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D104",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D105",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D106",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D107",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D108",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D109",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D110",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D111",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D112",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D113",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D114",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D115",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D116",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D117",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D118",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D119",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D120",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      }
+    ]
+  },
+  {
+    "fixture": "validation/phase-6-scale/discovery/holdout.json",
+    "sha256": "b4d6486dcb6e3f95e4ef62cffe6ae79a16041e38db58c67de27d8d684760a353",
+    "cases": 12,
+    "top_one_before": 11,
+    "top_one_after": 11,
+    "regressions": [],
+    "results": [
+      {
+        "id": "H01",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "H02",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "H03",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "personalization-hooks"
+            ]
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "personalization-hooks",
+              "spam-word-checker"
+            ]
+          }
+        }
+      },
+      {
+        "id": "H04",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "H05",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "email-metrics-benchmarks"
+            ]
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "email-metrics-benchmarks"
+            ]
+          }
+        }
+      },
+      {
+        "id": "H06",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "H07",
+        "versions": {
+          "1": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "list-quality-scorecard"
+            ]
+          },
+          "2": {
+            "selected": [
+              "crm-duplicate-detector",
+              "list-quality-scorecard"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "list-quality-scorecard"
+            ]
+          }
+        }
+      },
+      {
+        "id": "H08",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "linkedin-campaign-complete",
+              "linkedin-outbound-angle"
+            ]
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "linkedin-campaign-complete",
+              "linkedin-outbound-angle"
+            ]
+          }
+        }
+      },
+      {
+        "id": "H09",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ]
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "H10",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "campaign-copywriting"
+            ]
+          },
+          "2": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "campaign-copywriting"
+            ]
+          }
+        }
+      },
+      {
+        "id": "H11",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "H12",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      }
+    ]
+  },
+  {
+    "fixture": "validation/phase-6-1/fixtures/paraphrases.json",
+    "sha256": "8c60c52d424f48869c2241e074a706a77061e30143e623ebb1b68b0efb2426e5",
+    "cases": 40,
+    "top_one_before": 40,
+    "top_one_after": 40,
+    "regressions": [],
+    "results": [
+      {
+        "id": "P01",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P02",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P03",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P04",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P05",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P06",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P07",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P08",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P09",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "clay-buying-signals-5"
+            ]
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6",
+              "clay-buying-signals-5"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "clay-buying-signals-5"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P10",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P11",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P12",
+        "versions": {
+          "1": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "trigger-finder",
+              "buying-signals-6"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P13",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P14",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P15",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P16",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "outbound-analyst",
+              "email-metrics-benchmarks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P17",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P18",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P19",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P20",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P21",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P22",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P23",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P24",
+        "versions": {
+          "1": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "revops"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P25",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P26",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "outbound-campaign-architect",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "outbound-campaign-architect"
+            ]
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "outbound-campaign-architect",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "outbound-campaign-architect"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P27",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P28",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P29",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P30",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P31",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P32",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "campaign-angle-finder",
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P33",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P34",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts",
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "offer-definer"
+            ]
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts",
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": [
+              "offer-definer"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P35",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P36",
+        "versions": {
+          "1": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "cold-call-scripts"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P37",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P38",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P39",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "P40",
+        "versions": {
+          "1": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [
+              "offer-definer"
+            ],
+            "status": "matched",
+            "top_one": true,
+            "top_five": true,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      }
+    ]
+  },
+  {
+    "fixture": "validation/phase-6-1/fixtures/conflicts.json",
+    "sha256": "07647957a2f908a62f1410a40d73d395c695d0fbe3f3ff177b2e1249febbf490",
+    "cases": 24,
+    "top_one_before": 0,
+    "top_one_after": 0,
+    "regressions": [],
+    "results": [
+      {
+        "id": "C01",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C02",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C03",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C04",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C05",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C06",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C07",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C08",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C09",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C10",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C11",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C12",
+        "versions": {
+          "1": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C13",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C14",
+        "versions": {
+          "1": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "ms-verify-email"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C15",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C16",
+        "versions": {
+          "1": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "experiment-design"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C17",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [],
+            "status": "no_match",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C18",
+        "versions": {
+          "1": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting",
+              "the-cold-email-strategist"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "outbound-campaign-architect",
+              "campaign-copywriting",
+              "the-cold-email-strategist"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C19",
+        "versions": {
+          "1": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "linkedin-sequence",
+              "linkedin-outbound-angle",
+              "linkedin-campaign-complete"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C20",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer",
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "icp-definer",
+              "persona-definer"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C21",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C22",
+        "versions": {
+          "1": {
+            "selected": [
+              "campaign-copywriting",
+              "personalization-hooks",
+              "enrich-accounts-with-contacts-and-emails"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "campaign-copywriting",
+              "spam-word-checker",
+              "personalization-hooks",
+              "enrich-accounts-with-contacts-and-emails"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C23",
+        "versions": {
+          "1": {
+            "selected": [
+              "email-deliverability-audit",
+              "ms-verify-email",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "email-deliverability-audit",
+              "ms-verify-email",
+              "deliverability-incident-response"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      },
+      {
+        "id": "C24",
+        "versions": {
+          "1": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          },
+          "2": {
+            "selected": [
+              "icp-definer"
+            ],
+            "status": "matched",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": true,
+            "outside_frozen_relevance": null
+          }
+        }
+      }
+    ]
+  },
+  {
+    "fixture": "validation/phase-6-1/fixtures/original-conflicts.json",
+    "sha256": "1db6681e356e8c2cb24974289b2c088ebc49f8a13b2024b59460caad2da2de9d",
+    "cases": 5,
+    "top_one_before": 0,
+    "top_one_after": 0,
+    "regressions": [],
+    "results": [
+      {
+        "id": "D116",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D117",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D118",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D119",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      },
+      {
+        "id": "D120",
+        "versions": {
+          "1": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          },
+          "2": {
+            "selected": [],
+            "status": "clarification_needed",
+            "top_one": null,
+            "top_five": null,
+            "companions": true,
+            "clarification_correct": null,
+            "outside_frozen_relevance": []
+          }
+        }
+      }
+    ]
+  }
+]

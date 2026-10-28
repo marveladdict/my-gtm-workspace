@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 
 from .config import CAPABILITIES, CONTEXT_FIELDS, GATES, STAGES, WORKFLOWS
-from .discovery import TASKS, task_matches, subject_affinities
+from . import discovery, discovery_v1
 from .native_icp import native_skill_errors
 from .skill_use import load_reviews, capability_status
 
@@ -63,7 +63,8 @@ def validate_context(context):
 
 
 class Hub:
-    def __init__(self, root=ROOT):
+    def __init__(self, root=ROOT, discovery_version=2):
+        self.set_discovery_version(discovery_version)
         self.root = Path(root).resolve()
         source = json.loads((self.root / 'catalog/skills.json').read_text())
         if not isinstance(source, dict) or source.get('schema_version') != 2 or not isinstance(source.get('skills'), list) or not source['skills']:
@@ -107,12 +108,21 @@ class Hub:
             for module in track['modules']:
                 if not set(module['skills']) <= self.by_slug.keys():
                     raise ValueError('Learning module references an unknown skill.')
-        for _, _, preferred in TASKS.values():
+        for _, _, preferred in self.tasks.values():
             if not set(preferred) <= self.by_slug.keys():
                 raise ValueError('Discovery task references an unknown skill.')
         for _, _, _, preferred in CAPABILITIES.values():
             if not set(preferred) <= self.by_slug.keys():
                 raise ValueError('Task taxonomy references an unknown skill.')
+
+    def set_discovery_version(self, version):
+        if version not in (1, 2):
+            raise ValueError('Unsupported discovery version.')
+        self.discovery_version = version
+        module = discovery if version == 2 else discovery_v1
+        self.tasks = module.TASKS
+        self.task_matches = module.task_matches
+        self.subject_affinities = module.subject_affinities
 
     def interpret(self, request):
         if not isinstance(request, str) or not request.strip() or len(request) > 2000:
@@ -127,9 +137,9 @@ class Hub:
         hits = {key: [phrase for phrase in config[1] if phrase_in(text, phrase)]
                 for key, config in CAPABILITIES.items()}
         hits = {key: phrases for key, phrases in hits.items() if phrases}
-        facets = task_matches(request)
+        facets = self.task_matches(request)
         for key, evidence in facets.items():
-            capability = TASKS[key][0]
+            capability = self.tasks[key][0]
             hits.setdefault(capability, []).extend(evidence)
         if 'campaign-diagnosis' in facets:
             primary = 'analytics'
@@ -219,13 +229,13 @@ class Hub:
         query_words = set(tokens(request)) - STOP
         direct = request.strip().casefold()
         results = []
-        affinities = subject_affinities(interpretation['task_facets']) if capabilities is None else {}
+        affinities = self.subject_affinities(interpretation['task_facets']) if capabilities is None else {}
         for row in self.rows:
             score, why, matched = 0.0, [], []
             overlap_protected = False
             if slug(row) in affinities:
                 score, task, overlap_protected = affinities[slug(row)]
-                matched = [TASKS[k][0] for k in interpretation['task_facets'] if slug(row) in TASKS[k][2]]
+                matched = [self.tasks[k][0] for k in interpretation['task_facets'] if slug(row) in self.tasks[k][2]]
                 why.append(f'Task-specific method: {task}; evidence: ' + ', '.join(interpretation['task_facets'][task]) + f' (+{score} points).')
             for key in ([] if affinities else intent_keys):
                 title, _, categories, preferred = CAPABILITIES[key]

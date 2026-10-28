@@ -1,0 +1,402 @@
+{
+  "steps": [
+    {
+      "id": "icp",
+      "skill": "icp-definer",
+      "depends_on": [],
+      "reason": "Prioritize plausible company segments.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original scored hypotheses and top-two cards; label assumptions and unknown population.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "review": {
+        "skill_id": "skill-5adafea9f665",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": false,
+        "evidence_lines": [
+          19,
+          31,
+          46,
+          61,
+          89,
+          99
+        ],
+        "notes": "Full standalone ICP instructions specify intake, 3–5 hypotheses, four 1–5 scores, top-two cards, narrowing and a specificity check. CRM names are examples; LinkedIn/Apollo are a heuristic, not a required call. Scores must be labeled judgment and contact counts unverified.",
+        "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+        "skill_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+          "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase76-harbormint-text",
+        "run_id": "p-0200dbf56b154f6d8319a4a62835baad"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "persona",
+      "skill": "persona-definer",
+      "depends_on": [
+        "icp"
+      ],
+      "reason": "Separate user, champion and buyer roles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original role hypotheses and cards; buying authority remains unverified.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "review": {
+        "skill_id": "skill-12d1c653c545",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": false,
+        "evidence_lines": [
+          19,
+          35,
+          50,
+          63,
+          100
+        ],
+        "notes": "Standalone persona hypothesis, score and card workflow is present. Price-to-seniority and contact-volume heuristics are assumptions to test, not observed authority or verified list counts.",
+        "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+        "skill_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+          "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase76-harbormint-text",
+        "run_id": "p-0200dbf56b154f6d8319a4a62835baad"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "offer",
+      "skill": "offer-definer",
+      "depends_on": [
+        "icp",
+        "persona"
+      ],
+      "reason": "Frame supplied capabilities as a tentative value proposition.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original ladder, one-liners and offer formats; no customer proof claims.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "review": {
+        "skill_id": "skill-08154f647a95",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          21,
+          23,
+          41,
+          77,
+          85,
+          121
+        ],
+        "notes": "Offer ladder and channel-copy deliverables can be generated from a supplied product description/ICP and known proof. URL extraction is an input option, not mandatory. Missing metrics/proof must remain gaps rather than invented promises.",
+        "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+        "skill_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+          "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase76-harbormint-text",
+        "run_id": "p-0200dbf56b154f6d8319a4a62835baad"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "angles",
+      "skill": "campaign-angle-finder",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer"
+      ],
+      "reason": "Prepare distinct pain-led angles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Three original angles with hook/subject constraints and assumptions.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "skill_id": "skill-e9ded2106354",
+      "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+      "review": {
+        "skill_id": "skill-e9ded2106354",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Fictional target persona, offer, and context"
+        ],
+        "optional_external": false,
+        "evidence_lines": [
+          23,
+          47,
+          51,
+          80,
+          88,
+          137,
+          159
+        ],
+        "notes": "A complete context-to-three-angles workflow with hooks, subject constraints, sequence logic and comparison. All drafting can occur in the current conversation; no sends are part of generating angles.",
+        "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+        "skill_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+          "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase76-harbormint-text",
+        "run_id": "p-0200dbf56b154f6d8319a4a62835baad"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "copy",
+      "skill": "campaign-copywriting",
+      "depends_on": [
+        "persona",
+        "offer",
+        "angles"
+      ],
+      "reason": "Draft unsent fictional messages through separate original confirmations.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Confirm direction, subject/opener and body separately; preserve actual owner responses; matching local YAML and original QA.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "skill_id": "skill-d966f033c77f",
+      "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+      "review": {
+        "skill_id": "skill-d966f033c77f",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          24,
+          27,
+          29,
+          36,
+          66,
+          125,
+          164,
+          234,
+          767,
+          897,
+          901,
+          903
+        ],
+        "notes": "Full conversational copywriting workflow, templates, and QA rubric are present. Supplied fictional strategy/context supports draft copy and serialized YAML without research or upload. Preserve its decision checkpoints; downstream launch is separate and optional when no list exists.",
+        "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+        "skill_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+          "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase76-harbormint-text",
+        "run_id": "p-0200dbf56b154f6d8319a4a62835baad"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "experiment",
+      "skill": "experiment-design",
+      "depends_on": [
+        "icp",
+        "persona",
+        "offer",
+        "angles"
+      ],
+      "reason": "Prepare measurement conditional on missing baseline and execution inputs.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original baseline/sample/stopping requirements; PARTIAL where absent; no invented results or launch.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "review": {
+        "skill_id": "skill-764451ec2f90",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [
+          "Supplied fictional baseline/context or explicit missing-baseline status"
+        ],
+        "optional_external": true,
+        "evidence_lines": [
+          38,
+          40,
+          52,
+          78,
+          94,
+          182,
+          214
+        ],
+        "notes": "The core experiment-design deliverable is an inline plan with hypothesis, one variable, controls and success criteria. Launch, metrics retrieval, exact power calculations and later result evaluation are separate scopes; the sample-size table is an unverified heuristic.",
+        "path": "skills-library/optimization/experiment-design/SKILL.md",
+        "skill_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+          "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase76-harbormint-text",
+        "run_id": "p-0200dbf56b154f6d8319a4a62835baad"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    },
+    {
+      "id": "qa",
+      "skill": "spam-word-checker",
+      "depends_on": [
+        "copy"
+      ],
+      "reason": "Screen actual draft wording using the copy companion.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original banned-word/format screening, exact flags and proposed rewrites; no inbox-placement claim.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "skill_id": "skill-9abdfc917883",
+      "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+      "review": {
+        "skill_id": "skill-9abdfc917883",
+        "classification": "local_complete",
+        "reasoning_scope": "complete",
+        "required_resources": [],
+        "optional_external": true,
+        "evidence_lines": [
+          29,
+          43,
+          67,
+          103,
+          117,
+          130,
+          145,
+          157,
+          159
+        ],
+        "notes": "Complete in-conversation copy review/rewrite checklist without mandatory scripts or APIs. Global auto-trigger claims cannot grant authority; language heuristics are not guarantees of inbox placement, and factual names/claims must remain accurate. Downstream launch requires separate authorization.",
+        "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+        "skill_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+        "instruction_application": {
+          "decision": "approved",
+          "full_text_review": true,
+          "compatibility": "direct_markdown",
+          "safety": "reviewed_text_only",
+          "scope": "fictional_text_only",
+          "rights": "no_express_private_use_restriction_identified",
+          "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+          "reviewer": "Codex; same model as application, not independent",
+          "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+          "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+        }
+      },
+      "readiness": "READY_FOR_CODEX",
+      "authorization": {
+        "status": "approved",
+        "authorization_id": "phase76-harbormint-text",
+        "run_id": "p-0200dbf56b154f6d8319a4a62835baad"
+      },
+      "missing_inputs": [],
+      "execution_status": "not_executed"
+    }
+  ]
+}

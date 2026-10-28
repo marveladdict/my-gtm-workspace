@@ -1,0 +1,69 @@
+{
+  "skill_id": "skill-9abdfc917883",
+  "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+  "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+  "reason": "Screen actual draft wording using the copy companion.",
+  "step": "qa",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+    "reviewer": "Codex; same model as application, not independent",
+    "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+    "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+  },
+  "status": "PASS",
+  "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+  "method_requirements_followed": [
+    {
+      "requirement": "Full original guardrails applied",
+      "output_excerpt": "Read and applied the full original standalone/compound word bans, short phrases,"
+    },
+    {
+      "requirement": "Actual flags and honest rewrite boundary",
+      "output_excerpt": "Exact flagged wording: NONE in the actual final email strings."
+    },
+    {
+      "requirement": "No shipping claim",
+      "output_excerpt": "No copy is declared ready to send."
+    }
+  ],
+  "evaluation_findings": [
+    "PASS for exact actual-string offline wording/format screening: six templates and three fictional renderings, full original bans/style/closeout rules and byte-matched YAML reviewed. Zero listed flags; no invented rewrite. Copy remains 63/100 and not ship-ready. Same-model QA cannot establish delivery or commercial effectiveness."
+  ],
+  "incomplete_requirements": [],
+  "handoffs": [
+    {
+      "producer": "copy",
+      "consumer": "qa",
+      "source_artifact": "revisions/000023/output.md",
+      "source_sha256": "43712fffd8083a0adcb04760b0c4be0032c38d693f836a7f61cf4c7acdb3246f",
+      "source_excerpt": "# HarborMint: owner-confirmed fictional campaign drafts\n\nThese are unsent text artifacts applying the original Campaign Copywriting method.\nNo email, company research, external account, imported code or paid service was used.\nCustomer proof, actual recipients and commercial effectiveness remain unknown.\n\n## Actual source inputs and owner decisions\n\nThe recorded persona output supplies the Director of Implementation champion hypothesis and leaves actual buying authority unknown.\nThe recorded offer limits the promise to organizing onboarding delays into human-reviewable themes, without proof, savings or integrations.\nThe recorded angles output recommends recurring handoff delays treated as separate incidents; the owner explicitly confirmed this direction.\n\nThe actual saved input preserves all three complete upstream outputs. These inputs\nare hypotheses, not observations about a recipient. cp-1 approved Repeated handoffs;\ncp-2 approved the exact subject/opener; cp-3 approved the fictional-example body\nstructure and exact CTA. Each actual response is separately request-hash-bound in\nimmutable revisions 000018, 000020 and 000022. No response was inferred or reused.\n\n## Scope and original-method adaptations\n\nThe exact approved subject and opener are preserved in all first-touch variants;\nthe opener and CTA are also preserved in every standalone follow-up. The threaded\nfollow-up has an empty subject field and inherits the approved subject. Other\nmessages retain the approved subject, including the proposed fresh thread. No\nunapproved alternative subjects were invented to pad the original output template.\nThe owner's explicit choices govern these details.\n\nThe supplied capability is theme organization. Original template examples using\ncustomer statistics, web research, claimed AI data or savings are not applicable\nhere. Benefit emphasis varies only within hypothetical review usefulness and\ninvestigation priorities; no revenue, labor or cost effect is asserted. All examples\nare labeled fictional. Research-based or AI-based personalization remains absent.\n\nThe relative Day 0/3/7/11 sequence is the source's illustrative text cadence, not\nan actual sending schedule. YAML schedule and inbox selection are null, not\ninvented account settings. The file is local and not upload-ready. No launch skill\nor spintax tool was invoked; neither is authorized by this run.\n\n## First-touch and standalone follow-up text\n\n### first-A — 50 template words\n\nSubject: onboarding delay themes\n\n```text\n{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional, showing how separate incident notes could share a handoff theme.\n\nWould a fictional example be useful?\n```\n\n### first-B — 54 template words\n\nSubject: onboarding delay themes\n\n```text\n{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nA fictional example could place two separate incident notes under one handoff theme, with ambiguous notes left for your review.\n\nWould a fictional example be useful?\n```\n\n### first-C — 52 template words\n\nSubject: onboarding delay themes\n\n```text\n{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional, with a suggested theme and an uncertain note your team could assess.\n\nWould a fictional example be useful?\n```\n\n### followup-2 — 51 template words\n\nSubject: (threaded; inherit approved subject)\n\n```text\n{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThis fictional example would focus on recurring handoff notes, with a question about where each note belongs.\n\nWould a fictional example be useful?\n```\n\n### followup-3 — 51 template words\n\nSubject: onboarding delay themes\n\n```text\n{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional and include an ambiguous handoff note for your team to question.\n\nWould a fictional example be useful?\n```\n\n### followup-4 — 54 template words\n\nSubject: onboarding delay themes\n\n```text\n{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nA fictional example could give your team a shared starting point for discussing recurring handoffs, including ambiguities for your review.\n\nWould a fictional example be useful?\n```\n\n## Variable provenance\n\n| Variable | Source | Explicitly fictional rendering |\n|---|---|---|\n| {{first_name}} | Operator-authored fictional label only | Riley |\n| {{company_name}} | Operator-authored fictional label only | Fictional CedarQuay |\n\nNo role, signal, case-study or AI variable was fabricated. Three rendered\nfirst-touch examples are saved in rendered-examples.json. The fictional-example.md\nresource is a manual illustration, not customer evidence or measured product output.\n\n## Original QA checklist and limits\n\n- Situation recognition: the approved whole-offer question is specific to the\n  supplied use case, not a researched signal. Real-world relevance is UNVERIFIED.\n- Facts: every recipient-specific statement is a question or hypothetical. Invented\n  rendering labels and toy notes are explicitly fictional. No proof is invented.\n- Variables: only {{first_name}} and {{company_name}}; exact approved syntax retained.\n- Banned phrases/format: screened against the original companion; no em dash,\n  greeting prefix, pressure, link or silence-based stop promise in actual strings.\n- Recipient focus: questions and value language focus on the reader/team; there\n  are no sender-centered benefit or proof claims. This is a qualitative review,\n  not an empirically measured sentence-ratio outcome.\n- Length: all six template bodies contain 50–90 whitespace-delimited words.\n  Rendered examples are counted separately in lexical-checks.json.\n- CTA: exact owner-approved question; a reply such as “Yes, that could help” is\n  five words. No meeting request. No additional PS follows the CTA.\n- Read-aloud/interest judgment: same-model only; no real recipient or independent\n  reader test was conducted. No claim of a measured under-20-second reading time.\n- Subject: the exact three-word owner-approved first-touch subject is retained.\n\n## Original weighted rubric, same-model only\n\n| Dimension | Score | Reason |\n|---|---:|---|\n| Situation Recognition | 14/25 | Relevant conditional whole-offer; no observed recipient signal |\n| Value Clarity | 16/25 | Bounded theme-review use; no customer proof or verified effect |\n| Personalization Quality | 4/20 | Explicit fictional name/company only; no real insight |\n| CTA Effort | 15/15 | Exact low-effort fictional-example question |\n| Punchiness | 9/10 | Short standalone text; repetition reflects approved wording |\n| Subject Line | 5/5 | Three words, lowercase, exact approved subject |\n| Total | 63/100 | Source category: Start over for real-world shipping |\n\nThe source's 85+ shipping bar is NOT MET. Real-recipient signal, proof and independent\nreading/relevance checks are not satisfied. The record can PASS only for the\nowner-approved fictional artifact scope with all three confirmations; it is not\npermission or a recommendation to ship. Do not interpret this score as a market\nmeasurement, or add fictional customer proof to raise it.\n\nNo actual campaign, customer result, operational savings, delivery health, ROI or\ncommercial validation is claimed. Exact serialized content and lexical checks\nsupplement this same-model assessment, not replace factual verification.\n",
+      "consumer_excerpt": "The recorded copy output preserves three owner-confirmed decisions, the exact approved subject/opener/CTA, six unsent templates and a 63/100 source rubric below its shipping bar.",
+      "data_used": "Full upstream output preserved in actual input.",
+      "transformation": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "omissions": "No external verification.",
+      "uncertainties": [
+        "Fictional assumptions and same-model evaluation; no market proof."
+      ]
+    }
+  ],
+  "input": {
+    "path": "revisions/000025/input.json",
+    "sha256": "b575e07427853ab31b9af4211f69a527c68434823da33611f536e9f4a2b01e34"
+  },
+  "output": {
+    "path": "revisions/000025/output.md",
+    "sha256": "1018e2f980818e10968af20e1a73ccd51c3d68fda19f145fc49766e6faf3236e"
+  },
+  "additional_artifacts": [
+    {
+      "path": "revisions/000025/screening-checks.json",
+      "sha256": "2cc928ebdf9af09521b10d7e13ab1ae5631627fc77f191401f26227e4a2bd632"
+    }
+  ]
+}

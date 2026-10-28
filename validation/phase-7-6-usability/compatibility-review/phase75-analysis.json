@@ -1,0 +1,40 @@
+{
+  "original_code_pin_failures": [
+    {
+      "path": "hub/discovery.py",
+      "historical_sha256": "430da3b612c4e104a4da2cad1046278858118de5583237b5f2c3babbe1dcdd6c",
+      "current_sha256": "eccccab0e7d3310953b415f8c80a543a00d512e2de327cb23f8bf288c739e616"
+    },
+    {
+      "path": "hub/engine.py",
+      "historical_sha256": "a067635eb6fef87df092f64e35663e4d2783683cee8f8357e90f5aa6ff4b2978",
+      "current_sha256": "90422659a6100f8a9d4caefb3b2c4ac3e30044e684c2cb0d02b65858291a59e1"
+    },
+    {
+      "path": "hub/multi_skill.py",
+      "historical_sha256": "2c23d8b8a1b68363074006a97fabd2683162445ecd68064f271f15f5041f34df",
+      "current_sha256": "d87d6211f1377b87240d3ec2d48250d2d1d1cd2ffd96315c9062f858fbfa417b"
+    },
+    {
+      "path": "hub/workbench.py",
+      "historical_sha256": "d6d3a027d77c5c69db4306dc102d40ed258d1090ec97f83b837ac6ec3b3518d4",
+      "current_sha256": "f305fa27e7b4e82e438d6069458426352b447a2c95a5ef4259659220603370b8"
+    }
+  ],
+  "registry_comparison": {
+    "historical_base_commit": "f3963fe126bcf4bb2d1219c41d635c44895a3047",
+    "expected_old_grants": 19,
+    "current_after_excluding_own_phase75_grant": 20,
+    "additional_grants": [
+      {
+        "id": "phase76-harbormint-text",
+        "state": "archived",
+        "capabilities": [
+          "historical_validation"
+        ]
+      }
+    ],
+    "all_historical_base_grants_unchanged": true
+  },
+  "classification": "Expected Phase 7.6 software and separately approved archived-policy evolution. Original assertions remain correct for historical reproduction; current behavior is checked separately."
+}

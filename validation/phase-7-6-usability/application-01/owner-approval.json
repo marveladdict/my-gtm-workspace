@@ -1,0 +1,7 @@
+{
+  "project_id": "p-0200dbf56b154f6d8319a4a62835baad",
+  "approval_packet_sha256": "0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a",
+  "source": "Actual owner message in this conversation; operator-attributed, not cryptographically authenticated",
+  "exact_text": "I explicitly approve the HarborMint Analytics project `p-0200dbf56b154f6d8319a4a62835baad` for a 48-hour, run-specific authorization covering the exact seven reviewed Markdown methods and approval packet SHA-256 `0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a`.\n\nThis approval permits fictional offline text generation, original-method application, and recorded handoffs only. It excludes external integrations, imported code execution, paid services, real company or customer data, actual outreach, and campaign launches.\n\nComplete the original-method reviews and register the correctly scoped, expiring grant before application.\n\nPreserve all mandatory method-specific confirmations and request my approval separately when required. Do not fabricate campaign baselines, customer evidence, or commercial results.\n\nContinue the HarborMint demonstration, measure the complete user journey, run the required validations, and update PR #13 with the final evidence.\n\nKeep PR #13 unmerged. Report the two historical checker failures accurately and do not weaken or rewrite historical tests simply to obtain passing results.",
+  "recorded_at": "2026-10-28T10:30:45.464508+00:00"
+}

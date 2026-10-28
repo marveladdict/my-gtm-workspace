@@ -1,0 +1,8 @@
+{
+  "text": "Approve cp-3 Option 1.\n\nKeep the exact approved subject line and opener. Explicitly label the proposed example as fictional and end with:\n\n“Would a fictional example be useful?”\n\nDo not include customer claims, invented results, savings figures, or unverified AI capabilities.\n\nRecord my approval for cp-3, complete the remaining HarborMint workflow, and update PR #13 with final evidence.\n\nRun the required validations and report the remaining historical compatibility failures accurately. Do not send emails or merge PR #13.",
+  "actor": "Owner via actual message in this conversation; recorded verbatim by Codex",
+  "decision": "confirm",
+  "request_sha256": "38ac23ae53ea21013c23e39c041fbf62444a7294317192001fbdfb84088f52f2",
+  "checkpoint": "cp-3",
+  "recorded_at": "2026-10-28T17:32:47.431396+00:00"
+}

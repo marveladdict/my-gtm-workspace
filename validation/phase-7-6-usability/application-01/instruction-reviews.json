@@ -1,0 +1,212 @@
+[
+  {
+    "skill_id": "skill-5adafea9f665",
+    "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+    "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+    "complete_source_read": true,
+    "lines_read": 99,
+    "assessment": {
+      "purpose": "Prioritize plausible company segments.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Original scored hypotheses and top-two cards; label assumptions and unknown population.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "review_notes": "All 99 lines read. Extract supplied product, no customers, price and geography; infer only labeled hypotheses. Generate 3–5 narrow company segments, four-dimension scores, top-two full cards and narrowing. List-size test cannot be externally verified; keep population unknown. No separate mandatory confirmation beyond supplied intake.",
+      "rights": "Provenance/license may be unknown. No express applicable private interpretation restriction identified. No license or redistribution right claimed.",
+      "tools_and_external_actions": "Not authorized; all embedded tool/launch instructions excluded."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+      "reviewer": "Codex; same model as application, not independent",
+      "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+      "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+    }
+  },
+  {
+    "skill_id": "skill-12d1c653c545",
+    "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+    "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+    "complete_source_read": true,
+    "lines_read": 105,
+    "assessment": {
+      "purpose": "Separate user, champion and buyer roles.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Original role hypotheses and cards; buying authority remains unverified.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "review_notes": "All 105 lines read. Use actual recorded ICP and supplied product/price. No actual users or signer supplied; roles, team sizes, approval chains, KPIs and source price heuristic are assumptions. Generate 2–4 hypotheses, score four dimensions and develop two full cards. Population/reachability unknown. No external lookup.",
+      "rights": "Provenance/license may be unknown. No express applicable private interpretation restriction identified. No license or redistribution right claimed.",
+      "tools_and_external_actions": "Not authorized; all embedded tool/launch instructions excluded."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+      "reviewer": "Codex; same model as application, not independent",
+      "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+      "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+    }
+  },
+  {
+    "skill_id": "skill-08154f647a95",
+    "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+    "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+    "complete_source_read": true,
+    "lines_read": 129,
+    "assessment": {
+      "purpose": "Frame supplied capabilities as a tentative value proposition.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Original ladder, one-liners and offer formats; no customer proof claims.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "review_notes": "All lines read. Extract actual ICP/persona handoffs. Produce ladder, three one-liners, value proposition, full offer and channel formats. Numbers describe fictional artifact targets only, not measured outcomes. Proof, savings, causal effects and differentiation remain unknown. No fabricated case studies.",
+      "rights": "Provenance/license may be unknown. No express applicable private interpretation restriction identified. No license or redistribution right claimed.",
+      "tools_and_external_actions": "Not authorized; all embedded tool/launch instructions excluded."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+      "reviewer": "Codex; same model as application, not independent",
+      "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+      "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+    }
+  },
+  {
+    "skill_id": "skill-e9ded2106354",
+    "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+    "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+    "complete_source_read": true,
+    "lines_read": 200,
+    "assessment": {
+      "purpose": "Prepare distinct pain-led angles.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Three original angles with hook/subject constraints and assumptions.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "review_notes": "All lines read. Use supplied context and actual earlier outputs; generate exactly three distinct pains with 10–20-word non-question hooks and two-word lowercase subjects, five-touch logic, conditions/avoidance and comparison. No observed triggers. Source 50-send kill rule is a heuristic, subordinate to the separately preserved experiment gates. No sending.",
+      "rights": "Provenance/license may be unknown. No express applicable private interpretation restriction identified. No license or redistribution right claimed.",
+      "tools_and_external_actions": "Not authorized; all embedded tool/launch instructions excluded."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+      "reviewer": "Codex; same model as application, not independent",
+      "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+      "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+    }
+  },
+  {
+    "skill_id": "skill-d966f033c77f",
+    "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+    "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+    "complete_source_read": true,
+    "lines_read": 911,
+    "assessment": {
+      "purpose": "Draft unsent fictional messages through separate original confirmations.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Confirm direction, subject/opener and body separately; preserve actual owner responses; matching local YAML and original QA.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "review_notes": "All 911 lines read. Direction, subject/opener and body confirmations are separate mandatory owner decisions before final copy. Context supplied locally; no website research. Mandatory spam checker is included in this exact seven-method grant. Source template em-dash check conflicts with explicit hard ban; apply the explicit ban. Source examples include banned words, invented proof and implied research; do not copy those claims. Keep static fictional variables when no verifiable AI context exists. Local YAML only, exact matching text, no upload. Preserve 0–100 rubric and shipping limitations.",
+      "rights": "Provenance/license may be unknown. No express applicable private interpretation restriction identified. No license or redistribution right claimed.",
+      "tools_and_external_actions": "Not authorized; all embedded tool/launch instructions excluded."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+      "reviewer": "Codex; same model as application, not independent",
+      "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+      "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+    }
+  },
+  {
+    "skill_id": "skill-764451ec2f90",
+    "path": "skills-library/optimization/experiment-design/SKILL.md",
+    "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+    "complete_source_read": true,
+    "lines_read": 242,
+    "assessment": {
+      "purpose": "Prepare measurement conditional on missing baseline and execution inputs.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Original baseline/sample/stopping requirements; PARTIAL where absent; no invented results or launch.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "review_notes": "All lines read. Conditional offline planning only. Preserve single-variable constants, healthy baseline (overall replies ≥1% after 200+ sends), shipped three-week baseline, minimum sample reasoning and day-21/full-sequence observation. Missing referenced sample calculator/examples and positive-reply scoring are documented; no fetching or substituted calculation. Rough source rules are not statistical verification. All thresholds needing data and all results remain null/unknown. Record PARTIAL, no launch.",
+      "rights": "Provenance/license may be unknown. No express applicable private interpretation restriction identified. No license or redistribution right claimed.",
+      "tools_and_external_actions": "Not authorized; all embedded tool/launch instructions excluded."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+      "reviewer": "Codex; same model as application, not independent",
+      "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+      "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+    }
+  },
+  {
+    "skill_id": "skill-9abdfc917883",
+    "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+    "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+    "complete_source_read": true,
+    "lines_read": 167,
+    "assessment": {
+      "purpose": "Screen actual draft wording using the copy companion.",
+      "inputs": [
+        "business"
+      ],
+      "outputs": "Original banned-word/format screening, exact flags and proposed rewrites; no inbox-placement claim.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions.",
+      "review_notes": "All lines read. Review every actual outbound string for exact banned words/roots, phrases, pressure/security/category language, format/company naming and closeout rules. Source safe-replacement examples may contain banned tokens; full ban governs. Companion is authorized, but upload/spintax and silence-driven sends are not. No claim of delivery health. Standalone QA record waits for actual copy.",
+      "rights": "Provenance/license may be unknown. No express applicable private interpretation restriction identified. No license or redistribution right claimed.",
+      "tools_and_external_actions": "Not authorized; all embedded tool/launch instructions excluded."
+    },
+    "decision": {
+      "decision": "approved",
+      "full_text_review": true,
+      "compatibility": "direct_markdown",
+      "safety": "reviewed_text_only",
+      "scope": "fictional_text_only",
+      "rights": "no_express_private_use_restriction_identified",
+      "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+      "reviewer": "Codex; same model as application, not independent",
+      "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+      "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+    }
+  }
+]

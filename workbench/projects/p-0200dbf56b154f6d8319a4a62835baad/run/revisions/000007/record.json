@@ -1,0 +1,53 @@
+{
+  "skill_id": "skill-5adafea9f665",
+  "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+  "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+  "reason": "Prioritize plausible company segments.",
+  "step": "icp",
+  "review": {
+    "decision": "approved",
+    "full_text_review": true,
+    "compatibility": "direct_markdown",
+    "safety": "reviewed_text_only",
+    "scope": "fictional_text_only",
+    "rights": "no_express_private_use_restriction_identified",
+    "authorization": "Actual owner approval bound to project p-0200dbf56b154f6d8319a4a62835baad and packet 0edbcc295dbeab3e4065667c7002988674e1441d63513bc4eb0d4e6fa2ffc21a; exact message in validation/phase-7-6-usability/application-01/owner-approval.json. Separate method confirmations remain required.",
+    "reviewer": "Codex; same model as application, not independent",
+    "reviewed_on": "2026-10-28T10:30:45.464508+00:00",
+    "review_document": "validation/phase-7-6-usability/application-01/source-reviews.md"
+  },
+  "status": "PASS",
+  "actual_execution": "Codex-authored output submitted by the operator; hashes and excerpts do not authenticate reasoning.",
+  "method_requirements_followed": [
+    {
+      "requirement": "Input extraction",
+      "output_excerpt": "Proposed price: $9,000 annually, untested."
+    },
+    {
+      "requirement": "Four-dimension hypotheses",
+      "output_excerpt": "Totals are arithmetic, not empirical probabilities."
+    },
+    {
+      "requirement": "Two full cards",
+      "output_excerpt": "### ICP 2: Growing CS onboarding"
+    },
+    {
+      "requirement": "Original narrowness test boundary",
+      "output_excerpt": "The original 500–5,000-contact specificity test is NOT VERIFIED."
+    }
+  ],
+  "evaluation_findings": [
+    "PASS for the approved fictional hypothesis artifact: four scored hypotheses, two full cards and explicit unverified population/proof gates. Same-model reasoning; no operational list-test or market-validation claim."
+  ],
+  "incomplete_requirements": [],
+  "handoffs": [],
+  "input": {
+    "path": "revisions/000007/input.json",
+    "sha256": "e6000b54b1a86afbaa5f7ac2bb707d9498061e33405e0093239f13958955e452"
+  },
+  "output": {
+    "path": "revisions/000007/output.md",
+    "sha256": "a99a9433a5533fc072d471df7a28538f62c69c11bd719f6034072cb32658a7f6"
+  },
+  "additional_artifacts": []
+}

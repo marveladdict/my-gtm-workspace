@@ -1,0 +1,23 @@
+{
+  "actual_new_workbench_calls": 5,
+  "cumulative_actual_workbench_calls": 27,
+  "new_commands": {
+    "respond": 1,
+    "begin": 1,
+    "checkpoint": 1,
+    "resume": 1,
+    "validate": 1
+  },
+  "normalized_cumulative_categories": {
+    "necessary": 19,
+    "discovery": 1,
+    "inspection": 7,
+    "deliberate_test": 0
+  },
+  "normalization": "The repeated begin rechecks an existing work order/grant and is classified as inspection, matching the Phase 7.5 treatment of repeated begins. Literal command receipts retain their original operator category.",
+  "owner_decisions": {
+    "run_authorization": 1,
+    "method_confirmations": 1
+  },
+  "current_endpoint": "cp-2 pending; no completed-journey reduction claimed"
+}

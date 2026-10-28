@@ -9,6 +9,8 @@ import re
 
 # key: (capability, required evidence groups, ordered subject-matter references)
 TASKS = {
+    'copy-screening': ('messaging', [r'\b(?:email|outreach|copy|messages?)\b', r'\b(?:check|review|screen|scan|audit)\b', r'\b(?:words?|wording|copy|drafts?|phrases?|text|language|claims)\b'],
+                       ['spam-word-checker']),
     'company-fit': ('icp', [r'\b(?:icp|ideal customer|firmographic|targeting|target market|company fit|account fit)\b|\bwhich (?:companies|organizations|businesses)\b|\btypes of (?:companies|businesses)\b|\b(?:segment|group)\s+(?:(?:potential|customer|target)\s+)?(?:accounts|companies)\b|\b(?:account|company level customer)\s+segments\b'],
                     ['icp-definer', 'icp-prompt-builder', 'icp-onboarding']),
     'buyer-roles': ('persona', [r'\b(?:personas?|buyer roles?|buyer profile|decision makers?|economic buyers?|champions?|end users?|purchasing committee|buying committee|target roles)\b'],
@@ -33,8 +35,8 @@ TASKS = {
                         ['experiment-design', 'ab-test-setup']),
     'revenue-process': ('crm', [r'\b(?:revops|revenue operations|lifecycle|routing|mql|sql|lead scoring|lead ownership|lead qualification|handoff|hand off|pipeline stages?|deal desk)\b'],
                         ['revops', 'full-crm']),
-    'email-copy': ('messaging', [r'\b(?:emails?|copy|copywriting)\b', r'\b(?:write|draft|personalized|personalised|copywriting|templates?)\b'],
-                   ['campaign-copywriting', 'personalization-hooks', 'sdr-outbound-rules']),
+    'email-copy': ('messaging', [r'\b(?:emails?|copy|copywriting|personalized messages|outbound content)\b', r'\b(?:write|draft|personalized|personalised|copywriting|templates?|prepare)\b'],
+                   ['campaign-copywriting', 'spam-word-checker', 'personalization-hooks', 'sdr-outbound-rules']),
     'sequence-architecture': ('sequence', [r'\b(?:sequence|cadence|touchpoints?|multi touch)\b', r'\b(?:channels?|spacing|structure|architecture|design|lay out|plan|build)\b'],
                               ['outbound-campaign-architect', 'campaign-copywriting', 'full-sequence']),
     'duplicate-data': ('quality', [r'\b(?:duplicates?|deduplicat\w*|double contacts|dirty crm)\b'],
@@ -61,7 +63,7 @@ TASKS = {
 
 # These methods supply different artifacts, despite coarse Phase 2 overlap links.
 # Other related variants can still be deferred to avoid padding the top results.
-COMPLEMENTS = {'campaign-diagnosis': {'email-metrics-benchmarks'},
+COMPLEMENTS = {'email-copy': {'spam-word-checker'},'campaign-diagnosis': {'email-metrics-benchmarks'},
                'event-timing': {'buying-signals-6'},
                'linkedin-messages': {'linkedin-outbound-angle'}}
 
@@ -105,6 +107,16 @@ def task_matches(request):
         matched.pop('email-copy', None)
     if 'clay-workflow' in matched:
         matched.pop('account-enrichment', None)
+    if re.search(r'\bspam word checker\b', text):
+        matched['copy-screening'] = ['spam word checker']
+    if 'copy-screening' in matched:
+        if re.search(r'\bspam triggers?\b', text):
+            matched.pop('event-timing', None)
+        # Copy wording is not DNS/sender infrastructure. Explicit DNS work stays.
+        if not re.search(r'\b(?:spf|dkim|dmarc|domain|bounces?|inbox placement)\b', text):
+            matched.pop('sender-health', None)
+        if not re.search(r'\b(?:write|draft|create)\b', text) or re.search(r'\bdo not (?:write|draft)\b', text):
+            matched.pop('email-copy', None)
     return matched
 
 
@@ -118,10 +130,13 @@ company fit precedes roles. Explicit coordinated tasks remain independently rank
     priority = ['campaign-diagnosis', 'revenue-process', 'interview-insights',
                 'controlled-test', 'hiring-problems', 'event-timing', 'company-fit',
                 'buyer-roles', 'linkedin-messages', 'linkedin-angle', 'campaign-angles',
-                'duplicate-data', 'sender-health', 'phone-script', 'email-copy',
+                'duplicate-data', 'copy-screening', 'sender-health', 'phone-script', 'email-copy',
                 'sequence-architecture', 'clay-workflow', 'account-enrichment',
                 'service-offer', 'email-verification', 'social-content',
                 'paid-campaign', 'crm-sync']
+    if 'email-copy' in matches and 'copy-screening' in matches:
+        priority.remove('email-copy')
+        priority.insert(priority.index('copy-screening'), 'email-copy')
     affinities = {}
     for order, task in enumerate(sorted(matches, key=priority.index)):
         _, _, preferred = TASKS[task]

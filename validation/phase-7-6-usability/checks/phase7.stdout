@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "overall_readiness": "PARTIAL",
+  "preservation": {
+    "status": "PASS",
+    "unchanged_imported_skills": 158,
+    "protected_files": 172
+  },
+  "projects": {
+    "A": {
+      "project_id": "p-15aef19d95654394acb7b3acf139f31b",
+      "status": "PARTIAL",
+      "saved_status": "PARTIAL",
+      "revision": 21,
+      "workflow": {
+        "status": "PASS",
+        "applications": 5,
+        "handoffs": 7,
+        "final_contributions": 5,
+        "authorization": "historical_validation_only; no new skill application authorized",
+        "application_statuses": {
+          "icp": "PASS",
+          "persona": "PASS",
+          "offer": "PASS",
+          "angles": "PASS",
+          "experiment": "PARTIAL"
+        },
+        "semantic_evaluation": "same_model_only",
+        "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+      },
+      "project_validation": "PASS",
+      "deliverables": "workbench/projects/p-15aef19d95654394acb7b3acf139f31b/deliverables/export-000021"
+    },
+    "B": {
+      "project_id": "p-12cfd91eb7004bccbac3b91ba5e29724",
+      "status": "COMPLETED",
+      "saved_status": "COMPLETED",
+      "revision": 21,
+      "workflow": {
+        "status": "PASS",
+        "applications": 5,
+        "handoffs": 8,
+        "final_contributions": 5,
+        "authorization": "historical_validation_only; no new skill application authorized",
+        "application_statuses": {
+          "icp": "PASS",
+          "persona": "PASS",
+          "pain": "PASS",
+          "offer": "PASS",
+          "value": "PASS"
+        },
+        "semantic_evaluation": "same_model_only",
+        "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+      },
+      "project_validation": "PASS",
+      "deliverables": "workbench/projects/p-12cfd91eb7004bccbac3b91ba5e29724/deliverables/export-000021"
+    },
+    "C": {
+      "project_id": "p-0994a6d5debf4fba96f06c170e68871e",
+      "status": "PARTIAL",
+      "saved_status": "PARTIAL",
+      "revision": 15,
+      "workflow": {
+        "status": "PASS",
+        "applications": 3,
+        "handoffs": 3,
+        "final_contributions": 3,
+        "authorization": "historical_validation_only; no new skill application authorized",
+        "application_statuses": {
+          "diagnosis": "PASS",
+          "metrics": "PASS",
+          "experiment": "PARTIAL"
+        },
+        "semantic_evaluation": "same_model_only",
+        "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+      },
+      "project_validation": "PASS",
+      "deliverables": "workbench/projects/p-0994a6d5debf4fba96f06c170e68871e/deliverables/export-000015"
+    }
+  },
+  "applications": 13,
+  "application_statuses": {
+    "PASS": 11,
+    "PARTIAL": 2
+  },
+  "distinct_original_skills": 9,
+  "distinct_complete_text_methods": 8,
+  "distinct_partial_methods": 1,
+  "handoffs": 18,
+  "final_contributions": 13,
+  "captured_cli_commands": 72,
+  "hook_word_counts": [
+    14,
+    14,
+    15
+  ],
+  "limits": "Structural integrity and selected format only; same-model GTM evaluation is not independent or commercial proof."
+}

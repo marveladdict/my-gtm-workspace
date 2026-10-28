@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "scope": "Bounded lexical, format and byte equality checks, supplemented by same-model review. Not semantic truth, recipient relevance, shipping permission or inbox health.",
+  "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+  "templates": 6,
+  "rendered_examples": 3,
+  "yaml_markdown_body_identity": true,
+  "rows": [
+    {
+      "id": "first-A",
+      "rendered": false,
+      "words": 50,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-B",
+      "rendered": false,
+      "words": 54,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-C",
+      "rendered": false,
+      "words": 52,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "followup-2",
+      "rendered": false,
+      "words": 51,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "followup-3",
+      "rendered": false,
+      "words": 51,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "followup-4",
+      "rendered": false,
+      "words": 54,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-A",
+      "rendered": true,
+      "words": 51,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-B",
+      "rendered": true,
+      "words": 55,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    },
+    {
+      "id": "first-C",
+      "rendered": true,
+      "words": 53,
+      "literal_banned_hits": [],
+      "obvious_compound_root_hits": [],
+      "approved_cta_last": true,
+      "fictional_label": true,
+      "em_dash": false,
+      "greeting_prefix": false,
+      "all_caps": false
+    }
+  ],
+  "weighted_rubric_total": 63,
+  "source_shipping_bar": 85,
+  "shipping_bar_met": false
+}

@@ -1,0 +1,35 @@
+name: "HarborMint fictional handoff theme drafts"
+scope: "fictional_text_only_not_upload_ready"
+schedule: null
+inbox_selection: null
+sequences:
+  - step: 1
+    delay_days: 0
+    variants:
+      - label: "A"
+        subject: "onboarding delay themes"
+        body: "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional, showing how separate incident notes could share a handoff theme.\n\nWould a fictional example be useful?"
+      - label: "B"
+        subject: "onboarding delay themes"
+        body: "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nA fictional example could place two separate incident notes under one handoff theme, with ambiguous notes left for your review.\n\nWould a fictional example be useful?"
+      - label: "C"
+        subject: "onboarding delay themes"
+        body: "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional, with a suggested theme and an uncertain note your team could assess.\n\nWould a fictional example be useful?"
+  - step: 2
+    delay_days: 3
+    variants:
+      - label: "A"
+        subject: ""
+        body: "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThis fictional example would focus on recurring handoff notes, with a question about where each note belongs.\n\nWould a fictional example be useful?"
+  - step: 3
+    delay_days: 4
+    variants:
+      - label: "A"
+        subject: "onboarding delay themes"
+        body: "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nThe proposed example would be fictional and include an ambiguous handoff note for your team to question.\n\nWould a fictional example be useful?"
+  - step: 4
+    delay_days: 4
+    variants:
+      - label: "A"
+        subject: "onboarding delay themes"
+        body: "{{first_name}}, would grouping recurring onboarding delays at {{company_name}} into themes help your team review repeated handoffs?\n\nYour team could examine recurring delay themes before choosing what to investigate.\n\nA fictional example could give your team a shared starting point for discussing recurring handoffs, including ambiguities for your review.\n\nWould a fictional example be useful?"

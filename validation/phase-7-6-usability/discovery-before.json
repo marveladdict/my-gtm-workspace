@@ -1,0 +1,554 @@
+{
+  "cases": 42,
+  "top_one": 26,
+  "top_five": 30,
+  "companion_cases": 10,
+  "companion_pass": 35,
+  "irrelevant_recommendations": 5,
+  "status_matches": 38,
+  "results": [
+    {
+      "id": "p76-01",
+      "selected": [
+        "email-deliverability-audit",
+        "deliverability-incident-response"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [
+        "deliverability-incident-response",
+        "email-deliverability-audit"
+      ],
+      "clarification": true
+    },
+    {
+      "id": "p76-02",
+      "selected": [
+        "outbound-campaign-architect",
+        "campaign-copywriting",
+        "the-cold-email-strategist"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-03",
+      "selected": [],
+      "status": "no_match",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": false
+    },
+    {
+      "id": "p76-04",
+      "selected": [],
+      "status": "no_match",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": false
+    },
+    {
+      "id": "p76-05",
+      "selected": [
+        "trigger-finder",
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "buying-signals-6"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [
+        "deliverability-incident-response",
+        "email-deliverability-audit"
+      ],
+      "clarification": true
+    },
+    {
+      "id": "p76-06",
+      "selected": [
+        "outbound-campaign-architect",
+        "campaign-copywriting",
+        "the-cold-email-strategist"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-07",
+      "selected": [
+        "ms-verify-email"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-08",
+      "selected": [],
+      "status": "no_match",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": false
+    },
+    {
+      "id": "p76-09",
+      "selected": [
+        "campaign-copywriting",
+        "campaign-angle-finder",
+        "outbound-campaign-architect",
+        "personalization-hooks",
+        "the-cold-email-strategist"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-10",
+      "selected": [
+        "outbound-campaign-architect",
+        "campaign-copywriting",
+        "the-cold-email-strategist"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-11",
+      "selected": [
+        "campaign-copywriting",
+        "personalization-hooks"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": false,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-12",
+      "selected": [
+        "campaign-copywriting",
+        "personalization-hooks"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": false,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-13",
+      "selected": [
+        "campaign-copywriting",
+        "personalization-hooks"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": false,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-14",
+      "selected": [
+        "email-deliverability-audit",
+        "campaign-copywriting",
+        "deliverability-incident-response",
+        "personalization-hooks"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": true,
+      "companions": false,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-15",
+      "selected": [
+        "campaign-copywriting",
+        "personalization-hooks"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": false,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-16",
+      "selected": [
+        "persona-definer"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": false,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-17",
+      "selected": [
+        "icp-definer"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": false,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-18",
+      "selected": [
+        "icp-definer",
+        "campaign-copywriting",
+        "personalization-hooks"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-19",
+      "selected": [
+        "persona-definer",
+        "campaign-copywriting",
+        "personalization-hooks"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-20",
+      "selected": [
+        "icp-definer",
+        "persona-definer",
+        "campaign-copywriting",
+        "personalization-hooks"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-21",
+      "selected": [
+        "email-deliverability-audit",
+        "deliverability-incident-response"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-22",
+      "selected": [
+        "outbound-analyst",
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "email-metrics-benchmarks"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-23",
+      "selected": [
+        "email-deliverability-audit",
+        "deliverability-incident-response"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-24",
+      "selected": [
+        "email-deliverability-audit",
+        "deliverability-incident-response"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-25",
+      "selected": [
+        "persona-definer"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-26",
+      "selected": [
+        "persona-definer"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-27",
+      "selected": [
+        "icp-definer"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-28",
+      "selected": [
+        "icp-definer"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-29",
+      "selected": [
+        "outbound-analyst",
+        "email-metrics-benchmarks"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-30",
+      "selected": [
+        "outbound-analyst",
+        "email-metrics-benchmarks"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-31",
+      "selected": [
+        "experiment-design"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-32",
+      "selected": [
+        "experiment-design"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-33",
+      "selected": [],
+      "status": "no_match",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-34",
+      "selected": [],
+      "status": "no_match",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-35",
+      "selected": [],
+      "status": "no_match",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-36",
+      "selected": [],
+      "status": "no_match",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-37",
+      "selected": [],
+      "status": "clarification_needed",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-38",
+      "selected": [
+        "icp-definer"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": false
+    },
+    {
+      "id": "p76-39",
+      "selected": [
+        "cold-email-starter-kit",
+        "the-cold-email-strategist"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-40",
+      "selected": [
+        "outbound-campaign-architect",
+        "campaign-copywriting",
+        "the-cold-email-strategist"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": false,
+      "companions": true,
+      "irrelevant": [
+        "campaign-copywriting"
+      ],
+      "clarification": true
+    },
+    {
+      "id": "p76-41",
+      "selected": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "spam-word-checker"
+      ],
+      "status": "matched",
+      "top_one": false,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    },
+    {
+      "id": "p76-42",
+      "selected": [
+        "spam-word-checker",
+        "email-deliverability-audit",
+        "deliverability-incident-response"
+      ],
+      "status": "matched",
+      "top_one": true,
+      "top_five": true,
+      "companions": true,
+      "irrelevant": [],
+      "clarification": true
+    }
+  ],
+  "ranking_cases": 36,
+  "top_one_ranked": 21,
+  "top_five_ranked": 24,
+  "companion_pass_required_cases": 3
+}

@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "git",
+    "diff",
+    "--check",
+    "HEAD^",
+    "HEAD"
+  ],
+  "exit_code": 2,
+  "finding": "Six cosmetic trailing spaces in generated empty Incomplete fields of the immutable export summary. Preserve hashed artifacts; no source/test/evidence rewrite to clear warnings."
+}

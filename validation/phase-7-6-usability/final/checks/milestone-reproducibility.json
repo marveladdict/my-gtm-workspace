@@ -1,0 +1,30 @@
+[
+  {
+    "milestone": "preauthorization",
+    "exact_commit": "a0e867b0f40c561f5e417173908be0784887b715",
+    "checker": "validation/phase-7-6-usability/check_evidence.py",
+    "exit_code": 0,
+    "scope": "Exact historical snapshot, unchanged source/controller/evidence; not current live-state compatibility."
+  },
+  {
+    "milestone": "direction-pending",
+    "exact_commit": "a7c8330ff4f248b26710dfd5df3177c92e17496a",
+    "checker": "validation/phase-7-6-usability/application-01/check_evidence.py",
+    "exit_code": 0,
+    "scope": "Exact historical snapshot, unchanged source/controller/evidence; not current live-state compatibility."
+  },
+  {
+    "milestone": "subject-opener-pending",
+    "exact_commit": "657dfe0565a23d7983423a49ede251db10ab40c6",
+    "checker": "validation/phase-7-6-usability/application-02/check_evidence.py",
+    "exit_code": 0,
+    "scope": "Exact historical snapshot, unchanged source/controller/evidence; not current live-state compatibility."
+  },
+  {
+    "milestone": "body-pending",
+    "exact_commit": "255681a7e08c3ad7f044efde2b62b40e1acd2f74",
+    "checker": "validation/phase-7-6-usability/application-03/check_evidence.py",
+    "exit_code": 0,
+    "scope": "Exact historical snapshot, unchanged source/controller/evidence; not current live-state compatibility."
+  }
+]

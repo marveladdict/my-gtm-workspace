@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "kind": "approval_request_not_authority",
+  "run_id": "p-0200dbf56b154f6d8319a4a62835baad",
+  "run_directory": "workbench/projects/p-0200dbf56b154f6d8319a4a62835baad/run",
+  "objective": "Define an ICP, buyer personas, an outcome-focused offer, three campaign angles, write cold email copy, screen outreach copy for risky wording, and design a conditional single-variable experiment for fictional HarborMint Analytics.",
+  "objective_sha256": "bc55fad12da0ffc898496d26b1d39b597656866df9f811115f6e8387b18d9f62",
+  "brief": {
+    "objective": "Define an ICP, buyer personas, an outcome-focused offer, three campaign angles, write cold email copy, screen outreach copy for risky wording, and design a conditional single-variable experiment for fictional HarborMint Analytics.",
+    "business": "HarborMint Analytics is a fictional B2B subscription platform organizing customer onboarding delays into operational themes. Target: US B2B software companies. Proposed price: $9,000 annually, untested. No paying customers. No proof, campaign baseline, or contact population supplied.",
+    "constraints": "Fictional offline text only. No company research, accounts, integrations, paid tools, sends or imported code. Missing proof stays unknown. Run approval never answers original method confirmations.",
+    "fictional": true
+  },
+  "brief_sha256": "4c5cd597de5e843f850418225aa0352b3dd2aeb4ab21d32339280f6213e12f0a",
+  "design": {
+    "queries": [
+      "Define ideal customer profiles.",
+      "Define buyer personas.",
+      "Define a value proposition and offer.",
+      "Generate campaign messaging angles.",
+      "Write cold email copy.",
+      "Screen email drafts before sending.",
+      "Design a single-variable experiment."
+    ],
+    "steps": [
+      {
+        "id": "icp",
+        "skill": "icp-definer",
+        "depends_on": [],
+        "reason": "Prioritize plausible company segments.",
+        "requires": [
+          "business"
+        ],
+        "expects": "Original scored hypotheses and top-two cards; label assumptions and unknown population.",
+        "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+      },
+      {
+        "id": "persona",
+        "skill": "persona-definer",
+        "depends_on": [
+          "icp"
+        ],
+        "reason": "Separate user, champion and buyer roles.",
+        "requires": [
+          "business"
+        ],
+        "expects": "Original role hypotheses and cards; buying authority remains unverified.",
+        "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+      },
+      {
+        "id": "offer",
+        "skill": "offer-definer",
+        "depends_on": [
+          "icp",
+          "persona"
+        ],
+        "reason": "Frame supplied capabilities as a tentative value proposition.",
+        "requires": [
+          "business"
+        ],
+        "expects": "Original ladder, one-liners and offer formats; no customer proof claims.",
+        "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+      },
+      {
+        "id": "angles",
+        "skill": "campaign-angle-finder",
+        "depends_on": [
+          "icp",
+          "persona",
+          "offer"
+        ],
+        "reason": "Prepare distinct pain-led angles.",
+        "requires": [
+          "business"
+        ],
+        "expects": "Three original angles with hook/subject constraints and assumptions.",
+        "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+      },
+      {
+        "id": "copy",
+        "skill": "campaign-copywriting",
+        "depends_on": [
+          "persona",
+          "offer",
+          "angles"
+        ],
+        "reason": "Draft unsent fictional messages through separate original confirmations.",
+        "requires": [
+          "business"
+        ],
+        "expects": "Confirm direction, subject/opener and body separately; preserve actual owner responses; matching local YAML and original QA.",
+        "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+      },
+      {
+        "id": "qa",
+        "skill": "spam-word-checker",
+        "depends_on": [
+          "copy"
+        ],
+        "reason": "Screen actual draft wording using the copy companion.",
+        "requires": [
+          "business"
+        ],
+        "expects": "Original banned-word/format screening, exact flags and proposed rewrites; no inbox-placement claim.",
+        "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+      },
+      {
+        "id": "experiment",
+        "skill": "experiment-design",
+        "depends_on": [
+          "icp",
+          "persona",
+          "offer",
+          "angles"
+        ],
+        "reason": "Prepare measurement conditional on missing baseline and execution inputs.",
+        "requires": [
+          "business"
+        ],
+        "expects": "Original baseline/sample/stopping requirements; PARTIAL where absent; no invented results or launch.",
+        "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+      }
+    ]
+  },
+  "design_sha256": "abf4daeabb769e4f812c4a52d336515248a22a6b7f5b320e639971e516f9851e",
+  "skills": [
+    {
+      "skill_id": "skill-5adafea9f665",
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "source_sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08",
+      "reason": "Prioritize plausible company segments.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original scored hypotheses and top-two cards; label assumptions and unknown population.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "skill_id": "skill-12d1c653c545",
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "source_sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc",
+      "reason": "Separate user, champion and buyer roles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original role hypotheses and cards; buying authority remains unverified.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "skill_id": "skill-08154f647a95",
+      "path": "skills-library/gtm-strategy/offer-definer/SKILL.md",
+      "source_sha256": "8077261ee26a2557ac3f3c2e3236023eca50cee9b2607d718ab30e7768191934",
+      "reason": "Frame supplied capabilities as a tentative value proposition.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original ladder, one-liners and offer formats; no customer proof claims.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "skill_id": "skill-e9ded2106354",
+      "path": "skills-library/personalization/campaign-angle-finder/SKILL.md",
+      "source_sha256": "661213299acc7494cdacbfe0b72d259819b725d9015bafd9a414109b377233f1",
+      "reason": "Prepare distinct pain-led angles.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Three original angles with hook/subject constraints and assumptions.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "skill_id": "skill-d966f033c77f",
+      "path": "skills-library/copywriting/campaign-copywriting/SKILL.md",
+      "source_sha256": "a08cb058a8d4734dd2df33c9d6c123d9bed08817c31960e7bbe41c7d237bc91a",
+      "reason": "Draft unsent fictional messages through separate original confirmations.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Confirm direction, subject/opener and body separately; preserve actual owner responses; matching local YAML and original QA.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "skill_id": "skill-764451ec2f90",
+      "path": "skills-library/optimization/experiment-design/SKILL.md",
+      "source_sha256": "22a29205cfc16e6ce0e5b949b0b24f124541bde16eaccdbb495def8b6b2f0cfa",
+      "reason": "Prepare measurement conditional on missing baseline and execution inputs.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original baseline/sample/stopping requirements; PARTIAL where absent; no invented results or launch.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    },
+    {
+      "skill_id": "skill-9abdfc917883",
+      "path": "skills-library/deliverability/spam-word-checker/SKILL.md",
+      "source_sha256": "77a795cb3cb6d3c4cad95b5450d85bbb8c9b6fc12a368ac6a002d0030379352c",
+      "reason": "Screen actual draft wording using the copy companion.",
+      "requires": [
+        "business"
+      ],
+      "expects": "Original banned-word/format screening, exact flags and proposed rewrites; no inbox-placement claim.",
+      "handoff_contract": "Carry complete actual upstream artifacts and uncertainties. Preserve unknown proof, baseline and population; do not silently promote assumptions."
+    }
+  ],
+  "beginner_checklist": [
+    "Confirm this project/objective and every source hash.",
+    "Read every full original and record separate per-run reviews.",
+    "Owner explicitly approves this exact request; register an expiring grant separately.",
+    "Run authorization never answers method checkpoints.",
+    "No account, code execution, send, paid tool or campaign launch is covered."
+  ],
+  "expiry_guidance": "Owner must specify a finite expiry; no grant or expiry is created here.",
+  "scope": "fictional_text_only",
+  "allowed_operation": "Codex reads original Markdown and authors local text.",
+  "excluded_operations": [
+    "imported code",
+    "external actions",
+    "real customer data"
+  ],
+  "review_required": "Read every full original; record per-run reviews and applicable owner approval. A policy reviewer registers an expiring grant in hub/workflow-authorizations.json. This request cannot grant permission."
+}

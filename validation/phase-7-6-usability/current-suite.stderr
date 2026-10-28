@@ -1,0 +1,121 @@
+........E.EEEEE.......................................E................................................................................................................................................................................
+======================================================================
+ERROR: test_activation_fails (test_catalog.ValidationFailureTests.test_activation_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 107, in test_activation_fails
+    self.assertTrue(any('activated' in e for e in self.mutate(lambda rows: rows[0].update(activation_status='active'))))
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 89, in mutate
+    return catalog.validate()
+           ^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 466, in validate
+    if set(paths) != {str(p.relative_to(ROOT)) for p in discover()}:
+                                                        ^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 282, in discover
+    raise ValueError('Skill outside inactive library: ' + str(path))
+ValueError: Skill outside inactive library: /tmp/gtm-catalog-tests-qt698pdj/repo/work/baseline-snapshot/skills-library/qualification/icp-prompt-builder/SKILL.md
+
+======================================================================
+ERROR: test_duplicate_id_fails (test_catalog.ValidationFailureTests.test_duplicate_id_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 92, in test_duplicate_id_fails
+    errors = self.mutate(lambda rows: rows[1].update(id=rows[0]['id']))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 89, in mutate
+    return catalog.validate()
+           ^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 466, in validate
+    if set(paths) != {str(p.relative_to(ROOT)) for p in discover()}:
+                                                        ^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 282, in discover
+    raise ValueError('Skill outside inactive library: ' + str(path))
+ValueError: Skill outside inactive library: /tmp/gtm-catalog-tests-qt698pdj/repo/work/baseline-snapshot/skills-library/qualification/icp-prompt-builder/SKILL.md
+
+======================================================================
+ERROR: test_hash_mismatch_fails (test_catalog.ValidationFailureTests.test_hash_mismatch_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 101, in test_hash_mismatch_fails
+    self.assertTrue(any('incorrect hash' in e for e in self.mutate(corrupt)))
+                                                       ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 89, in mutate
+    return catalog.validate()
+           ^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 466, in validate
+    if set(paths) != {str(p.relative_to(ROOT)) for p in discover()}:
+                                                        ^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 282, in discover
+    raise ValueError('Skill outside inactive library: ' + str(path))
+ValueError: Skill outside inactive library: /tmp/gtm-catalog-tests-qt698pdj/repo/work/baseline-snapshot/skills-library/qualification/icp-prompt-builder/SKILL.md
+
+======================================================================
+ERROR: test_missing_catalog_entry_fails (test_catalog.ValidationFailureTests.test_missing_catalog_entry_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 96, in test_missing_catalog_entry_fails
+    self.assertIn('Filesystem/catalog coverage mismatch', self.mutate(lambda rows: rows.pop()))
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 89, in mutate
+    return catalog.validate()
+           ^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 466, in validate
+    if set(paths) != {str(p.relative_to(ROOT)) for p in discover()}:
+                                                        ^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 282, in discover
+    raise ValueError('Skill outside inactive library: ' + str(path))
+ValueError: Skill outside inactive library: /tmp/gtm-catalog-tests-qt698pdj/repo/work/baseline-snapshot/skills-library/qualification/icp-prompt-builder/SKILL.md
+
+======================================================================
+ERROR: test_source_loss_fails (test_catalog.ValidationFailureTests.test_source_loss_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 115, in test_source_loss_fails
+    self.assertTrue(any('incorrect hash' in e for e in catalog.validate()))
+                                                       ^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 466, in validate
+    if set(paths) != {str(p.relative_to(ROOT)) for p in discover()}:
+                                                        ^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 282, in discover
+    raise ValueError('Skill outside inactive library: ' + str(path))
+ValueError: Skill outside inactive library: /tmp/gtm-catalog-tests-qt698pdj/repo/work/baseline-snapshot/skills-library/qualification/icp-prompt-builder/SKILL.md
+
+======================================================================
+ERROR: test_unresolved_relationship_fails (test_catalog.ValidationFailureTests.test_unresolved_relationship_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 104, in test_unresolved_relationship_fails
+    self.assertTrue(any('Unresolved/self-related' in e for e in self.mutate(lambda rows: rows[0]['related_skill_ids'].append('fictional-missing-id'))))
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/tests/test_catalog.py", line 89, in mutate
+    return catalog.validate()
+           ^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 466, in validate
+    if set(paths) != {str(p.relative_to(ROOT)) for p in discover()}:
+                                                        ^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 282, in discover
+    raise ValueError('Skill outside inactive library: ' + str(path))
+ValueError: Skill outside inactive library: /tmp/gtm-catalog-tests-qt698pdj/repo/work/baseline-snapshot/skills-library/qualification/icp-prompt-builder/SKILL.md
+
+======================================================================
+ERROR: test_all_imports_catalog_and_native_area_unchanged (test_multi_skill.MultiSkillTests.test_all_imports_catalog_and_native_area_unchanged)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_multi_skill.py", line 108, in test_all_imports_catalog_and_native_area_unchanged
+    self.assertEqual(check_preservation(self.hub, baseline)['unchanged_imported_skills'], 158)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/multi_skill.py", line 308, in check_preservation
+    errors = validate()
+             ^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 466, in validate
+    if set(paths) != {str(p.relative_to(ROOT)) for p in discover()}:
+                                                        ^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/scripts/catalog.py", line 282, in discover
+    raise ValueError('Skill outside inactive library: ' + str(path))
+ValueError: Skill outside inactive library: /workspace/my-gtm-workspace/work/baseline-snapshot/.agents/skills/fictional-icp-workshop/SKILL.md
+
+----------------------------------------------------------------------
+Ran 231 tests in 32.921s
+
+FAILED (errors=7)

@@ -28,6 +28,14 @@ def render(result):
         lines = [f'Project: {result["project_id"]}', f'Status: {result["status"]}', result['objective'],
                  f'Saved revision: {result["revision"]}; recorded steps: {result["completed_steps"]}',
                  'Directory: ' + result['directory'], 'Next: ' + result['next_action']]
+        lines.append('Readiness: ' + json.dumps(result['readiness'], ensure_ascii=False))
+        lines.append('Authorization: ' + json.dumps(result['authorization']))
+        lines.append('Artifacts: ' + json.dumps(result['artifacts']))
+        lines.append('Checkpoint tracking: ' + result['checkpoint_tracking'])
+        lines.append('Corrections: ' + json.dumps(result['corrections']))
+        if 'recommendations' in result:
+            lines.append('Top five recommendations (full list available with --json):')
+            lines.append(render({**result['recommendations'], 'results': result['recommendations']['results'][:5]}))
         lines.extend('Needs: ' + m for m in result['missing_information'])
         for clash in result['plan'].get('conflicts', []):
             lines.append('Clarify: ' + clash['explanation'])
@@ -64,10 +72,24 @@ def main(argv=None):
     start.add_argument('--fictional', action='store_true')
     listing = sub.add_parser('list', help='List saved IDs and next-state summaries.')
     listing.add_argument('--json', action='store_true', default=argparse.SUPPRESS)
-    for command in ('resume', 'review', 'plan', 'discover', 'clarify', 'info', 'add-step', 'approval-request', 'authorize', 'begin', 'record', 'synthesis', 'finalize', 'report', 'export', 'validate', 'seal-run'):
+    for command in ('overview', 'prepare', 'checkpoint', 'respond', 'correct', 'evidence', 'resume', 'review', 'plan', 'discover', 'clarify', 'info', 'add-step', 'approval-request', 'authorize', 'begin', 'record', 'synthesis', 'finalize', 'report', 'export', 'validate', 'seal-run'):
         child = sub.add_parser(command)
         child.add_argument('--json', action='store_true', default=argparse.SUPPRESS)
         child.add_argument('project')
+        if command == 'prepare':
+            child.add_argument('--draft', required=True)
+        if command in ('checkpoint', 'respond', 'correct', 'evidence'):
+            child.add_argument('--actor', required=True)
+        if command == 'checkpoint':
+            child.add_argument('step'); child.add_argument('--label', required=True); child.add_argument('--request', required=True)
+        if command == 'respond':
+            child.add_argument('checkpoint'); child.add_argument('--hash', required=True); child.add_argument('--response', required=True)
+            child.add_argument('--decision', required=True, choices=['confirm','revise','block'])
+        if command == 'correct':
+            for flag in ('artifact','hash','original','corrected','explanation'):
+                child.add_argument('--'+flag, required=True)
+        if command == 'evidence':
+            child.add_argument('--key', required=True); child.add_argument('--status', required=True); child.add_argument('--note', required=True)
         if command == 'discover':
             child.add_argument('--query')
         if command == 'clarify':
@@ -114,6 +136,16 @@ def main(argv=None):
             result = workbench.list()
         elif command in ('resume', 'review', 'plan'):
             result = workbench.status(args.project)
+        elif command == 'prepare':
+            result = workbench.prepare_workflow(args.project, json.loads(Path(args.draft).read_text()))
+        elif command == 'checkpoint':
+            result = workbench.checkpoint(args.project,args.step,args.label,args.request,args.actor)
+        elif command == 'respond':
+            result = workbench.respond(args.project,args.checkpoint,args.hash,args.response,args.actor,args.decision)
+        elif command == 'correct':
+            result = workbench.correct(args.project,args.artifact,args.hash,args.original,args.corrected,args.explanation,args.actor)
+        elif command == 'evidence':
+            result = workbench.evidence_status(args.project,args.key,args.status,args.note,args.actor)
         elif command == 'discover':
             result = workbench.discover(args.project, args.query)
         elif command == 'clarify':
