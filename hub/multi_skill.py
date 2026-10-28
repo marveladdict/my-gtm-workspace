@@ -140,8 +140,17 @@ def prepare(hub, request, brief=None, design=None, *, authorization_id=None, run
 
 
 def retrieval_snapshot(plan):
-    """Compare retrieval/design, excluding mutable permission status. No authority."""
+    """Compare retrieval/design, not version metadata or mutable permission status.
+
+    The supported version is checked here and selects replay in check_run; the
+    original plan bytes remain hash-bound by the grant. Removing this label from
+    the comparison does not remove rankings, explanations, design or source hashes.
+    """
+    version = plan.get('discovery_version', 1)
+    if type(version) is not int or version not in (1, 2):
+        raise ValueError('Unsupported discovery snapshot version.')
     result = deepcopy(plan)
+    result.pop('discovery_version', None)
     result.pop('status', None)
     for step in result['steps']:
         step.pop('authorization', None)

@@ -1,0 +1,23 @@
+test_additional_grant_is_exact_pinned_archived_data (test_compatibility.HistoricalCompatibilityTests.test_additional_grant_is_exact_pinned_archived_data) ... ok
+test_byte_identity_does_not_replace_current_behavior_validation (test_compatibility.HistoricalCompatibilityTests.test_byte_identity_does_not_replace_current_behavior_validation) ... ok
+test_current_only_diagnostic_never_claims_historical_pass (test_compatibility.HistoricalCompatibilityTests.test_current_only_diagnostic_never_claims_historical_pass) ... ok
+test_declared_evolution_rejects_later_or_unrelated_software_drift (test_compatibility.HistoricalCompatibilityTests.test_declared_evolution_rejects_later_or_unrelated_software_drift) ... ok
+test_exact_historical_reproduction_and_current_behavior_are_separate (test_compatibility.HistoricalCompatibilityTests.test_exact_historical_reproduction_and_current_behavior_are_separate) ... ok
+test_historical_checker_bytes_are_pinned (test_compatibility.HistoricalCompatibilityTests.test_historical_checker_bytes_are_pinned) ... ok
+test_historical_evidence_mutation_cannot_be_hidden_by_reproduction (test_compatibility.HistoricalCompatibilityTests.test_historical_evidence_mutation_cannot_be_hidden_by_reproduction) ... ok
+test_inventory_checks_both_added_and_missing_files (test_compatibility.HistoricalCompatibilityTests.test_inventory_checks_both_added_and_missing_files) ... ok
+test_missing_historical_commit_does_not_return_a_pass (test_compatibility.HistoricalCompatibilityTests.test_missing_historical_commit_does_not_return_a_pass) ... ok
+test_old_grants_cannot_be_changed_or_removed (test_compatibility.HistoricalCompatibilityTests.test_old_grants_cannot_be_changed_or_removed) ... ok
+test_source_mutation_is_not_an_expected_code_change (test_compatibility.HistoricalCompatibilityTests.test_source_mutation_is_not_an_expected_code_change) ... ok
+test_symlink_cannot_substitute_identical_evidence (test_compatibility.HistoricalCompatibilityTests.test_symlink_cannot_substitute_identical_evidence) ... ok
+test_actual_result_or_source_changes_still_differ (test_compatibility.RetrievalVersionTests.test_actual_result_or_source_changes_still_differ) ... ok
+test_archived_plan_bytes_still_reject_version_edit (test_compatibility.RetrievalVersionTests.test_archived_plan_bytes_still_reject_version_edit) ... ok
+test_companion_ranking_changes_are_not_normalized_away (test_compatibility.RetrievalVersionTests.test_companion_ranking_changes_are_not_normalized_away) ... ok
+test_projection_does_not_mutate_saved_plan_or_erase_hash_binding (test_compatibility.RetrievalVersionTests.test_projection_does_not_mutate_saved_plan_or_erase_hash_binding) ... ok
+test_three_frozen_cases_keep_status_and_semantics (test_compatibility.RetrievalVersionTests.test_three_frozen_cases_keep_status_and_semantics) ... ok
+test_unknown_or_boolean_version_fails_closed (test_compatibility.RetrievalVersionTests.test_unknown_or_boolean_version_fails_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 15.270s
+
+OK

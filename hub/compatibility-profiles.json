@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "historical_commit": "4124294954af240772fc0147343f69fa17e7166e",
+  "checker_sha256": {
+    "phase5": "b6724715a33c6393cb65408ce50c41e5d896d253725fc64318047b0c2223d7a7",
+    "phase75": "9814c485c04db8dbea9c192b2504b33b4ded4de1d568610c2cfb8d98c4ac1450"
+  },
+  "evidence_roots": [
+    "experiments/phase-5-multi-skill",
+    "validation/phase-7-5-hands-on",
+    "workbench/projects/p-6ce38cfb7e0e41228a4e7b4086bfac6c"
+  ],
+  "expected_software_changes": {
+    "hub/discovery.py": {
+      "before": "430da3b612c4e104a4da2cad1046278858118de5583237b5f2c3babbe1dcdd6c",
+      "after": "eccccab0e7d3310953b415f8c80a543a00d512e2de327cb23f8bf288c739e616",
+      "reason": "Reviewed Phase 7.6 workbench/discovery evolution; metadata-only snapshot normalization in multi_skill. Original historical pins remain unchanged."
+    },
+    "hub/engine.py": {
+      "before": "a067635eb6fef87df092f64e35663e4d2783683cee8f8357e90f5aa6ff4b2978",
+      "after": "90422659a6100f8a9d4caefb3b2c4ac3e30044e684c2cb0d02b65858291a59e1",
+      "reason": "Reviewed Phase 7.6 workbench/discovery evolution; metadata-only snapshot normalization in multi_skill. Original historical pins remain unchanged."
+    },
+    "hub/multi_skill.py": {
+      "before": "2c23d8b8a1b68363074006a97fabd2683162445ecd68064f271f15f5041f34df",
+      "after": "d87d6211f1377b87240d3ec2d48250d2d1d1cd2ffd96315c9062f858fbfa417b",
+      "reason": "Reviewed Phase 7.6 workbench/discovery evolution; metadata-only snapshot normalization in multi_skill. Original historical pins remain unchanged."
+    },
+    "hub/workbench.py": {
+      "before": "d6d3a027d77c5c69db4306dc102d40ed258d1090ec97f83b837ac6ec3b3518d4",
+      "after": "f305fa27e7b4e82e438d6069458426352b447a2c95a5ef4259659220603370b8",
+      "reason": "Reviewed Phase 7.6 workbench/discovery evolution; metadata-only snapshot normalization in multi_skill. Original historical pins remain unchanged."
+    }
+  },
+  "current_dependency_sha256": {
+    "hub/discovery_v1.py": "430da3b612c4e104a4da2cad1046278858118de5583237b5f2c3babbe1dcdd6c",
+    "scripts/workbench.py": "1ea3e1c751b4a1ad192c0bb243ebc9adaffc5591af70b188f38dc65baa8e56f2"
+  },
+  "expected_registry_additions": {
+    "phase76-harbormint-text": "66dd5d202559a34ac26c617f350449ba96df2511e4e3ba5a090cb165f313b77f"
+  },
+  "scope": "Read-only compatibility review, exact declared code hashes and one exact archived grant extension. This profile is reviewed code/policy metadata, not new authority or a blanket code-drift exception."
+}

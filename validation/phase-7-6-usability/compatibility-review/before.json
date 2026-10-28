@@ -1,0 +1,20 @@
+[
+  {
+    "name": "phase5",
+    "argv": [
+      "python3",
+      "-B",
+      "experiments/phase-5-multi-skill/validation/check_evidence.py"
+    ],
+    "exit_code": 1
+  },
+  {
+    "name": "phase75",
+    "argv": [
+      "python3",
+      "-B",
+      "validation/phase-7-5-hands-on/check_evidence.py"
+    ],
+    "exit_code": 1
+  }
+]

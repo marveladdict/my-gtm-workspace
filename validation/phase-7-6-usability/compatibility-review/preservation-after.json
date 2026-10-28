@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "protected_files_checked": 1074,
+  "changed_paths": [],
+  "archived_authorization_registry_sha256": "027b9a05278a9fe6efac98e6e35ca4014e355b2f266f98356debc9a8750c47a3",
+  "meaning": "All before-inventory sources, fixtures, earlier evidence, saved projects, standing reviews and authorization registry bytes unchanged; HarborMint was not rerun."
+}

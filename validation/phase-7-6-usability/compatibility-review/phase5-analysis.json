@@ -1,0 +1,59 @@
+[
+  {
+    "case": "third-request",
+    "request": "Plan LinkedIn messages and cold-call scripts for a fictional industrial calibration service.",
+    "saved_status": "review_required",
+    "1": {
+      "status": "review_required",
+      "diff": []
+    },
+    "2": {
+      "status": "review_required",
+      "diff": [
+        {
+          "path": "/discovery_version",
+          "before": "<absent>",
+          "after": 2
+        }
+      ]
+    }
+  },
+  {
+    "case": "missing-information",
+    "request": "Define an ICP for my fictional business.",
+    "saved_status": "needs_information",
+    "1": {
+      "status": "needs_information",
+      "diff": []
+    },
+    "2": {
+      "status": "needs_information",
+      "diff": [
+        {
+          "path": "/discovery_version",
+          "before": "<absent>",
+          "after": 2
+        }
+      ]
+    }
+  },
+  {
+    "case": "unavailable-service",
+    "request": "Verify email addresses with a provider and sync the contacts into HubSpot for a fictional campaign.",
+    "saved_status": "blocked",
+    "1": {
+      "status": "blocked",
+      "diff": []
+    },
+    "2": {
+      "status": "blocked",
+      "diff": [
+        {
+          "path": "/discovery_version",
+          "before": "<absent>",
+          "after": 2
+        }
+      ]
+    }
+  }
+]
