@@ -1,0 +1,461 @@
+{
+  "frozen_before_implementation": true,
+  "cases": [
+    {
+      "id": "p76-01",
+      "category": "copy QA",
+      "request": "Check my cold email for spam words.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-02",
+      "category": "copy QA",
+      "request": "Review outreach copy for risky wording.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-03",
+      "category": "copy QA",
+      "request": "Screen email drafts before sending.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-04",
+      "category": "copy QA",
+      "request": "Check email subject lines for banned phrases.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-05",
+      "category": "copy QA",
+      "request": "Audit cold email text for spam triggers.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-06",
+      "category": "copy QA",
+      "request": "Review my outreach message for spammy language.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-07",
+      "category": "copy QA",
+      "request": "Scan email copy for risky claims.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-08",
+      "category": "copy QA",
+      "request": "Check drafted messages for banned words.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-09",
+      "category": "copy QA",
+      "request": "Screen cold email wording.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-10",
+      "category": "copy QA",
+      "request": "Review outreach copy quality.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-11",
+      "category": "creative writing",
+      "request": "Write cold email copy.",
+      "primary": "campaign-copywriting",
+      "required": [
+        "spam-word-checker"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-12",
+      "category": "creative writing",
+      "request": "Draft personalized emails for buyers.",
+      "primary": "campaign-copywriting",
+      "required": [
+        "spam-word-checker"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-13",
+      "category": "creative writing",
+      "request": "Create email templates.",
+      "primary": "campaign-copywriting",
+      "required": [
+        "spam-word-checker"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-14",
+      "category": "creative writing",
+      "request": "Write outreach copy and screen for spam words.",
+      "primary": "campaign-copywriting",
+      "required": [
+        "spam-word-checker"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-15",
+      "category": "creative writing",
+      "request": "Draft cold emails then review risky wording.",
+      "primary": "campaign-copywriting",
+      "required": [
+        "spam-word-checker"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-16",
+      "category": "compound",
+      "request": "Find buyer personas and then write personalized messages.",
+      "primary": "persona-definer",
+      "required": [
+        "campaign-copywriting"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-17",
+      "category": "compound",
+      "request": "Develop an ICP and prepare suitable outbound content.",
+      "primary": "icp-definer",
+      "required": [
+        "campaign-copywriting"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-18",
+      "category": "compound",
+      "request": "Define ideal customer profiles then draft email copy.",
+      "primary": "icp-definer",
+      "required": [
+        "campaign-copywriting"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-19",
+      "category": "compound",
+      "request": "Define buyer roles then draft personalized emails.",
+      "primary": "persona-definer",
+      "required": [
+        "campaign-copywriting"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-20",
+      "category": "compound",
+      "request": "Define an ICP, buyer personas and write cold email copy.",
+      "primary": "icp-definer",
+      "required": [
+        "campaign-copywriting"
+      ],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-21",
+      "category": "sender infrastructure",
+      "request": "Audit SPF and DKIM records.",
+      "primary": "email-deliverability-audit",
+      "required": [],
+      "forbidden": [
+        "spam-word-checker"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-22",
+      "category": "sender infrastructure",
+      "request": "Diagnose email deliverability.",
+      "primary": "email-deliverability-audit",
+      "required": [],
+      "forbidden": [
+        "spam-word-checker"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-23",
+      "category": "sender infrastructure",
+      "request": "Check domain health and bounces.",
+      "primary": "email-deliverability-audit",
+      "required": [],
+      "forbidden": [
+        "spam-word-checker"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-24",
+      "category": "sender infrastructure",
+      "request": "Review spam inbox placement.",
+      "primary": "email-deliverability-audit",
+      "required": [],
+      "forbidden": [
+        "spam-word-checker"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-25",
+      "category": "related",
+      "request": "Define buyer personas.",
+      "primary": "persona-definer",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-26",
+      "category": "related",
+      "request": "Identify economic buyers and champions.",
+      "primary": "persona-definer",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-27",
+      "category": "related",
+      "request": "Define company fit.",
+      "primary": "icp-definer",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-28",
+      "category": "related",
+      "request": "Develop an ideal customer profile.",
+      "primary": "icp-definer",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-29",
+      "category": "related",
+      "request": "Diagnose email campaign metrics.",
+      "primary": "outbound-analyst",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-30",
+      "category": "related",
+      "request": "Analyze outbound performance numbers.",
+      "primary": "outbound-analyst",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-31",
+      "category": "related",
+      "request": "Design a single-variable experiment.",
+      "primary": "experiment-design",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-32",
+      "category": "related",
+      "request": "Plan an A/B test with offer fixed.",
+      "primary": "experiment-design",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-33",
+      "category": "negative",
+      "request": "Write a poem about a tree.",
+      "primary": null,
+      "required": [],
+      "forbidden": [],
+      "status": "no_match"
+    },
+    {
+      "id": "p76-34",
+      "category": "negative",
+      "request": "Plan a birthday party.",
+      "primary": null,
+      "required": [],
+      "forbidden": [],
+      "status": "no_match"
+    },
+    {
+      "id": "p76-35",
+      "category": "negative",
+      "request": "What is the capital of Spain?",
+      "primary": null,
+      "required": [],
+      "forbidden": [],
+      "status": "no_match"
+    },
+    {
+      "id": "p76-36",
+      "category": "negative",
+      "request": "Help me bake bread.",
+      "primary": null,
+      "required": [],
+      "forbidden": [],
+      "status": "no_match"
+    },
+    {
+      "id": "p76-37",
+      "category": "ambiguous",
+      "request": "Write cold emails. Do not write emails.",
+      "primary": null,
+      "required": [],
+      "forbidden": [],
+      "status": "clarification_needed"
+    },
+    {
+      "id": "p76-38",
+      "category": "ambiguous",
+      "request": "Define an ICP. Do not define an ICP.",
+      "primary": null,
+      "required": [],
+      "forbidden": [],
+      "status": "clarification_needed"
+    },
+    {
+      "id": "p76-39",
+      "category": "QA without creative",
+      "request": "Review email copy; do not write new copy.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check",
+        "campaign-copywriting"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-40",
+      "category": "QA without creative",
+      "request": "Screen outreach wording; do not draft emails.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [
+        "email-deliverability-audit",
+        "deliverability-incident-response",
+        "ms-cold-email-domain-health-check",
+        "campaign-copywriting"
+      ],
+      "status": "matched"
+    },
+    {
+      "id": "p76-41",
+      "category": "explicit",
+      "request": "Find spam-word-checker.",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    },
+    {
+      "id": "p76-42",
+      "category": "explicit",
+      "request": "spam-word-checker",
+      "primary": "spam-word-checker",
+      "required": [],
+      "forbidden": [],
+      "status": "matched"
+    }
+  ]
+}

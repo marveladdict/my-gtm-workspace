@@ -1,0 +1,22 @@
+...............................................................................................................F......................F............................................................................
+======================================================================
+FAIL: test_missing_artifact_is_rejected (test_phase6_reliability.ReliabilityTests.test_missing_artifact_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_phase6_reliability.py", line 83, in test_missing_artifact_is_rejected
+    self.assertIn('Missing',proc.stderr)
+AssertionError: 'Missing' not found in 'Cannot complete local request: Plan/discovery/review snapshot drift; inspect and regenerate plan.\n'
+
+======================================================================
+FAIL: test_cli_preserves_history_and_refuses_borrowed_authorization (test_run_authorization.RunAuthorizationTests.test_cli_preserves_history_and_refuses_borrowed_authorization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_run_authorization.py", line 281, in test_cli_preserves_history_and_refuses_borrowed_authorization
+    self.assertEqual(checked.returncode, 0, checked.stderr)
+AssertionError: 2 != 0 : Cannot complete local request: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+
+----------------------------------------------------------------------
+Ran 211 tests in 47.598s
+
+FAILED (failures=2)

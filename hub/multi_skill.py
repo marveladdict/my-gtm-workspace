@@ -79,6 +79,8 @@ def prepare(hub, request, brief=None, design=None, *, authorization_id=None, run
               'operator': 'Codex', 'notice': NOTICE, 'discovery': raw,
               'external_actions': [], 'steps': [], 'missing_information': [],
               'status': 'awaiting_codex_design'}
+    if hub.discovery_version == 2:
+        result['discovery_version'] = 2
     clashes = [c for query in raw for c in query['result']['interpretation'].get('conflicts', [])]
     if clashes:
         result.update(status='clarification_needed', conflicts=clashes,
@@ -181,6 +183,7 @@ def check_run(hub, run_dir, minimum=4):
     # Archived permissions are used only as pinned historical metadata for
     # retrieval replay, never as the current authority for a new application.
     historical_hub = copy(hub)
+    historical_hub.set_discovery_version(plan.get('discovery_version', 1))
     historical_hub.skill_use_reviews = deepcopy(hub.skill_use_reviews)
     for key, reviewed in historical_reviews.items():
         historical_hub.skill_use_reviews[key]['instruction_application'] = reviewed['decision']

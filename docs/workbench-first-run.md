@@ -118,3 +118,76 @@ python3 -B scripts/workbench.py add-step PROJECT persona --skill persona-definer
 ```
 
 The additional query calls the same discovery engine. It cannot inject an unrelated method or bypass a contradictory objective.
+
+## Phase 7.6: fewer setup calls and visible decisions
+
+Use `overview PROJECT` to combine current status, next action, artifact locations,
+permission state, explicit evidence gaps and existing skill discovery. It is read-only.
+`resume` also shows readiness, pending decisions and actual output/export paths.
+Software readiness does not verify method fidelity, customer proof or market results.
+Unrecorded evidence stays UNKNOWN; external integrations are NOT_EXECUTED and
+commercial effectiveness remains UNVERIFIED.
+
+Codex can author one reviewable draft containing `queries` and `steps` (the same
+fields as existing add-step designs), then submit it atomically:
+
+```bash
+python3 -B scripts/workbench.py prepare PROJECT --draft workflow-draft.json
+python3 -B scripts/workbench.py approval-request PROJECT
+```
+
+`prepare` requires an empty design, runs the existing discovery/dependency checks,
+and grants no authority. Review the request's exact source hashes and checklist.
+The owner must explicitly approve the concrete request and specify an expiry;
+a policy reviewer must still register the reviewed grant separately. A file saying
+“approved” cannot authorize a run. Imported tools, external accounts, real data,
+paid services and sends remain excluded. Revoked, expired and archived grants
+cannot start new application. Archived grants validate historical evidence only.
+
+After an authorized method begins, Codex records each actual question before
+asking the owner. No response is inferred from the run grant:
+
+```bash
+python3 -B scripts/workbench.py checkpoint PROJECT copy --label "Subject/opener" --request "EXACT DECISION AND OPTIONS" --actor "Codex operator"
+python3 -B scripts/workbench.py resume PROJECT
+python3 -B scripts/workbench.py respond PROJECT cp-2 --hash REQUEST_SHA256 --response "EXACT OWNER RESPONSE" --actor "Owner via chat" --decision confirm
+```
+
+Use the ID and hash actually returned, rather than the example `cp-2`.
+Each response is bound to the pending request, project, source and sequence.
+New Copywriting runs require the original three confirmations in order:
+direction, subject/opener, body structure. Other method gates must still be
+identified and recorded by Codex after full-source review. Legacy runs report
+NOT_RECORDED rather than inventing progress. Responses are operator-attributed
+records, not authenticated user identities. A revise/block decision stops work;
+preserve it and prepare a revised project rather than treating it as confirmation.
+
+Explicit evidence annotations preserve the supplied statement and attribution:
+
+```bash
+python3 -B scripts/workbench.py evidence PROJECT --key campaign_baseline --status MISSING --note "No shipped baseline supplied" --actor "Owner via chat"
+```
+
+Allowed keys are `customer_proof`, `campaign_baseline`, `contact_population`.
+Statuses are UNKNOWN, MISSING and SUPPLIED_UNVERIFIED; text is never promoted to
+verified proof. Earlier annotations remain in immutable revisions.
+
+To correct a factual assertion in a recorded output, retain the original and
+append an attributed explanation:
+
+```bash
+python3 -B scripts/workbench.py correct PROJECT --artifact revisions/000010/output.md --hash ORIGINAL_SHA256 --original "80 characters" --corrected "82 characters" --explanation "Recounted the actual saved text" --actor "Codex operator"
+```
+
+Use the actual output path/hash from `overview`. Corrections annotate recorded
+outputs only; they cannot edit scope, authority, design, inputs or previous
+checkpoints. The erroneous excerpt must exist. Duplicate corrections are refused.
+Reports and new exports include amendments; old artifacts/exports remain unchanged.
+Affected downstream steps and finalization stop for review. This conservative
+version requires a new reviewed project for affected assumptions; it has no
+in-place correction acceptance or reauthorization shortcut. An old final strategy
+remains historical and must be read alongside the correction in the new summary.
+
+Discovery is bounded rule-based retrieval. New plans use version 2; historical
+plans without a version replay version 1, retaining the original exact comparisons.
+Neither version authorizes applying a recommended method.

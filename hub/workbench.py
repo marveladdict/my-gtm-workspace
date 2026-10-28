@@ -18,6 +18,7 @@ from .engine import Hub
 from .contradictions import conflicts
 from .multi_skill import prepare, ordered, digest, local_file, check_run
 from .skill_use import document_hash, require_run_capability
+from .usability import Usability
 
 STATES = {'PLANNED', 'NEEDS_INFORMATION', 'AWAITING_AUTHORIZATION', 'READY_FOR_CODEX',
           'IN_PROGRESS', 'COMPLETED', 'PARTIAL', 'BLOCKED', 'FAILED'}
@@ -89,7 +90,7 @@ def state_invariants(state):
         raise ValueError('A planning label cannot conceal selected or completed work.')
 
 
-class Workbench:
+class Workbench(Usability):
     def __init__(self, root, storage='workbench/projects'):
         self.root = Path(root).resolve()
         relative = Path(storage)
@@ -209,7 +210,7 @@ class Workbench:
         state = {'schema_version': 1, 'project_id': project, 'status': 'PLANNED',
                  'objective': objective, 'brief': {'objective': objective, 'business': business,
                  'constraints': constraints, 'fictional': fictional}, 'steps': [], 'queries': [],
-                 'records': {}, 'started': {}, 'files': {}, 'authorization_id': None, 'final': None}
+                 'records': {}, 'started': {}, 'files': {}, 'authorization_id': None, 'final': None, 'usability_version': 1}
         with self.locked(folder):
             state['status'] = self.derive(state, self.plan(project, state))
             state = self.commit(folder, state, 'project_created')
@@ -269,7 +270,8 @@ class Workbench:
                 'revision': state['revision'], 'objective': state['objective'], 'missing_information': missing,
                 'plan': plan, 'completed_steps': len(state['records']), 'directory': str(self.folder(project)),
                 'final': state['final'], 'notice': plan['notice'],
-                'next_action': {'PLANNED': 'Choose candidates with discover, then add-step.',
+                **self.usability_status(project, state, plan),
+                'next_action': 'Review appended corrections; affected downstream work needs a new reviewed project.' if state.get('corrections') else ('Awaiting your confirmation: ' + self.pending(state)['label']) if self.pending(state) else {'PLANNED': 'Choose candidates with discover, then add-step.',
                     'NEEDS_INFORMATION': 'Resolve conflicts with clarify or supply info; planning cannot override a contradiction.',
                     'AWAITING_AUTHORIZATION': 'Run approval-request. A policy reviewer must register this exact run; then use authorize --id.',
                     'READY_FOR_CODEX': 'Use begin STEP; give its CODEX.md and saved input to Codex.',
@@ -343,6 +345,8 @@ class Workbench:
                       'brief': state['brief'], 'brief_sha256': document_hash(state['brief']),
                       'design': self.design(state), 'design_sha256': document_hash(self.design(state)),
                       'skills': [{k: s[k] for k in ('skill_id', 'path', 'source_sha256', 'reason', 'requires', 'expects', 'handoff_contract')} for s in plan['steps']],
+                      'beginner_checklist': ['Confirm this project/objective and every source hash.', 'Read every full original and record separate per-run reviews.', 'Owner explicitly approves this exact request; register an expiring grant separately.', 'Run authorization never answers method checkpoints.', 'No account, code execution, send, paid tool or campaign launch is covered.'],
+                      'expiry_guidance': 'Owner must specify a finite expiry; no grant or expiry is created here.',
                       'scope': 'fictional_text_only', 'allowed_operation': 'Codex reads original Markdown and authors local text.',
                       'excluded_operations': ['imported code', 'external actions', 'real customer data'],
                       'review_required': 'Read every full original; record per-run reviews and applicable owner approval. A policy reviewer registers an expiring grant in hub/workflow-authorizations.json. This request cannot grant permission.'}
@@ -384,6 +388,8 @@ class Workbench:
         folder = self.folder(project)
         with self.locked(folder):
             state = self.load(project)
+            self.decision_guard(state)
+            self.correction_guard(state, step)
             spec, review = self.authorized_step(project, state, step)
             if step in state['records']:
                 raise ValueError('Step is already recorded; saved evidence cannot be overwritten.')
@@ -393,7 +399,7 @@ class Workbench:
                             'text': local_file(folder, state['records'][d]['output']['path']).read_text()}
                         for d in spec['depends_on']}
             inputs = {'brief': state['brief'], 'brief_sha256': hashlib.sha256(encoded(state['brief'])).hexdigest(),
-                      'upstream_outputs': upstream, 'handoffs': []}
+                      'upstream_outputs': upstream, 'handoffs': [], 'corrections': state.get('corrections', [])}
             prompt = (f'# Codex work order: {step}\n\nRun: {project}\nObjective: {state["objective"]}\n\n'
                       f'Original: {spec["path"]}\nSHA-256: {spec["source_sha256"]}\n'
                       f'Review: {document_hash(review)}\nAuthorization: {state["authorization_id"]}\n\n'
@@ -414,7 +420,13 @@ class Workbench:
         folder = self.folder(project)
         with self.locked(folder):
             state = self.load(project)
+            self.decision_guard(state)
+            self.correction_guard(state, step)
             spec, review = self.authorized_step(project, state, step)
+            if state.get('usability_version') and Path(spec['path']).parent.name == 'campaign-copywriting':
+                gates = [c for c in state.get('checkpoints', []) if c['step']==step and c.get('response', {}).get('decision')=='confirm']
+                if len(gates) != 3:
+                    raise ValueError('Campaign Copywriting needs direction, subject/opener and body structure confirmations separately.')
             if step in state['records']:
                 raise ValueError('Step is already recorded; evidence is immutable.')
             if step not in state['started']:
@@ -473,13 +485,15 @@ class Workbench:
         folder = self.folder(project)
         with self.locked(folder):
             state = self.load(project)
+            self.decision_guard(state)
+            self.correction_guard(state)
             if not state['steps'] or set(state['records']) != {s['id'] for s in state['steps']}:
                 raise ValueError('Record every method before preparing final synthesis.')
             if state.get('synthesis_started'):
                 return state['synthesis_started']
             for spec in self.plan(project, state)['steps']:
                 self.authorized_step(project, state, spec['id'])
-            inputs = {'brief': state['brief'], 'outputs': {s: local_file(folder, r['output']['path']).read_text() for s, r in state['records'].items()}}
+            inputs = {'brief': state['brief'], 'corrections': state.get('corrections', []), 'outputs': {s: local_file(folder, r['output']['path']).read_text() for s, r in state['records'].items()}}
             state['synthesis_started'] = self.ref(state, 'synthesis-actual-input.json')
             no_links(folder / 'inbox' / 'final')
             (folder / 'inbox' / 'final').mkdir(parents=True, exist_ok=True)
@@ -495,6 +509,8 @@ class Workbench:
                 self.validate(project)
                 return self.status(project)
             plan = self.plan(project, state)
+            self.decision_guard(state)
+            self.correction_guard(state)
             if not state['steps'] or set(state['records']) != {s['id'] for s in state['steps']}:
                 raise ValueError('No final strategy: every planned method must have an actual recorded output. Use report for a blocked planning summary.')
             for spec in plan['steps']:
@@ -554,6 +570,7 @@ class Workbench:
         for step, record in state['records'].items():
             lines.extend([f'\nEvaluation {step}: ' + '; '.join(record['evaluation_findings']),
                           'Incomplete: ' + '; '.join(record['incomplete_requirements'])])
+        lines.append('\nReadiness / decisions / artifacts / amendments:\n' + json.dumps({k:status[k] for k in ('readiness','pending_checkpoint','checkpoint_tracking','authorization','artifacts','corrections')}, indent=2))
         lines.append('\nLimitations: bounded keyword discovery/conflict detection; no autonomous model execution, external integrations, independent quality assurance or commercial proof.')
         return '\n\n'.join(lines) + '\n'
 
@@ -635,6 +652,8 @@ class Workbench:
                 registered_run = folder / 'run'
                 if registered_run.exists():
                     for p in target.rglob('*'):
+                        if p.name in {'correction.json', 'evidence.json'} and not (registered_run / p.relative_to(target)).exists():
+                            continue
                         if p.is_file() and digest(local_file(registered_run, str(p.relative_to(target)))) != digest(p):
                             raise ValueError('Run export drift.')
                     result['workflow'] = check_run(self.hub, registered_run, minimum=len(state['steps']))

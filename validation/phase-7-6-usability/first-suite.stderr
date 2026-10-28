@@ -1,0 +1,122 @@
+.....................................................F.F..F..F.FF.....E........................................F......................F....E.......................................................................
+======================================================================
+ERROR: test_two_saved_runs_have_distinct_methods_and_real_bindings (test_multi_skill.MultiSkillTests.test_two_saved_runs_have_distinct_methods_and_real_bindings)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_multi_skill.py", line 99, in test_two_saved_runs_have_distinct_methods_and_real_bindings
+    one = check_run(self.hub, EVIDENCE / 'scenario-1')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/multi_skill.py", line 188, in check_run
+    raise ValueError('Plan/discovery/review snapshot drift; inspect and regenerate plan.')
+ValueError: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+======================================================================
+ERROR: test_historical_runs_validate_with_no_global_phase5_approvals (test_run_authorization.RunAuthorizationTests.test_historical_runs_validate_with_no_global_phase5_approvals)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_run_authorization.py", line 83, in test_historical_runs_validate_with_no_global_phase5_approvals
+    result = check_run(self.hub, BASE / f'scenario-{n}')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/multi_skill.py", line 188, in check_run
+    raise ValueError('Plan/discovery/review snapshot drift; inspect and regenerate plan.')
+ValueError: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+======================================================================
+FAIL: test_additional_yaml_is_bound (test_multi_skill.MultiSkillTests.test_additional_yaml_is_bound)
+----------------------------------------------------------------------
+ValueError: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_multi_skill.py", line 160, in test_additional_yaml_is_bound
+    with self.assertRaisesRegex(ValueError, 'Additional artifact drift'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Additional artifact drift" does not match "Plan/discovery/review snapshot drift; inspect and regenerate plan."
+
+======================================================================
+FAIL: test_artifact_tamper_rejected (test_multi_skill.MultiSkillTests.test_artifact_tamper_rejected)
+----------------------------------------------------------------------
+ValueError: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_multi_skill.py", line 113, in test_artifact_tamper_rejected
+    with self.assertRaisesRegex(ValueError, 'Artifact hash drift'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Artifact hash drift" does not match "Plan/discovery/review snapshot drift; inspect and regenerate plan."
+
+======================================================================
+FAIL: test_downstream_reuse_must_exist_even_if_record_is_rehashed (test_multi_skill.MultiSkillTests.test_downstream_reuse_must_exist_even_if_record_is_rehashed)
+----------------------------------------------------------------------
+ValueError: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_multi_skill.py", line 128, in test_downstream_reuse_must_exist_even_if_record_is_rehashed
+    with self.assertRaisesRegex(ValueError, 'Downstream evidence excerpt absent'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Downstream evidence excerpt absent" does not match "Plan/discovery/review snapshot drift; inspect and regenerate plan."
+
+======================================================================
+FAIL: test_failed_records_cannot_pad_application_minimum (test_multi_skill.MultiSkillTests.test_failed_records_cannot_pad_application_minimum)
+----------------------------------------------------------------------
+ValueError: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_multi_skill.py", line 172, in test_failed_records_cannot_pad_application_minimum
+    with self.assertRaisesRegex(ValueError, 'Not enough actual'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Not enough actual" does not match "Plan/discovery/review snapshot drift; inspect and regenerate plan."
+
+======================================================================
+FAIL: test_incomplete_application_cannot_pass (test_multi_skill.MultiSkillTests.test_incomplete_application_cannot_pass)
+----------------------------------------------------------------------
+ValueError: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_multi_skill.py", line 166, in test_incomplete_application_cannot_pass
+    with self.assertRaisesRegex(ValueError, 'Incomplete requirements'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Incomplete requirements" does not match "Plan/discovery/review snapshot drift; inspect and regenerate plan."
+
+======================================================================
+FAIL: test_missing_handoff_rejected_even_with_updated_input_hash (test_multi_skill.MultiSkillTests.test_missing_handoff_rejected_even_with_updated_input_hash)
+----------------------------------------------------------------------
+ValueError: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_multi_skill.py", line 120, in test_missing_handoff_rejected_even_with_updated_input_hash
+    with self.assertRaisesRegex(ValueError, 'Every dependency'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Every dependency" does not match "Plan/discovery/review snapshot drift; inspect and regenerate plan."
+
+======================================================================
+FAIL: test_missing_artifact_is_rejected (test_phase6_reliability.ReliabilityTests.test_missing_artifact_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_phase6_reliability.py", line 83, in test_missing_artifact_is_rejected
+    self.assertIn('Missing',proc.stderr)
+AssertionError: 'Missing' not found in 'Cannot complete local request: Plan/discovery/review snapshot drift; inspect and regenerate plan.\n'
+
+======================================================================
+FAIL: test_cli_preserves_history_and_refuses_borrowed_authorization (test_run_authorization.RunAuthorizationTests.test_cli_preserves_history_and_refuses_borrowed_authorization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_run_authorization.py", line 281, in test_cli_preserves_history_and_refuses_borrowed_authorization
+    self.assertEqual(checked.returncode, 0, checked.stderr)
+AssertionError: 2 != 0 : Cannot complete local request: Plan/discovery/review snapshot drift; inspect and regenerate plan.
+
+
+----------------------------------------------------------------------
+Ran 211 tests in 47.913s
+
+FAILED (failures=8, errors=2)

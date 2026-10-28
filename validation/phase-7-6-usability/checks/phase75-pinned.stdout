@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "project_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+  "project_status": "PARTIAL",
+  "applications": 7,
+  "intermediate_handoffs": 14,
+  "final_contributions": 7,
+  "owner_decisions": 4,
+  "workbench_cli_invocations": 59,
+  "expected_cli_rejections": 6,
+  "protected_files_unchanged": 188,
+  "all_preexisting_grants_preserved": true,
+  "new_grant": "archived",
+  "archive_files_byte_verified": 206,
+  "copy_source_score": 81,
+  "experiment_status": "PARTIAL",
+  "historical_audit_status": "PARTIAL",
+  "notice": "Validates evidence bindings and selected text properties, not independent reasoning, market truth, campaign effectiveness, rights or shipping readiness."
+}

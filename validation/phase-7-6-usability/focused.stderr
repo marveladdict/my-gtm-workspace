@@ -1,0 +1,1073 @@
+EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE
+======================================================================
+ERROR: test_frozen_new_cases_results_and_honest_known_misses (test_usability.FrozenDiscoveryTests.test_frozen_new_cases_results_and_honest_known_misses)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_usability.py", line 175, in test_frozen_new_cases_results_and_honest_known_misses
+    r=m.evaluate()
+      ^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/validation/phase-7-6-usability/evaluate_discovery.py", line 10, in evaluate
+    h=Hub(); rows=[]
+      ^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_legacy_replay_remains_distinct_from_new_discovery (test_usability.FrozenDiscoveryTests.test_legacy_replay_remains_distinct_from_new_discovery)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_usability.py", line 183, in test_legacy_replay_remains_distinct_from_new_discovery
+    old=Hub(discovery_version=1).discover(query);new=Hub().discover(query)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery_v1' has no attribute 'self'
+
+======================================================================
+ERROR: test_atomic_draft_uses_existing_discovery_and_rejects_authority (test_usability.UsabilityTests.test_atomic_draft_uses_existing_discovery_and_rejects_authority)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_checkpoint_needs_run_authority_and_started_step (test_usability.UsabilityTests.test_checkpoint_needs_run_authority_and_started_step)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_checkpoint_response_exact_and_append_only (test_usability.UsabilityTests.test_checkpoint_response_exact_and_append_only)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_checkpoint_survives_resume_and_blocks_record (test_usability.UsabilityTests.test_checkpoint_survives_resume_and_blocks_record)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_correction_after_final_keeps_sealed_run_and_old_export_valid (test_usability.UsabilityTests.test_correction_after_final_keeps_sealed_run_and_old_export_valid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_correction_preserves_original_and_report (test_usability.UsabilityTests.test_correction_preserves_original_and_report)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_correction_rejects_scope_paths_hashes_and_unrelated_excerpts (test_usability.UsabilityTests.test_correction_rejects_scope_paths_hashes_and_unrelated_excerpts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_correction_tampering_and_missing_file_fail_closed (test_usability.UsabilityTests.test_correction_tampering_and_missing_file_fail_closed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_cross_project_checkpoint_isolation (test_usability.UsabilityTests.test_cross_project_checkpoint_isolation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_downstream_correction_blocks_begin_and_preserves_inputs (test_usability.UsabilityTests.test_downstream_correction_blocks_begin_and_preserves_inputs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_evidence_is_explicit_not_inferred_or_verified (test_usability.UsabilityTests.test_evidence_is_explicit_not_inferred_or_verified)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_expired_and_archived_authorization_explanation (test_usability.UsabilityTests.test_expired_and_archived_authorization_explanation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_legacy_state_does_not_invent_progress (test_usability.UsabilityTests.test_legacy_state_does_not_invent_progress)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_nonconfirmation_cannot_release_work (test_usability.UsabilityTests.test_nonconfirmation_cannot_release_work)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_overview_is_read_only_and_authorization_packet_has_no_grant (test_usability.UsabilityTests.test_overview_is_read_only_and_authorization_packet_has_no_grant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_ready_software_does_not_claim_evidence_ready (test_usability.UsabilityTests.test_ready_software_does_not_claim_evidence_ready)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_response_cannot_approve_next_checkpoint (test_usability.UsabilityTests.test_response_cannot_approve_next_checkpoint)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_wrong_identity_hash_and_parallel_request (test_usability.UsabilityTests.test_wrong_identity_hash_and_parallel_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_additional_artifacts_are_preserved_and_hash_checked (test_workbench.WorkbenchTests.test_additional_artifacts_are_preserved_and_hash_checked)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_another_project_cannot_reuse_a_grant (test_workbench.WorkbenchTests.test_another_project_cannot_reuse_a_grant)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_approval_packet_does_not_mutate_registry (test_workbench.WorkbenchTests.test_approval_packet_does_not_mutate_registry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_busy_project_fails_without_overwrite (test_workbench.WorkbenchTests.test_busy_project_fails_without_overwrite)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_changed_input_invalidates_authorization (test_workbench.WorkbenchTests.test_changed_input_invalidates_authorization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_codex_synthesis_requires_all_contribution_excerpts (test_workbench.WorkbenchTests.test_codex_synthesis_requires_all_contribution_excerpts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_completion_label_requires_actual_records_and_final (test_workbench.WorkbenchTests.test_completion_label_requires_actual_records_and_final)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_constraints_are_included_in_conflict_review (test_workbench.WorkbenchTests.test_constraints_are_included_in_conflict_review)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_contradiction_stops_recommendations_and_begin (test_workbench.WorkbenchTests.test_contradiction_stops_recommendations_and_begin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_control_characters_are_rejected_before_project_creation (test_workbench.WorkbenchTests.test_control_characters_are_rejected_before_project_creation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_corrupted_pointer_and_state_are_rejected (test_workbench.WorkbenchTests.test_corrupted_pointer_and_state_are_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_cross_project_output_reference_rejected (test_workbench.WorkbenchTests.test_cross_project_output_reference_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_deliverable_and_run_export_tamper_rejected (test_workbench.WorkbenchTests.test_deliverable_and_run_export_tamper_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_existing_discovery_is_called (test_workbench.WorkbenchTests.test_existing_discovery_is_called)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_expiry_is_rechecked_when_recording (test_workbench.WorkbenchTests.test_expiry_is_rechecked_when_recording)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_export_before_completion_does_not_hide_later_deliverable (test_workbench.WorkbenchTests.test_export_before_completion_does_not_hide_later_deliverable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_failed_evaluation_cannot_become_completed_after_export (test_workbench.WorkbenchTests.test_failed_evaluation_cannot_become_completed_after_export)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_final_strategy_requires_actual_applications (test_workbench.WorkbenchTests.test_final_strategy_requires_actual_applications)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_handoffs_use_actual_outputs_and_validate_final (test_workbench.WorkbenchTests.test_handoffs_use_actual_outputs_and_validate_final)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_intake_rejects_empty_and_long_requests (test_workbench.WorkbenchTests.test_intake_rejects_empty_and_long_requests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_interactive_start_with_closed_input_has_friendly_error (test_workbench.WorkbenchTests.test_interactive_start_with_closed_input_has_friendly_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_invalid_downstream_binding_rejected (test_workbench.WorkbenchTests.test_invalid_downstream_binding_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_invalid_graph_and_unrelated_skill_fail_without_saving (test_workbench.WorkbenchTests.test_invalid_graph_and_unrelated_skill_fail_without_saving)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_invalid_state_transition_rejected (test_workbench.WorkbenchTests.test_invalid_state_transition_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_long_constraints_have_their_own_limit_and_persist (test_workbench.WorkbenchTests.test_long_constraints_have_their_own_limit_and_persist)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_missing_artifact_and_method_excerpt_are_rejected (test_workbench.WorkbenchTests.test_missing_artifact_and_method_excerpt_are_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_missing_business_and_fictional_scope (test_workbench.WorkbenchTests.test_missing_business_and_fictional_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_no_self_approval_from_brief_or_cli_id (test_workbench.WorkbenchTests.test_no_self_approval_from_brief_or_cli_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_old_export_tampering_remains_detectable (test_workbench.WorkbenchTests.test_old_export_tampering_remains_detectable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_partial_cannot_claim_pass (test_workbench.WorkbenchTests.test_partial_cannot_claim_pass)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_partial_evaluation_visible_in_export (test_workbench.WorkbenchTests.test_partial_evaluation_visible_in_export)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_path_traversal_and_symlinks_rejected (test_workbench.WorkbenchTests.test_path_traversal_and_symlinks_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_plain_english_start_and_uniqueness (test_workbench.WorkbenchTests.test_plain_english_start_and_uniqueness)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_planning_cannot_jump_directly_to_execution_or_completion (test_workbench.WorkbenchTests.test_planning_cannot_jump_directly_to_execution_or_completion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_project_artifact_tampering_and_deletion_fail (test_workbench.WorkbenchTests.test_project_artifact_tampering_and_deletion_fail)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_record_and_resume_preserve_actual_artifacts (test_workbench.WorkbenchTests.test_record_and_resume_preserve_actual_artifacts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_record_cannot_overwrite_or_precede_begin (test_workbench.WorkbenchTests.test_record_cannot_overwrite_or_precede_begin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_repeated_resume_begin_export_and_finalize_are_idempotent (test_workbench.WorkbenchTests.test_repeated_resume_begin_export_and_finalize_are_idempotent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_required_inputs_and_dependency_order (test_workbench.WorkbenchTests.test_required_inputs_and_dependency_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_started_run_inputs_are_immutable (test_workbench.WorkbenchTests.test_started_run_inputs_are_immutable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_state_vocabulary_and_list_reports_corruption (test_workbench.WorkbenchTests.test_state_vocabulary_and_list_reports_corruption)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_unknown_project_friendly_cli_error (test_workbench.WorkbenchTests.test_unknown_project_friendly_cli_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+======================================================================
+ERROR: test_valid_grant_and_exact_codex_handoff (test_workbench.WorkbenchTests.test_valid_grant_and_exact_codex_handoff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/tests/test_workbench.py", line 29, in setUp
+    self.w = Workbench(self.root)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/workbench.py", line 103, in __init__
+    self.hub = Hub(self.root)
+               ^^^^^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 67, in __init__
+    self.set_discovery_version(discovery_version)
+  File "/workspace/my-gtm-workspace/hub/engine.py", line 123, in set_discovery_version
+    self.tasks = module.self.tasks
+                 ^^^^^^^^^^^
+AttributeError: module 'hub.discovery' has no attribute 'self'
+
+----------------------------------------------------------------------
+Ran 63 tests in 0.442s
+
+FAILED (errors=63)

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "project_id": "p-0200dbf56b154f6d8319a4a62835baad",
+  "status": "PLANNED",
+  "objective": "Define an ICP, buyer personas, an outcome-focused offer, three campaign angles, write cold email copy, screen outreach copy for risky wording, and design a conditional single-variable experiment for fictional HarborMint Analytics.",
+  "brief": {
+    "objective": "Define an ICP, buyer personas, an outcome-focused offer, three campaign angles, write cold email copy, screen outreach copy for risky wording, and design a conditional single-variable experiment for fictional HarborMint Analytics.",
+    "business": "HarborMint Analytics is a fictional B2B subscription platform organizing customer onboarding delays into operational themes. Target: US B2B software companies. Proposed price: $9,000 annually, untested. No paying customers. No proof, campaign baseline, or contact population supplied.",
+    "constraints": "Fictional offline text only. No company research, accounts, integrations, paid tools, sends or imported code. Missing proof stays unknown. Run approval never answers original method confirmations.",
+    "fictional": true
+  },
+  "steps": [],
+  "queries": [],
+  "records": {},
+  "started": {},
+  "files": {},
+  "authorization_id": null,
+  "final": null,
+  "usability_version": 1,
+  "revision": 1,
+  "previous_sha256": null,
+  "event": "project_created",
+  "updated_at": "2026-10-28T09:29:49.619032+00:00"
+}

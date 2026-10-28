@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "engineering_regression_status": "PARTIAL; two immutable historical current-code checks reject new code/retrieval pins",
+  "unchanged_imported_skills": 158,
+  "demonstration": "AWAITING_AUTHORIZATION; zero applications",
+  "actual_cli_calls": 7,
+  "source_preservation": "PASS",
+  "fixture_scope": "Software only; no actual approval or GTM output implied"
+}
