@@ -1,3 +1,13 @@
+> **Authorized milestone update:** The owner approved the exact HarborMint packet.
+> All seven originals were fully reviewed and a 48-hour grant was registered.
+> Five methods are recorded (four fictional-artifact PASS, experiment PARTIAL),
+> with 10 handoffs and 22 actual CLI calls. Campaign direction checkpoint cp-1
+> awaits a separate owner response. The complete journey remains pending.
+> See [the authorized milestone report](application-01/README.md) and
+> [validation receipts](application-01/checks/results.json). PR #13 is unmerged.
+>
+> The report below preserves the earlier preauthorization engineering milestone.
+
 # Phase 7.6: Workbench usability remediation
 
 Engineering is implemented and 236 tests pass. Overall readiness is **PARTIAL**:

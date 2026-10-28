@@ -1,0 +1,36 @@
+{
+  "scope": "Actual Workbench CLI calls for HarborMint only. Excludes source reading, original text authoring, policy registration, repository tests/Git and API-level checks, as in Phase 7.5.",
+  "initial_preapproval_calls": 7,
+  "authorized_milestone_calls": 15,
+  "total_actual_calls": 22,
+  "combined_categories": {
+    "necessary": 17,
+    "discovery": 1,
+    "inspection": 4
+  },
+  "commands_this_milestone": {
+    "authorize": 1,
+    "begin": 6,
+    "record": 5,
+    "checkpoint": 1,
+    "resume": 1,
+    "validate": 1
+  },
+  "owner_decisions": {
+    "run_authorization": 1,
+    "method_specific_confirmations": 0,
+    "pending_method_decisions": [
+      "cp-1 Campaign direction",
+      "Subject/opener, not yet presented",
+      "Body structure, not yet presented"
+    ]
+  },
+  "reference_full_journey": 59,
+  "reference_categories": {
+    "necessary": 28,
+    "discovery": 10,
+    "deliberate_test": 6,
+    "inspection": 15
+  },
+  "comparability": "22 calls reach only the first copy-direction checkpoint. They are not a completed seven-method journey and do not justify a full-journey reduction percentage. The previously measured 5-versus-24 setup comparison remains a setup-only finding."
+}

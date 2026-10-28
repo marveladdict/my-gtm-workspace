@@ -1,0 +1,21 @@
+{
+  "offer_subject_word_counts": [
+    6,
+    6,
+    6
+  ],
+  "offer_linkedin_characters": 80,
+  "angle_hook_word_counts": [
+    15,
+    15,
+    15
+  ],
+  "angle_subjects": [
+    "repeated handoffs",
+    "conflicting labels",
+    "defensible explanations"
+  ],
+  "checks_scope": "Arithmetic and format only; not independent method or market verification.",
+  "actual_corrections": [],
+  "correction_note": "No known erroneous recorded assertion required amendment in this milestone. Do not fabricate an operator mistake; prior software correction evidence remains separately labeled."
+}

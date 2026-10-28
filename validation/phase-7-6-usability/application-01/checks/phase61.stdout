@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "protected_files": 799,
+  "unchanged_imports": 158,
+  "distinct_complete_skills": 12,
+  "distinct_partial_skills": 1,
+  "runs": {
+    "run-1": {
+      "status": "PASS",
+      "applications": 2,
+      "handoffs": 1,
+      "final_contributions": 2,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "first": "PASS",
+        "second": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-2": {
+      "status": "PASS",
+      "applications": 2,
+      "handoffs": 1,
+      "final_contributions": 2,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "first": "PASS",
+        "second": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-3": {
+      "status": "PASS",
+      "applications": 3,
+      "handoffs": 3,
+      "final_contributions": 3,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "first": "PASS",
+        "second": "PASS",
+        "third": "PARTIAL"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-4": {
+      "status": "PASS",
+      "applications": 2,
+      "handoffs": 1,
+      "final_contributions": 2,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "first": "PASS",
+        "second": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-5": {
+      "status": "PASS",
+      "applications": 2,
+      "handoffs": 1,
+      "final_contributions": 2,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "first": "PASS",
+        "second": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    },
+    "run-6": {
+      "status": "PASS",
+      "applications": 2,
+      "handoffs": 1,
+      "final_contributions": 2,
+      "authorization": "historical_validation_only; no new skill application authorized",
+      "application_statuses": {
+        "first": "PASS",
+        "second": "PASS"
+      },
+      "semantic_evaluation": "same_model_only",
+      "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+    }
+  },
+  "workflow_statuses": {
+    "run-1": "PASS",
+    "run-2": "PASS",
+    "run-3": "PARTIAL",
+    "run-4": "PASS",
+    "run-5": "PASS",
+    "run-6": "PASS"
+  },
+  "applications": 13,
+  "handoffs": 8,
+  "final_contributions": 13,
+  "dm_word_counts": [
+    47,
+    53,
+    53
+  ],
+  "exact_prospect_quotes": 11,
+  "limits": "Structure,source/hash/authorization bindings andselected arithmetic/format only. Same-model semantic review separate."
+}

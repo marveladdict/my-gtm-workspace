@@ -1,0 +1,43 @@
+status: PARTIAL
+scope: fictional_offline_conditional_plan_only
+experiment:
+  name: harbormint-conditional-opener-test
+  hypothesis: After a stable baseline exists, changing only the first sentence may alter positive replies; this is unverified.
+  type: copy-only
+  variable: first sentence only; exact control and variant not approved or frozen
+  constants:
+    - subject
+    - other body text and CTA
+    - offer and price
+    - ICP and persona filters
+    - allocation rules
+    - infrastructure and schedule
+    - sequence timing
+baseline_gate:
+  three_week_shipped_campaign: null
+  total_sent: null
+  overall_reply_rate: null
+  source_sanity_threshold: 0.01
+  source_sanity_minimum_sends: 200
+success_criteria:
+  positive_reply_rate_target: null
+  baseline: null
+  failure_threshold: null
+  minimum_sends_per_arm: null
+  measurement_date: null
+  observation_policy: No earlier than day 21 and full sequence plus reply grace for every lead
+arms:
+  control:
+    smartlead_campaign_id: null
+    description: Existing approved frozen baseline opener; not available
+  variant:
+    smartlead_campaign_id: null
+    description: Proposed alternative first sentence; exact text awaits original copy checkpoints
+results:
+  control_positive_reply_rate: null
+  variant_positive_reply_rate: null
+  winner: null
+  confidence: null
+  decision: null
+external_actions: []
+imported_code_executed: false

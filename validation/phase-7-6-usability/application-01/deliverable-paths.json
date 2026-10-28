@@ -1,0 +1,69 @@
+{
+  "project_directory": "workbench/projects/p-0200dbf56b154f6d8319a4a62835baad",
+  "applications": {
+    "icp": {
+      "output": {
+        "path": "revisions/000007/output.md",
+        "sha256": "a99a9433a5533fc072d471df7a28538f62c69c11bd719f6034072cb32658a7f6"
+      },
+      "input": {
+        "path": "revisions/000007/input.json",
+        "sha256": "e6000b54b1a86afbaa5f7ac2bb707d9498061e33405e0093239f13958955e452"
+      },
+      "record": "revisions/000007/record.json",
+      "status": "PASS"
+    },
+    "persona": {
+      "output": {
+        "path": "revisions/000009/output.md",
+        "sha256": "c71c6d9664f9da9179cd7ef05a52b9cec8ebe6ac208bdf74414f67c6033301de"
+      },
+      "input": {
+        "path": "revisions/000009/input.json",
+        "sha256": "ab65f099be70a730f738573aa74fab15b5a1737983ad028f5c444567080e3b25"
+      },
+      "record": "revisions/000009/record.json",
+      "status": "PASS"
+    },
+    "offer": {
+      "output": {
+        "path": "revisions/000011/output.md",
+        "sha256": "3b4d1eb91f2196052477d0baa93abf844e7852ce84aa679263d822b266377707"
+      },
+      "input": {
+        "path": "revisions/000011/input.json",
+        "sha256": "200e599d108a5606b82b3ad4273967925ce486a3978a466d7e97a37150ed009a"
+      },
+      "record": "revisions/000011/record.json",
+      "status": "PASS"
+    },
+    "angles": {
+      "output": {
+        "path": "revisions/000013/output.md",
+        "sha256": "c39c89aea5001b9ae0c2fe88d41350b03d69e8ad89c1a331dcb53276ff028afb"
+      },
+      "input": {
+        "path": "revisions/000013/input.json",
+        "sha256": "63cce4fed8023b0ef0422caaf8359c414cefb81aa809c0c209c9bd58355504ac"
+      },
+      "record": "revisions/000013/record.json",
+      "status": "PASS"
+    },
+    "experiment": {
+      "output": {
+        "path": "revisions/000015/output.md",
+        "sha256": "c17f374e7e986b63a23e3fde878a68103fe065e6745d987998bcf0237fe7c9dc"
+      },
+      "input": {
+        "path": "revisions/000015/input.json",
+        "sha256": "3c69431c9e64f50b60c5b23a5e98944bb3c071961a2982f6e7f565a5c45ff6a5"
+      },
+      "record": "revisions/000015/record.json",
+      "status": "PARTIAL"
+    }
+  },
+  "copy_request": "revisions/000017/checkpoint.json",
+  "final_strategy": null,
+  "final_export": null,
+  "reason": "Original copy confirmations pending; no synthesis/finalization fabricated."
+}

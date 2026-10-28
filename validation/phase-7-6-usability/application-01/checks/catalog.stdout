@@ -1,0 +1,2 @@
+PASS: JSON, coverage, paths, IDs, hashes, relationships, sources, inactive area, preservation against Git baseline, generated-output synchronization, and limited credential-pattern scan.
+Runtime, external availability, licensing, and exhaustive secret detection NOT validated.
