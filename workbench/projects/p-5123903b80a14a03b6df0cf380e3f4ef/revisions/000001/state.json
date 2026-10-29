@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "project_id": "p-5123903b80a14a03b6df0cf380e3f4ef",
+  "status": "PLANNED",
+  "objective": "Help me figure out who should buy NorthstarFlow, who I should contact, what problems matter to them, and how I could approach them.",
+  "brief": {
+    "objective": "Help me figure out who should buy NorthstarFlow, who I should contact, what problems matter to them, and how I could approach them.",
+    "business": "NorthstarFlow is a fictional B2B SaaS platform for organizing sales-to-customer-success handoffs. Market: US software companies. Proposed annual price: $15,000, untested. Stage: no paying customers. Goal: develop an ICP, buyer personas, initial positioning, and a practical outbound strategy. No additional product capabilities or customer proof supplied.",
+    "constraints": "Fictional offline work only; no external accounts, paid APIs, real company research, or sending messages.",
+    "fictional": true
+  },
+  "steps": [],
+  "queries": [],
+  "records": {},
+  "started": {},
+  "files": {},
+  "authorization_id": null,
+  "final": null,
+  "usability_version": 1,
+  "revision": 1,
+  "previous_sha256": null,
+  "event": "project_created",
+  "updated_at": "2026-10-28T21:01:13.381227+00:00"
+}

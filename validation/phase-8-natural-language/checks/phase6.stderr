@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/my-gtm-workspace/validation/phase-6-scale/scripts/check_evidence.py", line 79, in <module>
+    if __name__=='__main__':print(json.dumps(validate(),indent=2))
+                                             ^^^^^^^^^^
+  File "/workspace/my-gtm-workspace/validation/phase-6-scale/scripts/check_evidence.py", line 27, in validate
+    if digest(ROOT/path)!=sha:raise ValueError('Protected source/history changed: '+path)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Protected source/history changed: AGENTS.md

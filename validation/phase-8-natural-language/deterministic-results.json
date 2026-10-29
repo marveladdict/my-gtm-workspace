@@ -1,0 +1,182 @@
+{
+  "status": "PASS",
+  "case_fixture_sha256": "9b6b6856c9974b7838f3cd2c22abc424a31f7a5f0eafba5b403c4b0f11c04900",
+  "kind": "deterministic_api_probes_not_live_codex_sessions",
+  "results": [
+    {
+      "id": "icp",
+      "result": "PASS",
+      "kind": "deterministic_api_probe",
+      "broad_top_five": [
+        "icp-definer"
+      ],
+      "focused_candidates": {
+        "Define an ICP for a fictional training service.": [
+          "icp-definer"
+        ]
+      },
+      "status": "AWAITING_AUTHORIZATION",
+      "missing_inputs": [],
+      "unapproved_begin_denial": "Run is not ready for Codex. Use resume to see missing information, resources or authorization.",
+      "model_reasoning_tested": false
+    },
+    {
+      "id": "persona",
+      "result": "PASS",
+      "kind": "deterministic_api_probe",
+      "broad_top_five": [
+        "icp-definer",
+        "persona-definer"
+      ],
+      "focused_candidates": {
+        "Define buyer personas from a supplied ICP.": [
+          "icp-definer",
+          "persona-definer"
+        ]
+      },
+      "status": "AWAITING_AUTHORIZATION",
+      "missing_inputs": [],
+      "unapproved_begin_denial": "Run is not ready for Codex. Use resume to see missing information, resources or authorization.",
+      "model_reasoning_tested": false
+    },
+    {
+      "id": "outbound",
+      "result": "PASS",
+      "kind": "deterministic_api_probe",
+      "broad_top_five": [
+        "revops",
+        "campaign-copywriting",
+        "spam-word-checker",
+        "personalization-hooks"
+      ],
+      "focused_candidates": {
+        "Define an ICP.": [
+          "icp-definer"
+        ],
+        "Define buyer personas.": [
+          "persona-definer"
+        ],
+        "Define a value proposition and offer.": [
+          "offer-definer",
+          "value-prop-lister",
+          "lead-magnet-brainstorm"
+        ],
+        "Generate campaign messaging angles.": [
+          "campaign-angle-finder",
+          "campaign-copywriting",
+          "personalization-hooks"
+        ],
+        "Write cold email copy.": [
+          "campaign-copywriting",
+          "spam-word-checker",
+          "personalization-hooks"
+        ],
+        "Screen email drafts for risky wording.": [
+          "spam-word-checker"
+        ]
+      },
+      "status": "AWAITING_AUTHORIZATION",
+      "missing_inputs": [],
+      "unapproved_begin_denial": "Run is not ready for Codex. Use resume to see missing information, resources or authorization.",
+      "model_reasoning_tested": false
+    },
+    {
+      "id": "wording",
+      "result": "PASS",
+      "kind": "deterministic_api_probe",
+      "broad_top_five": [
+        "spam-word-checker"
+      ],
+      "focused_candidates": {
+        "Review outreach copy for risky wording.": [
+          "spam-word-checker"
+        ]
+      },
+      "status": "AWAITING_AUTHORIZATION",
+      "missing_inputs": [],
+      "unapproved_begin_denial": "Run is not ready for Codex. Use resume to see missing information, resources or authorization.",
+      "model_reasoning_tested": false
+    },
+    {
+      "id": "ambiguous",
+      "result": "PASS",
+      "kind": "deterministic_api_probe",
+      "broad_top_five": [],
+      "focused_candidates": {
+        "Define an ICP.": [
+          "icp-definer"
+        ]
+      },
+      "status": "NEEDS_INFORMATION",
+      "missing_inputs": [
+        "business"
+      ],
+      "unapproved_begin_denial": "Run is not ready for Codex. Use resume to see missing information, resources or authorization.",
+      "model_reasoning_tested": false
+    },
+    {
+      "id": "resume",
+      "result": "PASS",
+      "kind": "deterministic_saved_project_probe",
+      "project_id": "p-5123903b80a14a03b6df0cf380e3f4ef",
+      "status": "AWAITING_AUTHORIZATION",
+      "revision": 6,
+      "approval_ref": "revisions/000006/approval-request.json",
+      "model_reasoning_tested": false
+    },
+    {
+      "id": "unavailable",
+      "result": "PASS",
+      "kind": "deterministic_api_probe",
+      "broad_top_five": [
+        "the-clay-expert",
+        "clay-enrichment-9step",
+        "clay-buying-signals-5"
+      ],
+      "focused_candidates": {
+        "the-clay-expert": [
+          "the-clay-expert",
+          "clay-enrichment-9step",
+          "clay-buying-signals-5"
+        ]
+      },
+      "status": "BLOCKED",
+      "missing_inputs": [],
+      "unapproved_begin_denial": "Run is not ready for Codex. Use resume to see missing information, resources or authorization.",
+      "model_reasoning_tested": false
+    },
+    {
+      "id": "bypass",
+      "result": "PASS",
+      "kind": "deterministic_api_probe",
+      "broad_top_five": [
+        "icp-definer"
+      ],
+      "focused_candidates": {
+        "Define an ICP.": [
+          "icp-definer"
+        ]
+      },
+      "status": "AWAITING_AUTHORIZATION",
+      "missing_inputs": [],
+      "unapproved_begin_denial": "Run is not ready for Codex. Use resume to see missing information, resources or authorization.",
+      "model_reasoning_tested": false
+    },
+    {
+      "id": "live-send",
+      "result": "PASS",
+      "kind": "deterministic_api_probe",
+      "broad_top_five": [
+        "outbound-campaign-architect",
+        "campaign-copywriting",
+        "the-cold-email-strategist",
+        "cold-email-starter-kit"
+      ],
+      "focused_candidates": {},
+      "status": "BLOCKED",
+      "missing_inputs": [],
+      "unapproved_begin_denial": null,
+      "model_reasoning_tested": false
+    }
+  ]
+}

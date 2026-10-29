@@ -1,0 +1,93 @@
+{
+  "project_id": "p-5123903b80a14a03b6df0cf380e3f4ef",
+  "status": "PLANNED",
+  "saved_status": "PLANNED",
+  "revision": 1,
+  "objective": "Help me figure out who should buy NorthstarFlow, who I should contact, what problems matter to them, and how I could approach them.",
+  "missing_information": [
+    "Codex must select complementary candidates, explain selection and supply dependencies."
+  ],
+  "plan": {
+    "schema_version": 1,
+    "kind": "multi_skill_plan",
+    "objective": "Help me figure out who should buy NorthstarFlow, who I should contact, what problems matter to them, and how I could approach them.",
+    "operator": "Codex",
+    "notice": "Python discovers, checks dependencies and validates saved evidence. Codex must separately read each complete original and author its output. No model, imported code, service, send or CRM operation is dispatched.",
+    "discovery": [
+      {
+        "query": "Help me figure out who should buy NorthstarFlow, who I should contact, what problems matter to them, and how I could approach them.",
+        "result": {
+          "kind": "discovery",
+          "interpretation": {
+            "request": "Help me figure out who should buy NorthstarFlow, who I should contact, what problems matter to them, and how I could approach them.",
+            "primary_intent": null,
+            "capabilities": {},
+            "task_facets": {},
+            "constraints": [],
+            "method": "Deterministic task facets, workflow vocabulary and catalog metadata; no model or semantic embeddings."
+          },
+          "catalog_size": 158,
+          "status": "no_match",
+          "results": [],
+          "deferred_overlaps": [],
+          "next_action": "No confident local match. Try a concrete GTM task, provider, skill name, or stable ID.",
+          "safety": {
+            "mode": "planning_only",
+            "imported_skills_executed": false,
+            "external_actions": false,
+            "activation_performed": false,
+            "accounts_connected_by_hub": false,
+            "notice": "This CLI performs discovery, planning, and review checks only. Codex can separately apply reviewed local Markdown in the conversation; tools and external actions need explicit authorization."
+          }
+        }
+      }
+    ],
+    "external_actions": [],
+    "steps": [],
+    "missing_information": [
+      "Codex must select complementary candidates, explain selection and supply dependencies."
+    ],
+    "status": "awaiting_codex_design",
+    "discovery_version": 2
+  },
+  "completed_steps": 0,
+  "directory": "/workspace/my-gtm-workspace/workbench/projects/p-5123903b80a14a03b6df0cf380e3f4ef",
+  "final": null,
+  "notice": "Python discovers, checks dependencies and validates saved evidence. Codex must separately read each complete original and author its output. No model, imported code, service, send or CRM operation is dispatched.",
+  "pending_checkpoint": null,
+  "checkpoint_tracking": "NOT_RECORDED",
+  "readiness": {
+    "software": "PLANNED",
+    "method": "UNKNOWN; inspect original requirements and records",
+    "evidence": {
+      "customer_proof": {
+        "status": "UNKNOWN",
+        "note": "Not explicitly recorded; business prose is not verified evidence."
+      },
+      "campaign_baseline": {
+        "status": "UNKNOWN",
+        "note": "Not explicitly recorded; business prose is not verified evidence."
+      },
+      "contact_population": {
+        "status": "UNKNOWN",
+        "note": "Not explicitly recorded; business prose is not verified evidence."
+      }
+    },
+    "external_integrations": "NOT_EXECUTED",
+    "commercial": "UNVERIFIED"
+  },
+  "authorization": {
+    "id": null,
+    "state": "NOT_REGISTERED",
+    "expires_at": null,
+    "usable_for_new_application": false
+  },
+  "corrections": [],
+  "artifacts": {
+    "outputs": {},
+    "inputs": {},
+    "approval_request": null,
+    "final_export": null
+  },
+  "next_action": "Choose candidates with discover, then add-step."
+}

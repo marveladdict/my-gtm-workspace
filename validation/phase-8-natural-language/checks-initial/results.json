@@ -1,0 +1,119 @@
+[
+  {
+    "name": "unittest",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "started_at": "2026-10-28T21:02:59.211647+00:00",
+    "exit_code": 1
+  },
+  {
+    "name": "hub",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "scripts/hub.py",
+      "validate"
+    ],
+    "started_at": "2026-10-28T21:04:03.433784+00:00",
+    "exit_code": 2
+  },
+  {
+    "name": "catalog",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "scripts/catalog.py",
+      "validate"
+    ],
+    "started_at": "2026-10-28T21:04:03.778999+00:00",
+    "exit_code": 1
+  },
+  {
+    "name": "phase5",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "experiments/phase-5-multi-skill/check_evidence.py"
+    ],
+    "started_at": "2026-10-28T21:04:04.033548+00:00",
+    "exit_code": 2
+  },
+  {
+    "name": "phase6",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "validation/phase-6-scale/scripts/check_evidence.py"
+    ],
+    "started_at": "2026-10-28T21:04:04.044412+00:00",
+    "exit_code": 1
+  },
+  {
+    "name": "phase61",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "validation/phase-6-1/check_evidence.py"
+    ],
+    "started_at": "2026-10-28T21:04:04.182245+00:00",
+    "exit_code": 2
+  },
+  {
+    "name": "phase7",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "validation/phase-7-workbench/check_evidence.py"
+    ],
+    "started_at": "2026-10-28T21:04:04.194362+00:00",
+    "exit_code": 1
+  },
+  {
+    "name": "phase75-raw-current",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "validation/phase-7-5-hands-on/check_evidence.py"
+    ],
+    "started_at": "2026-10-28T21:04:04.640057+00:00",
+    "exit_code": 1
+  },
+  {
+    "name": "phase76-final",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "validation/phase-7-6-usability/final/check_evidence.py"
+    ],
+    "started_at": "2026-10-28T21:04:05.517385+00:00",
+    "exit_code": 1
+  },
+  {
+    "name": "compatibility",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "scripts/compatibility.py"
+    ],
+    "started_at": "2026-10-28T21:04:06.485037+00:00",
+    "exit_code": 1
+  },
+  {
+    "name": "history",
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "scripts/history.py"
+    ],
+    "started_at": "2026-10-28T21:04:14.575718+00:00",
+    "exit_code": 0
+  }
+]

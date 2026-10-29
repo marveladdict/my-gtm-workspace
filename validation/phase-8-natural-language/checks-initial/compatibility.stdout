@@ -1,0 +1,109 @@
+{
+  "status": "FAIL",
+  "authority": "read_only_validation; no run or grant mutation",
+  "historical_evidence": {
+    "status": "PASS",
+    "files_byte_identical": 367,
+    "reference": "4124294954af240772fc0147343f69fa17e7166e"
+  },
+  "provenance": {
+    "status": "PASS",
+    "classification": "EXPECTED_VERSION_EVOLUTION",
+    "changed_software": [
+      "hub/discovery.py",
+      "hub/engine.py",
+      "hub/multi_skill.py",
+      "hub/workbench.py"
+    ],
+    "unchanged_historical_grants": 20,
+    "exact_reviewed_archived_additions": [
+      "phase76-harbormint-text"
+    ]
+  },
+  "historical_reproducibility": {
+    "status": "PASS",
+    "exact_commit": "4124294954af240772fc0147343f69fa17e7166e",
+    "checkers": {
+      "phase5": {
+        "status": "PASS",
+        "exit_code": 0,
+        "result": {
+          "status": "PASS",
+          "runs": {
+            "scenario-1": {
+              "status": "PASS",
+              "applications": 5,
+              "handoffs": 7,
+              "final_contributions": 5,
+              "authorization": "historical_validation_only; no new skill application authorized",
+              "application_statuses": {
+                "icp": "PASS",
+                "persona": "PASS",
+                "triggers": "PASS",
+                "angles": "PASS",
+                "experiment": "PASS"
+              },
+              "semantic_evaluation": "same_model_only",
+              "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+            },
+            "scenario-2": {
+              "status": "PASS",
+              "applications": 4,
+              "handoffs": 6,
+              "final_contributions": 4,
+              "authorization": "historical_validation_only; no new skill application authorized",
+              "application_statuses": {
+                "icp": "PASS",
+                "persona": "PASS",
+                "offer": "PASS",
+                "triggers": "PASS"
+              },
+              "semantic_evaluation": "same_model_only",
+              "notice": "Hashes, ordering and literal evidence reuse pass. No independent proof of reasoning, market results or absence of undeclared actions."
+            }
+          },
+          "preservation": {
+            "status": "PASS",
+            "unchanged_imported_skills": 158,
+            "protected_files": 172
+          },
+          "content_checks": [
+            "three constrained angle hooks/subjects",
+            "eight ICP score totals",
+            "null experiment IDs/results",
+            "three replayed robustness plans"
+          ],
+          "limits": "Structure, hashes and exact excerpts only. Same-model semantic evaluation is separate; no live effectiveness or authenticated operation audit."
+        },
+        "stderr": ""
+      },
+      "phase75": {
+        "status": "PASS",
+        "exit_code": 0,
+        "result": {
+          "status": "PASS",
+          "project_id": "p-6ce38cfb7e0e41228a4e7b4086bfac6c",
+          "project_status": "PARTIAL",
+          "applications": 7,
+          "intermediate_handoffs": 14,
+          "final_contributions": 7,
+          "owner_decisions": 4,
+          "workbench_cli_invocations": 59,
+          "expected_cli_rejections": 6,
+          "protected_files_unchanged": 188,
+          "all_preexisting_grants_preserved": true,
+          "new_grant": "archived",
+          "archive_files_byte_verified": 206,
+          "copy_source_score": 81,
+          "experiment_status": "PARTIAL",
+          "historical_audit_status": "PARTIAL",
+          "notice": "Validates evidence bindings and selected text properties, not independent reasoning, market truth, campaign effectiveness, rights or shipping readiness."
+        },
+        "stderr": ""
+      }
+    },
+    "meaning": "Original code, policy, fixtures and assertions; no current behavior or new authority inferred."
+  },
+  "reason": "Invalid JSON: work/historic-registry.json: Expecting value: line 1 column 1 (char 0)",
+  "compatibility": "UNRESOLVED"
+}

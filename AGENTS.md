@@ -2,6 +2,18 @@
 
 This is a personal, multi-source GTM workspace. Explain results in simple English. Use this checkout; do not create another worktree unless requested.
 
+## Operate the Workbench through conversation
+
+For an ordinary GTM request or a saved-project resume, read and follow
+[the Codex operator guide](docs/codex-workbench-operator.md) before operating
+`scripts/workbench.py`. Interpret the request yourself, reuse saved information,
+discover complementary methods, prepare a reviewable workflow and show its exact
+authorization request before original-method application. Run valid commands
+internally; do not ask beginners to type commands, choose every skill or edit JSON.
+Run grants never answer original method confirmations. Reconstruct new-chat context
+from committed project records; do not claim memory of earlier conversations.
+This interaction guide adds no permissions and does not replace the controls below.
+
 ## Three separate capabilities
 
 1. **Apply instructions:** Read a reviewed, complete, compatible local `SKILL.md` and follow its GTM method in the current Codex conversation using fictional or supplied non-sensitive material. This is permitted under the owner's standing request for safe local skill application. It needs neither an API nor a custom adapter. Review each exact file before first use; record the decision in `hub/skill-use-reviews.json`. Unknown provenance is an uncertainty to document, not by itself proof that private interpretation is prohibited. Do not claim a verified license or rights grant. An explicit applicable use restriction or unresolved safety issue blocks application until resolved.
