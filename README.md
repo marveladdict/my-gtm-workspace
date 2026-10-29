@@ -15,7 +15,14 @@ handles commands and workflow preparation internally, and asks you to approve th
 exact project before applying imported methods. Required method decisions remain
 separate. You do not need Python or workflow JSON. See the
 [conversation-first beginner guide](validation/phase-8-natural-language/beginner-guide.md)
-and [Phase 8 evidence and current pilot status](validation/phase-8-natural-language/README.md).
+and [frozen Phase 8 preauthorization evidence](validation/phase-8-natural-language/README.md).
+
+**Published NorthstarFlow limitation:** the [final example deliverables and validation report](validation/phase-8-natural-language/northstarflow-delivery/README.md)
+are available, but the completed project state and authorization records are not
+published. A fresh checkout cannot resume that completed run. Codex can still start
+new fictional projects and resume saved projects whose permitted records and
+matching authorization are available. Exported copy and chat history do not replace
+those records or grant permission.
 
 The terminal examples below remain available for operators.
 

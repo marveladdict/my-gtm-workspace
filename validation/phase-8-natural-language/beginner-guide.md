@@ -26,11 +26,20 @@ Other useful requests:
 - “Prepare a fictional outbound email strategy using this product description.”
 - “Review this invented outreach draft for risky wording: [text].”
 - “Help me decide where to start with GTM for [fictional business].”
-- “Resume my NorthstarFlow project and tell me the next decision.”
+- “Resume my saved [project name] and tell me the next recorded decision.”
 
-A new chat reads repository records; it has no guaranteed memory of old chat text.
-Commit the project records before moving sessions. If several saved projects match,
-Codex asks which one you mean. It preserves pending questions and completed work.
+A new chat reads available repository records; it has no guaranteed memory of old
+chat text. Ask Codex to confirm which saved project records are available in the
+next workspace. It must respect any restriction on publishing them. If several
+saved projects match, Codex asks which one you mean. Further method application
+still needs matching current authorization; archived grants permit historical
+review only.
+
+**NorthstarFlow in this published branch:** the initial planning snapshot and
+[final example deliverables](northstarflow-delivery/README.md) are available, but
+the completed project state and authorization records remain unpublished. The
+completed run cannot be resumed from these files. The older approval packet is a
+historical snapshot, not an instruction to approve it again or rerun the project.
 
 When work finishes, Codex links the strategy, readable summary and supporting
 artifacts. A paused project has a plan and approval packet, not a completed strategy.
