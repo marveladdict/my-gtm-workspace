@@ -26,6 +26,12 @@ those records or grant permission.
 
 The terminal examples below remain available for operators.
 
+For strategy and copy quality, Codex uses the [short GTM quality checklist](docs/gtm-quality-checklist.md)
+and [application guidance](docs/gtm-output-quality.md). It explains consequential
+evidence gaps before workflow approval, checks the reason to buy beyond existing
+tools, scopes wording approvals and separates original quality scores from clean
+wording and commercial proof. See the [evaluation and limits](validation/operator-quality/README.md).
+
 ```bash
 python3 -B scripts/workbench.py start "Define an ICP and buyer personas for a fictional business" --business "Invented training service; proposed price 10000 dollars; no customers" --fictional
 python3 -B scripts/workbench.py list

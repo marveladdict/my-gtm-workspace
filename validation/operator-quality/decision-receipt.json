@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-10-30T11:30:24.288477+00:00",
+  "fixture_sha256": "a4af4b4f2cfd1d8fcb98cd92fb4236338742f0b954a079b5269928a99cd762b7",
+  "observations_sha256": "4bca13258a976b88205c99ca94c664d4a2f2c3b6804b29098be7e94d1b7f8f03",
+  "scope": "current-session same-model decision responses, not an imported-method or quality-comparison run",
+  "model_reasoning_automatically_validated": false,
+  "method_fidelity_validated": false,
+  "commercial_improvement_demonstrated": false
+}

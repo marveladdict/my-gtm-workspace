@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "base_commit": "a9f9d3296fccfd805a528c19c79692cc1979d5cf",
+  "scope": "Engineering validation, not GTM performance results",
+  "baseline": {
+    "unit_tests": {
+      "ran": 254,
+      "failures": 0,
+      "errors": 0
+    },
+    "phase8_boundary_tests": {
+      "ran": 6,
+      "failures": 0,
+      "errors": 0
+    },
+    "hub": "PASS",
+    "catalog": "PASS",
+    "version_aware_compatibility": "PASS"
+  },
+  "final": {
+    "unit_tests": {
+      "ran": 262,
+      "failures": 0,
+      "errors": 0,
+      "includes_new_focused_tests": 8
+    },
+    "phase8_boundary_tests": {
+      "ran": 6,
+      "failures": 0,
+      "errors": 0
+    },
+    "hub": "PASS",
+    "catalog": "PASS",
+    "version_aware_compatibility": "PASS",
+    "phase8_evidence_checker": "PASS",
+    "quality_evidence_checker": "PASS (identity and reporting boundaries only)",
+    "records": [
+      {
+        "check": "corrected-unit",
+        "argv": [
+          "python3",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-v"
+        ],
+        "started_at": "2026-10-30T11:38:53.193557+00:00",
+        "returncode": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "75dba84b62aed0813232c74f61bde792135ea3f97aa95f3c06e1784e78c7e888"
+      },
+      {
+        "check": "final-phase8-boundary",
+        "argv": [
+          "python3",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "validation/phase-8-natural-language",
+          "-p",
+          "test_evidence.py",
+          "-v"
+        ],
+        "started_at": "2026-10-30T11:36:33.516122+00:00",
+        "returncode": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e98881e767925e2d67494b06aa67badab997cb600ae50eb523077aee658cd8a6"
+      },
+      {
+        "check": "final-hub",
+        "argv": [
+          "python3",
+          "-B",
+          "scripts/hub.py",
+          "validate"
+        ],
+        "started_at": "2026-10-30T11:36:34.047530+00:00",
+        "returncode": 0,
+        "stdout_sha256": "f33d70e514187e030b764d562fb83e38f52fdbcdd3cbdedfa13c94b280b24b83",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "check": "final-catalog",
+        "argv": [
+          "python3",
+          "-B",
+          "scripts/catalog.py",
+          "validate"
+        ],
+        "started_at": "2026-10-30T11:36:41.380563+00:00",
+        "returncode": 0,
+        "stdout_sha256": "cfe9ead601a25b17c63f1e4f68057a83ffc6df1a63acee590a4b7f507ecc5ddc",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "check": "final-compatibility",
+        "argv": [
+          "python3",
+          "-B",
+          "scripts/compatibility.py"
+        ],
+        "started_at": "2026-10-30T11:36:48.256900+00:00",
+        "returncode": 0,
+        "stdout_sha256": "978ccf674c37c57adfe154e7c1d328b7f31cad6edb1aa67a1b2111894e4b0c89",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "check": "final-phase8-evidence",
+        "argv": [
+          "python3",
+          "-B",
+          "validation/phase-8-natural-language/check_evidence.py"
+        ],
+        "started_at": "2026-10-30T11:37:03.900630+00:00",
+        "returncode": 0,
+        "stdout_sha256": "777465b2f17a1a2d452d9655c4b30d615afe18a63faa8bcadc11e09c7e8403ec",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "check": "final-quality-evidence",
+        "argv": [
+          "python3",
+          "-B",
+          "validation/operator-quality/check_evaluation.py"
+        ],
+        "started_at": "2026-10-30T11:37:04.271803+00:00",
+        "returncode": 0,
+        "stdout_sha256": "48d190cfb4ab70cfeef976f4f6a45497bf20a40d0639242331f4242c91c7e49e",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "check": "final-whitespace",
+        "argv": [
+          "git",
+          "diff",
+          "--check"
+        ],
+        "started_at": "2026-10-30T11:37:04.314372+00:00",
+        "returncode": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "new_original_method_applications": 0,
+  "measured_quality_improvement": null,
+  "first_full_run": {
+    "unit_tests": {
+      "ran": 262,
+      "failures": 1,
+      "errors": 0
+    },
+    "failed_test": "test_rebound_fixture_cannot_silently_change_original_threshold",
+    "cause": "New test rebound case and observation fixture hashes but omitted receipt fixture hash; the unchanged checker rejected an earlier boundary.",
+    "fix": "Rebind receipt fixture hash in this test so the original 85 threshold guard is actually exercised. No checker, runtime, existing security test or historical evidence changed.",
+    "record": {
+      "check": "final-unit",
+      "argv": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started_at": "2026-10-30T11:34:29.115104+00:00",
+      "returncode": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e37eff2842ac04f050af355c0a43be5eee9754f60270666b82d22f7a95293777"
+    }
+  },
+  "historical_compatibility": {
+    "status": "PASS",
+    "historical_files_byte_identical": 367,
+    "historical_reference": "4124294954af240772fc0147343f69fa17e7166e",
+    "exact_historical_reproduction": "PASS",
+    "current_behavior": {
+      "phase5": "PASS",
+      "phase75": "PASS"
+    },
+    "original_phase75_direct_check": "Still rejects old exact code/registry pins on current checkout; not rewritten.",
+    "prior_private_pilot_failures": "Not rewritten or claimed fixed; not the published-main baseline. Private pilot files are preserved and excluded from this PR."
+  },
+  "preservation": {
+    "imported_methods_unchanged": 158,
+    "catalog_auth_controls_runtime_and_existing_tests": "unchanged from base",
+    "preexisting_private_files_byte_identical": 600,
+    "private_policy_edits": "preserved locally outside this branch, not published",
+    "private_project_artifacts_in_change_set": 0
+  },
+  "other_checks": {
+    "modified_markdown_local_links": "PASS",
+    "comparison_fixture_and_protocol_hashes": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "model_assessment": {
+    "frozen_scenarios": 12,
+    "saved_current_session_responses": 12,
+    "author_assessed_matches": 12,
+    "independent_trials": 0,
+    "automated_semantic_validation": false,
+    "commercial_improvement_demonstrated": false,
+    "end_to_end_comparison": "NOT RUN; exact new request awaits owner approval"
+  },
+  "checked_at": "2026-10-30T11:41:25.768163+00:00"
+}

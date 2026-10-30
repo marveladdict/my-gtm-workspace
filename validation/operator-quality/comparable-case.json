@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "kind": "frozen_new_fictional_case_not_a_completed_run",
+  "company": "RenewalDesk",
+  "scope": "fictional offline local text only",
+  "decision": "Choose a customer learning segment and buyer roles, examine incremental value beyond the incumbent CRM, define buying-signal hypotheses, develop distinct messaging and an unsent campaign through separate confirmations, and select a conditional experiment from the actual decision.",
+  "business": {
+    "product": "A fictional B2B SaaS platform for customer-success teams reviewing subscription renewal opportunities.",
+    "geography": "United States",
+    "annual_subscription_usd": 18000,
+    "average_annual_subscription_usd": 18000,
+    "operating_history_months": 12,
+    "paying_customers": 35,
+    "supplied_scenario_capabilities": [
+      "Salesforce and HubSpot integrations",
+      "Renewal-opportunity stage monitoring",
+      "Recorded-inactivity alerts",
+      "Prioritized renewal follow-up lists"
+    ],
+    "prerequisite": "A supported CRM integration is required for normal use.",
+    "excluded_capabilities": [
+      "Automated outbound messages",
+      "Proprietary AI revenue prediction"
+    ]
+  },
+  "supplied_invented_evidence": {
+    "customer_mix": [
+      {
+        "segment": "B2B SaaS",
+        "employees": "50–200",
+        "customers": 20
+      },
+      {
+        "segment": "B2B professional services",
+        "employees": "100–300",
+        "customers": 10
+      },
+      {
+        "segment": "B2B technology",
+        "employees": "200–500",
+        "customers": 5
+      }
+    ],
+    "weekly_prioritization_use": {
+      "reported_customers": 24,
+      "denominator": 35
+    },
+    "renewal_opportunity_visibility_survey": {
+      "reported_improvement": 13,
+      "respondents": 18
+    },
+    "controlled_financial_or_retention_results": []
+  },
+  "missing_inputs": [
+    "Segment/role usage, purchase-reason and survey cross-tabs",
+    "Actual fictional user, sponsor, signatory and integration approval path",
+    "Current incumbent workflow and an unresolved review decision",
+    "Confirmed ranking behavior or demonstrated incremental task usefulness",
+    "Recipient-specific brief, observed trigger and baseline campaign metrics"
+  ],
+  "proposed_methods": [
+    "icp-definer",
+    "persona-definer",
+    "offer-definer",
+    "trigger-finder",
+    "campaign-angle-finder",
+    "campaign-copywriting",
+    "spam-word-checker",
+    "experiment-design"
+  ],
+  "original_methods_applied": false,
+  "owner_run_approval": null,
+  "results": null,
+  "quality_scores": null,
+  "comparison_limits": "Information completeness and numerical scale parallel the supplied RevenuePilot exercise, but business tasks differ. This is not a randomized, paired or controlled pre/post comparison. More information or different owner choices would add confounds; record them before application. Fictional context never becomes real market evidence. The proposed eight-method scope matches the earlier functional coverage so signal/experiment criteria are not silently omitted. Scope was expanded from an initial six-method engineering draft before approval or any method application; no result or score existed.",
+  "publication_scope": "This deliberately fictional engineering fixture is publishable. Future Workbench project state, grants and owner-response records are not included."
+}
