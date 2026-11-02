@@ -7,6 +7,12 @@ change. Begin with the [short checklist](../../docs/gtm-quality-checklist.md) an
 [application reference](../../docs/gtm-output-quality.md), linked from the existing
 operator guide and normal beginner entrypoints.
 
+The later [finalization review](finalization-review.md) covers the discovery-context
+clarification, five additional synthetic regression scenarios, publication limits
+and the distinction between local and published-branch compatibility. Earlier
+fixtures, observations, scores and validation records below remain historical;
+they are not rewritten as results from the later local experiments.
+
 ## Diagnostic basis and publication scope
 
 The owner supplied these RevenuePilot observations for this engineering task:
@@ -101,8 +107,11 @@ the failed run remains recorded alongside the corrected result.
 Demonstrated: new guidance is discoverable; source/permission boundaries remain;
 the 12 actual decision responses and eight evidence-boundary tests are inspectable.
 Automated checks do not establish improved strategy or campaign effectiveness.
-No new imported-method run, independent reader assessment or end-to-end quality
-comparison has been performed. RevenuePilot's 68/100 and 54/100 remain unchanged.
+At the initial guidance milestone, no new imported-method run, independent reader
+assessment or end-to-end quality comparison had been performed. Later local ICP
+and standalone Persona work is discussed in the finalization review; it did not
+complete the full eight-method comparison or establish a commercial improvement.
+RevenuePilot's 68/100 and 54/100 remain unchanged.
 
 The [new RenewalDesk fixture](comparable-case.json) and
 [evaluation protocol](evaluation-protocol.md) define a comparable fictional
@@ -112,7 +121,7 @@ the business task, so even an eventual score difference cannot establish a causa
 effect of guidance. A separate exact Workbench request is prepared locally; its
 project state and authorization packet are not published with these fixtures.
 
-Recommended next test: in a new conversation, have an everyday owner work through
+The initial proposed next test was: in a new conversation, have an everyday owner work through
 RenewalDesk's evidence questions and exact authorization, then the original three
 copy decisions. Compare concrete decisions, variant purposes, sequence progression,
 unchanged original scores and remaining gaps, recording actual user effort. A new
@@ -124,9 +133,11 @@ created by a checklist; language bans still require judgment and explicit owner
 exceptions; Codex can still miss a commercial objection. There is no general
 quality guarantee, independent validation, real customer research or live test.
 
-## Exact engineering change scope
+## Initial engineering change scope
 
-Only these 17 files are added or changed:
+The initial PR commit added or changed these 17 files. The later finalization
+changes are listed in the linked review; its private projects and records are
+not published.
 
 - `README.md`
 - `docs/codex-workbench-operator.md`

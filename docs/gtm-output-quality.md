@@ -30,6 +30,20 @@ outreach readiness remain unsupported. Inputs/design freeze after application
 begins; new facts that change scope require the existing revised-project procedure,
 not edits to historical artifacts. Do not retroactively enrich an old evaluation.
 
+For discovery-stage persona work, distinguish a defined company-profile hypothesis
+from a validated targeting population. Where the original permits assumptions,
+provisional ICP information can support exploratory role hypotheses while the
+contact-count test remains explicitly UNVERIFIED. Preserve the prior PARTIAL
+artifact and its limitations; never relabel it PASS to move the graph forward.
+If the saved workflow requires a PASS predecessor, its rejection of that PARTIAL
+input remains correct. Only a separately reviewed and independently authorized
+discovery workflow may use the incomplete result as contextual brief information,
+with full text/provenance/status preserved and no claim of a completed dependency.
+The old grant does not transfer. The new method can also finish PARTIAL; useful
+learning is not real prospecting or campaign readiness. Missing mandatory inputs,
+resources or confirmations remain blockers. See the [regression scenarios and
+validation limits](../validation/operator-quality/finalization-review.md).
+
 Scoring ceilings must follow the actual rubric, not intuition. In the unchanged
 [Copywriting rubric](../skills-library/copywriting/campaign-copywriting/SKILL.md#scoring-rubric-0-100),
 personalization is 20 points and shipping starts at 85. **If** the entire 20-point

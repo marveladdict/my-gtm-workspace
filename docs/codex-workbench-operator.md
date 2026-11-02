@@ -155,6 +155,18 @@ registry check just to pass tests. Preserve earlier grants and archived evidence
    population or shipping test without evidence. A partial producer cannot feed a
    dependent step. Explain the blockage; a revised bounded plan needs a new project
    and new authorization. Missing resources do not authorize downloads or tools.
+   Assess fitness for exploratory learning separately from full method or prospecting
+   readiness. A defined provisional ICP may support discovery-stage persona
+   hypotheses when the original method permits assumptions. Keep contact population
+   explicitly UNVERIFIED when unsupported; do not invent a count or call the prior
+   result PASS. This does not make the work ready for prospecting or campaigns.
+   A declared PASS dependency must still reject a PARTIAL producer. A separately
+   reviewed, independently authorized discovery workflow may instead use the prior
+   result as disclosed contextual brief information, with its full text, provenance,
+   PARTIAL status and missing evidence preserved. Do not silently remove a dependency,
+   reuse the prior grant or pretend its requirement was satisfied. The new output
+   may itself remain PARTIAL. Mandatory inputs, resources and confirmations still
+   block the affected work.
 6. Use `correct` for an attributed append-only correction to a recorded assertion;
    never rewrite the old artifact. Its downstream block requires a newly reviewed
    project. Scope/input changes after work begins also require a new project.
