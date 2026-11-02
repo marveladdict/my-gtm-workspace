@@ -1,0 +1,9 @@
+{
+  "case_sha256": "7868d2b90dee983e2bcf1b35779a8b23bfe8ce15fc05f97ae80bf957be22165c",
+  "protocol_sha256": "df56ee54b4558d1ccb58c297a9c97881ebc9f227cfcc6f8b2eb89295eb0fe1e2",
+  "frozen_before_imported_application": true,
+  "original_methods_applied": false,
+  "results": null,
+  "scores": null,
+  "preparation_note": "Before approval or method application, the initial six-method engineering draft was expanded to eight methods to cover the unchanged signal/experiment criteria. No evaluated output existed; no result was tuned."
+}

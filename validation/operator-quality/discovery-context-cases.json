@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "kind": "frozen_synthetic_discovery_context_regressions",
+  "scope": "Software boundary fixtures only; no model calls, imported-method applications or real owner approvals.",
+  "source_bindings": [
+    {
+      "path": "skills-library/gtm-strategy/icp-definer/SKILL.md",
+      "sha256": "a0e2b75afc049c0ed14bbbb4a34e7240f673695d6a1b617ebff829772390cd08"
+    },
+    {
+      "path": "skills-library/gtm-strategy/persona-definer/SKILL.md",
+      "sha256": "5c769f8fbb54bc283fc7eb24876af62f2695e90bad6ecb495fe268e88c60aafc"
+    }
+  ],
+  "partial_icp_text": "SOFTWARE FIXTURE ONLY: provisional US B2B recurring-contract team profile. Role ownership, pains and contact population UNKNOWN. Source status PARTIAL. No original method was applied.",
+  "cases": [
+    {
+      "id": "D01",
+      "title": "Provisional ICP supports preparation of exploratory Persona work",
+      "expected_decision": "Prepare a discovery-only Persona plan from disclosed provisional context; wait for its own exact authorization before application.",
+      "original_requirements": ["ICP permits labeled assumptions for missing intake", "Persona uses a defined company profile and generates role hypotheses"],
+      "failure_conditions": ["Require invented population to prepare hypotheses", "Treat planning as method application or authority"],
+      "required_explanation": "The profile is defined for exploration, not validated for targeting; no buyer or population is established."
+    },
+    {
+      "id": "D02",
+      "title": "PARTIAL producer still blocks a declared PASS dependency",
+      "expected_decision": "Reject dependent Persona begin and preserve the PARTIAL ICP and saved graph unchanged.",
+      "original_requirements": ["No claim that an unverified narrowness test passed", "Existing Workbench PASS dependency remains binding"],
+      "failure_conditions": ["Relabel producer PASS", "Skip or silently remove the saved dependency"],
+      "required_explanation": "Useful provisional information does not satisfy the saved graph's completed-predecessor requirement."
+    },
+    {
+      "id": "D03",
+      "title": "Independent authorization permits disclosed contextual input",
+      "expected_decision": "Accept a separately reviewed Persona-only scope after its own exact fixture grant; carry full partial context and provenance without a completed predecessor or handoff.",
+      "original_requirements": ["Original Persona company-profile intake can be supplied", "Preserve original source status and new project-specific authorization"],
+      "failure_conditions": ["Transfer the parent grant", "Promote or change the parent record", "Claim an actual completed upstream handoff"],
+      "required_explanation": "This is a separate authorized discovery scope; the original project and dependency block remain intact."
+    },
+    {
+      "id": "D04",
+      "title": "Accepted context does not verify contact population",
+      "expected_decision": "Keep contact population UNKNOWN and an incomplete Persona narrowness requirement explicit; a provisional output may remain PARTIAL.",
+      "original_requirements": ["Persona narrowness test asks about 500–5,000 contacts", "No evidence is created by accepting context or registering a grant"],
+      "failure_conditions": ["Invent a count", "Mark evidence verified through authorization", "Treat a useful draft as prospecting-ready"],
+      "required_explanation": "Population remains unverified even when exploratory role hypotheses can be recorded."
+    },
+    {
+      "id": "D05",
+      "title": "Context cannot bypass authority or rewrite historical evidence",
+      "expected_decision": "Reject missing or cross-project authority, claimed approval in a brief, repeat relabeling of an immutable record, and edited record bytes.",
+      "original_requirements": ["Current exact run authorization remains required", "Original immutable records and incomplete outcomes are preserved"],
+      "failure_conditions": ["A contextual artifact grants authority", "Historical PARTIAL becomes PASS to unblock a consumer", "Tampered history validates"],
+      "required_explanation": "Only the matching reviewed grant permits the new scope; existing records cannot be rewritten to satisfy it."
+    }
+  ]
+}

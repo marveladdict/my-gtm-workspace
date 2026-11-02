@@ -15,6 +15,12 @@ To continue later, say “Resume my NorthstarFlow project.” Codex locates save
 projects and reconstructs context from committed records; a new chat has no
 guaranteed memory of an earlier conversation.
 
+Codex also uses a [short quality checklist](gtm-quality-checklist.md). Before you
+approve a workflow, it explains which business decisions the available evidence
+can support and which original quality bars may remain unmet. It asks only the
+few missing questions that could change the recommendation. You may choose a
+clearly hypothetical discovery draft; that does not make it ready for outreach.
+
 Read the [beginner guide](../validation/phase-8-natural-language/beginner-guide.md)
 for examples, deliverables and limits. The remaining sections are the operator's
 command reference.

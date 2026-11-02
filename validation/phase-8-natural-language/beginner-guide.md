@@ -19,6 +19,13 @@ asks about direction, subject/opener and body structure. Approving the project
 does not answer those questions. No account access, paid API, real company research,
 message sending or campaign launch is covered.
 
+Before approval, Codex explains important evidence gaps and any original quality
+bar the supplied inputs cannot support. It asks only questions that could change
+the advice. At copy checkpoints it says whether wording applies to one message,
+all variants or the whole sequence, so exact wording stays yours. A clean wording
+check is separate from persuasive quality; drafts below the original shipping bar
+are NOT READY for outreach. See the [short quality checklist](../../docs/gtm-quality-checklist.md).
+
 Other useful requests:
 
 - “Define an ICP for this fictional training service: [brief].”
