@@ -21,6 +21,36 @@ can support and which original quality bars may remain unmet. It asks only the
 few missing questions that could change the recommendation. You may choose a
 clearly hypothetical discovery draft; that does not make it ready for outreach.
 
+## Your strategy brief
+
+You can say: “Use the standard GTM Strategy Brief for my fictional business. Help
+me decide who to target, why they might buy, why they might not, and what to learn
+before a campaign.” Add the product, market, proposed price and evidence you have.
+Codex reuses your answers, agrees the objective and achievable scope, and selects
+only useful methods. You approve the exact request before original-method work;
+Campaign Copywriting still needs its three separate confirmations.
+
+Codex uses the [twelve-section template](../templates/gtm-strategy-brief.md) to write
+the brief for you. It covers the recommendation, business, priority segment and
+exclusions, buying roles, problem and alternatives, purchase rationale, commercial
+uncertainties, signals, campaign hypotheses, next action, evidence and readiness.
+It challenges whether the existing workflow already meets the need. “Do not pursue
+this segment yet” can be a useful recommendation when the buying case is weak.
+
+The brief distinguishes what you supplied, what the saved material supports,
+assumptions, hypotheses and unknowns. Fictional inputs cannot establish real
+customer results or market validation. Codex presents the recommendation directly
+in chat and links the saved strategy and supporting outputs; you do not fill out
+the template or operate Python. The current Workbench remains fictional/offline;
+do not label real business data fictional. Nothing here authorizes real outreach.
+
+If an incomplete method blocks the next step, you receive a progress report with
+the actual output, missing evidence and proposed continuation, not an invented
+completed strategy. The PARTIAL record and dependency remain intact. A separate
+exploratory continuation may need its own review and exact authorization. When
+you return, Codex can resume only from records and applicable authority that are
+actually available; a conversation summary does not replace missing saved state.
+
 Read the [beginner guide](../validation/phase-8-natural-language/beginner-guide.md)
 for examples, deliverables and limits. The remaining sections are the operator's
 command reference.
