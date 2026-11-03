@@ -12,6 +12,10 @@ explains evidence readiness, buying hypotheses, campaign variation and experimen
 choice. These are repository-owned reasoning aids, not new imported methods,
 runtime gates, scoring replacements or permission grants.
 
+For strategy delivery, use the [standard GTM Strategy Brief](../templates/gtm-strategy-brief.md)
+within the existing synthesis/export path. It organizes actual authorized work;
+it neither selects more methods nor replaces their original outputs or rubrics.
+
 ## Intake and objective interpretation
 
 1. Identify the desired deliverable, supplied product capabilities, intended
@@ -46,6 +50,13 @@ answers. Ask one small bundle of questions only when answers could change the
 recommendation. If the owner chooses to continue with hypotheses, use that bounded
 scope where the original permits it; do not fabricate proof or call an unmet
 requirement complete. Explain quality limits before requesting workflow approval.
+
+Agree the business decision, fictional scope and attainable endpoint before
+`start`. For a strategy brief, the endpoint may be exploration or a conditional
+campaign plan. Explain which template sections could remain UNKNOWN/NOT ASSESSED
+and which original requirements could stop the graph. Twelve sections do not
+require every available skill; do not promise full campaign preparation from
+insufficient evidence or treat a provisional recommendation as validated targeting.
 
 Run commands yourself from the repository using argument arrays or correct shell
 quoting. Never interpolate untrusted text as shell code. Do not send users commands
@@ -190,11 +201,32 @@ remove locks without checking writers, or repair hashes to make a check pass.
 
 ## Deliver and communicate limits
 
-After all planned records exist, `synthesis` saves actual final inputs. Read them
-and author `inbox/final/strategy.md`, incorporating every output and its limits.
+After all planned records exist and declared PASS dependencies are satisfied,
+`synthesis` saves actual final inputs. Read them and author `inbox/final/strategy.md`
+using the standard brief's twelve sections, incorporating every output and its
+limits. Fill it only from supplied information and actual authorized outputs;
+mark unperformed work NOT ASSESSED instead of applying another method in synthesis.
 `finalize --synthesis` needs a literal final contribution for each method. Then
 `validate` and `overview` identify the immutable export, summary, source-methods
-and supporting artifacts. A planning export has no strategy; label it accordingly.
+and supporting artifacts. The brief is the existing exported `strategy.md`, not
+a second project store. Eligible final work can retain PARTIAL outcomes; all
+planned records and required PASS predecessors are still necessary.
+
+If a PARTIAL method blocks a required consumer, preserve the record and graph.
+Use `report PROJECT`, `overview PROJECT --json` and links to actual recorded outputs
+to present an honest progress report with the exact blocker, useful learning and
+smallest legitimate continuation. Do not invoke synthesis/finalization for an
+unfinished graph, relabel PARTIAL as PASS or invent its missing strategy sections.
+A planning `export PROJECT` contains a summary, not a final strategy. Apply the
+separately reviewed/authorized contextual-continuation procedure above when
+appropriate; never infer a new grant or silently remove a dependency.
+
+Present the concise brief directly in chat, with detailed local artifact links.
+Answer who to target, why they might buy, why they might not, and what to do next.
+Use the template's evidence labels and references to preserve supplied information,
+supported findings, assumptions, hypotheses and unknowns across handoffs and
+synthesis. Support from fictional material is not verified commercial evidence.
+The template changes neither the `evidence` command's allowed values nor permissions.
 
 Present a short decision-useful summary, directly clickable artifact links, explicit
 assumptions, incomplete work and the next practical decision. Distinguish software
