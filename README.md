@@ -1,3 +1,7 @@
+> **Work in progress.** This GTM Skills Hub is actively being built and is not finished. Expect gaps, changes and rough edges.
+>
+> Some files are collected references from other public sources. They keep their original authors' rights, and being listed here does not grant any license to reuse them. Check the original source before reusing anything.
+
 # My Personal GTM Skills Hub
 
 A personal, multi-source library for learning GTM engineering, Clay, research, enrichment, prospecting, outbound, CRM operations, and analytics. Use Codex Cloud through the browser; no laptop installation is needed.
